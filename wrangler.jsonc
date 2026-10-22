@@ -1,0 +1,8 @@
+{
+  // Cloudflare settings: serve the built site in dist/ as static files.
+  "name": "whorunsmytown",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
