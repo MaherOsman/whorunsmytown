@@ -1,0 +1,19 @@
+[
+  { "id": "vote-2024-06-11-5-1-chen", "agenda_item_id": "zz-sampleton-council-2024-06-11-item-5-1", "person_id": "riley-chen", "value": "yes", "source_ids": ["src-sampleton-minutes-2024-06-11"] },
+  { "id": "vote-2024-06-11-5-1-reyes", "agenda_item_id": "zz-sampleton-council-2024-06-11-item-5-1", "person_id": "jordan-reyes", "value": "yes", "source_ids": ["src-sampleton-minutes-2024-06-11"] },
+  { "id": "vote-2024-06-11-5-1-nair", "agenda_item_id": "zz-sampleton-council-2024-06-11-item-5-1", "person_id": "priya-nair", "value": "yes", "source_ids": ["src-sampleton-minutes-2024-06-11"] },
+  { "id": "vote-2024-06-11-5-1-hart", "agenda_item_id": "zz-sampleton-council-2024-06-11-item-5-1", "person_id": "casey-hart", "value": "yes", "source_ids": ["src-sampleton-minutes-2024-06-11"] },
+  { "id": "vote-2024-06-11-5-1-blake", "agenda_item_id": "zz-sampleton-council-2024-06-11-item-5-1", "person_id": "morgan-blake", "value": "yes", "source_ids": ["src-sampleton-minutes-2024-06-11"] },
+
+  { "id": "vote-2025-03-11-6-2-lin", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-2", "person_id": "avery-lin", "value": "yes", "source_ids": ["src-sampleton-minutes-2025-03-11"] },
+  { "id": "vote-2025-03-11-6-2-reyes", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-2", "person_id": "jordan-reyes", "value": "no", "source_ids": ["src-sampleton-minutes-2025-03-11"] },
+  { "id": "vote-2025-03-11-6-2-nair", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-2", "person_id": "priya-nair", "value": "yes", "source_ids": ["src-sampleton-minutes-2025-03-11"] },
+  { "id": "vote-2025-03-11-6-2-okafor", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-2", "person_id": "sam-okafor", "value": "yes", "source_ids": ["src-sampleton-minutes-2025-03-11"] },
+  { "id": "vote-2025-03-11-6-2-blake", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-2", "person_id": "morgan-blake", "value": "no", "source_ids": ["src-sampleton-minutes-2025-03-11"] },
+
+  { "id": "vote-2025-03-11-6-3-lin", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-3", "person_id": "avery-lin", "value": "yes", "source_ids": ["src-sampleton-minutes-2025-03-11"] },
+  { "id": "vote-2025-03-11-6-3-reyes", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-3", "person_id": "jordan-reyes", "value": "yes", "source_ids": ["src-sampleton-minutes-2025-03-11"] },
+  { "id": "vote-2025-03-11-6-3-nair", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-3", "person_id": "priya-nair", "value": "absent", "source_ids": ["src-sampleton-minutes-2025-03-11"] },
+  { "id": "vote-2025-03-11-6-3-okafor", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-3", "person_id": "sam-okafor", "value": "yes", "source_ids": ["src-sampleton-minutes-2025-03-11"] },
+  { "id": "vote-2025-03-11-6-3-blake", "agenda_item_id": "zz-sampleton-council-2025-03-11-item-6-3", "person_id": "morgan-blake", "value": "yes", "source_ids": ["src-sampleton-minutes-2025-03-11"] }
+]

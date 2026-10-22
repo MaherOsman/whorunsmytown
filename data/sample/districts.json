@@ -1,0 +1,6 @@
+[
+  { "id": "zz-sampleton-council-d1", "body_id": "zz-sampleton-town-council", "name": "District 1", "number": 1, "source_ids": ["src-sampleton-district-map"], "last_verified": "2026-10-21" },
+  { "id": "zz-sampleton-council-d2", "body_id": "zz-sampleton-town-council", "name": "District 2", "number": 2, "source_ids": ["src-sampleton-district-map"], "last_verified": "2026-10-21" },
+  { "id": "zz-sampleton-council-d3", "body_id": "zz-sampleton-town-council", "name": "District 3", "number": 3, "source_ids": ["src-sampleton-district-map"], "last_verified": "2026-10-21" },
+  { "id": "zz-sampleton-council-d4", "body_id": "zz-sampleton-town-council", "name": "District 4", "number": 4, "source_ids": ["src-sampleton-district-map"], "last_verified": "2026-10-21" }
+]

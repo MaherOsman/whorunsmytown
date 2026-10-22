@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/place.schema.json",
+  "title": "Place",
+  "description": "A state, county, city, town or unincorporated area. Places form the state > county > city navigation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "type", "parent_id", "state_code", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1 },
+    "type": { "enum": ["state", "county", "city", "town", "unincorporated"] },
+    "parent_id": {
+      "description": "The place this one sits inside. Null only for states.",
+      "oneOf": [{ "$ref": "common.schema.json#/$defs/id" }, { "type": "null" }]
+    },
+    "state_code": {
+      "description": "Two-letter postal code of the state this place is in.",
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "geoid": {
+      "description": "U.S. Census Bureau GEOID, used to match Census boundary files.",
+      "type": "string",
+      "pattern": "^[0-9]+$"
+    },
+    "website": { "$ref": "common.schema.json#/$defs/url" },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "zz",
+    "name": "Sample State",
+    "type": "state",
+    "parent_id": null,
+    "state_code": "ZZ",
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-example-county",
+    "name": "Example County",
+    "type": "county",
+    "parent_id": "zz",
+    "state_code": "ZZ",
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-sampleton",
+    "name": "Sampleton",
+    "type": "town",
+    "parent_id": "zz-example-county",
+    "state_code": "ZZ",
+    "website": "https://example.org/sampleton",
+    "last_verified": "2026-10-21"
+  }
+]

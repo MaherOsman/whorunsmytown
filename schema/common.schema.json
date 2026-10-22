@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/common.schema.json",
+  "title": "Shared definitions",
+  "description": "Building blocks reused by every record type.",
+  "$defs": {
+    "id": {
+      "description": "Readable, permanent ID: lowercase words joined by hyphens. Never reuse or rename an ID once published.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 120
+    },
+    "date": {
+      "description": "Calendar date as YYYY-MM-DD.",
+      "type": "string",
+      "format": "date"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "sourceIds": {
+      "description": "One or more Source IDs backing this record. No source, no record.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/id" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "lastVerified": {
+      "description": "The date someone last confirmed this record against its sources.",
+      "$ref": "#/$defs/date"
+    },
+    "topic": {
+      "description": "Fixed topic list so profiles and election comparisons group the same way everywhere. Add a topic here before using it anywhere.",
+      "type": "string",
+      "enum": [
+        "budget",
+        "economic-development",
+        "environment",
+        "governance",
+        "housing",
+        "infrastructure",
+        "parks-and-recreation",
+        "public-health",
+        "public-safety",
+        "schools",
+        "transportation",
+        "other"
+      ]
+    }
+  }
+}

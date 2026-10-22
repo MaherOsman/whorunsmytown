@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/seat.schema.json",
+  "title": "Seat",
+  "description": "One office on a body, such as Mayor or Council Member, District 3. A seat exists whether or not anyone holds it; people are linked to seats through Terms.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "body_id", "title", "district_id", "selection", "partisan", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "body_id": { "$ref": "common.schema.json#/$defs/id" },
+    "title": { "type": "string", "minLength": 1 },
+    "district_id": {
+      "description": "The district this seat represents. Null for at-large seats.",
+      "oneOf": [{ "$ref": "common.schema.json#/$defs/id" }, { "type": "null" }]
+    },
+    "selection": {
+      "description": "Whether the seat is normally filled by election or by appointment.",
+      "enum": ["elected", "appointed"]
+    },
+    "partisan": {
+      "description": "Whether party appears on the ballot for this office. California city, county and school offices are nonpartisan.",
+      "type": "boolean"
+    },
+    "term_years": { "type": "integer", "minimum": 1 },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

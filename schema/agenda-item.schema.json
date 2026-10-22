@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/agenda-item.schema.json",
+  "title": "Agenda item",
+  "description": "One item a body acted on at a meeting. Whether a vote was split is computed from the Vote records, never stored here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "meeting_id", "official_title", "summary", "topics", "result", "source_ids", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "meeting_id": { "$ref": "common.schema.json#/$defs/id" },
+    "item_number": {
+      "description": "The item number exactly as printed on the agenda, e.g. 4.2.",
+      "type": "string"
+    },
+    "official_title": {
+      "description": "The title exactly as it appears in the official agenda or minutes.",
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "description": "One neutral, plain-language sentence describing what the item did. No adjectives about its merits.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "topics": {
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/topic" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "result": { "enum": ["passed", "failed", "continued", "withdrawn", "no-action"] },
+    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

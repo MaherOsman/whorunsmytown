@@ -1,0 +1,35 @@
+[
+  {
+    "id": "zz-sampleton-council-2024-06-11-item-5-1",
+    "meeting_id": "zz-sampleton-council-2024-06-11",
+    "item_number": "5.1",
+    "official_title": "Approve a three-year parks maintenance contract with Greenway Services",
+    "summary": "Approved a three-year contract for maintenance of town parks.",
+    "topics": ["parks-and-recreation", "budget"],
+    "result": "passed",
+    "source_ids": ["src-sampleton-minutes-2024-06-11"],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-sampleton-council-2025-03-11-item-6-2",
+    "meeting_id": "zz-sampleton-council-2025-03-11",
+    "item_number": "6.2",
+    "official_title": "Ordinance rezoning 120 Elm Street from Commercial to Mixed-Use Residential",
+    "summary": "Rezoned one commercial parcel to allow housing above ground-floor shops.",
+    "topics": ["housing", "economic-development"],
+    "result": "passed",
+    "source_ids": ["src-sampleton-minutes-2025-03-11"],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-sampleton-council-2025-03-11-item-6-3",
+    "meeting_id": "zz-sampleton-council-2025-03-11",
+    "item_number": "6.3",
+    "official_title": "Mid-year budget amendment for street repaving",
+    "summary": "Moved funds within the current budget to repave four streets.",
+    "topics": ["budget", "infrastructure"],
+    "result": "passed",
+    "source_ids": ["src-sampleton-minutes-2025-03-11"],
+    "last_verified": "2026-10-21"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/meeting.schema.json",
+  "title": "Meeting",
+  "description": "One meeting of a body, linked to its official minutes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "body_id", "date", "kind", "minutes_source_id", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "body_id": { "$ref": "common.schema.json#/$defs/id" },
+    "date": { "$ref": "common.schema.json#/$defs/date" },
+    "kind": { "enum": ["regular", "special", "study-session"] },
+    "minutes_source_id": { "$ref": "common.schema.json#/$defs/id" },
+    "video_url": { "$ref": "common.schema.json#/$defs/url" },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

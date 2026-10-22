@@ -1,0 +1,24 @@
+[
+  {
+    "id": "stmt-okafor-2024-housing",
+    "person_id": "sam-okafor",
+    "context": "voter-guide",
+    "election_date": "2024-11-05",
+    "topic": "housing",
+    "quote": "Sampleton needs more homes near transit and shops. I will support zoning changes that let families live where they work.",
+    "date": "2024-08-30",
+    "source_ids": ["src-example-county-voter-guide-2024"],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "stmt-nair-2024-transportation",
+    "person_id": "priya-nair",
+    "context": "voter-guide",
+    "election_date": "2024-11-05",
+    "topic": "transportation",
+    "quote": "Fixing our streets comes first. I will put road repair at the top of every budget.",
+    "date": "2024-08-30",
+    "source_ids": ["src-example-county-voter-guide-2024"],
+    "last_verified": "2026-10-21"
+  }
+]

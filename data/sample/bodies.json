@@ -1,0 +1,14 @@
+[
+  {
+    "id": "zz-sampleton-town-council",
+    "name": "Sampleton Town Council",
+    "place_id": "zz-sampleton",
+    "level": "city",
+    "description": "Sets the town budget, passes local laws and decides zoning and land use.",
+    "seat_count": 5,
+    "election_method": "mixed",
+    "website": "https://example.org/sampleton/council",
+    "minutes_url": "https://example.org/sampleton/council/minutes",
+    "last_verified": "2026-10-21"
+  }
+]

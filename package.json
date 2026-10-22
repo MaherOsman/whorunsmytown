@@ -1,0 +1,16 @@
+{
+  "name": "whorunsmytown",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Who runs your town, what they ran on, and how they voted.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "votes": "node scripts/validate.mjs --votes"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  },
+  "license": "MIT"
+}

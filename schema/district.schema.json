@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/district.schema.json",
+  "title": "District",
+  "description": "One district of a body that elects seats by district, with its map boundary.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "body_id", "name", "source_ids", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "body_id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1 },
+    "number": { "type": "integer", "minimum": 0 },
+    "boundary_file": {
+      "description": "Path to a GeoJSON boundary file, relative to the data folder.",
+      "type": "string",
+      "pattern": "\\.geojson$"
+    },
+    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

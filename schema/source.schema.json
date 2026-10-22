@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/source.schema.json",
+  "title": "Source",
+  "description": "A public document that backs one or more records. Archive pages that may disappear, such as campaign sites.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title", "publisher", "url", "retrieved"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "kind": {
+      "enum": ["minutes", "agenda", "voter-guide", "campaign-site", "questionnaire", "official-website", "election-results", "dataset", "news", "other"]
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "publisher": { "type": "string", "minLength": 1 },
+    "url": { "$ref": "common.schema.json#/$defs/url" },
+    "archived_url": {
+      "description": "A permanent copy, e.g. on the Wayback Machine (web.archive.org).",
+      "$ref": "common.schema.json#/$defs/url"
+    },
+    "retrieved": { "$ref": "common.schema.json#/$defs/date" }
+  }
+}
