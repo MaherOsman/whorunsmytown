@@ -4,10 +4,19 @@
   "private": true,
   "description": "Who runs your town, what they ran on, and how they voted.",
   "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
+    "dev": "astro dev",
+    "build": "npm run validate && astro build",
+    "preview": "astro preview",
     "validate": "node scripts/validate.mjs",
     "votes": "node scripts/validate.mjs --votes",
     "leaders": "node scripts/validate.mjs --leaders"
+  },
+  "dependencies": {
+    "astro": "7.3.8"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

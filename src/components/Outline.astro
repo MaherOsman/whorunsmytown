@@ -1,0 +1,91 @@
+---
+// Draws a place's outline with the places inside it, as a simple SVG.
+// A stand-in for the real interactive map that comes later.
+import { rings, placeUrl, type Place } from "../lib/data";
+
+interface Props {
+  place: Place;
+  inside: Place[];
+}
+const { place, inside } = Astro.props;
+
+const outer = rings(place.boundary_file);
+const shapes = inside.map((p) => ({ place: p, rings: rings(p.boundary_file) })).filter((s) => s.rings.length);
+
+// Fit everything into a 600-wide frame. Longitude is shrunk by cos(latitude)
+// so shapes are not stretched sideways.
+const all = [...outer, ...shapes.flatMap((s) => s.rings)].flat();
+const lons = all.map((c) => c[0]);
+const lats = all.map((c) => c[1]);
+const [minLon, maxLon, minLat, maxLat] = [Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats)];
+const k = Math.cos((((minLat + maxLat) / 2) * Math.PI) / 180);
+const W = 600;
+const pad = 12;
+const scale = (W - 2 * pad) / Math.max((maxLon - minLon) * k, 1e-9);
+const H = Math.round((maxLat - minLat) * scale + 2 * pad);
+const x = (lon: number) => (pad + (lon - minLon) * k * scale).toFixed(1);
+const y = (lat: number) => (pad + (maxLat - lat) * scale).toFixed(1);
+// Labels should read at about 14px however the drawing is scaled.
+// The figure is at most 340px tall and at most about 928px wide.
+const shownWidth = Math.min(928, (340 * W) / H);
+const labelSize = (14 * W) / shownWidth;
+const path = (rs: number[][][]) => rs.map((r) => "M" + r.map(([lon, lat]) => `${x(lon)} ${y(lat)}`).join("L") + "Z").join("");
+const center = (rs: number[][][]) => {
+  const pts = rs[0].slice(0, -1);
+  return [pts.reduce((s, p) => s + p[0], 0) / pts.length, pts.reduce((s, p) => s + p[1], 0) / pts.length];
+};
+---
+
+{
+  outer.length > 0 && (
+    <figure class="outline">
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Outline of ${place.name}`}>
+        <path d={path(outer)} class="outer" />
+        {shapes.map((s) => {
+          const [cx, cy] = center(s.rings);
+          return (
+            <a href={placeUrl(s.place)}>
+              <path d={path(s.rings)} class="inner" />
+              <text x={x(cx)} y={y(cy)} text-anchor="middle" dominant-baseline="middle" font-size={labelSize.toFixed(1)}>
+                {s.place.name}
+              </text>
+            </a>
+          );
+        })}
+      </svg>
+      <figcaption class="muted small">Fictional sample boundary. Click a place inside to go there.</figcaption>
+    </figure>
+  )
+}
+
+<style>
+  .outline {
+    margin: 0 0 24px;
+  }
+  svg {
+    width: 100%;
+    max-height: 340px;
+    display: block;
+  }
+  .outer {
+    fill: var(--surface);
+    stroke: var(--text);
+    stroke-width: 1.5;
+  }
+  .inner {
+    fill: var(--accent-soft);
+    stroke: var(--accent);
+    stroke-width: 1.5;
+    transition: fill 0.2s ease;
+  }
+  a:hover .inner {
+    fill: color-mix(in srgb, var(--accent) 30%, var(--accent-soft));
+  }
+  text {
+    font-weight: 600;
+    fill: var(--text);
+  }
+  figcaption {
+    margin-top: 6px;
+  }
+</style>

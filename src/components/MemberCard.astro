@@ -1,0 +1,81 @@
+---
+// One person on a governing body: photo (or initials), name, seat and any leadership role.
+import { initials, personUrl, type Member } from "../lib/data";
+
+interface Props {
+  member: Member;
+  note?: string;
+}
+const { member, note } = Astro.props;
+const { person, seat, role, presiding } = member;
+---
+
+<a class:list={["member", { presiding }]} href={personUrl(person)}>
+  <span class="avatar" aria-hidden="true">{initials(person.name)}</span>
+  <span class="who">
+    <span class="name">{person.name}</span>
+    <span class="seat">{seat.title}</span>
+    {role && <span class="badge">{role.title}</span>}
+    {presiding && !role && <span class="badge">Presiding</span>}
+    {note && <span class="note">{note}</span>}
+  </span>
+</a>
+
+<style>
+  .member {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    color: var(--text);
+    text-decoration: none;
+    transition:
+      transform 0.15s ease,
+      border-color 0.15s ease;
+  }
+  .member:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+  }
+  .presiding {
+    border: 2px solid var(--accent);
+    background: color-mix(in srgb, var(--accent-soft) 60%, var(--surface));
+  }
+  .avatar {
+    flex: none;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .who {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: flex-start;
+    min-width: 0;
+  }
+  .name {
+    font-weight: 650;
+  }
+  .seat,
+  .note {
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .member {
+      transition: none;
+    }
+    .member:hover {
+      transform: none;
+    }
+  }
+</style>

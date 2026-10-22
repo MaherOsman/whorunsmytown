@@ -4,7 +4,7 @@ Who runs your town, what they ran on, and how they voted.
 
 [whorunsmytown.org](https://whorunsmytown.org) is a free, minimal site where anyone in the U.S. can pick their state, county and city and see every official who governs it: what each one said they stood for, and how they actually voted. No address, account or personal information required.
 
-> **Status:** Phase 1, data model. The website itself comes later; this repository currently holds the data schema, a fictional sample town and a validator.
+> **Status:** Phase 2. A first rough version of the website reads the fictional sample data. Design, the interactive map and real data come next.
 
 ## Principles
 
@@ -47,6 +47,11 @@ schema/          One JSON Schema per record type, plus shared definitions
 data/<region>/   One JSON file per record type, each holding a list of records
 data/sample/     Example County and the town of Sampleton, fictional places used to test the model
 scripts/         Tools, starting with the validator
+src/pages/       One file per kind of page; Astro turns each into HTML
+src/lib/data.ts  Loads the data and works out who sits on each body today
+src/components/  Reusable pieces such as a member card and the place outline
+src/layouts/     The frame around every page
+src/styles/      Shared styles (placeholder look until the brand is designed)
 ```
 
 ## Rules the data follows
@@ -74,6 +79,30 @@ The validator checks every record against its schema and against the rules above
 
 - `npm run votes` also prints each agenda item's computed tally and marks split votes.
 - `npm run leaders` prints what the map shows overhead for each place today. Add `-- --as-of=2025-06-01` to see any past date.
+
+## Running the website
+
+The site is built with [Astro](https://astro.build) and needs Node.js 22.12 or newer.
+
+```
+npm install
+npm run dev
+```
+
+Then open http://localhost:4321. Pages refresh as you edit files.
+
+- `npm run build` checks the data first, then writes the finished site to `dist/`. If the validator finds an error, the build stops, so bad data can never be published.
+- `npm run preview` serves the built site from `dist/` to check it before publishing.
+
+Who holds each seat and role is worked out on the day the site is built, so the site should be rebuilt whenever data changes and at least once a day.
+
+Pages:
+
+| URL | Shows |
+| --- | --- |
+| `/` | Choose a state |
+| `/zz/example-county/` | A place: outline, who governs it, places inside |
+| `/people/grace-kim/` | A person: offices, what they said, how they voted |
 
 ## License
 

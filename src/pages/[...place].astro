@@ -1,0 +1,128 @@
+---
+// One page per place: /zz/, /zz/example-county/, /zz/example-county/sampleton/
+// Shows the outline, the governing body as a group with its presiding member
+// highlighted, any executive beneath them, and the places inside.
+import Base from "../layouts/Base.astro";
+import MemberCard from "../components/MemberCard.astro";
+import Outline from "../components/Outline.astro";
+import {
+  places, placeSlug, placeUrl, ancestry, childPlaces, bodiesOfPlace, getBody, getSource, governance,
+  placeTypeLabel, governmentLabel, today, formatDate, type Place,
+} from "../lib/data";
+
+export function getStaticPaths() {
+  return places.map((place) => ({ params: { place: placeSlug(place) }, props: { place } }));
+}
+
+const { place } = Astro.props as { place: Place };
+const crumbs = ancestry(place).slice(0, -1);
+const inside = childPlaces(place);
+const main = place.governing_body_id ? getBody(place.governing_body_id) : undefined;
+const mainGov = main && governance(main);
+const otherBodies = bodiesOfPlace(place).filter((b) => b.id !== main?.id);
+const popSource = place.population && getSource(place.population.source_id);
+const insideLabel = place.type === "state" ? "Counties" : "Places";
+---
+
+<Base title={place.name} description={place.description}>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    {crumbs.map((c) => <> / <a href={placeUrl(c)}>{c.name}</a></>)}
+  </nav>
+
+  <h1>{place.name}</h1>
+  <ul class="facts">
+    <li>{placeTypeLabel[place.type]}</li>
+    {
+      place.population && (
+        <li>
+          Population {place.population.count.toLocaleString("en-US")} ({place.population.year}
+          {popSource && <>, <a href={popSource.url}>source</a></>})
+        </li>
+      )
+    }
+    {place.website && <li><a href={place.website}>Official website</a></li>}
+  </ul>
+  {place.description && <p>{place.description}</p>}
+  {place.form_of_government && governmentLabel[place.form_of_government] && (
+    <p class="muted">{governmentLabel[place.form_of_government]}</p>
+  )}
+
+  <Outline place={place} inside={inside} />
+
+  {
+    mainGov && (
+      <section>
+        <h2>Who governs {place.name}</h2>
+        <p class="muted">
+          {mainGov.body.name}. {mainGov.body.description} Members are elected separately and answer to voters, not to
+          each other.
+        </p>
+        <div class="grid">
+          {mainGov.members.map((m) => <MemberCard member={m} />)}
+        </div>
+        {mainGov.vacancies.filter((s) => s.kind === "member").length > 0 && (
+          <p class="muted small">
+            Vacant: {mainGov.vacancies.filter((s) => s.kind === "member").map((s) => s.title).join(", ")}
+          </p>
+        )}
+        {mainGov.executives.length > 0 && (
+          <div class="executives">
+            <h3>Runs day-to-day operations</h3>
+            <div class="grid">
+              {mainGov.executives.map((m) => (
+                <MemberCard
+                  member={m}
+                  note={`${m.term.how === "appointed" ? "Appointed" : "Elected"}; works with the ${mainGov.body.name}; does not vote`}
+                />
+              ))}
+            </div>
+          </div>
+        )}
+        <p class="muted small">As of {formatDate(today)}.</p>
+      </section>
+    )
+  }
+
+  {
+    otherBodies.map((b) => {
+      const g = governance(b);
+      return (
+        <section>
+          <h2>{b.name}</h2>
+          {b.description && <p class="muted">{b.description}</p>}
+          <div class="grid">{g.members.map((m) => <MemberCard member={m} />)}</div>
+        </section>
+      );
+    })
+  }
+
+  {
+    inside.length > 0 && (
+      <section>
+        <h2>{insideLabel} in {place.name}</h2>
+        <ul class="link-list">
+          {inside.map((c) => (
+            <li>
+              <a href={placeUrl(c)}>
+                {c.name} <span class="muted small">· {placeTypeLabel[c.type]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</Base>
+
+<style>
+  .executives {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px dashed var(--line);
+  }
+  .executives h3 {
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+</style>

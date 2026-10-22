@@ -1,0 +1,38 @@
+---
+// Home page: pick a state to start.
+import Base from "../layouts/Base.astro";
+import { states, childPlaces, placeUrl } from "../lib/data";
+---
+
+<Base title="Who Runs My Town">
+  <section class="hero">
+    <h1>Who runs your town?</h1>
+    <p class="lead muted">
+      See every official who governs your state, county and city: what they said they stand for, and how they actually
+      voted. No address or account needed.
+    </p>
+  </section>
+
+  <h2>Choose a state</h2>
+  <ul class="link-list">
+    {
+      states.map((s) => (
+        <li>
+          <a href={placeUrl(s)}>
+            {s.name} <span class="muted small">· {childPlaces(s).length} counties with data</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>
+
+<style>
+  .hero {
+    padding: 24px 0 8px;
+  }
+  .lead {
+    font-size: 1.15rem;
+    max-width: 38rem;
+  }
+</style>

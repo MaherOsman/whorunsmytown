@@ -1,0 +1,38 @@
+---
+// The frame around every page: header, footer and shared styles.
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = "Who runs your town, what they ran on, and how they voted." } = Astro.props;
+const fullTitle = title === "Who Runs My Town" ? title : `${title} · Who Runs My Town`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">Who Runs My Town</a>
+        <span class="sample-flag">Sample data</span>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        Every fact on this site links to a public source. Officials and places shown here are fictional sample data.
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,251 @@
+// Loads every JSON file under data/<region>/ at build time and answers the
+// questions the pages ask: who sits on this body today, who presides, how did
+// this person vote. Nothing here is stored opinion; everything is computed
+// from the records. The validator (npm run validate) guarantees the records
+// are consistent before a build is allowed to run.
+
+// ---------- Record shapes (mirrors schema/*.schema.json) ----------
+export type Id = string;
+export interface Place {
+  id: Id; name: string; type: "state" | "county" | "city" | "town" | "unincorporated";
+  parent_id: Id | null; state_code: string; geoid?: string; description?: string;
+  population?: { count: number; year: number; source_id: Id };
+  form_of_government?: string; governing_body_id?: Id; boundary_file?: string; website?: string;
+}
+export interface Body {
+  id: Id; name: string; place_id: Id; level: string; description?: string; seat_count: number;
+  election_method: "at-large" | "by-district" | "mixed"; website?: string; minutes_url?: string;
+}
+export interface Seat {
+  id: Id; body_id: Id; title: string; kind: "member" | "executive"; presides?: boolean;
+  district_id: Id | null; selection: "elected" | "appointed"; partisan: boolean; term_years?: number;
+}
+export interface Person { id: Id; name: string; official_contact?: { page?: string; email?: string; phone?: string } }
+export interface Term {
+  id: Id; person_id: Id; seat_id: Id; start_date: string; end_date: string | null;
+  how: "elected" | "appointed"; party: string | null; source_ids: Id[];
+}
+export interface Role {
+  id: Id; person_id: Id; body_id: Id; title: string; kind: "presiding" | "vice-presiding";
+  start_date: string; end_date: string | null; source_ids: Id[];
+}
+export interface Meeting { id: Id; body_id: Id; date: string; kind: string; minutes_source_id: Id }
+export interface AgendaItem {
+  id: Id; meeting_id: Id; item_number?: string; official_title: string; summary: string;
+  topics: string[]; result: string; source_ids: Id[];
+}
+export interface Vote { id: Id; agenda_item_id: Id; person_id: Id; value: string; source_ids: Id[] }
+export interface Statement {
+  id: Id; person_id: Id; context: string; election_date?: string; topic: string;
+  quote: string; date: string; source_ids: Id[];
+}
+export interface Source { id: Id; kind: string; title: string; publisher: string; url: string; archived_url?: string; retrieved: string }
+export interface District { id: Id; body_id: Id; name: string; number?: number; boundary_file?: string }
+
+// ---------- Load ----------
+// Vite finds every data file at build time. Keys look like "../../data/sample/places.json".
+const files = import.meta.glob<unknown[]>("../../data/*/*.json", { eager: true, import: "default" });
+// Boundary outlines are read as text and parsed, since .geojson is not a type Vite knows.
+const boundaryFiles = import.meta.glob<string>("../../data/*/boundaries/*.geojson", {
+  eager: true,
+  import: "default",
+  query: "?raw",
+});
+
+function load<T>(fileName: string): T[] {
+  return Object.entries(files)
+    .filter(([path]) => path.endsWith(`/${fileName}`))
+    .flatMap(([, list]) => list as T[]);
+}
+
+export const places = load<Place>("places.json");
+export const bodies = load<Body>("bodies.json");
+export const districts = load<District>("districts.json");
+export const seats = load<Seat>("seats.json");
+export const people = load<Person>("people.json");
+export const terms = load<Term>("terms.json");
+export const roles = load<Role>("roles.json");
+export const meetings = load<Meeting>("meetings.json");
+export const agendaItems = load<AgendaItem>("agenda-items.json");
+export const votes = load<Vote>("votes.json");
+export const statements = load<Statement>("statements.json");
+export const sources = load<Source>("sources.json");
+
+const index = <T extends { id: Id }>(list: T[]) => new Map(list.map((r) => [r.id, r]));
+const placeById = index(places);
+const bodyById = index(bodies);
+const seatById = index(seats);
+const personById = index(people);
+const meetingById = index(meetings);
+const itemById = index(agendaItems);
+const sourceById = index(sources);
+
+export const getPlace = (id: Id) => placeById.get(id);
+export const getBody = (id: Id) => bodyById.get(id);
+export const getSeat = (id: Id) => seatById.get(id);
+export const getPerson = (id: Id) => personById.get(id);
+export const getSource = (id: Id) => sourceById.get(id);
+
+// ---------- Dates ----------
+// "Today" is the day the site was built. Rebuild the site to move it forward.
+export const today = new Date().toISOString().slice(0, 10);
+const covers = (span: { start_date: string; end_date: string | null }, date: string) =>
+  span.start_date <= date && (span.end_date === null || date < span.end_date);
+
+const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+/** "2025-03-11" -> "Mar 11, 2025" (read from the string, so no time-zone shifts). */
+export const formatDate = (d: string) => `${months[Number(d.slice(5, 7)) - 1]} ${Number(d.slice(8, 10))}, ${d.slice(0, 4)}`;
+export const formatYear = (d: string) => d.slice(0, 4);
+
+// ---------- Places and URLs ----------
+/** The URL piece for one place: "zz" for a state, "example-county" for a county. */
+function segment(p: Place): string {
+  const state = p.state_code.toLowerCase();
+  if (p.parent_id === null) return state;
+  return p.id.startsWith(`${state}-`) ? p.id.slice(state.length + 1) : p.id;
+}
+/** Outermost first: [state, county, town]. */
+export function ancestry(p: Place): Place[] {
+  const chain: Place[] = [];
+  for (let cur: Place | undefined = p; cur; cur = cur.parent_id ? placeById.get(cur.parent_id) : undefined) {
+    chain.unshift(cur);
+  }
+  return chain;
+}
+/** "zz/example-county/sampleton" (no slashes at the ends). */
+export const placeSlug = (p: Place) => ancestry(p).map(segment).join("/");
+export const placeUrl = (p: Place) => `/${placeSlug(p)}/`;
+export const personUrl = (p: Person) => `/people/${p.id}/`;
+
+export const childPlaces = (p: Place) =>
+  places.filter((c) => c.parent_id === p.id).sort((a, b) => a.name.localeCompare(b.name));
+export const states = places.filter((p) => p.type === "state").sort((a, b) => a.name.localeCompare(b.name));
+
+export const placeTypeLabel: Record<Place["type"], string> = {
+  state: "State", county: "County", city: "City", town: "Town", unincorporated: "Unincorporated area",
+};
+export const governmentLabel: Record<string, string> = {
+  "council-manager": "An elected council sets policy; an appointed manager runs day-to-day operations.",
+  "mayor-council": "An elected mayor runs day-to-day operations; an elected council sets policy.",
+  commission: "Elected commissioners set policy and each oversee a department.",
+  "town-meeting": "Residents vote on major decisions at an annual town meeting.",
+  "board-administrator": "An elected board sets policy; an appointed executive runs day-to-day operations.",
+  "board-elected-executive": "An elected board sets policy; an elected executive runs day-to-day operations.",
+  other: "",
+};
+
+// ---------- Who governs ----------
+export interface Member {
+  seat: Seat;
+  person: Person;
+  term: Term;
+  role?: Role; // a leadership role held on this date, if any
+  presiding: boolean;
+}
+export interface Governance {
+  body: Body;
+  members: Member[]; // voting members, in seat order
+  executives: Member[]; // appointed or elected executives who do not vote
+  vacancies: Seat[];
+}
+
+/** Everyone holding a seat on the body on a date, with the presiding member marked. */
+export function governance(body: Body, asOf = today): Governance {
+  const bodySeats = seats.filter((s) => s.body_id === body.id);
+  const roleOn = (personId: Id) => roles.find((r) => r.body_id === body.id && r.person_id === personId && covers(r, asOf));
+  const filled: Member[] = [];
+  const vacancies: Seat[] = [];
+  for (const seat of bodySeats) {
+    const term = terms.find((t) => t.seat_id === seat.id && covers(t, asOf));
+    const person = term && personById.get(term.person_id);
+    if (!term || !person) {
+      vacancies.push(seat);
+      continue;
+    }
+    const role = roleOn(person.id);
+    const presiding = seat.kind === "member" && (seat.presides === true || role?.kind === "presiding");
+    filled.push({ seat, person, term, role, presiding });
+  }
+  return {
+    body,
+    members: filled.filter((m) => m.seat.kind === "member"),
+    executives: filled.filter((m) => m.seat.kind === "executive"),
+    vacancies,
+  };
+}
+export const bodiesOfPlace = (p: Place) => bodies.filter((b) => b.place_id === p.id);
+
+// ---------- One person ----------
+export interface Office {
+  term: Term; seat: Seat; body: Body; place: Place; roles: Role[]; current: boolean;
+}
+export function officesOf(person: Person, asOf = today): Office[] {
+  return terms
+    .filter((t) => t.person_id === person.id)
+    .map((term) => {
+      const seat = seatById.get(term.seat_id)!;
+      const body = bodyById.get(seat.body_id)!;
+      const place = placeById.get(body.place_id)!;
+      const held = roles.filter(
+        (r) =>
+          r.person_id === person.id && r.body_id === body.id && r.start_date >= term.start_date &&
+          (term.end_date === null || r.start_date < term.end_date),
+      );
+      return { term, seat, body, place, roles: held, current: covers(term, asOf) };
+    })
+    .sort((a, b) => b.term.start_date.localeCompare(a.term.start_date));
+}
+
+export interface Tally { yes: number; no: number; abstain: number; absent: number; recused: number; split: boolean }
+export function tally(itemId: Id): Tally {
+  const v = votes.filter((x) => x.agenda_item_id === itemId);
+  const n = (value: string) => v.filter((x) => x.value === value).length;
+  const yes = n("yes"), no = n("no");
+  return { yes, no, abstain: n("abstain"), absent: n("absent"), recused: n("recused"), split: yes > 0 && no > 0 };
+}
+
+export interface VoteRow { vote: Vote; item: AgendaItem; meeting: Meeting; body: Body; tally: Tally }
+/** A person's votes, split votes first (they say the most), then newest first. */
+export function votesOf(person: Person): VoteRow[] {
+  return votes
+    .filter((v) => v.person_id === person.id)
+    .map((vote) => {
+      const item = itemById.get(vote.agenda_item_id)!;
+      const meeting = meetingById.get(item.meeting_id)!;
+      return { vote, item, meeting, body: bodyById.get(meeting.body_id)!, tally: tally(item.id) };
+    })
+    .sort((a, b) => Number(b.tally.split) - Number(a.tally.split) || b.meeting.date.localeCompare(a.meeting.date));
+}
+
+export const statementsOf = (person: Person) =>
+  statements.filter((s) => s.person_id === person.id).sort((a, b) => b.date.localeCompare(a.date));
+
+export const topicLabel = (t: string) => t.charAt(0).toUpperCase() + t.slice(1).replace(/-/g, " ");
+export const contextLabel: Record<string, string> = {
+  "voter-guide": "Official voter guide statement",
+  questionnaire: "Candidate questionnaire",
+  "campaign-site": "Campaign website",
+  debate: "Candidate debate",
+  "official-statement": "Official statement",
+};
+export const initials = (name: string) =>
+  name.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+
+// ---------- Map outlines ----------
+interface GeoJSON {
+  type: string;
+  features?: { geometry: { type: string; coordinates: number[][][] | number[][][][] } }[];
+  geometry?: { type: string; coordinates: number[][][] | number[][][][] };
+  coordinates?: number[][][] | number[][][][];
+}
+/** All rings (lists of [lon, lat]) in a boundary file. */
+export function rings(boundaryFile: string | undefined): number[][][] {
+  if (!boundaryFile) return [];
+  const entry = Object.entries(boundaryFiles).find(([path]) => path.endsWith(`/data/${boundaryFile}`));
+  if (!entry) return [];
+  const g = JSON.parse(entry[1]) as GeoJSON;
+  const geoms = g.type === "FeatureCollection" ? g.features!.map((f) => f.geometry) : g.type === "Feature" ? [g.geometry!] : [g as never];
+  return geoms.flatMap((geom: { type: string; coordinates: never }) =>
+    geom.type === "Polygon" ? (geom.coordinates as number[][][]) : (geom.coordinates as number[][][][]).flat(),
+  );
+}

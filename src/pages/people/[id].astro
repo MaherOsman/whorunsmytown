@@ -1,0 +1,179 @@
+---
+// One page per person: their offices, what they said (exact quotes) and how they voted.
+import Base from "../../layouts/Base.astro";
+import {
+  people, officesOf, statementsOf, votesOf, getSource, placeUrl, initials, formatDate, formatYear,
+  topicLabel, contextLabel, type Person,
+} from "../../lib/data";
+
+export function getStaticPaths() {
+  return people.map((person) => ({ params: { id: person.id }, props: { person } }));
+}
+
+const { person } = Astro.props as { person: Person };
+const offices = officesOf(person);
+const current = offices.filter((o) => o.current);
+const past = offices.filter((o) => !o.current);
+const said = statementsOf(person);
+const did = votesOf(person);
+const src = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined);
+const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abstained", absent: "Absent", recused: "Recused" };
+---
+
+<Base title={person.name}>
+  <header class="person">
+    <span class="avatar" aria-hidden="true">{initials(person.name)}</span>
+    <div>
+      <h1>{person.name}</h1>
+      {
+        current.map((o) => (
+          <p class="office">
+            {o.seat.title}, <a href={placeUrl(o.place)}>{o.body.name}</a>
+            {o.roles.filter((r) => r.end_date === null).map((r) => <span class="badge">{r.title}</span>)}
+          </p>
+        ))
+      }
+      {current.length === 0 && <p class="muted">Not currently in office.</p>}
+      {person.official_contact?.page && <p class="small"><a href={person.official_contact.page}>Official page</a></p>}
+    </div>
+  </header>
+
+  <section>
+    <h2>What they said</h2>
+    <p class="muted small">Word-for-word quotes from public sources. We do not summarize or interpret them.</p>
+    {said.length === 0 && <p class="muted">No statements recorded yet.</p>}
+    {
+      said.map((s) => (
+        <figure class="card statement">
+          <span class="badge">{topicLabel(s.topic)}</span>
+          <blockquote>“{s.quote}”</blockquote>
+          <figcaption class="muted small">
+            {contextLabel[s.context] ?? s.context}, {formatDate(s.date)}.{" "}
+            {src(s.source_ids).map((x) => <a href={x.url}>Source</a>)}
+          </figcaption>
+        </figure>
+      ))
+    }
+  </section>
+
+  <section>
+    <h2>How they voted</h2>
+    <p class="muted small">From official meeting minutes. Split votes are listed first because they show the most.</p>
+    {did.length === 0 && <p class="muted">No votes recorded yet.</p>}
+    {
+      did.length > 0 && (
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Item</th>
+                <th>Their vote</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              {did.map((r) => (
+                <tr>
+                  <td class="nowrap date">{formatDate(r.meeting.date)}</td>
+                  <td>
+                    {r.item.official_title}
+                    <div class="muted small">
+                      {r.item.summary} {src(r.item.source_ids).map((x) => <a href={x.url}>Minutes</a>)}
+                    </div>
+                  </td>
+                  <td data-label="Their vote">
+                    <strong>{voteLabel[r.vote.value]}</strong>
+                  </td>
+                  <td class="nowrap" data-label="Result">
+                    {r.item.result === "passed" ? "Passed" : r.item.result} {r.tally.yes}–{r.tally.no}
+                    {r.tally.split && <span class="badge split">Split</span>}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )
+    }
+  </section>
+
+  {
+    past.length > 0 && (
+      <section>
+        <h2>Past offices</h2>
+        <ul>
+          {past.map((o) => (
+            <li>
+              {o.seat.title}, <a href={placeUrl(o.place)}>{o.body.name}</a> ({formatYear(o.term.start_date)}–
+              {o.term.end_date && formatYear(o.term.end_date)})
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</Base>
+
+<style>
+  .person {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .avatar {
+    flex: none;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .office {
+    margin: 0 0 4px;
+  }
+  .office .badge {
+    margin-left: 6px;
+  }
+  .statement {
+    margin: 0 0 12px;
+  }
+  .statement .badge {
+    margin-bottom: 10px;
+  }
+  .nowrap {
+    white-space: nowrap;
+  }
+  /* On phones, each vote becomes a stacked block instead of a squeezed table row. */
+  @media (max-width: 640px) {
+    thead {
+      display: none;
+    }
+    table,
+    tbody,
+    tr,
+    td {
+      display: block;
+    }
+    tr {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    td {
+      border: 0;
+      padding: 2px 0;
+    }
+    td.date {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    td[data-label]::before {
+      content: attr(data-label) ": ";
+      color: var(--muted);
+    }
+  }
+</style>
