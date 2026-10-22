@@ -20,7 +20,10 @@ export interface Seat {
   id: Id; body_id: Id; title: string; kind: "member" | "executive"; presides?: boolean;
   district_id: Id | null; selection: "elected" | "appointed"; partisan: boolean; term_years?: number;
 }
-export interface Person { id: Id; name: string; official_contact?: { page?: string; email?: string; phone?: string } }
+export interface Person {
+  id: Id; name: string; official_contact?: { page?: string; email?: string; phone?: string };
+  photo?: { file: string; credit: string; license: string; license_url?: string; source_id: Id };
+}
 export interface Term {
   id: Id; person_id: Id; seat_id: Id; start_date: string; end_date: string | null;
   how: "elected" | "appointed"; party: string | null; source_ids: Id[];
@@ -50,6 +53,9 @@ export interface Candidacy {
   result: "pending" | "won" | "lost" | "advanced" | "withdrawn"; votes?: number; vote_percent?: number;
   unopposed?: boolean; source_ids: Id[];
 }
+
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 
 // ---------- Load ----------
 // Vite finds every data file at build time. Keys look like "../../data/sample/places.json".
@@ -290,10 +296,22 @@ export interface SeatStatus {
 }
 /** What is changing for a seat: on the upcoming ballot, or already decided with a new term ahead. */
 export function seatStatus(seat: Seat, holder: Person | undefined, asOf = today): SeatStatus | undefined {
-  const pending = candidacies.find((c) => c.seat_id === seat.id && c.result === "pending" && (electionById.get(c.election_id)?.date ?? "") >= asOf);
-  if (pending) {
-    const e = electionById.get(pending.election_id)!;
-    return { kind: "on-ballot", label: `On the ${formatMonthDay(e.date)} ballot`, detail: `This seat is on the ${e.name.toLowerCase()} ballot on ${formatDay(e.date)}.` };
+  const pending = candidacies.filter((c) => c.seat_id === seat.id && c.result === "pending" && (electionById.get(c.election_id)?.date ?? "") >= asOf);
+  if (pending.length) {
+    const e = electionById.get(pending[0].election_id)!;
+    const names = pending.map((c) => personById.get(c.person_id)!.name);
+    const holderRunning = holder && pending.some((c) => c.person_id === holder.id);
+    return holderRunning
+      ? {
+          kind: "on-ballot",
+          label: `On the ${formatMonthDay(e.date)} ballot`,
+          detail: `Running for re-election on ${formatDay(e.date)}. On the ballot: ${names.join(" and ")}.`,
+        }
+      : {
+          kind: "on-ballot",
+          label: `Seat on the ${formatMonthDay(e.date)} ballot`,
+          detail: `${holder ? `${holder.name} is not on the ballot. ` : ""}Voters choose between ${names.join(" and ")} on ${formatDay(e.date)}.`,
+        };
   }
   const next = terms
     .filter((t) => t.seat_id === seat.id && t.start_date > asOf)
@@ -317,6 +335,13 @@ export function seatStatus(seat: Seat, holder: Person | undefined, asOf = today)
   };
 }
 
+/** A person's photo, only if its file has been added to public/. Otherwise the site shows initials. */
+export function photoOf(person: Person) {
+  if (!person.photo || !existsSync(join(process.cwd(), "public", person.photo.file))) return undefined;
+  const source = sourceById.get(person.photo.source_id);
+  return { src: `/${person.photo.file}`, ...person.photo, page: source?.url };
+}
+
 export const initials = (name: string) =>
   name.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 
@@ -327,6 +352,21 @@ interface GeoJSON {
   geometry?: { type: string; coordinates: number[][][] | number[][][][] };
   coordinates?: number[][][] | number[][][][];
 }
+/** Each shape in a boundary file with its name and Census GEOID, if the file gives them. */
+export function shapes(file: string | undefined): { name?: string; geoid?: string; rings: number[][][] }[] {
+  if (!file) return [];
+  const entry = Object.entries(boundaryFiles).find(([path]) => path.endsWith(`/data/${file}`));
+  if (!entry) return [];
+  const g = JSON.parse(entry[1]) as { features: { properties?: { name?: string; geoid?: string }; geometry: { type: string; coordinates: never } }[] };
+  return g.features.map((f) => ({
+    name: f.properties?.name,
+    geoid: f.properties?.geoid,
+    rings: f.geometry.type === "Polygon" ? (f.geometry.coordinates as number[][][]) : (f.geometry.coordinates as number[][][][]).flat(),
+  }));
+}
+/** Places that have a governing body on record, by Census GEOID, so the map can raise them. */
+export const coveredGeoids = new Set(places.filter((p) => p.geoid && p.governing_body_id).map((p) => p.geoid!));
+
 /** All rings (lists of [lon, lat]) in a boundary file. */
 export function rings(boundaryFile: string | undefined): number[][][] {
   if (!boundaryFile) return [];

@@ -1,6 +1,8 @@
 ---
 // One page per person: their offices, what they said (exact quotes) and how they voted.
 import Base from "../../layouts/Base.astro";
+import Face from "../../components/Face.astro";
+import PhotoCredit from "../../components/PhotoCredit.astro";
 import {
   people, officesOf, statementsOf, votesOf, getSource, placeUrl, initials, formatDate, formatYear,
   topicLabel, contextLabel, candidaciesOf, seatStatus, type Person,
@@ -19,12 +21,19 @@ const ran = candidaciesOf(person.id);
 const statusOf = (o: (typeof offices)[number]) => seatStatus(o.seat, person);
 const did = votesOf(person);
 const src = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined);
+const resultLabel: Record<string, string> = {
+  won: "Won",
+  lost: "Did not advance",
+  advanced: "Advanced to the runoff",
+  pending: "On the ballot",
+  withdrawn: "Withdrew",
+};
 const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abstained", absent: "Absent", recused: "Recused" };
 ---
 
 <Base title={person.name}>
   <header class="person">
-    <span class="avatar" aria-hidden="true">{initials(person.name)}</span>
+    <Face person={person} class="avatar xl" />
     <div>
       <h1>{person.name}</h1>
       {
@@ -43,6 +52,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
       }
       {current.length === 0 && <p class="muted">Not currently in office.</p>}
       {person.official_contact?.page && <p class="small"><a href={person.official_contact.page}>Official page</a></p>}
+      <PhotoCredit person={person} />
     </div>
   </header>
 
@@ -65,7 +75,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
                   <td class="nowrap">{formatDate(r.election.date)} {r.election.kind}</td>
                   <td>{r.seat.title}</td>
                   <td>
-                    {r.candidacy.result === "won" ? "Won" : r.candidacy.result === "lost" ? "Lost" : r.candidacy.result}
+                    {resultLabel[r.candidacy.result]}
                     {r.candidacy.unopposed
                       ? ", unopposed"
                       : r.candidacy.vote_percent !== undefined
@@ -165,7 +175,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     gap: 16px;
     align-items: flex-start;
   }
-  .avatar {
+  :global(.avatar.xl) {
     flex: none;
     width: 72px;
     height: 72px;

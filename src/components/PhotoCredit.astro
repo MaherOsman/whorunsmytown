@@ -1,0 +1,18 @@
+---
+// "Photo: City of San Jose, public domain" with links to the original and its license.
+import { photoOf, type Person } from "../lib/data";
+
+interface Props {
+  person: Person;
+}
+const photo = photoOf(Astro.props.person);
+---
+
+{
+  photo && (
+    <p class="photo-credit">
+      Photo: <a href={photo.page} rel="noopener">{photo.credit}</a>,{" "}
+      {photo.license_url ? <a href={photo.license_url} rel="noopener">{photo.license}</a> : photo.license.toLowerCase()}
+    </p>
+  )
+}

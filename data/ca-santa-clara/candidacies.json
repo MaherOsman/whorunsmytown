@@ -39,5 +39,289 @@
       "src-sjspotlight-2026-competitive-races"
     ],
     "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d1-rosemary-kamei",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d1",
+    "person_id": "rosemary-kamei",
+    "result": "won",
+    "votes": 12261,
+    "vote_percent": 100.0,
+    "unopposed": true,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d3-anthony-tordillos",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d3",
+    "person_id": "anthony-tordillos",
+    "result": "won",
+    "votes": 10588,
+    "vote_percent": 100.0,
+    "unopposed": true,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d5-peter-ortiz",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d5",
+    "person_id": "peter-ortiz",
+    "result": "advanced",
+    "votes": 6183,
+    "vote_percent": 45.0,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d5-nora-campos",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d5",
+    "person_id": "nora-campos",
+    "result": "advanced",
+    "votes": 2786,
+    "vote_percent": 20.3,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d5-karen-martinez",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d5",
+    "person_id": "karen-martinez",
+    "result": "lost",
+    "votes": 2399,
+    "vote_percent": 17.5,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d5-vy-dang",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d5",
+    "person_id": "vy-dang",
+    "result": "lost",
+    "votes": 2377,
+    "vote_percent": 17.3,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d7-bien-doan",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d7",
+    "person_id": "bien-doan",
+    "result": "advanced",
+    "votes": 6201,
+    "vote_percent": 47.9,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d7-van-le",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d7",
+    "person_id": "van-le",
+    "result": "advanced",
+    "votes": 2907,
+    "vote_percent": 22.4,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d7-rafael-garcia",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d7",
+    "person_id": "rafael-garcia",
+    "result": "lost",
+    "votes": 2614,
+    "vote_percent": 20.2,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d7-hanh-giao-nguyen",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d7",
+    "person_id": "hanh-giao-nguyen",
+    "result": "lost",
+    "votes": 1232,
+    "vote_percent": 9.5,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d9-genny-altwer",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d9",
+    "person_id": "genny-altwer",
+    "result": "advanced",
+    "votes": 7846,
+    "vote_percent": 35.5,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d9-gordon-chester",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d9",
+    "person_id": "gordon-chester",
+    "result": "advanced",
+    "votes": 4906,
+    "vote_percent": 22.2,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d9-scott-hughes",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d9",
+    "person_id": "scott-hughes",
+    "result": "lost",
+    "votes": 4186,
+    "vote_percent": 19.0,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d9-mike-hennessy",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d9",
+    "person_id": "mike-hennessy",
+    "result": "lost",
+    "votes": 3941,
+    "vote_percent": 17.9,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sj-d9-rick-ator",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-jose-council-seat-d9",
+    "person_id": "rick-ator",
+    "result": "lost",
+    "votes": 1194,
+    "vote_percent": 5.4,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-sj-d5-peter-ortiz",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-jose-council-seat-d5",
+    "person_id": "peter-ortiz",
+    "result": "pending",
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-sj-d5-nora-campos",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-jose-council-seat-d5",
+    "person_id": "nora-campos",
+    "result": "pending",
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-sj-d7-bien-doan",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-jose-council-seat-d7",
+    "person_id": "bien-doan",
+    "result": "pending",
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-sj-d7-van-le",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-jose-council-seat-d7",
+    "person_id": "van-le",
+    "result": "pending",
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-sj-d9-genny-altwer",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-jose-council-seat-d9",
+    "person_id": "genny-altwer",
+    "result": "pending",
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-sj-d9-gordon-chester",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-jose-council-seat-d9",
+    "person_id": "gordon-chester",
+    "result": "pending",
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
   }
 ]

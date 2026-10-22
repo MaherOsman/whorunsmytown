@@ -112,5 +112,210 @@
       "src-lnm-scc-budget-2026"
     ],
     "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-mayor-2025-matt-mahan",
+    "person_id": "matt-mahan",
+    "seat_id": "ca-san-jose-mayor",
+    "start_date": "2025-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-matt-mahan",
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d1-2023-rosemary-kamei",
+    "person_id": "rosemary-kamei",
+    "seat_id": "ca-san-jose-council-seat-d1",
+    "start_date": "2023-01-01",
+    "end_date": "2027-01-01",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-council",
+      "src-sj-staff-roster-2026",
+      "src-sj-candidate-guide-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d1-2027-rosemary-kamei",
+    "person_id": "rosemary-kamei",
+    "seat_id": "ca-san-jose-council-seat-d1",
+    "start_date": "2027-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sj-candidate-guide-2026",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d2-2025-pamela-campos",
+    "person_id": "pamela-campos",
+    "seat_id": "ca-san-jose-council-seat-d2",
+    "start_date": "2025-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-council",
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d3-2025-anthony-tordillos",
+    "person_id": "anthony-tordillos",
+    "seat_id": "ca-san-jose-council-seat-d3",
+    "start_date": "2025-08-12",
+    "end_date": "2027-01-01",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-lnm-tordillos-oath-2025",
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d3-2027-anthony-tordillos",
+    "person_id": "anthony-tordillos",
+    "seat_id": "ca-san-jose-council-seat-d3",
+    "start_date": "2027-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-2026-election",
+      "src-sj-candidate-guide-2026",
+      "src-sjspotlight-sj-runoffs-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d4-2025-david-cohen",
+    "person_id": "david-cohen",
+    "seat_id": "ca-san-jose-council-seat-d4",
+    "start_date": "2025-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-council",
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d5-2023-peter-ortiz",
+    "person_id": "peter-ortiz",
+    "seat_id": "ca-san-jose-council-seat-d5",
+    "start_date": "2023-01-01",
+    "end_date": "2027-01-01",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-council",
+      "src-sj-staff-roster-2026",
+      "src-sj-candidate-guide-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d6-2025-michael-mulcahy",
+    "person_id": "michael-mulcahy",
+    "seat_id": "ca-san-jose-council-seat-d6",
+    "start_date": "2025-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-council",
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d7-2023-bien-doan",
+    "person_id": "bien-doan",
+    "seat_id": "ca-san-jose-council-seat-d7",
+    "start_date": "2023-01-01",
+    "end_date": "2027-01-01",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-council",
+      "src-sj-staff-roster-2026",
+      "src-sj-candidate-guide-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d8-2025-domingo-candelas",
+    "person_id": "domingo-candelas",
+    "seat_id": "ca-san-jose-council-seat-d8",
+    "start_date": "2025-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-council",
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d9-2023-pam-foley",
+    "person_id": "pam-foley",
+    "seat_id": "ca-san-jose-council-seat-d9",
+    "start_date": "2023-01-01",
+    "start_date_estimated": true,
+    "end_date": "2027-01-01",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-council",
+      "src-sj-staff-roster-2026",
+      "src-sj-candidate-guide-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d10-2025-george-casey",
+    "person_id": "george-casey",
+    "seat_id": "ca-san-jose-council-seat-d10",
+    "start_date": "2025-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-sj-council",
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-san-jose-city-manager-2021-jennifer-maguire",
+    "person_id": "jennifer-maguire",
+    "seat_id": "ca-san-jose-city-manager",
+    "start_date": "2021-08-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-sj-city-manager-page",
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
   }
 ]

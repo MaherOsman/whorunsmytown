@@ -48,5 +48,105 @@
       "src-scc-d5"
     ],
     "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d1",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 1",
+    "number": 1,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d2",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 2",
+    "number": 2,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d3",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 3",
+    "number": 3,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d4",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 4",
+    "number": 4,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d5",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 5",
+    "number": 5,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d6",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 6",
+    "number": 6,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d7",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 7",
+    "number": 7,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d8",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 8",
+    "number": 8,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d9",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 9",
+    "number": 9,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-d10",
+    "body_id": "ca-san-jose-city-council",
+    "name": "Council District 10",
+    "number": 10,
+    "source_ids": [
+      "src-sj-staff-roster-2026"
+    ],
+    "last_verified": "2026-10-22"
   }
 ]

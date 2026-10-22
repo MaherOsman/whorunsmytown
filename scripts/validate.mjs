@@ -165,7 +165,8 @@ for (const { record: p, where } of records.place) {
 for (const { record: p, where } of records.place) {
   if (p.population) checkSources(where, [p.population.source_id]);
   if (p.boundary_file) checkBoundary(where, p.boundary_file);
-  else if (p.governing_body_id) warn(where, "no boundary_file, so the map cannot outline this place");
+  else if (p.governing_body_id && p.type === "county") warn(where, "no boundary_file, so the map cannot outline this place");
+  if (p.map_context_file) checkBoundary(where, p.map_context_file);
   if (p.governing_body_id) {
     const body = get(p.governing_body_id, "body");
     if (!body) mustRef(where, "governing_body_id", p.governing_body_id, "body");
@@ -211,9 +212,11 @@ for (const { record: s, where } of records.seat) {
   }
 }
 
-// People
+// People: photos are optional until their files are added to public/
 for (const { record: p, where } of records.person) {
-  if (p.photo) checkSources(where, [p.photo.source_id]);
+  if (!p.photo) continue;
+  checkSources(where, [p.photo.source_id]);
+  if (!existsSync(join(root, "public", p.photo.file))) warn(where, `photo public/${p.photo.file} not added yet; initials will show`);
 }
 
 // Terms

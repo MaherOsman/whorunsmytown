@@ -12,5 +12,20 @@
       "src-scc-d3-state-of-county-2026"
     ],
     "last_verified": "2026-10-22"
+  },
+  {
+    "id": "role-ca-san-jose-vice-mayor-2025-pam-foley",
+    "person_id": "pam-foley",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Vice Mayor",
+    "kind": "vice-presiding",
+    "start_date": "2025-01-28",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-sjmayor-foley-vice-mayor-2025",
+      "src-wikipedia-sj-council"
+    ],
+    "last_verified": "2026-10-22"
   }
 ]

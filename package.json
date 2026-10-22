@@ -13,7 +13,8 @@
     "preview": "astro preview",
     "validate": "node scripts/validate.mjs",
     "votes": "node scripts/validate.mjs --votes",
-    "leaders": "node scripts/validate.mjs --leaders"
+    "leaders": "node scripts/validate.mjs --leaders",
+    "photos": "node scripts/fetch-photos.mjs"
   },
   "dependencies": {
     "@fontsource-variable/public-sans": "5.2.7",

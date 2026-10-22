@@ -5,31 +5,67 @@
   "description": "An official or candidate. Only official, public contact channels are stored; never personal addresses or phone numbers.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "name", "last_verified"],
+  "required": [
+    "id",
+    "name",
+    "last_verified"
+  ],
   "properties": {
-    "id": { "$ref": "common.schema.json#/$defs/id" },
-    "name": { "type": "string", "minLength": 1 },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
     "official_contact": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "page": { "$ref": "common.schema.json#/$defs/url" },
-        "email": { "type": "string", "format": "email" },
-        "phone": { "type": "string" }
+        "page": {
+          "$ref": "common.schema.json#/$defs/url"
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "phone": {
+          "type": "string"
+        }
       }
     },
     "photo": {
-      "description": "Only photos we are allowed to reuse, with credit and license recorded.",
+      "description": "Only photos we are allowed to reuse, with credit and license recorded. The file lives in public/; until it is added, the site shows initials.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["file", "credit", "license", "source_id"],
+      "required": [
+        "file",
+        "credit",
+        "license",
+        "source_id"
+      ],
       "properties": {
-        "file": { "type": "string" },
-        "credit": { "type": "string" },
-        "license": { "type": "string" },
-        "source_id": { "$ref": "common.schema.json#/$defs/id" }
+        "file": {
+          "description": "Path inside public/, e.g. photos/matt-mahan.webp",
+          "type": "string",
+          "pattern": "^photos/[a-z0-9-]+\\.(jpg|jpeg|png|webp)$"
+        },
+        "credit": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string"
+        },
+        "source_id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "license_url": {
+          "$ref": "common.schema.json#/$defs/url"
+        }
       }
     },
-    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+    "last_verified": {
+      "$ref": "common.schema.json#/$defs/lastVerified"
+    }
   }
 }

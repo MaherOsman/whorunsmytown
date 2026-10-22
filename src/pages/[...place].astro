@@ -5,9 +5,10 @@
 import Base from "../layouts/Base.astro";
 import MemberCard from "../components/MemberCard.astro";
 import Outline from "../components/Outline.astro";
+import ElectionPill from "../components/ElectionPill.astro";
 import {
   places, placeSlug, placeUrl, ancestry, childPlaces, bodiesOfPlace, getBody, getSource, governance,
-  placeTypeLabel, governmentLabel, today, formatDate, type Place,
+  placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, type Place,
 } from "../lib/data";
 
 export function getStaticPaths() {
@@ -22,9 +23,16 @@ const mainGov = main && governance(main);
 const otherBodies = bodiesOfPlace(place).filter((b) => b.id !== main?.id);
 const popSource = place.population && getSource(place.population.source_id);
 const insideLabel = place.type === "state" ? "Counties" : "Places";
+const upcoming = nextElection(place);
+const races = main && upcoming ? racesFor(main, upcoming.date.slice(0, 4)) : [];
+const onBallot = races
+  .map((r) => ({ ...r, entries: r.entries.filter((e) => e.election.id === upcoming?.id) }))
+  .filter((r) => r.entries.length > 0);
+const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.entries.filter((e) => e.election.id !== upcoming?.id) ?? [];
 ---
 
 <Base title={place.name} description={place.description}>
+  {main && <ElectionPill slot="header" place={place} body={main} racesHref="#ballot" />}
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href="/">Home</a>
     {crumbs.map((c) => <> / <a href={placeUrl(c)}>{c.name}</a></>)}
@@ -97,6 +105,54 @@ const insideLabel = place.type === "state" ? "Counties" : "Places";
   }
 
   {
+    upcoming && onBallot.length > 0 && (
+      <section id="ballot">
+        <h2>On the {formatDate(upcoming.date)} ballot</h2>
+        <p class="muted">
+          {onBallot.length} {main!.name} {onBallot.length === 1 ? "seat goes" : "seats go"} to a runoff between the top two
+          finishers from the {formatDate(firstRound(onBallot[0].seat.id)[0]?.election.date ?? upcoming.date)} primary.
+        </p>
+        <div class="grid">
+          {onBallot.map((r) => (
+            <div class="card race">
+              <h3>{r.seat.title}</h3>
+              <ul class="plain">
+                {r.entries.map((e) => {
+                  const june = firstRound(r.seat.id).find((f) => f.person.id === e.person.id);
+                  const incumbent = mainGov?.members.some((m) => m.person.id === e.person.id && m.seat.id === r.seat.id);
+                  return (
+                    <li>
+                      <a href={personUrl(e.person)}>{e.person.name}</a>
+                      <span class="muted small">
+                        {incumbent ? "Incumbent" : "Challenger"}
+                        {june?.candidacy.vote_percent !== undefined ? `, ${june.candidacy.vote_percent}% in June` : ""}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+              {firstRound(r.seat.id).length > r.entries.length && (
+                <p class="muted small">
+                  Also ran in June:{" "}
+                  {firstRound(r.seat.id)
+                    .filter((f) => !r.entries.some((e) => e.person.id === f.person.id))
+                    .map((f) => `${f.person.name} (${f.candidacy.vote_percent}%)`)
+                    .join(", ")}
+                </p>
+              )}
+            </div>
+          ))}
+        </div>
+        {upcoming.voter_info_url && (
+          <p class="small">
+            <a href={upcoming.voter_info_url} rel="noopener">Find your full ballot at the Registrar of Voters</a>
+          </p>
+        )}
+      </section>
+    )
+  }
+
+  {
     otherBodies.map((b) => {
       const g = governance(b);
       return (
@@ -128,6 +184,21 @@ const insideLabel = place.type === "state" ? "Counties" : "Places";
 </Base>
 
 <style>
+  .race h3 {
+    margin-bottom: 8px;
+  }
+  .race li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .plain {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
   .executives {
     margin-top: 20px;
     padding-top: 16px;

@@ -4,19 +4,21 @@
 @import "@fontsource-variable/public-sans/wght.css";
 
 :root {
-  --bg: #f3ede2; /* sand */
-  --bg-deep: #e9e0d0; /* map shadow, wells */
-  --surface: #fbf8f2; /* cards and panel */
+  --bg: #f9f6f0; /* light sand */
+  --bg-deep: #f0e9dd;
+  --surface: #fffdf9; /* cards and panel */
   --text: #2b2620;
   --muted: #6f6558;
-  --line: #e2d8c6;
+  --line: #ebe3d5;
   --accent: #2f5d62; /* deep teal */
-  --accent-soft: #dde8e4;
-  --on-accent: #fbf8f2;
-  --plat-top: #f8f2e7;
-  --plat-edge: #d9ccb6;
-  --contour: #e4d8c3;
-  --notice: #f7e9cf;
+  --accent-soft: #e1ece8;
+  --on-accent: #fffdf9;
+  --plat-top: #fffcf6;
+  --plat-edge: #ddd0ba;
+  --contour: #efe6d7;
+  --ground: #ebe5da; /* areas without data yet */
+  --ground-line: #d6cdbd;
+  --notice: #faefd9;
   --notice-text: #6a4b16;
   --radius-sm: 8px;
   --radius: 14px;
@@ -38,6 +40,8 @@
     --plat-top: #232730;
     --plat-edge: #0f1115;
     --contour: #2c313b;
+    --ground: #1c1f25;
+    --ground-line: #2a2e36;
     --notice: #2d2a22;
     --notice-text: #e6cf9e;
     color-scheme: dark;
@@ -56,6 +60,8 @@
   --plat-top: #232730;
   --plat-edge: #0f1115;
   --contour: #2c313b;
+  --ground: #1c1f25;
+  --ground-line: #2a2e36;
   --notice: #2d2a22;
   --notice-text: #e6cf9e;
   color-scheme: dark;
@@ -368,4 +374,25 @@ blockquote {
 /* Anything marked hidden stays hidden, even if a style gives it a display value. */
 [hidden] {
   display: none !important;
+}
+
+/* Photos inside avatar circles */
+.has-photo {
+  overflow: hidden;
+  padding: 0;
+}
+.has-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+.photo-credit {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin: 6px 0 0;
+}
+.photo-credit a {
+  color: inherit;
 }

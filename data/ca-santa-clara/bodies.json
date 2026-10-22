@@ -8,5 +8,16 @@
     "seat_count": 5,
     "election_method": "by-district",
     "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-city-council",
+    "name": "San Jose City Council",
+    "place_id": "ca-san-jose",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 11,
+    "election_method": "mixed",
+    "website": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council",
+    "last_verified": "2026-10-22"
   }
 ]

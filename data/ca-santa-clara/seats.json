@@ -63,5 +63,137 @@
     "selection": "appointed",
     "partisan": false,
     "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-mayor",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d1",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 1",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d2",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 2",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d3",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 3",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d4",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 4",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d5",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 5",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d6",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 6",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d6",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d7",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 7",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d7",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d8",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 8",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d8",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d9",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 9",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d9",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-council-seat-d10",
+    "body_id": "ca-san-jose-city-council",
+    "title": "Council Member, District 10",
+    "kind": "member",
+    "district_id": "ca-san-jose-council-d10",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose-city-manager",
+    "body_id": "ca-san-jose-city-council",
+    "title": "City Manager",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-22"
   }
 ]

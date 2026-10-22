@@ -1,6 +1,7 @@
 ---
 // One person on a governing body: photo (or initials), name, seat and any leadership role.
-import { initials, personUrl, seatStatus, type Member } from "../lib/data";
+import { personUrl, seatStatus, type Member } from "../lib/data";
+import Face from "./Face.astro";
 
 interface Props {
   member: Member;
@@ -12,7 +13,7 @@ const status = seatStatus(seat, person);
 ---
 
 <a class:list={["member", { presiding }]} href={personUrl(person)}>
-  <span class="avatar" aria-hidden="true">{initials(person.name)}</span>
+  <Face person={person} />
   <span class="who">
     <span class="name">{person.name}</span>
     <span class="seat">{seat.title}</span>
@@ -45,17 +46,6 @@ const status = seatStatus(seat, person);
   .presiding {
     border: 2px solid var(--accent);
     background: color-mix(in srgb, var(--accent-soft) 60%, var(--surface));
-  }
-  .avatar {
-    flex: none;
-    width: 48px;
-    height: 48px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    font-weight: 700;
-    background: var(--accent-soft);
-    color: var(--accent);
   }
   .who {
     display: flex;

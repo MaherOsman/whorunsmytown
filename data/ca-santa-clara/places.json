@@ -24,6 +24,7 @@
     "form_of_government": "board-administrator",
     "governing_body_id": "ca-santa-clara-county-board-of-supervisors",
     "boundary_file": "ca-santa-clara/boundaries/ca-santa-clara-county.geojson",
+    "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -32,6 +33,16 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0668000",
+    "description": "San Jose is the county seat of Santa Clara County and its largest city, covering about 178 square miles of land.",
+    "population": {
+      "count": 1013240,
+      "year": 2020,
+      "source_id": "src-wikipedia-san-jose"
+    },
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-san-jose-city-council",
+    "website": "https://www.sanjoseca.gov/",
     "last_verified": "2026-10-22"
   },
   {

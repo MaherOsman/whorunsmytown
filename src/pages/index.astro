@@ -5,9 +5,11 @@
 // Phones:  no map. A search box and a short, scrollable list of everyone who governs the county.
 import Base from "../layouts/Base.astro";
 import ElectionPill from "../components/ElectionPill.astro";
+import Face from "../components/Face.astro";
+import PhotoCredit from "../components/PhotoCredit.astro";
 import { project } from "../lib/geo";
 import {
-  places, getBody, governance, childPlaces, placeUrl, personUrl, rings, seatStatus, racesFor, nextElection,
+  places, getBody, governance, childPlaces, placeUrl, personUrl, rings, shapes, coveredGeoids, seatStatus, racesFor, nextElection,
   candidaciesOf, statementsOf, votesOf, getSource, initials, formatDate, governmentLabel, placeTypeLabel, today,
   type Member,
 } from "../lib/data";
@@ -16,14 +18,45 @@ import {
 const county = places.find((p) => p.type === "county" && p.governing_body_id && p.boundary_file)!;
 const body = getBody(county.governing_body_id!)!;
 const gov = governance(body);
-const towns = childPlaces(county);
+const towns = childPlaces(county).map((t) => {
+  const b = t.governing_body_id ? getBody(t.governing_body_id) : undefined;
+  const leader = b ? governance(b).members.find((m) => m.presiding) : undefined;
+  return Object.assign(t, { leader });
+});
+const covered = towns.filter((t) => t.leader);
 const election = nextElection(county);
 const races = racesFor(body, (election?.date ?? today).slice(0, 4));
 
-// Map geometry
-const W = 900;
-const shape = project([rings(county.boundary_file)], W, 10);
-const LAYERS = 9; // stacked copies give the plat its thickness
+// Map geometry. Areas we have data for are raised and bright; the rest sit lower, muted.
+const context = shapes(county.map_context_file);
+const isCovered = (geoid?: string) => !!geoid && coveredGeoids.has(geoid);
+const raised = [{ name: county.name, rings: rings(county.boundary_file) }, ...context.filter((c) => isCovered(c.geoid) && c.geoid !== county.geoid)];
+const ground = context.filter((c) => !isCovered(c.geoid));
+const W = 1000;
+const proj = project([...raised, ...ground].map((x) => x.rings), W);
+const raisedPaths = proj.paths.slice(0, raised.length);
+const groundPaths = proj.paths.slice(raised.length);
+// Frame the featured county with a margin of its neighbors around it.
+const pts = raised[0].rings.flat().map(([lon, lat]) => proj.point(lon, lat));
+const [minX, maxX] = [Math.min(...pts.map((q) => q[0])), Math.max(...pts.map((q) => q[0]))];
+const [minY, maxY] = [Math.min(...pts.map((q) => q[1])), Math.max(...pts.map((q) => q[1]))];
+const padX = (maxX - minX) * 0.38, padY = (maxY - minY) * 0.3;
+const crop = { x: minX - padX, y: minY - padY, w: maxX - minX + 2 * padX, h: maxY - minY + 2 * padY };
+const viewBox = `${crop.x.toFixed(1)} ${crop.y.toFixed(1)} ${crop.w.toFixed(1)} ${crop.h.toFixed(1)}`;
+// Neighbor labels sit at the middle of each shape's visible part.
+const groundLabels = ground
+  .map((g) => {
+    const vis = g.rings[0].map(([lon, lat]) => proj.point(lon, lat)).filter(([x, y]) => x > crop.x && x < crop.x + crop.w && y > crop.y && y < crop.y + crop.h);
+    if (vis.length < 4) return undefined;
+    const x = vis.reduce((a, q) => a + q[0], 0) / vis.length;
+    const y = vis.reduce((a, q) => a + q[1], 0) / vis.length;
+    // Skip labels that would sit under the raised county.
+    if (x > minX && x < maxX && y > minY && y < maxY) return undefined;
+    return { name: (g.name ?? "").replace(/ County$/, ""), x, y };
+  })
+  .filter((l) => l !== undefined);
+const labelSize = crop.w / 62;
+const LAYERS = 9; // stacked copies give the raised land its thickness
 
 // Leaders sit in a shallow arc; the presiding member is at the top of it when in the middle.
 const arc = [34, 12, 0, 12, 34];
@@ -55,7 +88,7 @@ const describeTerm = (m: Member) =>
             <li style={`--lift:${m.lift}px; --i:${i}`} class:list={{ presiding: m.presiding }}>
               <button type="button" class="leader" data-open-panel={m.person.id} aria-haspopup="dialog">
                 <span class="bob">
-                  <span class="face">{initials(m.person.name)}</span>
+                  <Face person={m.person} class="face" />
                   <span class="name">{m.person.name}</span>
                   <span class="seat">{district(m)}</span>
                   {m.role && <span class="chip">{m.role.title}</span>}
@@ -70,24 +103,30 @@ const describeTerm = (m: Member) =>
       </ol>
 
       <button type="button" class="plat-button" data-open-panel="county" aria-label={`About ${county.name}`}>
-        <span class="plat" style={`aspect-ratio:${W}/${shape.height}`}>
+        <span class="plat" style={`aspect-ratio:${crop.w.toFixed(1)}/${crop.h.toFixed(1)}`}>
+          <svg class="layer ground" viewBox={viewBox} aria-hidden="true">
+            {groundPaths.map((d) => <path d={d} />)}
+            {groundLabels.map((l) => (
+              <text x={l.x.toFixed(1)} y={l.y.toFixed(1)} font-size={labelSize.toFixed(1)} text-anchor="middle">{l.name}</text>
+            ))}
+          </svg>
           {
             Array.from({ length: LAYERS }, (_, i) => (
-              <svg class="layer edge" viewBox={`0 0 ${W} ${shape.height}`} style={`--z:${LAYERS - i}`} aria-hidden="true">
-                <path d={shape.paths[0]} />
+              <svg class="layer edge" viewBox={viewBox} style={`--z:${LAYERS - i}`} aria-hidden="true">
+                {raisedPaths.map((d) => <path d={d} />)}
               </svg>
             ))
           }
-          <svg class="layer top" viewBox={`0 0 ${W} ${shape.height}`} aria-hidden="true">
+          <svg class="layer top" viewBox={viewBox} aria-hidden="true">
             <defs>
               <pattern id="contours" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
                 <path d="M0 14 Q7 9 14 14 T28 14" fill="none" stroke="var(--contour)" stroke-width="1.2" />
               </pattern>
-              <clipPath id="county-clip"><path d={shape.paths[0]} /></clipPath>
+              <clipPath id="raised-clip">{raisedPaths.map((d) => <path d={d} />)}</clipPath>
             </defs>
-            <path d={shape.paths[0]} class="land" />
-            <rect width={W} height={shape.height} fill="url(#contours)" clip-path="url(#county-clip)" />
-            <path d={shape.paths[0]} class="rim" />
+            {raisedPaths.map((d) => <path d={d} class="land" />)}
+            <rect x={crop.x} y={crop.y} width={crop.w} height={crop.h} fill="url(#contours)" clip-path="url(#raised-clip)" />
+            {raisedPaths.map((d) => <path d={d} class="rim" />)}
           </svg>
         </span>
       </button>
@@ -95,7 +134,7 @@ const describeTerm = (m: Member) =>
       {
         gov.executives.map((m) => (
           <button type="button" class="executive" data-open-panel={m.person.id} aria-haspopup="dialog">
-            <span class="avatar">{initials(m.person.name)}</span>
+            <Face person={m.person} />
             <span>
               <strong>{m.person.name}</strong>
               <span class="muted small">
@@ -110,10 +149,16 @@ const describeTerm = (m: Member) =>
     <section class="towns">
       <h2 class="visually-hidden">Cities and towns</h2>
       <p class="muted small">
-        {towns.length} cities and towns in {county.name}. Their councils are being added next.
+        {towns.length} cities and towns in {county.name}.
+        {covered.length > 0 && ` ${covered.map((t) => t.name).join(" and ")} ${covered.length === 1 ? "is" : "are"} covered so far; the rest are being added.`}
       </p>
       <ul>
-        {towns.map((t) => <li><a href={placeUrl(t)}>{t.name}</a></li>)}
+        {towns.map((t) => (
+          <li class:list={{ covered: t.leader }}>
+            <a href={placeUrl(t)}>{t.name}</a>
+            {t.leader && <span class="muted small"> {t.leader.seat.title} {t.leader.person.name}</span>}
+          </li>
+        ))}
       </ul>
     </section>
   </main>
@@ -133,7 +178,7 @@ const describeTerm = (m: Member) =>
         return (
           <article class="view" data-view={m.person.id} hidden>
             <header class="who">
-              <span class="avatar big">{initials(m.person.name)}</span>
+              <Face person={m.person} class="avatar big" />
               <div>
                 <h2 class="panel-title">{m.person.name}</h2>
                 <p class="muted">{m.seat.title}</p>
@@ -212,6 +257,7 @@ const describeTerm = (m: Member) =>
                 {m.person.official_contact.phone && <span class="muted"> or call {m.person.official_contact.phone}</span>}
               </p>
             )}
+            <PhotoCredit person={m.person} />
             <p class="sources small muted">
               Sources: {sourcesFor(m.term.source_ids).map((s, i) => (<>{i > 0 && ", "}<a href={s.url} rel="noopener">{s.publisher}</a></>))}
             </p>
@@ -300,7 +346,7 @@ const describeTerm = (m: Member) =>
           members.map((m) => (
             <li data-search-text={`${m.person.name} ${m.seat.title} ${m.role?.title ?? ""} supervisor board`.toLowerCase()}>
               <a href={personUrl(m.person)} class:list={["person-row", { presiding: m.presiding }]}>
-                <span class="avatar">{initials(m.person.name)}</span>
+                <Face person={m.person} />
                 <span class="meta">
                   <strong>{m.person.name}</strong>
                   <span class="muted small">{m.seat.title}</span>
@@ -317,7 +363,7 @@ const describeTerm = (m: Member) =>
           gov.executives.map((m) => (
             <li data-search-text={`${m.person.name} ${m.seat.title} executive`.toLowerCase()}>
               <a href={personUrl(m.person)} class="person-row">
-                <span class="avatar">{initials(m.person.name)}</span>
+                <Face person={m.person} />
                 <span class="meta">
                   <strong>{m.person.name}</strong>
                   <span class="muted small">{m.seat.title}, appointed by the board</span>
@@ -334,10 +380,12 @@ const describeTerm = (m: Member) =>
       <ul class="towns-list">
         {
           towns.map((t) => (
-            <li data-search-text={`${t.name} ${t.type}`.toLowerCase()}>
+            <li data-search-text={`${t.name} ${t.type} ${t.leader?.person.name ?? ""} ${t.leader ? "mayor council" : ""}`.toLowerCase()}>
               <a href={placeUrl(t)}>
                 <span>{t.name}</span>
-                <span class="muted small">{placeTypeLabel[t.type]}</span>
+                <span class="muted small">
+                  {t.leader ? `${t.leader.seat.title} ${t.leader.person.name}` : placeTypeLabel[t.type]}
+                </span>
               </a>
             </li>
           ))
@@ -421,6 +469,7 @@ const describeTerm = (m: Member) =>
 
   /* ---------- Desktop ---------- */
   .desk {
+    overflow-x: clip;
     max-width: 1180px;
     margin: 0 auto;
     padding: 28px 32px 48px;
@@ -478,7 +527,7 @@ const describeTerm = (m: Member) =>
   .leader.active .bob {
     background: color-mix(in srgb, var(--surface) 80%, transparent);
   }
-  .face {
+  :global(.face) {
     display: grid;
     place-items: center;
     width: 76px;
@@ -491,7 +540,7 @@ const describeTerm = (m: Member) =>
     font-weight: 750;
     box-shadow: 0 10px 24px -14px rgb(0 0 0 / 0.45);
   }
-  .presiding .face {
+  .presiding :global(.face) {
     width: 92px;
     height: 92px;
     font-size: 1.55rem;
@@ -548,8 +597,8 @@ const describeTerm = (m: Member) =>
   .plat-button {
     position: relative;
     z-index: 1;
-    width: min(720px, 100%);
-    margin-top: -205px;
+    width: min(1120px, 100vw);
+    margin-top: -250px;
     border: 0;
     background: none;
     padding: 0;
@@ -577,6 +626,23 @@ const describeTerm = (m: Member) =>
   }
   .edge {
     transform: translateZ(calc(var(--z) * -2.4px));
+  }
+  /* Neighbors without data: lower, muted, fading out at the edges */
+  .ground {
+    transform: translateZ(-70px);
+    -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+    mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+  }
+  .ground path {
+    fill: var(--ground);
+    stroke: var(--ground-line);
+    stroke-width: 1.2;
+    stroke-linejoin: round;
+  }
+  .ground text {
+    fill: var(--muted);
+    opacity: 0.75;
+    font-weight: 600;
   }
   .edge path {
     fill: var(--plat-edge);
@@ -638,6 +704,10 @@ const describeTerm = (m: Member) =>
   .towns a:hover {
     color: var(--accent);
   }
+  .towns li.covered a {
+    font-weight: 700;
+    color: var(--accent);
+  }
 
   /* ---------- Left-hand panel ---------- */
   .panel {
@@ -694,7 +764,7 @@ const describeTerm = (m: Member) =>
   .who p {
     margin: 0 0 4px;
   }
-  .avatar.big {
+  :global(.avatar.big) {
     width: 64px;
     height: 64px;
     font-size: 1.2rem;

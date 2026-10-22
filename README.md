@@ -4,7 +4,7 @@ Who runs your town, what they ran on, and how they voted.
 
 [whorunsmytown.org](https://whorunsmytown.org) is a free, minimal site where anyone in the U.S. can pick their state, county and city and see every official who governs it: what each one said they stood for, and how they actually voted. No address, account or personal information required.
 
-> **Status:** Phase 3. The site covers Santa Clara County, California: its Board of Supervisors, County Executive and 2026 election results, all sourced. City councils come next.
+> **Status:** Phase 3. The site covers Santa Clara County, California (Board of Supervisors and County Executive) and San Jose (Mayor, City Council and City Manager), with 2026 election results and November runoffs, all sourced. The other 14 cities come next.
 
 ## Principles
 
@@ -97,6 +97,13 @@ Then open http://localhost:4321. Pages refresh as you edit files.
 
 - `npm run build` checks the data first, then writes the finished site to `dist/`. If the validator finds an error, the build stops, so bad data can never be published.
 - `npm run preview` serves the built site from `dist/` to check it before publishing.
+- `npm run photos` downloads any missing official photos from Wikimedia Commons into `public/photos/`.
+
+## Photos
+
+Only photos we may reuse are shown: public domain or Creative Commons, recorded in the data with credit, license and the Commons page they came from. The site prints that credit beside the photo. Until a photo file is added to `public/photos/`, the person's initials show instead, and the validator lists which files are missing.
+
+To add a photo: find it on [Wikimedia Commons](https://commons.wikimedia.org), check its license, add a `photo` entry and a Source for the Commons page to the person's record, then run `npm run photos`.
 
 Who holds each seat and role is worked out on the day the site is built, so the site should be rebuilt whenever data changes and at least once a day.
 

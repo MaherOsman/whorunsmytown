@@ -6,6 +6,12 @@
       "page": "https://d1.santaclaracounty.gov/",
       "phone": "(408) 299-5010"
     },
+    "photo": {
+      "file": "photos/sylvia-arenas.jpg",
+      "credit": "City of San Jose",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-sylvia-arenas"
+    },
     "last_verified": "2026-10-22"
   },
   {
@@ -31,6 +37,12 @@
     "official_contact": {
       "page": "https://d4.santaclaracounty.gov/susan-ellenberg"
     },
+    "photo": {
+      "file": "photos/susan-ellenberg.jpg",
+      "credit": "Office of Supervisor Susan Ellenberg",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-susan-ellenberg"
+    },
     "last_verified": "2026-10-22"
   },
   {
@@ -39,6 +51,12 @@
     "official_contact": {
       "page": "https://d5.santaclaracounty.gov/",
       "phone": "(408) 299-5050"
+    },
+    "photo": {
+      "file": "photos/margaret-abe-koga.jpg",
+      "credit": "City of Mountain View",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-margaret-abe-koga"
     },
     "last_verified": "2026-10-22"
   },
@@ -50,6 +68,224 @@
   {
     "id": "rebecca-munson",
     "name": "Rebecca Munson",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "matt-mahan",
+    "name": "Matt Mahan",
+    "official_contact": {
+      "page": "https://www.sjmayormatt.com/"
+    },
+    "photo": {
+      "file": "photos/matt-mahan.webp",
+      "credit": "City of San Jose",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-matt-mahan"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "rosemary-kamei",
+    "name": "Rosemary Kamei",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-1"
+    },
+    "photo": {
+      "file": "photos/rosemary-kamei.png",
+      "credit": "San José City Council",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-rosemary-kamei"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "pamela-campos",
+    "name": "Pamela Campos",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-2"
+    },
+    "photo": {
+      "file": "photos/pamela-campos.jpg",
+      "credit": "Via Wikimedia Commons",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-pamela-campos"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "anthony-tordillos",
+    "name": "Anthony Tordillos",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-3"
+    },
+    "photo": {
+      "file": "photos/anthony-tordillos.png",
+      "credit": "City of San Jose",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_id": "src-commons-photo-anthony-tordillos"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "david-cohen",
+    "name": "David Cohen",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-4"
+    },
+    "photo": {
+      "file": "photos/david-cohen.jpg",
+      "credit": "City of San Jose",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-david-cohen"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "peter-ortiz",
+    "name": "Peter Ortiz",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-5"
+    },
+    "photo": {
+      "file": "photos/peter-ortiz.png",
+      "credit": "San José City Council",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-peter-ortiz"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "michael-mulcahy",
+    "name": "Michael Mulcahy",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-6"
+    },
+    "photo": {
+      "file": "photos/michael-mulcahy.jpg",
+      "credit": "Via Wikimedia Commons",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-michael-mulcahy"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "bien-doan",
+    "name": "Bien Doan",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-7"
+    },
+    "photo": {
+      "file": "photos/bien-doan.png",
+      "credit": "San José City Council",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-bien-doan"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "domingo-candelas",
+    "name": "Domingo Candelas",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-8"
+    },
+    "photo": {
+      "file": "photos/domingo-candelas.png",
+      "credit": "San José City Council",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-domingo-candelas"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "pam-foley",
+    "name": "Pam Foley",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-9"
+    },
+    "photo": {
+      "file": "photos/pam-foley.jpg",
+      "credit": "City of San José",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-pam-foley"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "george-casey",
+    "name": "George Casey",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-10"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "jennifer-maguire",
+    "name": "Jennifer Maguire",
+    "official_contact": {
+      "page": "https://www.sanjoseca.gov/your-government/departments-offices/office-of-the-city-manager/meet-the-city-manager"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "nora-campos",
+    "name": "Nora Campos",
+    "photo": {
+      "file": "photos/nora-campos.jpg",
+      "credit": "Office of the California Assembly",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-nora-campos"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "karen-martinez",
+    "name": "Karen Martinez",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "vy-dang",
+    "name": "Vy Dang",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "van-le",
+    "name": "Van Le",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "rafael-garcia",
+    "name": "Rafael Garcia",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "hanh-giao-nguyen",
+    "name": "Hanh-Giao Nguyen",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "genny-altwer",
+    "name": "Genny Altwer",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "gordon-chester",
+    "name": "Gordon Chester",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "scott-hughes",
+    "name": "Scott Hughes",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "mike-hennessy",
+    "name": "Mike Hennessy",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "rick-ator",
+    "name": "Rick Ator",
     "last_verified": "2026-10-22"
   }
 ]
