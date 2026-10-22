@@ -1,7 +1,133 @@
 [
-  { "id": "zz-sampleton-council-mayor", "body_id": "zz-sampleton-town-council", "title": "Mayor", "district_id": null, "selection": "elected", "partisan": false, "term_years": 4, "last_verified": "2026-10-21" },
-  { "id": "zz-sampleton-council-seat-d1", "body_id": "zz-sampleton-town-council", "title": "Council Member, District 1", "district_id": "zz-sampleton-council-d1", "selection": "elected", "partisan": false, "term_years": 4, "last_verified": "2026-10-21" },
-  { "id": "zz-sampleton-council-seat-d2", "body_id": "zz-sampleton-town-council", "title": "Council Member, District 2", "district_id": "zz-sampleton-council-d2", "selection": "elected", "partisan": false, "term_years": 4, "last_verified": "2026-10-21" },
-  { "id": "zz-sampleton-council-seat-d3", "body_id": "zz-sampleton-town-council", "title": "Council Member, District 3", "district_id": "zz-sampleton-council-d3", "selection": "elected", "partisan": false, "term_years": 4, "last_verified": "2026-10-21" },
-  { "id": "zz-sampleton-council-seat-d4", "body_id": "zz-sampleton-town-council", "title": "Council Member, District 4", "district_id": "zz-sampleton-council-d4", "selection": "elected", "partisan": false, "term_years": 4, "last_verified": "2026-10-21" }
+  {
+    "id": "zz-sampleton-council-mayor",
+    "body_id": "zz-sampleton-town-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-sampleton-council-seat-d1",
+    "body_id": "zz-sampleton-town-council",
+    "title": "Council Member, District 1",
+    "kind": "member",
+    "district_id": "zz-sampleton-council-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-sampleton-council-seat-d2",
+    "body_id": "zz-sampleton-town-council",
+    "title": "Council Member, District 2",
+    "kind": "member",
+    "district_id": "zz-sampleton-council-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-sampleton-council-seat-d3",
+    "body_id": "zz-sampleton-town-council",
+    "title": "Council Member, District 3",
+    "kind": "member",
+    "district_id": "zz-sampleton-council-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-sampleton-council-seat-d4",
+    "body_id": "zz-sampleton-town-council",
+    "title": "Council Member, District 4",
+    "kind": "member",
+    "district_id": "zz-sampleton-council-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-sampleton-town-manager",
+    "body_id": "zz-sampleton-town-council",
+    "title": "Town Manager",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-example-county-board-seat-d1",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "zz-example-county-board-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-example-county-board-seat-d2",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "zz-example-county-board-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-example-county-board-seat-d3",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "zz-example-county-board-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-example-county-board-seat-d4",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "zz-example-county-board-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-example-county-board-seat-d5",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "zz-example-county-board-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-example-county-executive",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "County Executive",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-21"
+  }
 ]

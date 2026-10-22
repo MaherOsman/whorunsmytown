@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Example County",
+        "note": "Fictional sample boundary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -100.6,
+              40.0
+            ],
+            [
+              -100.0,
+              40.0
+            ],
+            [
+              -100.0,
+              40.45
+            ],
+            [
+              -100.3,
+              40.55
+            ],
+            [
+              -100.6,
+              40.45
+            ],
+            [
+              -100.6,
+              40.0
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

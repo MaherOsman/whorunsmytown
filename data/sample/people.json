@@ -1,9 +1,108 @@
 [
-  { "id": "avery-lin", "name": "Avery Lin", "official_contact": { "page": "https://example.org/sampleton/council/mayor" }, "last_verified": "2026-10-21" },
-  { "id": "jordan-reyes", "name": "Jordan Reyes", "official_contact": { "page": "https://example.org/sampleton/council/district-1" }, "last_verified": "2026-10-21" },
-  { "id": "priya-nair", "name": "Priya Nair", "official_contact": { "page": "https://example.org/sampleton/council/district-2" }, "last_verified": "2026-10-21" },
-  { "id": "sam-okafor", "name": "Sam Okafor", "official_contact": { "page": "https://example.org/sampleton/council/district-3" }, "last_verified": "2026-10-21" },
-  { "id": "morgan-blake", "name": "Morgan Blake", "official_contact": { "page": "https://example.org/sampleton/council/district-4" }, "last_verified": "2026-10-21" },
-  { "id": "casey-hart", "name": "Casey Hart", "last_verified": "2026-10-21" },
-  { "id": "riley-chen", "name": "Riley Chen", "last_verified": "2026-10-21" }
+  {
+    "id": "avery-lin",
+    "name": "Avery Lin",
+    "official_contact": {
+      "page": "https://example.org/sampleton/council/mayor"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "jordan-reyes",
+    "name": "Jordan Reyes",
+    "official_contact": {
+      "page": "https://example.org/sampleton/council/district-1"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "priya-nair",
+    "name": "Priya Nair",
+    "official_contact": {
+      "page": "https://example.org/sampleton/council/district-2"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "sam-okafor",
+    "name": "Sam Okafor",
+    "official_contact": {
+      "page": "https://example.org/sampleton/council/district-3"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "morgan-blake",
+    "name": "Morgan Blake",
+    "official_contact": {
+      "page": "https://example.org/sampleton/council/district-4"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "casey-hart",
+    "name": "Casey Hart",
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "riley-chen",
+    "name": "Riley Chen",
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "elena-torres",
+    "name": "Elena Torres",
+    "official_contact": {
+      "page": "https://example.org/example-county/board/district-1"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "marcus-webb",
+    "name": "Marcus Webb",
+    "official_contact": {
+      "page": "https://example.org/example-county/board/district-2"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "grace-kim",
+    "name": "Grace Kim",
+    "official_contact": {
+      "page": "https://example.org/example-county/board/district-3"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "daniel-ortiz",
+    "name": "Daniel Ortiz",
+    "official_contact": {
+      "page": "https://example.org/example-county/board/district-4"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "fatima-hassan",
+    "name": "Fatima Hassan",
+    "official_contact": {
+      "page": "https://example.org/example-county/board/district-5"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "dana-whitfield",
+    "name": "Dana Whitfield",
+    "official_contact": {
+      "page": "https://example.org/sampleton/town-manager"
+    },
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "harold-price",
+    "name": "Harold Price",
+    "official_contact": {
+      "page": "https://example.org/example-county/executive"
+    },
+    "last_verified": "2026-10-21"
+  }
 ]

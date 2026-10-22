@@ -13,6 +13,16 @@
     "type": "county",
     "parent_id": "zz",
     "state_code": "ZZ",
+    "description": "Example County is a fictional county used to test Who Runs My Town. It contains the town of Sampleton and several unincorporated communities.",
+    "population": {
+      "count": 412000,
+      "year": 2020,
+      "source_id": "src-census-2020-sample"
+    },
+    "form_of_government": "board-administrator",
+    "governing_body_id": "zz-example-county-board-of-supervisors",
+    "boundary_file": "sample/boundaries/zz-example-county.geojson",
+    "website": "https://example.org/example-county",
     "last_verified": "2026-10-21"
   },
   {
@@ -21,6 +31,15 @@
     "type": "town",
     "parent_id": "zz-example-county",
     "state_code": "ZZ",
+    "description": "Sampleton is a fictional town in Example County used to test Who Runs My Town. It has a directly elected mayor, four district council members and an appointed town manager.",
+    "population": {
+      "count": 48200,
+      "year": 2020,
+      "source_id": "src-census-2020-sample"
+    },
+    "form_of_government": "council-manager",
+    "governing_body_id": "zz-sampleton-town-council",
+    "boundary_file": "sample/boundaries/zz-sampleton.geojson",
     "website": "https://example.org/sampleton",
     "last_verified": "2026-10-21"
   }

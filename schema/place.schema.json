@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://whorunsmytown.org/schema/place.schema.json",
   "title": "Place",
-  "description": "A state, county, city, town or unincorporated area. Places form the state > county > city navigation.",
+  "description": "A state, county, city, town or unincorporated area. Places form the state > county > city navigation and are what the map outlines.",
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "name", "type", "parent_id", "state_code", "last_verified"],
@@ -23,6 +23,34 @@
       "description": "U.S. Census Bureau GEOID, used to match Census boundary files.",
       "type": "string",
       "pattern": "^[0-9]+$"
+    },
+    "description": {
+      "description": "Two or three plain, neutral sentences introducing the place. No opinions.",
+      "type": "string",
+      "maxLength": 400
+    },
+    "population": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["count", "year", "source_id"],
+      "properties": {
+        "count": { "type": "integer", "minimum": 0 },
+        "year": { "type": "integer", "minimum": 1790 },
+        "source_id": { "$ref": "common.schema.json#/$defs/id" }
+      }
+    },
+    "form_of_government": {
+      "description": "How the place is run. Cities: council-manager (an appointed manager runs operations) or mayor-council (an elected mayor runs operations). Counties: board-administrator (an appointed executive runs operations) or board-elected-executive.",
+      "enum": ["council-manager", "mayor-council", "commission", "town-meeting", "board-administrator", "board-elected-executive", "other"]
+    },
+    "governing_body_id": {
+      "description": "The body shown 'overhead' for this place, as a group with its presiding member highlighted.",
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "boundary_file": {
+      "description": "Path to a GeoJSON outline of the place, relative to the data folder.",
+      "type": "string",
+      "pattern": "\\.geojson$"
     },
     "website": { "$ref": "common.schema.json#/$defs/url" },
     "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }

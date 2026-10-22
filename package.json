@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "validate": "node scripts/validate.mjs",
-    "votes": "node scripts/validate.mjs --votes"
+    "votes": "node scripts/validate.mjs --votes",
+    "leaders": "node scripts/validate.mjs --leaders"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

@@ -17,12 +17,13 @@ Who runs your town, what they ran on, and how they voted.
 
 | Record | What it is |
 | --- | --- |
-| Place | A state, county, city, town or unincorporated area |
+| Place | A state, county, city, town or unincorporated area, with its map outline, a short description, population and form of government |
 | Body | A governing body, such as a city council or school board |
 | District | One district of a body, with its map boundary |
-| Seat | One office on a body, such as Mayor or District 3 |
+| Seat | One office tied to a body: a voting member seat (Mayor, District 3) or an executive who runs day-to-day operations (City Manager, County Executive) |
 | Person | An official or candidate, with official contact links only |
 | Term | One person holding one seat for a span of dates |
+| Role | A leadership role within a body for a span of dates, such as a board chair or a council-selected mayor |
 | Meeting | One meeting of a body, linked to its minutes |
 | Agenda item | One item a body acted on, with its official title and result |
 | Vote | How one person voted on one agenda item |
@@ -31,12 +32,20 @@ Who runs your town, what they ran on, and how they voted.
 
 Seats and people are kept separate and linked by Terms. When an election changes who holds a seat, a new Term is added and nothing is overwritten, so every past vote stays attached to the right person.
 
+### Who sits "overhead"
+
+Each place names its governing body. The site shows that body **as a group**, with its presiding member highlighted, and any executive beneath them. Elected members are peers who answer to voters, not to each other, so the site never draws them as an org chart.
+
+- A **directly elected mayor** presides automatically: their seat is marked `presides`.
+- A **board chair or council-selected mayor** usually rotates each year: each turn is its own Role with dates.
+- A **city manager or county executive** is an `executive` seat. They lead operations but do not vote.
+
 ## Folder layout
 
 ```
 schema/          One JSON Schema per record type, plus shared definitions
 data/<region>/   One JSON file per record type, each holding a list of records
-data/sample/     Sampleton, a fictional town used to test the model
+data/sample/     Example County and the town of Sampleton, fictional places used to test the model
 scripts/         Tools, starting with the validator
 ```
 
@@ -45,6 +54,7 @@ scripts/         Tools, starting with the validator
 - **IDs** are lowercase words joined by hyphens, like `zz-sampleton-council-seat-d3`, and never change once published.
 - **Dates** are written as `YYYY-MM-DD`.
 - **Every election win or appointment is its own Term**, including re-elections. When a term ends, set its `end_date`; never delete it.
+- **Leadership roles work the same way:** each year's chair or vice mayor is a new Role.
 - **Quotes are exact.** Use `[...]` only to mark an omission.
 - **Split votes are computed** from Vote records, never typed in.
 - **Topics come from one fixed list** in `schema/common.schema.json`. Add a topic there before using it.
@@ -60,9 +70,10 @@ npm install
 npm run validate
 ```
 
-The validator checks every record against its schema and against the rules above. Examples: every reference points to a real record, no two people hold the same seat at once, and every voter actually held a seat on that body on the meeting date. It prints errors, which must be fixed, and warnings, which are worth a look.
+The validator checks every record against its schema and against the rules above. Examples: every reference points to a real record, no two people hold the same seat at once, and every voter actually held a seat on that body on the meeting date. It also checks that only voting members cast votes, that a chair actually sat on the board, and that every map outline file exists. It prints errors, which must be fixed, and warnings, which are worth a look.
 
-`npm run votes` also prints each agenda item's computed tally and marks split votes.
+- `npm run votes` also prints each agenda item's computed tally and marks split votes.
+- `npm run leaders` prints what the map shows overhead for each place today. Add `-- --as-of=2025-06-01` to see any past date.
 
 ## License
 

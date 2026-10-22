@@ -1,10 +1,197 @@
 [
-  { "id": "term-zz-sampleton-mayor-2020-chen", "person_id": "riley-chen", "seat_id": "zz-sampleton-council-mayor", "start_date": "2020-12-08", "end_date": "2024-12-10", "how": "elected", "party": null, "source_ids": ["src-sampleton-results-2020"], "last_verified": "2026-10-21" },
-  { "id": "term-zz-sampleton-mayor-2024-lin", "person_id": "avery-lin", "seat_id": "zz-sampleton-council-mayor", "start_date": "2024-12-10", "end_date": null, "how": "elected", "party": null, "source_ids": ["src-sampleton-results-2024"], "last_verified": "2026-10-21" },
-  { "id": "term-zz-sampleton-d1-2022-reyes", "person_id": "jordan-reyes", "seat_id": "zz-sampleton-council-seat-d1", "start_date": "2022-12-13", "end_date": null, "how": "elected", "party": null, "source_ids": ["src-sampleton-results-2022"], "last_verified": "2026-10-21" },
-  { "id": "term-zz-sampleton-d2-2020-nair", "person_id": "priya-nair", "seat_id": "zz-sampleton-council-seat-d2", "start_date": "2020-12-08", "end_date": "2024-12-10", "how": "elected", "party": null, "source_ids": ["src-sampleton-results-2020"], "last_verified": "2026-10-21" },
-  { "id": "term-zz-sampleton-d2-2024-nair", "person_id": "priya-nair", "seat_id": "zz-sampleton-council-seat-d2", "start_date": "2024-12-10", "end_date": null, "how": "elected", "party": null, "source_ids": ["src-sampleton-results-2024"], "last_verified": "2026-10-21" },
-  { "id": "term-zz-sampleton-d3-2020-hart", "person_id": "casey-hart", "seat_id": "zz-sampleton-council-seat-d3", "start_date": "2020-12-08", "end_date": "2024-12-10", "how": "elected", "party": null, "source_ids": ["src-sampleton-results-2020"], "last_verified": "2026-10-21" },
-  { "id": "term-zz-sampleton-d3-2024-okafor", "person_id": "sam-okafor", "seat_id": "zz-sampleton-council-seat-d3", "start_date": "2024-12-10", "end_date": null, "how": "elected", "party": null, "source_ids": ["src-sampleton-results-2024"], "last_verified": "2026-10-21" },
-  { "id": "term-zz-sampleton-d4-2022-blake", "person_id": "morgan-blake", "seat_id": "zz-sampleton-council-seat-d4", "start_date": "2022-12-13", "end_date": null, "how": "elected", "party": null, "source_ids": ["src-sampleton-results-2022"], "last_verified": "2026-10-21" }
+  {
+    "id": "term-zz-sampleton-mayor-2020-chen",
+    "person_id": "riley-chen",
+    "seat_id": "zz-sampleton-council-mayor",
+    "start_date": "2020-12-08",
+    "end_date": "2024-12-10",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2020"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-sampleton-mayor-2024-lin",
+    "person_id": "avery-lin",
+    "seat_id": "zz-sampleton-council-mayor",
+    "start_date": "2024-12-10",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2024"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-sampleton-d1-2022-reyes",
+    "person_id": "jordan-reyes",
+    "seat_id": "zz-sampleton-council-seat-d1",
+    "start_date": "2022-12-13",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2022"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-sampleton-d2-2020-nair",
+    "person_id": "priya-nair",
+    "seat_id": "zz-sampleton-council-seat-d2",
+    "start_date": "2020-12-08",
+    "end_date": "2024-12-10",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2020"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-sampleton-d2-2024-nair",
+    "person_id": "priya-nair",
+    "seat_id": "zz-sampleton-council-seat-d2",
+    "start_date": "2024-12-10",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2024"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-sampleton-d3-2020-hart",
+    "person_id": "casey-hart",
+    "seat_id": "zz-sampleton-council-seat-d3",
+    "start_date": "2020-12-08",
+    "end_date": "2024-12-10",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2020"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-sampleton-d3-2024-okafor",
+    "person_id": "sam-okafor",
+    "seat_id": "zz-sampleton-council-seat-d3",
+    "start_date": "2024-12-10",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2024"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-sampleton-d4-2022-blake",
+    "person_id": "morgan-blake",
+    "seat_id": "zz-sampleton-council-seat-d4",
+    "start_date": "2022-12-13",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2022"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-sampleton-town-manager-2023-whitfield",
+    "person_id": "dana-whitfield",
+    "seat_id": "zz-sampleton-town-manager",
+    "start_date": "2023-04-03",
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-sampleton-town-manager-page"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-example-county-board-d1-2025-torres",
+    "person_id": "elena-torres",
+    "seat_id": "zz-example-county-board-seat-d1",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2024"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-example-county-board-d2-2023-webb",
+    "person_id": "marcus-webb",
+    "seat_id": "zz-example-county-board-seat-d2",
+    "start_date": "2023-01-02",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2022"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-example-county-board-d3-2025-kim",
+    "person_id": "grace-kim",
+    "seat_id": "zz-example-county-board-seat-d3",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2024"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-example-county-board-d4-2023-ortiz",
+    "person_id": "daniel-ortiz",
+    "seat_id": "zz-example-county-board-seat-d4",
+    "start_date": "2023-01-02",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2022"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-example-county-board-d5-2025-hassan",
+    "person_id": "fatima-hassan",
+    "seat_id": "zz-example-county-board-seat-d5",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-example-county-results-2024"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "term-zz-example-county-executive-2021-price",
+    "person_id": "harold-price",
+    "seat_id": "zz-example-county-executive",
+    "start_date": "2021-03-01",
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-example-county-executive-page"
+    ],
+    "last_verified": "2026-10-21"
+  }
 ]

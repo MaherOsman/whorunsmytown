@@ -1,0 +1,80 @@
+[
+  {
+    "id": "role-zz-example-county-board-chair-2025-webb",
+    "person_id": "marcus-webb",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2025-01-07",
+    "end_date": "2026-01-13",
+    "source_ids": [
+      "src-example-county-board-minutes-2025-01-07"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "role-zz-example-county-board-vice-chair-2025-kim",
+    "person_id": "grace-kim",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2025-01-07",
+    "end_date": "2026-01-13",
+    "source_ids": [
+      "src-example-county-board-minutes-2025-01-07"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "role-zz-example-county-board-chair-2026-kim",
+    "person_id": "grace-kim",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-example-county-board-minutes-2026-01-13"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "role-zz-example-county-board-vice-chair-2026-ortiz",
+    "person_id": "daniel-ortiz",
+    "body_id": "zz-example-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-example-county-board-minutes-2026-01-13"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "role-zz-sampleton-vice-mayor-2025-reyes",
+    "person_id": "jordan-reyes",
+    "body_id": "zz-sampleton-town-council",
+    "title": "Vice Mayor",
+    "kind": "vice-presiding",
+    "start_date": "2025-01-14",
+    "end_date": "2026-01-13",
+    "source_ids": [
+      "src-sampleton-minutes-2025-01-14"
+    ],
+    "last_verified": "2026-10-21"
+  },
+  {
+    "id": "role-zz-sampleton-vice-mayor-2026-nair",
+    "person_id": "priya-nair",
+    "body_id": "zz-sampleton-town-council",
+    "title": "Vice Mayor",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-sampleton-minutes-2026-01-13"
+    ],
+    "last_verified": "2026-10-21"
+  }
+]

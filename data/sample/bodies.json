@@ -10,5 +10,17 @@
     "website": "https://example.org/sampleton/council",
     "minutes_url": "https://example.org/sampleton/council/minutes",
     "last_verified": "2026-10-21"
+  },
+  {
+    "id": "zz-example-county-board-of-supervisors",
+    "name": "Example County Board of Supervisors",
+    "place_id": "zz-example-county",
+    "level": "county",
+    "description": "Sets the county budget and oversees county services such as public health, roads in unincorporated areas and the sheriff's budget.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://example.org/example-county/board",
+    "minutes_url": "https://example.org/example-county/board/minutes",
+    "last_verified": "2026-10-21"
   }
 ]

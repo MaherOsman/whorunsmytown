@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sampleton",
+        "note": "Fictional sample boundary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -100.38,
+              40.18
+            ],
+            [
+              -100.24,
+              40.18
+            ],
+            [
+              -100.22,
+              40.27
+            ],
+            [
+              -100.3,
+              40.31
+            ],
+            [
+              -100.38,
+              40.26
+            ],
+            [
+              -100.38,
+              40.18
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

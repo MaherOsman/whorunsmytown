@@ -2,16 +2,24 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://whorunsmytown.org/schema/seat.schema.json",
   "title": "Seat",
-  "description": "One office on a body, such as Mayor or Council Member, District 3. A seat exists whether or not anyone holds it; people are linked to seats through Terms.",
+  "description": "One office tied to a body, such as Council Member, District 3, or City Manager. A seat exists whether or not anyone holds it; people are linked to seats through Terms.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "body_id", "title", "district_id", "selection", "partisan", "last_verified"],
+  "required": ["id", "body_id", "title", "kind", "district_id", "selection", "partisan", "last_verified"],
   "properties": {
     "id": { "$ref": "common.schema.json#/$defs/id" },
     "body_id": { "$ref": "common.schema.json#/$defs/id" },
     "title": { "type": "string", "minLength": 1 },
+    "kind": {
+      "description": "member: a voting member of the body. executive: leads day-to-day operations and works with the body but does not vote on it (a city manager answers to the council; an elected county executive answers to voters).",
+      "enum": ["member", "executive"]
+    },
+    "presides": {
+      "description": "True when whoever holds this seat automatically presides over the body, such as a directly elected mayor. Leave out when the presiding member is chosen by colleagues; record that with a Role instead.",
+      "type": "boolean"
+    },
     "district_id": {
-      "description": "The district this seat represents. Null for at-large seats.",
+      "description": "The district this seat represents. Null for at-large seats and executives.",
       "oneOf": [{ "$ref": "common.schema.json#/$defs/id" }, { "type": "null" }]
     },
     "selection": {

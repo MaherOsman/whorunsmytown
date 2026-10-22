@@ -28,6 +28,7 @@ const RECORD_TYPES = {
   "votes.json": "vote",
   "statements.json": "statement",
   "sources.json": "source",
+  "roles.json": "role",
 };
 
 const errors = [];
@@ -122,6 +123,21 @@ for (const [type, list] of Object.entries(records)) {
   }
 }
 
+// A boundary file must exist and hold a polygon outline.
+const checkBoundary = (where, file) => {
+  const full = join(dataDir, file);
+  if (!existsSync(full)) return error(where, `boundary_file ${file} not found`);
+  try {
+    const g = JSON.parse(readFileSync(full, "utf8"));
+    const geoms = g.type === "FeatureCollection" ? g.features.map((f) => f.geometry) : g.type === "Feature" ? [g.geometry] : [g];
+    if (!geoms.length || !geoms.every((x) => x && (x.type === "Polygon" || x.type === "MultiPolygon"))) {
+      error(where, `boundary_file ${file} must contain Polygon or MultiPolygon shapes`);
+    }
+  } catch (e) {
+    error(where, `boundary_file ${file} is not valid GeoJSON (${e.message})`);
+  }
+};
+
 // Places: state > county > city/town/unincorporated
 // Exceptions such as Virginia's independent cities and Washington, D.C. will need their own rule when we reach them.
 const expectedParent = { state: null, county: "state", city: "county", town: "county", unincorporated: "county" };
@@ -144,6 +160,16 @@ for (const { record: p, where } of records.place) {
     if (parent.state_code !== p.state_code) error(where, `state_code ${p.state_code} differs from parent's ${parent.state_code}`);
   }
 }
+for (const { record: p, where } of records.place) {
+  if (p.population) checkSources(where, [p.population.source_id]);
+  if (p.boundary_file) checkBoundary(where, p.boundary_file);
+  else if (p.type !== "state") warn(where, "no boundary_file, so the map cannot outline this place");
+  if (p.governing_body_id) {
+    const body = get(p.governing_body_id, "body");
+    if (!body) mustRef(where, "governing_body_id", p.governing_body_id, "body");
+    else if (body.place_id !== p.id) error(where, `governing body ${body.id} belongs to ${body.place_id}, not this place`);
+  }
+}
 
 // Bodies
 const seatsByBody = new Map();
@@ -153,8 +179,10 @@ for (const { record: s } of records.seat) {
 }
 for (const { record: b, where } of records.body) {
   mustRef(where, "place_id", b.place_id, "place");
-  const seats = seatsByBody.get(b.id) ?? [];
-  if (seats.length !== b.seat_count) error(where, `seat_count is ${b.seat_count} but ${seats.length} seats are listed`);
+  const all = seatsByBody.get(b.id) ?? [];
+  const members = all.filter((s) => s.kind === "member");
+  if (members.length !== b.seat_count) error(where, `seat_count is ${b.seat_count} but ${members.length} member seats are listed`);
+  if (members.filter((s) => s.presides).length > 1) error(where, "only one seat can automatically preside over a body");
 }
 
 // Districts
@@ -164,7 +192,7 @@ for (const { record: d, where } of records.district) {
   const body = get(d.body_id, "body");
   if (body && body.election_method === "at-large") error(where, "body elects at-large, so it should have no districts");
   if (!records.seat.some(({ record: s }) => s.district_id === d.id)) warn(where, "no seat represents this district");
-  if (d.boundary_file && !existsSync(join(dataDir, d.boundary_file))) error(where, `boundary_file ${d.boundary_file} not found`);
+  if (d.boundary_file) checkBoundary(where, d.boundary_file);
 }
 
 // Seats
@@ -174,6 +202,10 @@ for (const { record: s, where } of records.seat) {
     const d = get(s.district_id, "district");
     if (!d) error(where, `district_id "${s.district_id}" is not an existing district`);
     else if (d.body_id !== s.body_id) error(where, "its district belongs to a different body");
+  }
+  if (s.kind === "executive") {
+    if (s.district_id !== null) error(where, "an executive seat cannot represent a district");
+    if (s.presides) error(where, "an executive does not preside over the body; only member seats can");
   }
 }
 
@@ -195,6 +227,11 @@ for (const { record: t, where } of records.term) {
 const overlaps = (a, b) =>
   a.start_date < (b.end_date ?? "9999-12-31") && b.start_date < (a.end_date ?? "9999-12-31");
 const termList = records.term.map((x) => x.record);
+// True if the term is a voting-member seat on the given body.
+const memberOf = (t, bodyId) => {
+  const seat = get(t.seat_id, "seat");
+  return seat?.body_id === bodyId && seat.kind === "member";
+};
 for (let i = 0; i < termList.length; i++) {
   for (let j = i + 1; j < termList.length; j++) {
     const a = termList[i], b = termList[j];
@@ -237,16 +274,16 @@ for (const { record: v, where } of records.vote) {
   const meeting = item && get(item.meeting_id, "meeting");
   if (!meeting) continue;
   const seated = termList.some(
-    (t) => t.person_id === v.person_id && get(t.seat_id, "seat")?.body_id === meeting.body_id && covers(t, meeting.date)
+    (t) => t.person_id === v.person_id && memberOf(t, meeting.body_id) && covers(t, meeting.date)
   );
-  if (!seated) error(where, `${v.person_id} did not hold a seat on ${meeting.body_id} on ${meeting.date}`);
+  if (!seated) error(where, `${v.person_id} was not a voting member of ${meeting.body_id} on ${meeting.date}`);
 }
 // Roll calls should list everyone seated that day
 for (const [itemId, votes] of votesByItem) {
   const item = get(itemId, "agenda-item");
   const meeting = item && get(item.meeting_id, "meeting");
   if (!meeting) continue;
-  const seated = termList.filter((t) => get(t.seat_id, "seat")?.body_id === meeting.body_id && covers(t, meeting.date));
+  const seated = termList.filter((t) => memberOf(t, meeting.body_id) && covers(t, meeting.date));
   for (const t of seated) {
     if (!votes.some((v) => v.person_id === t.person_id)) {
       warn(byId.get(itemId).where, `no vote recorded for ${t.person_id}, who held a seat that day`);
@@ -259,6 +296,35 @@ for (const { record: s, where } of records.statement) {
   mustRef(where, "person_id", s.person_id, "person");
   checkSources(where, s.source_ids);
   if (s.quote !== s.quote.trim()) warn(where, "quote has leading or trailing spaces");
+}
+
+// Roles: a leadership role is held by a sitting member, one holder of each kind at a time
+const dayBefore = (d) => new Date(Date.parse(d) - 864e5).toISOString().slice(0, 10);
+const roleList = records.role.map((x) => x.record);
+for (const { record: r, where } of records.role) {
+  mustRef(where, "person_id", r.person_id, "person");
+  mustRef(where, "body_id", r.body_id, "body");
+  checkSources(where, r.source_ids);
+  if (r.end_date !== null && r.end_date <= r.start_date) error(where, "end_date must be after start_date");
+  // The holder must be a voting member on the first and last day of the role.
+  const days = [r.start_date, ...(r.end_date ? [dayBefore(r.end_date)] : [])];
+  for (const day of days) {
+    if (!termList.some((t) => t.person_id === r.person_id && memberOf(t, r.body_id) && covers(t, day))) {
+      error(where, `${r.person_id} was not a voting member of ${r.body_id} on ${day}`);
+    }
+  }
+  if (r.kind === "presiding") {
+    const autoSeat = (seatsByBody.get(r.body_id) ?? []).find((s) => s.presides);
+    if (autoSeat) error(where, `${autoSeat.title} presides automatically on this body, so a presiding Role conflicts with it`);
+  }
+}
+for (let i = 0; i < roleList.length; i++) {
+  for (let j = i + 1; j < roleList.length; j++) {
+    const a = roleList[i], b = roleList[j];
+    if (a.body_id === b.body_id && a.kind === b.kind && overlaps(a, b)) {
+      error(`roles ${a.id} and ${b.id}`, `two people cannot hold the ${a.kind} role on the same body at once`);
+    }
+  }
 }
 
 // Sources nobody points to
@@ -279,6 +345,36 @@ if (process.argv.includes("--votes")) {
     const no = votes.filter((v) => v.value === "no").length;
     const split = yes > 0 && no > 0 ? "  SPLIT" : "";
     console.log(`  ${a.official_title}: ${yes}-${no}, ${a.result}${split}`);
+  }
+}
+
+if (process.argv.includes("--leaders")) {
+  // What the map shows "overhead" for each place today: the governing body as a group,
+  // its presiding member highlighted, and any executive beneath them.
+  const asOf = process.argv.find((a) => a.startsWith("--as-of="))?.slice(8) ?? today;
+  console.log(`\nLeaders as of ${asOf} (computed):`);
+  for (const { record: p } of records.place) {
+    const body = p.governing_body_id && get(p.governing_body_id, "body");
+    if (!body) continue;
+    console.log(`\n  ${p.name}: ${body.name}`);
+    const current = termList.filter((t) => get(t.seat_id, "seat")?.body_id === body.id && covers(t, asOf));
+    const name = (id) => get(id, "person")?.name ?? id;
+    const roleOf = (pid) =>
+      roleList.find((r) => r.body_id === body.id && r.person_id === pid && covers(r, asOf))?.title;
+    const members = current.filter((t) => get(t.seat_id, "seat").kind === "member");
+    const presider =
+      members.find((t) => get(t.seat_id, "seat").presides) ??
+      members.find((t) => roleList.some((r) => r.body_id === body.id && r.kind === "presiding" && r.person_id === t.person_id && covers(r, asOf)));
+    for (const t of members) {
+      const seat = get(t.seat_id, "seat");
+      const role = roleOf(t.person_id);
+      const star = t === presider ? "  * " : "    ";
+      console.log(`  ${star}${name(t.person_id)}, ${seat.title}${role ? ` (${role})` : ""}`);
+    }
+    for (const t of current.filter((t) => get(t.seat_id, "seat").kind === "executive")) {
+      console.log(`      ${name(t.person_id)}, ${get(t.seat_id, "seat").title}, works with the ${body.name}`);
+    }
+    if (!presider) console.log("      (no presiding member recorded for this date)");
   }
 }
 

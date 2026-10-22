@@ -1,9 +1,123 @@
 [
-  { "id": "src-sampleton-district-map", "kind": "official-website", "title": "Town Council District Map", "publisher": "Town of Sampleton", "url": "https://example.org/sampleton/council/districts", "retrieved": "2026-10-21" },
-  { "id": "src-sampleton-results-2020", "kind": "election-results", "title": "November 3, 2020 General Election, Certified Results", "publisher": "Example County Registrar of Voters", "url": "https://example.org/example-county/elections/2020-11-03/results", "retrieved": "2026-10-21" },
-  { "id": "src-sampleton-results-2022", "kind": "election-results", "title": "November 8, 2022 General Election, Certified Results", "publisher": "Example County Registrar of Voters", "url": "https://example.org/example-county/elections/2022-11-08/results", "retrieved": "2026-10-21" },
-  { "id": "src-sampleton-results-2024", "kind": "election-results", "title": "November 5, 2024 General Election, Certified Results", "publisher": "Example County Registrar of Voters", "url": "https://example.org/example-county/elections/2024-11-05/results", "retrieved": "2026-10-21" },
-  { "id": "src-example-county-voter-guide-2024", "kind": "voter-guide", "title": "November 5, 2024 Voter Information Guide, Candidate Statements", "publisher": "Example County Registrar of Voters", "url": "https://example.org/example-county/elections/2024-11-05/voter-guide", "archived_url": "https://web.archive.org/web/2024/https://example.org/example-county/elections/2024-11-05/voter-guide", "retrieved": "2026-10-21" },
-  { "id": "src-sampleton-minutes-2024-06-11", "kind": "minutes", "title": "Town Council Regular Meeting Minutes, June 11, 2024", "publisher": "Town of Sampleton", "url": "https://example.org/sampleton/council/minutes/2024-06-11.pdf", "retrieved": "2026-10-21" },
-  { "id": "src-sampleton-minutes-2025-03-11", "kind": "minutes", "title": "Town Council Regular Meeting Minutes, March 11, 2025", "publisher": "Town of Sampleton", "url": "https://example.org/sampleton/council/minutes/2025-03-11.pdf", "retrieved": "2026-10-21" }
+  {
+    "id": "src-sampleton-district-map",
+    "kind": "official-website",
+    "title": "Town Council District Map",
+    "publisher": "Town of Sampleton",
+    "url": "https://example.org/sampleton/council/districts",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-example-county-results-2020",
+    "kind": "election-results",
+    "title": "November 3, 2020 General Election, Certified Results",
+    "publisher": "Example County Registrar of Voters",
+    "url": "https://example.org/example-county/elections/2020-11-03/results",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-example-county-results-2022",
+    "kind": "election-results",
+    "title": "November 8, 2022 General Election, Certified Results",
+    "publisher": "Example County Registrar of Voters",
+    "url": "https://example.org/example-county/elections/2022-11-08/results",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-example-county-results-2024",
+    "kind": "election-results",
+    "title": "November 5, 2024 General Election, Certified Results",
+    "publisher": "Example County Registrar of Voters",
+    "url": "https://example.org/example-county/elections/2024-11-05/results",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-example-county-voter-guide-2024",
+    "kind": "voter-guide",
+    "title": "November 5, 2024 Voter Information Guide, Candidate Statements",
+    "publisher": "Example County Registrar of Voters",
+    "url": "https://example.org/example-county/elections/2024-11-05/voter-guide",
+    "archived_url": "https://web.archive.org/web/2024/https://example.org/example-county/elections/2024-11-05/voter-guide",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-sampleton-minutes-2024-06-11",
+    "kind": "minutes",
+    "title": "Town Council Regular Meeting Minutes, June 11, 2024",
+    "publisher": "Town of Sampleton",
+    "url": "https://example.org/sampleton/council/minutes/2024-06-11.pdf",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-sampleton-minutes-2025-03-11",
+    "kind": "minutes",
+    "title": "Town Council Regular Meeting Minutes, March 11, 2025",
+    "publisher": "Town of Sampleton",
+    "url": "https://example.org/sampleton/council/minutes/2025-03-11.pdf",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-census-2020-sample",
+    "kind": "dataset",
+    "title": "2020 Census population counts (fictional sample)",
+    "publisher": "U.S. Census Bureau",
+    "url": "https://example.org/census/2020/sample",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-example-county-district-map",
+    "kind": "official-website",
+    "title": "Supervisorial District Map",
+    "publisher": "Example County",
+    "url": "https://example.org/example-county/board/districts",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-example-county-board-minutes-2025-01-07",
+    "kind": "minutes",
+    "title": "Board of Supervisors Meeting Minutes, January 7, 2025",
+    "publisher": "Example County",
+    "url": "https://example.org/example-county/board/minutes/2025-01-07.pdf",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-example-county-board-minutes-2026-01-13",
+    "kind": "minutes",
+    "title": "Board of Supervisors Meeting Minutes, January 13, 2026",
+    "publisher": "Example County",
+    "url": "https://example.org/example-county/board/minutes/2026-01-13.pdf",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-example-county-executive-page",
+    "kind": "official-website",
+    "title": "Office of the County Executive",
+    "publisher": "Example County",
+    "url": "https://example.org/example-county/executive",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-sampleton-minutes-2025-01-14",
+    "kind": "minutes",
+    "title": "Town Council Regular Meeting Minutes, January 14, 2025",
+    "publisher": "Town of Sampleton",
+    "url": "https://example.org/sampleton/council/minutes/2025-01-14.pdf",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-sampleton-minutes-2026-01-13",
+    "kind": "minutes",
+    "title": "Town Council Regular Meeting Minutes, January 13, 2026",
+    "publisher": "Town of Sampleton",
+    "url": "https://example.org/sampleton/council/minutes/2026-01-13.pdf",
+    "retrieved": "2026-10-21"
+  },
+  {
+    "id": "src-sampleton-town-manager-page",
+    "kind": "official-website",
+    "title": "Office of the Town Manager",
+    "publisher": "Town of Sampleton",
+    "url": "https://example.org/sampleton/town-manager",
+    "retrieved": "2026-10-21"
+  }
 ]
