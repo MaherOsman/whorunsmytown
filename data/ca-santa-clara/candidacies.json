@@ -1,0 +1,43 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-supervisor-d1-sylvia-arenas",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-santa-clara-county-supervisor-d1",
+    "person_id": "sylvia-arenas",
+    "result": "won",
+    "votes": 49788,
+    "vote_percent": 63.65,
+    "source_ids": [
+      "src-lnm-scc-june-2026-results",
+      "src-wikipedia-scc-bos-2026-election"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-supervisor-d1-rebecca-munson",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-santa-clara-county-supervisor-d1",
+    "person_id": "rebecca-munson",
+    "result": "lost",
+    "votes": 28431,
+    "vote_percent": 36.35,
+    "source_ids": [
+      "src-lnm-scc-june-2026-results",
+      "src-wikipedia-scc-bos-2026-election"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "cand-ca-2026-06-02-supervisor-d4-susan-ellenberg",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-santa-clara-county-supervisor-d4",
+    "person_id": "susan-ellenberg",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-lnm-scc-june-2026-results",
+      "src-sjspotlight-2026-competitive-races"
+    ],
+    "last_verified": "2026-10-22"
+  }
+]

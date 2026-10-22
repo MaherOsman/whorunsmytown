@@ -1,0 +1,55 @@
+[
+  {
+    "id": "sylvia-arenas",
+    "name": "Sylvia Arenas",
+    "official_contact": {
+      "page": "https://d1.santaclaracounty.gov/",
+      "phone": "(408) 299-5010"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "betty-duong",
+    "name": "Betty Duong",
+    "official_contact": {
+      "page": "https://d2.santaclaracounty.gov/",
+      "phone": "(408) 299-5020"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "otto-lee",
+    "name": "Otto Lee",
+    "official_contact": {
+      "page": "https://d3.santaclaracounty.gov/"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "susan-ellenberg",
+    "name": "Susan Ellenberg",
+    "official_contact": {
+      "page": "https://d4.santaclaracounty.gov/susan-ellenberg"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "margaret-abe-koga",
+    "name": "Margaret Abe-Koga",
+    "official_contact": {
+      "page": "https://d5.santaclaracounty.gov/",
+      "phone": "(408) 299-5050"
+    },
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "james-r-williams",
+    "name": "James R. Williams",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "rebecca-munson",
+    "name": "Rebecca Munson",
+    "last_verified": "2026-10-22"
+  }
+]

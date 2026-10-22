@@ -1,0 +1,52 @@
+[
+  {
+    "id": "ca-santa-clara-county-supervisorial-d1",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "name": "Supervisorial District 1",
+    "number": 1,
+    "source_ids": [
+      "src-scc-d1"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county-supervisorial-d2",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "name": "Supervisorial District 2",
+    "number": 2,
+    "source_ids": [
+      "src-scc-d2"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county-supervisorial-d3",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "name": "Supervisorial District 3",
+    "number": 3,
+    "source_ids": [
+      "src-scc-d3"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county-supervisorial-d4",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "name": "Supervisorial District 4",
+    "number": 4,
+    "source_ids": [
+      "src-scc-d4"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county-supervisorial-d5",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "name": "Supervisorial District 5",
+    "number": 5,
+    "source_ids": [
+      "src-scc-d5"
+    ],
+    "last_verified": "2026-10-22"
+  }
+]

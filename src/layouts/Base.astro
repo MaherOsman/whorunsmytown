@@ -1,13 +1,15 @@
 ---
-// The frame around every page: header, footer and shared styles.
+// The frame around every page: header (with an optional election notice), footer and shared styles.
 import "../styles/global.css";
 
 interface Props {
   title: string;
   description?: string;
+  /** Full-width pages (the map) skip the centered content column. */
+  bare?: boolean;
 }
-const { title, description = "Who runs your town, what they ran on, and how they voted." } = Astro.props;
-const fullTitle = title === "Who Runs My Town" ? title : `${title} · Who Runs My Town`;
+const { title, description = "Who runs your town, what they ran on, and how they voted.", bare = false } = Astro.props;
+const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My Town`;
 ---
 
 <!doctype html>
@@ -19,21 +21,47 @@ const fullTitle = title === "Who Runs My Town" ? title : `${title} · Who Runs M
     <meta name="description" content={description} />
     <meta name="robots" content="noindex, nofollow" />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <meta name="theme-color" content="#f3ede2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)" />
+    <script is:inline>
+      // Apply a saved light/dark choice before the page paints, so it never flashes.
+      try {
+        const saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <header class="site-header">
-      <div class="wrap">
+      <div class="wrap bar">
         <a class="brand" href="/">Who Runs My Town</a>
-        <span class="sample-flag">Sample data</span>
+        <div class="header-middle"><slot name="header" /></div>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 3a9 9 0 1 0 9 9A7 7 0 0 1 12 3Z"></path>
+          </svg>
+        </button>
       </div>
     </header>
-    <main class="wrap">
-      <slot />
-    </main>
+    {bare ? <slot /> : <main class="wrap page"><slot /></main>}
     <footer class="site-footer">
       <div class="wrap">
-        Every fact on this site links to a public source. Officials and places shown here are fictional sample data.
+        Every fact links to a public source. Who holds each seat is updated as records change; tell us if something is
+        out of date.
       </div>
     </footer>
+    <script is:inline>
+      document.querySelector(".theme-toggle")?.addEventListener("click", () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme
+          ? root.dataset.theme === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const next = dark ? "light" : "dark";
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem("theme", next);
+        } catch (e) {}
+      });
+    </script>
   </body>
 </html>

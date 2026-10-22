@@ -5,22 +5,68 @@
   "description": "One term of office: a person holding a seat for a span of dates. Every election win or appointment is its own Term, including re-elections. When a term ends, set its end_date; never delete it.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "person_id", "seat_id", "start_date", "end_date", "how", "party", "source_ids", "last_verified"],
+  "required": [
+    "id",
+    "person_id",
+    "seat_id",
+    "start_date",
+    "end_date",
+    "how",
+    "party",
+    "source_ids",
+    "last_verified"
+  ],
   "properties": {
-    "id": { "$ref": "common.schema.json#/$defs/id" },
-    "person_id": { "$ref": "common.schema.json#/$defs/id" },
-    "seat_id": { "$ref": "common.schema.json#/$defs/id" },
-    "start_date": { "$ref": "common.schema.json#/$defs/date" },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "person_id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "seat_id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "start_date": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "start_date_estimated": {
+      "description": "True when the exact start date is not yet confirmed. start_date is then the date of the earliest source showing this person in the seat.",
+      "type": "boolean"
+    },
     "end_date": {
       "description": "Null while the person still holds the seat.",
-      "oneOf": [{ "$ref": "common.schema.json#/$defs/date" }, { "type": "null" }]
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/date"
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
-    "how": { "enum": ["elected", "appointed"] },
+    "how": {
+      "enum": [
+        "elected",
+        "appointed"
+      ]
+    },
     "party": {
       "description": "Party as listed on the ballot. Must be null when the seat is nonpartisan.",
-      "oneOf": [{ "type": "string", "minLength": 1 }, { "type": "null" }]
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
-    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
-    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+    "source_ids": {
+      "$ref": "common.schema.json#/$defs/sourceIds"
+    },
+    "last_verified": {
+      "$ref": "common.schema.json#/$defs/lastVerified"
+    }
   }
 }

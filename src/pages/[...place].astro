@@ -85,6 +85,18 @@ const insideLabel = place.type === "state" ? "Counties" : "Places";
   }
 
   {
+    !mainGov && place.type !== "state" && (
+      <section>
+        <h2>Who governs {place.name}</h2>
+        <p class="empty">
+          We haven't added {place.name}'s {place.type === "town" ? "town" : "city"} council yet. The county's officials are
+          on the <a href={placeUrl(crumbs[crumbs.length - 1] ?? place)}>{crumbs[crumbs.length - 1]?.name ?? place.name} page</a>.
+        </p>
+      </section>
+    )
+  }
+
+  {
     otherBodies.map((b) => {
       const g = governance(b);
       return (
@@ -105,7 +117,7 @@ const insideLabel = place.type === "state" ? "Counties" : "Places";
           {inside.map((c) => (
             <li>
               <a href={placeUrl(c)}>
-                {c.name} <span class="muted small">· {placeTypeLabel[c.type]}</span>
+                {c.name} <span class="muted small">{placeTypeLabel[c.type]}</span>
               </a>
             </li>
           ))}

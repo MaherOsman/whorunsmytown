@@ -41,6 +41,15 @@ export interface Statement {
 }
 export interface Source { id: Id; kind: string; title: string; publisher: string; url: string; archived_url?: string; retrieved: string }
 export interface District { id: Id; body_id: Id; name: string; number?: number; boundary_file?: string }
+export interface Election {
+  id: Id; name: string; date: string; kind: "primary" | "general" | "special" | "runoff"; place_id: Id;
+  voter_info_url?: string; source_ids: Id[];
+}
+export interface Candidacy {
+  id: Id; election_id: Id; seat_id: Id; person_id: Id; ballot_designation?: string;
+  result: "pending" | "won" | "lost" | "advanced" | "withdrawn"; votes?: number; vote_percent?: number;
+  unopposed?: boolean; source_ids: Id[];
+}
 
 // ---------- Load ----------
 // Vite finds every data file at build time. Keys look like "../../data/sample/places.json".
@@ -52,9 +61,12 @@ const boundaryFiles = import.meta.glob<string>("../../data/*/boundaries/*.geojso
   query: "?raw",
 });
 
+// The fictional sample region is for testing the data model; it is never published.
+const published = (path: string) => !path.includes("/data/sample/");
+
 function load<T>(fileName: string): T[] {
   return Object.entries(files)
-    .filter(([path]) => path.endsWith(`/${fileName}`))
+    .filter(([path]) => published(path) && path.endsWith(`/${fileName}`))
     .flatMap(([, list]) => list as T[]);
 }
 
@@ -70,6 +82,8 @@ export const agendaItems = load<AgendaItem>("agenda-items.json");
 export const votes = load<Vote>("votes.json");
 export const statements = load<Statement>("statements.json");
 export const sources = load<Source>("sources.json");
+export const elections = load<Election>("elections.json");
+export const candidacies = load<Candidacy>("candidacies.json");
 
 const index = <T extends { id: Id }>(list: T[]) => new Map(list.map((r) => [r.id, r]));
 const placeById = index(places);
@@ -79,12 +93,14 @@ const personById = index(people);
 const meetingById = index(meetings);
 const itemById = index(agendaItems);
 const sourceById = index(sources);
+const electionById = index(elections);
 
 export const getPlace = (id: Id) => placeById.get(id);
 export const getBody = (id: Id) => bodyById.get(id);
 export const getSeat = (id: Id) => seatById.get(id);
 export const getPerson = (id: Id) => personById.get(id);
 export const getSource = (id: Id) => sourceById.get(id);
+export const getElection = (id: Id) => electionById.get(id);
 
 // ---------- Dates ----------
 // "Today" is the day the site was built. Rebuild the site to move it forward.
@@ -96,6 +112,12 @@ const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 /** "2025-03-11" -> "Mar 11, 2025" (read from the string, so no time-zone shifts). */
 export const formatDate = (d: string) => `${months[Number(d.slice(5, 7)) - 1]} ${Number(d.slice(8, 10))}, ${d.slice(0, 4)}`;
 export const formatYear = (d: string) => d.slice(0, 4);
+const longMonths = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const weekdays = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+/** "2026-11-03" -> "Tuesday, November 3" */
+export const formatDay = (d: string) =>
+  `${weekdays[new Date(`${d}T12:00:00Z`).getUTCDay()]}, ${longMonths[Number(d.slice(5, 7)) - 1]} ${Number(d.slice(8, 10))}`;
+export const formatMonthDay = (d: string) => `${months[Number(d.slice(5, 7)) - 1]} ${Number(d.slice(8, 10))}`;
 
 // ---------- Places and URLs ----------
 /** The URL piece for one place: "zz" for a state, "example-county" for a county. */
@@ -177,7 +199,9 @@ export const bodiesOfPlace = (p: Place) => bodies.filter((b) => b.place_id === p
 
 // ---------- One person ----------
 export interface Office {
-  term: Term; seat: Seat; body: Body; place: Place; roles: Role[]; current: boolean;
+  term: Term; seat: Seat; body: Body; place: Place; roles: Role[];
+  current: boolean; // holding it now
+  upcoming: boolean; // elected, not yet sworn in
 }
 export function officesOf(person: Person, asOf = today): Office[] {
   return terms
@@ -191,7 +215,7 @@ export function officesOf(person: Person, asOf = today): Office[] {
           r.person_id === person.id && r.body_id === body.id && r.start_date >= term.start_date &&
           (term.end_date === null || r.start_date < term.end_date),
       );
-      return { term, seat, body, place, roles: held, current: covers(term, asOf) };
+      return { term, seat, body, place, roles: held, current: covers(term, asOf), upcoming: term.start_date > asOf };
     })
     .sort((a, b) => b.term.start_date.localeCompare(a.term.start_date));
 }
@@ -228,6 +252,71 @@ export const contextLabel: Record<string, string> = {
   debate: "Candidate debate",
   "official-statement": "Official statement",
 };
+// ---------- Elections ----------
+/** The next election on or after the date that covers this place or anywhere above it. */
+export function nextElection(place: Place, asOf = today): Election | undefined {
+  const chain = new Set(ancestry(place).map((p) => p.id));
+  return elections
+    .filter((e) => e.date >= asOf && chain.has(e.place_id))
+    .sort((a, b) => a.date.localeCompare(b.date))[0];
+}
+export const candidaciesFor = (seatId: Id, electionId?: Id) =>
+  candidacies
+    .filter((c) => c.seat_id === seatId && (!electionId || c.election_id === electionId))
+    .sort((a, b) => (b.votes ?? 0) - (a.votes ?? 0));
+export const candidaciesOf = (personId: Id) =>
+  candidacies
+    .filter((c) => c.person_id === personId)
+    .map((c) => ({ candidacy: c, election: electionById.get(c.election_id)!, seat: seatById.get(c.seat_id)! }))
+    .sort((a, b) => b.election.date.localeCompare(a.election.date));
+/** Candidacies in a given year's elections for the seats of a body, grouped by seat. */
+export function racesFor(body: Body, year: string) {
+  const bodySeats = seats.filter((s) => s.body_id === body.id);
+  return bodySeats
+    .map((seat) => ({
+      seat,
+      entries: candidacies
+        .filter((c) => c.seat_id === seat.id && electionById.get(c.election_id)?.date.startsWith(year))
+        .map((c) => ({ candidacy: c, person: personById.get(c.person_id)!, election: electionById.get(c.election_id)! }))
+        .sort((a, b) => (b.candidacy.votes ?? 0) - (a.candidacy.votes ?? 0)),
+    }))
+    .filter((r) => r.entries.length > 0);
+}
+
+export interface SeatStatus {
+  kind: "on-ballot" | "re-elected" | "successor-elected";
+  label: string;
+  detail: string;
+}
+/** What is changing for a seat: on the upcoming ballot, or already decided with a new term ahead. */
+export function seatStatus(seat: Seat, holder: Person | undefined, asOf = today): SeatStatus | undefined {
+  const pending = candidacies.find((c) => c.seat_id === seat.id && c.result === "pending" && (electionById.get(c.election_id)?.date ?? "") >= asOf);
+  if (pending) {
+    const e = electionById.get(pending.election_id)!;
+    return { kind: "on-ballot", label: `On the ${formatMonthDay(e.date)} ballot`, detail: `This seat is on the ${e.name.toLowerCase()} ballot on ${formatDay(e.date)}.` };
+  }
+  const next = terms
+    .filter((t) => t.seat_id === seat.id && t.start_date > asOf)
+    .sort((a, b) => a.start_date.localeCompare(b.start_date))[0];
+  if (!next) return undefined;
+  const winner = personById.get(next.person_id)!;
+  const win = candidacies.find((c) => c.seat_id === seat.id && c.person_id === winner.id && c.result === "won");
+  const e = win && electionById.get(win.election_id);
+  const how = e ? ` in the ${formatDate(e.date)} ${e.kind}` : "";
+  if (holder && holder.id === winner.id) {
+    return {
+      kind: "re-elected",
+      label: `Re-elected · new term ${formatDate(next.start_date)}`,
+      detail: `Re-elected${how}${win?.unopposed ? ", unopposed" : win?.vote_percent ? ` with ${win.vote_percent}% of the vote` : ""}. The new four-year term begins ${formatDate(next.start_date)}.`,
+    };
+  }
+  return {
+    kind: "successor-elected",
+    label: `${winner.name} takes office ${formatDate(next.start_date)}`,
+    detail: `${winner.name} was elected${how} and takes office ${formatDate(next.start_date)}.`,
+  };
+}
+
 export const initials = (name: string) =>
   name.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 

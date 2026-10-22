@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/election.schema.json",
+  "title": "Election",
+  "description": "One election date, such as a statewide primary or general election. Candidacies link people and seats to it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "date", "kind", "place_id", "source_ids", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1 },
+    "date": { "$ref": "common.schema.json#/$defs/date" },
+    "kind": { "enum": ["primary", "general", "special", "runoff"] },
+    "place_id": {
+      "description": "The widest place holding this election, e.g. the state for a statewide election.",
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "voter_info_url": {
+      "description": "Official page where voters can find their ballot and how to vote.",
+      "$ref": "common.schema.json#/$defs/url"
+    },
+    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

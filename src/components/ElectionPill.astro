@@ -1,0 +1,51 @@
+---
+// A small notice in the header when an election is coming up for this place.
+// Says what is (and is not) on this year's ballot for the seats we track.
+import { nextElection, racesFor, formatDay, today, type Place, type Body } from "../lib/data";
+
+interface Props {
+  place: Place;
+  body?: Body;
+  /** Show elections up to this many days ahead. */
+  within?: number;
+}
+const { place, body, within = 75 } = Astro.props;
+const election = nextElection(place);
+const daysAway = election ? Math.round((Date.parse(election.date) - Date.parse(today)) / 864e5) : Infinity;
+const show = election && daysAway <= within;
+const races = body && election ? racesFor(body, election.date.slice(0, 4)) : [];
+---
+
+{
+  show && election && (
+    <div class="election-pill" data-election-date={election.date}>
+      <span class="dot" aria-hidden="true" />
+      <span class="text">
+        Election Day is {formatDay(election.date)}
+        <span data-countdown>{daysAway === 0 ? ", today" : daysAway === 1 ? ", tomorrow" : `, in ${daysAway} days`}</span>.
+      </span>
+      {races.length > 0 && (
+        <button type="button" data-open-panel="races">
+          See who ran
+        </button>
+      )}
+      {election.voter_info_url && (
+        <a href={election.voter_info_url} rel="noopener">
+          Find your ballot
+        </a>
+      )}
+    </div>
+  )
+}
+
+<script is:inline>
+  // Keep the countdown right between daily rebuilds.
+  document.querySelectorAll("[data-election-date]").forEach((el) => {
+    const out = el.querySelector("[data-countdown]");
+    if (!out) return;
+    const now = new Date();
+    const local = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    const days = Math.round((Date.parse(el.dataset.electionDate) - local) / 864e5);
+    out.textContent = days <= 0 ? ", today" : days === 1 ? ", tomorrow" : `, in ${days} days`;
+  });
+</script>

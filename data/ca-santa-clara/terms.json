@@ -1,0 +1,116 @@
+[
+  {
+    "id": "term-ca-santa-clara-county-supervisor-d1-2023-sylvia-arenas",
+    "person_id": "sylvia-arenas",
+    "seat_id": "ca-santa-clara-county-supervisor-d1",
+    "start_date": "2023-01-02",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-scc-bos-2022-election",
+      "src-scc-d1"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-santa-clara-county-supervisor-d1-2027-sylvia-arenas",
+    "person_id": "sylvia-arenas",
+    "seat_id": "ca-santa-clara-county-supervisor-d1",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-lnm-scc-june-2026-results",
+      "src-wikipedia-scc-bos-2026-election",
+      "src-scc-registrar-board"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-santa-clara-county-supervisor-d2-2025-betty-duong",
+    "person_id": "betty-duong",
+    "seat_id": "ca-santa-clara-county-supervisor-d2",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-scc-bos-2024-election",
+      "src-scc-d2"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-santa-clara-county-supervisor-d3-2025-otto-lee",
+    "person_id": "otto-lee",
+    "seat_id": "ca-santa-clara-county-supervisor-d3",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-scc-bos-2024-election",
+      "src-scc-d3"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-santa-clara-county-supervisor-d4-2023-susan-ellenberg",
+    "person_id": "susan-ellenberg",
+    "seat_id": "ca-santa-clara-county-supervisor-d4",
+    "start_date": "2023-01-02",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-scc-bos-2022-election",
+      "src-scc-d4"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-santa-clara-county-supervisor-d4-2027-susan-ellenberg",
+    "person_id": "susan-ellenberg",
+    "seat_id": "ca-santa-clara-county-supervisor-d4",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-lnm-scc-june-2026-results",
+      "src-wikipedia-scc-bos-2026-election",
+      "src-scc-registrar-board"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-santa-clara-county-supervisor-d5-2025-margaret-abe-koga",
+    "person_id": "margaret-abe-koga",
+    "seat_id": "ca-santa-clara-county-supervisor-d5",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-scc-bos-2024-election",
+      "src-scc-d5"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-santa-clara-county-executive-2023-james-r-williams",
+    "person_id": "james-r-williams",
+    "seat_id": "ca-santa-clara-county-executive",
+    "start_date": "2023-07-10",
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-sjspotlight-williams-2023",
+      "src-lnm-scc-budget-2026"
+    ],
+    "last_verified": "2026-10-22"
+  }
+]

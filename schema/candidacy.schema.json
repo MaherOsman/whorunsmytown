@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/candidacy.schema.json",
+  "title": "Candidacy",
+  "description": "One person on the ballot for one seat in one election, and the outcome once known.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "election_id", "seat_id", "person_id", "result", "source_ids", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "election_id": { "$ref": "common.schema.json#/$defs/id" },
+    "seat_id": { "$ref": "common.schema.json#/$defs/id" },
+    "person_id": { "$ref": "common.schema.json#/$defs/id" },
+    "ballot_designation": {
+      "description": "The candidate's occupation as printed on the ballot, word for word.",
+      "type": "string"
+    },
+    "result": {
+      "description": "pending: the election has not been decided. advanced: moves on to a later runoff. won / lost: final.",
+      "enum": ["pending", "won", "lost", "advanced", "withdrawn"]
+    },
+    "votes": { "type": "integer", "minimum": 0 },
+    "vote_percent": { "type": "number", "minimum": 0, "maximum": 100 },
+    "unopposed": { "type": "boolean" },
+    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

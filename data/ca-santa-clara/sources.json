@@ -1,0 +1,122 @@
+[
+  {
+    "id": "src-wikipedia-santa-clara-county",
+    "kind": "other",
+    "title": "Santa Clara County, California",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Santa_Clara_County,_California",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-wikipedia-scc-bos-2022-election",
+    "kind": "election-results",
+    "title": "2022 Santa Clara County Board of Supervisors election",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2022_Santa_Clara_County_Board_of_Supervisors_election",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-wikipedia-scc-bos-2024-election",
+    "kind": "election-results",
+    "title": "2024 Santa Clara County Board of Supervisors election",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2024_Santa_Clara_County_Board_of_Supervisors_election",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-wikipedia-scc-bos-2026-election",
+    "kind": "election-results",
+    "title": "2026 Santa Clara County Board of Supervisors election",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Santa_Clara_County_Board_of_Supervisors_election",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-lnm-scc-june-2026-results",
+    "kind": "election-results",
+    "title": "Santa Clara County June 2026 election results",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/santa-clara-county-june-2026/",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-sjspotlight-2026-competitive-races",
+    "kind": "news",
+    "title": "Only two Santa Clara County races are competitive",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/only-two-santa-clara-county-races-are-competitive/",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-scc-registrar-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors: terms and elections",
+    "publisher": "Santa Clara County Registrar of Voters",
+    "url": "https://vote.santaclaracounty.gov/board-supervisors",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-scc-d1",
+    "kind": "official-website",
+    "title": "Office of Supervisor Sylvia Arenas, District 1",
+    "publisher": "County of Santa Clara",
+    "url": "https://d1.santaclaracounty.gov/",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-scc-d2",
+    "kind": "official-website",
+    "title": "Office of Supervisor Betty Duong, District 2",
+    "publisher": "County of Santa Clara",
+    "url": "https://d2.santaclaracounty.gov/",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-scc-d3",
+    "kind": "official-website",
+    "title": "Office of Supervisor Otto Lee, District 3",
+    "publisher": "County of Santa Clara",
+    "url": "https://d3.santaclaracounty.gov/node/821",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-scc-d4",
+    "kind": "official-website",
+    "title": "Supervisor Susan Ellenberg, District 4",
+    "publisher": "County of Santa Clara",
+    "url": "https://d4.santaclaracounty.gov/susan-ellenberg",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-scc-d5",
+    "kind": "official-website",
+    "title": "Office of Supervisor Margaret Abe-Koga, District 5",
+    "publisher": "County of Santa Clara",
+    "url": "https://d5.santaclaracounty.gov/",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-scc-d3-state-of-county-2026",
+    "kind": "official-website",
+    "title": "State of the County 2026 announcement",
+    "publisher": "Office of Supervisor Otto Lee",
+    "url": "https://d3.santaclaracounty.gov/news/state-county-2026-announcement-invitation",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-sjspotlight-williams-2023",
+    "kind": "news",
+    "title": "Meet Santa Clara County's new top boss",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/meet-santa-clara-countys-new-top-boss/",
+    "retrieved": "2026-10-22"
+  },
+  {
+    "id": "src-lnm-scc-budget-2026",
+    "kind": "news",
+    "title": "Santa Clara County budget makes steep cuts to safety net programs amid $787M deficit",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2026/05/05/santa-clara-county-budget-makes-steep-cuts-to-safety-net-programs-amid-787m-deficit/",
+    "retrieved": "2026-10-22"
+  }
+]

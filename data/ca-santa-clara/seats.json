@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ca-santa-clara-county-supervisor-d1",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-santa-clara-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county-supervisor-d2",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-santa-clara-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county-supervisor-d3",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-santa-clara-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county-supervisor-d4",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-santa-clara-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county-supervisor-d5",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-santa-clara-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county-executive",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "title": "County Executive",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-22"
+  }
+]

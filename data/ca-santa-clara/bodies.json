@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ca-santa-clara-county-board-of-supervisors",
+    "name": "Santa Clara County Board of Supervisors",
+    "place_id": "ca-santa-clara-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "last_verified": "2026-10-22"
+  }
+]

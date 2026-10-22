@@ -53,7 +53,9 @@ const center = (rs: number[][][]) => {
           );
         })}
       </svg>
-      <figcaption class="muted small">Fictional sample boundary. Click a place inside to go there.</figcaption>
+      <figcaption class="muted small">
+        Simplified outline from U.S. Census Bureau boundary files.{shapes.length > 0 && " Select a place inside to go there."}
+      </figcaption>
     </figure>
   )
 }

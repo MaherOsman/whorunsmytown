@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ca-2026-06-02-primary",
+    "name": "California Primary Election",
+    "date": "2026-06-02",
+    "kind": "primary",
+    "place_id": "ca",
+    "voter_info_url": "https://vote.santaclaracounty.gov/",
+    "source_ids": [
+      "src-lnm-scc-june-2026-results"
+    ],
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-2026-11-03-general",
+    "name": "California General Election",
+    "date": "2026-11-03",
+    "kind": "general",
+    "place_id": "ca",
+    "voter_info_url": "https://vote.santaclaracounty.gov/",
+    "source_ids": [
+      "src-scc-registrar-board"
+    ],
+    "last_verified": "2026-10-22"
+  }
+]

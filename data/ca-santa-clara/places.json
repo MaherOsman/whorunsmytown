@@ -1,0 +1,149 @@
+[
+  {
+    "id": "ca",
+    "name": "California",
+    "type": "state",
+    "parent_id": null,
+    "state_code": "CA",
+    "geoid": "06",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara-county",
+    "name": "Santa Clara County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06085",
+    "description": "Santa Clara County covers about 1,300 square miles at the southern end of San Francisco Bay. San Jose is the county seat, and the county has 15 incorporated cities and towns.",
+    "population": {
+      "count": 1936259,
+      "year": 2020,
+      "source_id": "src-wikipedia-santa-clara-county"
+    },
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-santa-clara-county-board-of-supervisors",
+    "boundary_file": "ca-santa-clara/boundaries/ca-santa-clara-county.geojson",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-san-jose",
+    "name": "San Jose",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-sunnyvale",
+    "name": "Sunnyvale",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-santa-clara",
+    "name": "Santa Clara",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-mountain-view",
+    "name": "Mountain View",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-milpitas",
+    "name": "Milpitas",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-palo-alto",
+    "name": "Palo Alto",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-cupertino",
+    "name": "Cupertino",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-gilroy",
+    "name": "Gilroy",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-morgan-hill",
+    "name": "Morgan Hill",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-campbell",
+    "name": "Campbell",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-los-gatos",
+    "name": "Los Gatos",
+    "type": "town",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-los-altos",
+    "name": "Los Altos",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-saratoga",
+    "name": "Saratoga",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-los-altos-hills",
+    "name": "Los Altos Hills",
+    "type": "town",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  },
+  {
+    "id": "ca-monte-sereno",
+    "name": "Monte Sereno",
+    "type": "city",
+    "parent_id": "ca-santa-clara-county",
+    "state_code": "CA",
+    "last_verified": "2026-10-22"
+  }
+]

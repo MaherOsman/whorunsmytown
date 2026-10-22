@@ -29,6 +29,8 @@ const RECORD_TYPES = {
   "statements.json": "statement",
   "sources.json": "source",
   "roles.json": "role",
+  "elections.json": "election",
+  "candidacies.json": "candidacy",
 };
 
 const errors = [];
@@ -163,7 +165,7 @@ for (const { record: p, where } of records.place) {
 for (const { record: p, where } of records.place) {
   if (p.population) checkSources(where, [p.population.source_id]);
   if (p.boundary_file) checkBoundary(where, p.boundary_file);
-  else if (p.type !== "state") warn(where, "no boundary_file, so the map cannot outline this place");
+  else if (p.governing_body_id) warn(where, "no boundary_file, so the map cannot outline this place");
   if (p.governing_body_id) {
     const body = get(p.governing_body_id, "body");
     if (!body) mustRef(where, "governing_body_id", p.governing_body_id, "body");
@@ -220,7 +222,8 @@ for (const { record: t, where } of records.term) {
   mustRef(where, "seat_id", t.seat_id, "seat");
   checkSources(where, t.source_ids);
   if (t.end_date !== null && t.end_date <= t.start_date) error(where, "end_date must be after start_date");
-  if (t.start_date > today) warn(where, "start_date is in the future");
+  // A future start date is fine for someone already elected; it marks a seat changing hands.
+  if (t.start_date > today && t.how !== "elected") warn(where, "start_date is in the future");
   const seat = get(t.seat_id, "seat");
   if (seat && !seat.partisan && t.party !== null) error(where, "party must be null because this seat is nonpartisan");
 }
@@ -324,6 +327,40 @@ for (let i = 0; i < roleList.length; i++) {
     if (a.body_id === b.body_id && a.kind === b.kind && overlaps(a, b)) {
       error(`roles ${a.id} and ${b.id}`, `two people cannot hold the ${a.kind} role on the same body at once`);
     }
+  }
+}
+
+// Elections and candidacies
+for (const { record: e, where } of records.election) {
+  mustRef(where, "place_id", e.place_id, "place");
+  checkSources(where, e.source_ids);
+}
+const candList = records.candidacy.map((x) => x.record);
+for (const { record: c, where } of records.candidacy) {
+  mustRef(where, "election_id", c.election_id, "election");
+  mustRef(where, "seat_id", c.seat_id, "seat");
+  mustRef(where, "person_id", c.person_id, "person");
+  checkSources(where, c.source_ids);
+  const e = get(c.election_id, "election");
+  const seat = get(c.seat_id, "seat");
+  if (seat && seat.selection !== "elected") error(where, `${seat.title} is not an elected seat`);
+  if (e && e.date >= today && !["pending", "withdrawn"].includes(c.result)) {
+    error(where, `result "${c.result}" cannot be known before the ${e.date} election`);
+  }
+  if (e && e.date < today && c.result === "pending") warn(where, `the ${e.date} election has passed; record the result`);
+  if (c.unopposed && c.result === "lost") error(where, "an unopposed candidate cannot lose");
+  if (candList.some((o) => o !== c && o.election_id === c.election_id && o.seat_id === c.seat_id && o.person_id === c.person_id)) {
+    error(where, "duplicate candidacy for this person, seat and election");
+  }
+}
+for (const e of records.election.map((x) => x.record)) {
+  const bySeat = new Map();
+  for (const c of candList.filter((c) => c.election_id === e.id)) {
+    if (!bySeat.has(c.seat_id)) bySeat.set(c.seat_id, []);
+    bySeat.get(c.seat_id).push(c);
+  }
+  for (const [seatId, list] of bySeat) {
+    if (list.filter((c) => c.result === "won").length > 1) error(`election ${e.id}`, `more than one winner recorded for ${seatId}`);
   }
 }
 

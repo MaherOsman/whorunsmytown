@@ -16,6 +16,7 @@
     "leaders": "node scripts/validate.mjs --leaders"
   },
   "dependencies": {
+    "@fontsource-variable/public-sans": "5.2.7",
     "astro": "7.3.8"
   },
   "devDependencies": {

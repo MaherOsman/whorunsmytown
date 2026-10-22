@@ -3,7 +3,7 @@
 import Base from "../../layouts/Base.astro";
 import {
   people, officesOf, statementsOf, votesOf, getSource, placeUrl, initials, formatDate, formatYear,
-  topicLabel, contextLabel, type Person,
+  topicLabel, contextLabel, candidaciesOf, seatStatus, type Person,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -13,8 +13,10 @@ export function getStaticPaths() {
 const { person } = Astro.props as { person: Person };
 const offices = officesOf(person);
 const current = offices.filter((o) => o.current);
-const past = offices.filter((o) => !o.current);
+const past = offices.filter((o) => !o.current && !o.upcoming);
 const said = statementsOf(person);
+const ran = candidaciesOf(person.id);
+const statusOf = (o: (typeof offices)[number]) => seatStatus(o.seat, person);
 const did = votesOf(person);
 const src = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined);
 const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abstained", absent: "Absent", recused: "Recused" };
@@ -29,7 +31,13 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
         current.map((o) => (
           <p class="office">
             {o.seat.title}, <a href={placeUrl(o.place)}>{o.body.name}</a>
-            {o.roles.filter((r) => r.end_date === null).map((r) => <span class="badge">{r.title}</span>)}
+            {o.roles.filter((r) => r.end_date === null).map((r) => (
+              <span class="chip">
+                {r.title}
+                {r.start_date_estimated ? ` (${r.start_date.slice(0, 4)})` : ""}
+              </span>
+            ))}
+            {statusOf(o) && <span class="chip status">{statusOf(o)!.label}</span>}
           </p>
         ))
       }
@@ -38,6 +46,42 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     </div>
   </header>
 
+  {
+    ran.length > 0 && (
+      <section>
+        <h2>On the ballot</h2>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Election</th>
+                <th>Seat</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              {ran.map((r) => (
+                <tr>
+                  <td class="nowrap">{formatDate(r.election.date)} {r.election.kind}</td>
+                  <td>{r.seat.title}</td>
+                  <td>
+                    {r.candidacy.result === "won" ? "Won" : r.candidacy.result === "lost" ? "Lost" : r.candidacy.result}
+                    {r.candidacy.unopposed
+                      ? ", unopposed"
+                      : r.candidacy.vote_percent !== undefined
+                        ? ` with ${r.candidacy.vote_percent}% (${r.candidacy.votes?.toLocaleString("en-US")} votes)`
+                        : ""}{" "}
+                    {r.candidacy.source_ids.map((id) => getSource(id)).filter(Boolean).slice(0, 1).map((x) => <a href={x!.url}>Source</a>)}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
+
   <section>
     <h2>What they said</h2>
     <p class="muted small">Word-for-word quotes from public sources. We do not summarize or interpret them.</p>
@@ -45,7 +89,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     {
       said.map((s) => (
         <figure class="card statement">
-          <span class="badge">{topicLabel(s.topic)}</span>
+          <span class="chip">{topicLabel(s.topic)}</span>
           <blockquote>“{s.quote}”</blockquote>
           <figcaption class="muted small">
             {contextLabel[s.context] ?? s.context}, {formatDate(s.date)}.{" "}
@@ -87,7 +131,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
                   </td>
                   <td class="nowrap" data-label="Result">
                     {r.item.result === "passed" ? "Passed" : r.item.result} {r.tally.yes}–{r.tally.no}
-                    {r.tally.split && <span class="badge split">Split</span>}
+                    {r.tally.split && <span class="chip split">Split</span>}
                   </td>
                 </tr>
               ))}
@@ -136,13 +180,13 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
   .office {
     margin: 0 0 4px;
   }
-  .office .badge {
+  .office .chip {
     margin-left: 6px;
   }
   .statement {
     margin: 0 0 12px;
   }
-  .statement .badge {
+  .statement .chip {
     margin-bottom: 10px;
   }
   .nowrap {

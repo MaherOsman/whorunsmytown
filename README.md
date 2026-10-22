@@ -4,7 +4,7 @@ Who runs your town, what they ran on, and how they voted.
 
 [whorunsmytown.org](https://whorunsmytown.org) is a free, minimal site where anyone in the U.S. can pick their state, county and city and see every official who governs it: what each one said they stood for, and how they actually voted. No address, account or personal information required.
 
-> **Status:** Phase 2. A first rough version of the website reads the fictional sample data. Design, the interactive map and real data come next.
+> **Status:** Phase 3. The site covers Santa Clara County, California: its Board of Supervisors, County Executive and 2026 election results, all sourced. City councils come next.
 
 ## Principles
 
@@ -28,6 +28,8 @@ Who runs your town, what they ran on, and how they voted.
 | Agenda item | One item a body acted on, with its official title and result |
 | Vote | How one person voted on one agenda item |
 | Statement | A word-for-word quote of what a person said they stand for |
+| Election | One election date, such as a statewide primary |
+| Candidacy | One person on the ballot for one seat in one election, and the result |
 | Source | The public document behind a record |
 
 Seats and people are kept separate and linked by Terms. When an election changes who holds a seat, a new Term is added and nothing is overwritten, so every past vote stays attached to the right person.
@@ -45,7 +47,8 @@ Each place names its governing body. The site shows that body **as a group**, wi
 ```
 schema/          One JSON Schema per record type, plus shared definitions
 data/<region>/   One JSON file per record type, each holding a list of records
-data/sample/     Example County and the town of Sampleton, fictional places used to test the model
+data/ca-santa-clara/  Real data for Santa Clara County, California
+data/sample/     Example County and Sampleton, fictional places used to test the model (never published)
 scripts/         Tools, starting with the validator
 src/pages/       One file per kind of page; Astro turns each into HTML
 src/lib/data.ts  Loads the data and works out who sits on each body today
@@ -65,6 +68,7 @@ src/styles/      Shared styles (placeholder look until the brand is designed)
 - **Topics come from one fixed list** in `schema/common.schema.json`. Add a topic there before using it.
 - **Party is left null** for nonpartisan offices, which includes California city, county and school offices.
 - **Every record has a `last_verified` date** so stale data is easy to find.
+- **Unconfirmed start dates are flagged.** When a source shows someone in a role but not when they started, `start_date` is the source's date and `start_date_estimated` is true.
 
 ## Checking the data
 
@@ -100,9 +104,9 @@ Pages:
 
 | URL | Shows |
 | --- | --- |
-| `/` | Choose a state |
-| `/zz/example-county/` | A place: outline, who governs it, places inside |
-| `/people/grace-kim/` | A person: offices, what they said, how they voted |
+| `/` | Desktop: Santa Clara County as a tilted map with the board above it and a side panel. Phones: search and a short list. |
+| `/ca/santa-clara-county/` | A place: outline, who governs it, places inside |
+| `/people/otto-lee/` | A person: offices, elections, what they said, how they voted |
 
 ## License
 

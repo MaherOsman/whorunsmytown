@@ -1,38 +1,847 @@
 ---
-// Home page: pick a state to start.
+// Landing page.
+// Desktop: Santa Clara County drawn as a tilted plat map with its supervisors hovering above it.
+//          Clicking anyone opens a panel on the left with a summary and a link to their full page.
+// Phones:  no map. A search box and a short, scrollable list of everyone who governs the county.
 import Base from "../layouts/Base.astro";
-import { states, childPlaces, placeUrl } from "../lib/data";
+import ElectionPill from "../components/ElectionPill.astro";
+import { project } from "../lib/geo";
+import {
+  places, getBody, governance, childPlaces, placeUrl, personUrl, rings, seatStatus, racesFor, nextElection,
+  candidaciesOf, statementsOf, votesOf, getSource, initials, formatDate, governmentLabel, placeTypeLabel, today,
+  type Member,
+} from "../lib/data";
+
+// The pilot county: the first published county with a governing body and an outline.
+const county = places.find((p) => p.type === "county" && p.governing_body_id && p.boundary_file)!;
+const body = getBody(county.governing_body_id!)!;
+const gov = governance(body);
+const towns = childPlaces(county);
+const election = nextElection(county);
+const races = racesFor(body, (election?.date ?? today).slice(0, 4));
+
+// Map geometry
+const W = 900;
+const shape = project([rings(county.boundary_file)], W, 10);
+const LAYERS = 9; // stacked copies give the plat its thickness
+
+// Leaders sit in a shallow arc; the presiding member is at the top of it when in the middle.
+const arc = [34, 12, 0, 12, 34];
+const members = gov.members.map((m, i) => ({ ...m, lift: arc[i] ?? 0, status: seatStatus(m.seat, m.person) }));
+
+const district = (m: Member) => m.seat.title.replace(/^.*, /, "");
+const sourcesFor = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined);
+const describeTerm = (m: Member) =>
+  m.term.how === "appointed" ? `Appointed ${formatDate(m.term.start_date)}` : `Current term began ${formatDate(m.term.start_date)}`;
 ---
 
-<Base title="Who Runs My Town">
-  <section class="hero">
-    <h1>Who runs your town?</h1>
-    <p class="lead muted">
-      See every official who governs your state, county and city: what they said they stand for, and how they actually
-      voted. No address or account needed.
-    </p>
-  </section>
+<Base title="Who Runs My Town" description={`Who governs ${county.name}, what they ran on, and how they vote.`} bare>
+  <ElectionPill slot="header" place={county} body={body} />
 
-  <h2>Choose a state</h2>
-  <ul class="link-list">
+  <!-- ===================== Desktop ===================== -->
+  <main class="desk" id="main">
+    <section class="intro">
+      <h1>{county.name}</h1>
+      <p class="muted">
+        Governed by a five-member {body.name.replace(`${county.name} `, "")}, each elected by one district. Select anyone
+        to see who they are and how they got there.
+      </p>
+    </section>
+
+    <section class="stage" aria-label={`${body.name} above a map of ${county.name}`}>
+      <ol class="leaders">
+        {
+          members.map((m, i) => (
+            <li style={`--lift:${m.lift}px; --i:${i}`} class:list={{ presiding: m.presiding }}>
+              <button type="button" class="leader" data-open-panel={m.person.id} aria-haspopup="dialog">
+                <span class="bob">
+                  <span class="face">{initials(m.person.name)}</span>
+                  <span class="name">{m.person.name}</span>
+                  <span class="seat">{district(m)}</span>
+                  {m.role && <span class="chip">{m.role.title}</span>}
+                  {m.status && <span class="chip status">{m.status.kind === "re-elected" ? "Re-elected" : m.status.label}</span>}
+                </span>
+              </button>
+              <span class="tether" aria-hidden="true" />
+              <span class="shadow" aria-hidden="true" />
+            </li>
+          ))
+        }
+      </ol>
+
+      <button type="button" class="plat-button" data-open-panel="county" aria-label={`About ${county.name}`}>
+        <span class="plat" style={`aspect-ratio:${W}/${shape.height}`}>
+          {
+            Array.from({ length: LAYERS }, (_, i) => (
+              <svg class="layer edge" viewBox={`0 0 ${W} ${shape.height}`} style={`--z:${LAYERS - i}`} aria-hidden="true">
+                <path d={shape.paths[0]} />
+              </svg>
+            ))
+          }
+          <svg class="layer top" viewBox={`0 0 ${W} ${shape.height}`} aria-hidden="true">
+            <defs>
+              <pattern id="contours" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+                <path d="M0 14 Q7 9 14 14 T28 14" fill="none" stroke="var(--contour)" stroke-width="1.2" />
+              </pattern>
+              <clipPath id="county-clip"><path d={shape.paths[0]} /></clipPath>
+            </defs>
+            <path d={shape.paths[0]} class="land" />
+            <rect width={W} height={shape.height} fill="url(#contours)" clip-path="url(#county-clip)" />
+            <path d={shape.paths[0]} class="rim" />
+          </svg>
+        </span>
+      </button>
+
+      {
+        gov.executives.map((m) => (
+          <button type="button" class="executive" data-open-panel={m.person.id} aria-haspopup="dialog">
+            <span class="avatar">{initials(m.person.name)}</span>
+            <span>
+              <strong>{m.person.name}</strong>
+              <span class="muted small">
+                {m.seat.title}. Appointed by the board to run day-to-day operations; does not vote.
+              </span>
+            </span>
+          </button>
+        ))
+      }
+    </section>
+
+    <section class="towns">
+      <h2 class="visually-hidden">Cities and towns</h2>
+      <p class="muted small">
+        {towns.length} cities and towns in {county.name}. Their councils are being added next.
+      </p>
+      <ul>
+        {towns.map((t) => <li><a href={placeUrl(t)}>{t.name}</a></li>)}
+      </ul>
+    </section>
+  </main>
+
+  <!-- Left-hand panel. Every possible view is rendered here and hidden; the script shows one. -->
+  <aside class="panel" id="panel" aria-hidden="true" aria-labelledby="panel-title" tabindex="-1">
+    <button type="button" class="panel-close" aria-label="Close panel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+    </button>
+
     {
-      states.map((s) => (
-        <li>
-          <a href={placeUrl(s)}>
-            {s.name} <span class="muted small">· {childPlaces(s).length} counties with data</span>
-          </a>
-        </li>
-      ))
+      [...gov.members, ...gov.executives].map((m) => {
+        const said = statementsOf(m.person);
+        const did = votesOf(m.person);
+        const ran = candidaciesOf(m.person.id);
+        const status = seatStatus(m.seat, m.person);
+        return (
+          <article class="view" data-view={m.person.id} hidden>
+            <header class="who">
+              <span class="avatar big">{initials(m.person.name)}</span>
+              <div>
+                <h2 class="panel-title">{m.person.name}</h2>
+                <p class="muted">{m.seat.title}</p>
+                <p class="chips">
+                  {m.role && (
+                    <span class="chip">
+                      Board {m.role.title}
+                      {m.role.start_date_estimated ? ` (${m.role.start_date.slice(0, 4)})` : ""}
+                    </span>
+                  )}
+                  {status && <span class="chip status">{status.label}</span>}
+                </p>
+              </div>
+            </header>
+
+            <dl class="details">
+              {m.seat.district_id && (
+                <>
+                  <dt>Represents</dt>
+                  <dd>{district(m)} of {county.name}</dd>
+                </>
+              )}
+              <dt>{m.term.how === "appointed" ? "In this job" : "In office"}</dt>
+              <dd>{describeTerm(m)}</dd>
+              {status && (
+                <>
+                  <dt>What's next</dt>
+                  <dd>{status.detail}</dd>
+                </>
+              )}
+              {m.seat.kind === "executive" && (
+                <>
+                  <dt>Role</dt>
+                  <dd>Runs county departments day to day. Answers to the Board of Supervisors and does not vote.</dd>
+                </>
+              )}
+            </dl>
+
+            {ran.length > 0 && (
+              <section>
+                <h3>On the ballot</h3>
+                <ul class="plain">
+                  {ran.map((r) => (
+                    <li>
+                      {formatDate(r.election.date)} {r.election.kind}:{" "}
+                      {r.candidacy.result === "won" ? "won" : r.candidacy.result}
+                      {r.candidacy.unopposed ? ", unopposed" : r.candidacy.vote_percent ? ` with ${r.candidacy.vote_percent}%` : ""}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            <section>
+              <h3>What they said</h3>
+              {said.length ? (
+                <blockquote>“{said[0].quote}”</blockquote>
+              ) : (
+                <p class="empty">No quotes recorded yet. We add exact words from voter guides and official statements.</p>
+              )}
+            </section>
+            {m.seat.kind === "member" && (
+              <section>
+                <h3>How they voted</h3>
+                {did.length ? (
+                  <p>{did.length} recorded votes.</p>
+                ) : (
+                  <p class="empty">No votes recorded yet. We add votes from the board's official meeting minutes.</p>
+                )}
+              </section>
+            )}
+
+            {m.person.official_contact?.page && (
+              <p class="small">
+                <a href={m.person.official_contact.page} rel="noopener">Official page</a>
+                {m.person.official_contact.phone && <span class="muted"> or call {m.person.official_contact.phone}</span>}
+              </p>
+            )}
+            <p class="sources small muted">
+              Sources: {sourcesFor(m.term.source_ids).map((s, i) => (<>{i > 0 && ", "}<a href={s.url} rel="noopener">{s.publisher}</a></>))}
+            </p>
+            <a class="learn-more" href={personUrl(m.person)}>Learn more about {m.person.name.split(" ")[0]}</a>
+          </article>
+        );
+      })
     }
-  </ul>
+
+    <article class="view" data-view="county" hidden>
+      <h2 class="panel-title">{county.name}</h2>
+      <p>{county.description}</p>
+      <dl class="details">
+        {county.population && (
+          <>
+            <dt>Population</dt>
+            <dd>{county.population.count.toLocaleString("en-US")} ({county.population.year} Census)</dd>
+          </>
+        )}
+        <dt>How it's run</dt>
+        <dd>{governmentLabel[county.form_of_government ?? "other"]}</dd>
+        <dt>Cities and towns</dt>
+        <dd>{towns.map((t) => t.name).join(", ")}</dd>
+      </dl>
+      <a class="learn-more" href={placeUrl(county)}>Open the {county.name} page</a>
+    </article>
+
+    {
+      races.length > 0 && (
+        <article class="view" data-view="races" hidden>
+          <h2 class="panel-title">Who ran for the board in {races[0].entries[0].election.date.slice(0, 4)}</h2>
+          <p class="muted">
+            {races.length === 2 ? "Two" : races.length} of the five seats were on the ballot this year.
+            {election && races.every((r) => r.entries.every((e) => e.election.id !== election.id)) &&
+              ` Both were decided in the ${formatDate(races[0].entries[0].election.date)} primary, so neither is on the ${formatDate(election.date)} ballot.`}
+          </p>
+          {races.map((r) => (
+            <section class="race">
+              <h3>{r.seat.title}</h3>
+              <ul class="plain">
+                {r.entries.map((e) => (
+                  <li class:list={{ won: e.candidacy.result === "won" }}>
+                    <span>{e.person.name}</span>
+                    <span class="muted">
+                      {e.candidacy.unopposed
+                        ? "Unopposed"
+                        : e.candidacy.vote_percent !== undefined
+                          ? `${e.candidacy.vote_percent}%`
+                          : ""}
+                      {e.candidacy.result === "won" ? ", elected" : ""}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+          {election?.voter_info_url && (
+            <a class="learn-more" href={election.voter_info_url} rel="noopener">Find your full ballot at the Registrar of Voters</a>
+          )}
+        </article>
+      )
+    }
+  </aside>
+
+  <!-- ===================== Phones ===================== -->
+  <main class="phone">
+    <section class="phone-head">
+      <h1>{county.name}</h1>
+      <label class="search">
+        <span class="visually-hidden">Search</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <input type="search" placeholder="Search a name, city or office" autocomplete="off" data-search />
+      </label>
+      {election && (
+        <p class="phone-election">
+          Election Day is {formatDate(election.date)}.{" "}
+          {election.voter_info_url && <a href={election.voter_info_url} rel="noopener">Find your ballot</a>}
+        </p>
+      )}
+    </section>
+
+    <section class="phone-list" data-group>
+      <h2>{body.name.replace(`${county.name} `, "")}</h2>
+      <ul class="people">
+        {
+          members.map((m) => (
+            <li data-search-text={`${m.person.name} ${m.seat.title} ${m.role?.title ?? ""} supervisor board`.toLowerCase()}>
+              <a href={personUrl(m.person)} class:list={["person-row", { presiding: m.presiding }]}>
+                <span class="avatar">{initials(m.person.name)}</span>
+                <span class="meta">
+                  <strong>{m.person.name}</strong>
+                  <span class="muted small">{m.seat.title}</span>
+                  <span class="chips">
+                    {m.role && <span class="chip">{m.role.title}</span>}
+                    {m.status && <span class="chip status">{m.status.label}</span>}
+                  </span>
+                </span>
+              </a>
+            </li>
+          ))
+        }
+        {
+          gov.executives.map((m) => (
+            <li data-search-text={`${m.person.name} ${m.seat.title} executive`.toLowerCase()}>
+              <a href={personUrl(m.person)} class="person-row">
+                <span class="avatar">{initials(m.person.name)}</span>
+                <span class="meta">
+                  <strong>{m.person.name}</strong>
+                  <span class="muted small">{m.seat.title}, appointed by the board</span>
+                </span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="phone-list" data-group>
+      <h2>Cities and towns</h2>
+      <ul class="towns-list">
+        {
+          towns.map((t) => (
+            <li data-search-text={`${t.name} ${t.type}`.toLowerCase()}>
+              <a href={placeUrl(t)}>
+                <span>{t.name}</span>
+                <span class="muted small">{placeTypeLabel[t.type]}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+    <p class="empty no-results" hidden>No matches. Try a last name, a city, or "supervisor".</p>
+  </main>
 </Base>
 
+<script is:inline>
+  // ---- Panel: open the view a button names, close with the X, Escape, or a second click.
+  (() => {
+    const panel = document.getElementById("panel");
+    if (!panel) return;
+    let opener = null;
+    let current = null;
+    const close = () => {
+      panel.classList.remove("open");
+      panel.setAttribute("aria-hidden", "true");
+      document.querySelectorAll("[data-open-panel].active").forEach((b) => b.classList.remove("active"));
+      current = null;
+      opener?.focus();
+    };
+    const open = (id, btn) => {
+      if (current === id && panel.classList.contains("open")) return close();
+      panel.querySelectorAll(".view").forEach((v) => (v.hidden = v.dataset.view !== id));
+      document.querySelectorAll("[data-open-panel].active").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      panel.classList.add("open");
+      panel.setAttribute("aria-hidden", "false");
+      panel.scrollTop = 0;
+      opener = btn;
+      current = id;
+      panel.focus({ preventScroll: true });
+    };
+    document.querySelectorAll("[data-open-panel]").forEach((btn) =>
+      btn.addEventListener("click", () => open(btn.dataset.openPanel, btn)),
+    );
+    panel.querySelector(".panel-close")?.addEventListener("click", close);
+    document.addEventListener("keydown", (e) => e.key === "Escape" && panel.classList.contains("open") && close());
+  })();
+
+  // ---- Phone search: filter the lists as you type.
+  (() => {
+    const input = document.querySelector("[data-search]");
+    if (!input) return;
+    const empty = document.querySelector(".no-results");
+    input.addEventListener("input", () => {
+      const q = input.value.trim().toLowerCase();
+      let shown = 0;
+      document.querySelectorAll("[data-group]").forEach((group) => {
+        let inGroup = 0;
+        group.querySelectorAll("[data-search-text]").forEach((li) => {
+          const hit = !q || li.dataset.searchText.includes(q);
+          li.hidden = !hit;
+          if (hit) inGroup++;
+        });
+        group.hidden = inGroup === 0;
+        shown += inGroup;
+      });
+      empty.hidden = shown > 0;
+    });
+  })();
+</script>
+
 <style>
-  .hero {
-    padding: 24px 0 8px;
+  /* ---------- Which experience shows ---------- */
+  .phone {
+    display: none;
   }
-  .lead {
-    font-size: 1.15rem;
-    max-width: 38rem;
+  @media (max-width: 860px) {
+    .desk,
+    .panel {
+      display: none;
+    }
+    .phone {
+      display: block;
+    }
+  }
+
+  /* ---------- Desktop ---------- */
+  .desk {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 28px 32px 48px;
+  }
+  .intro {
+    max-width: 36rem;
+  }
+  .intro h1 {
+    font-size: clamp(2.4rem, 4.6vw, 3.6rem);
+    margin-bottom: 0.6rem;
+  }
+
+  .stage {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    margin-top: 8px;
+  }
+
+  /* Leaders hovering above the map */
+  .leaders {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 180px));
+    gap: 12px;
+    position: relative;
+    z-index: 2;
+  }
+  .leaders li {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    padding-top: var(--lift);
+  }
+  .leader {
+    border: 0;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+    text-align: center;
+  }
+  .bob {
+    display: grid;
+    justify-items: center;
+    gap: 4px;
+    padding: 12px 10px 14px;
+    border-radius: var(--radius);
+    animation: bob 5.5s ease-in-out infinite;
+    animation-delay: calc(var(--i) * -1.1s);
+    transition: background 0.2s ease;
+  }
+  .leader:hover .bob,
+  .leader.active .bob {
+    background: color-mix(in srgb, var(--surface) 80%, transparent);
+  }
+  .face {
+    display: grid;
+    place-items: center;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    color: var(--accent);
+    font-size: 1.3rem;
+    font-weight: 750;
+    box-shadow: 0 10px 24px -14px rgb(0 0 0 / 0.45);
+  }
+  .presiding .face {
+    width: 92px;
+    height: 92px;
+    font-size: 1.55rem;
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  .name {
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 4px;
+  }
+  .seat {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .tether {
+    width: 1px;
+    height: calc(96px - var(--lift));
+    background: linear-gradient(var(--muted), transparent);
+    opacity: 0.45;
+  }
+  .shadow {
+    width: 54px;
+    height: 10px;
+    margin-top: -4px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgb(0 0 0 / 0.22), transparent);
+    animation: shadow 5.5s ease-in-out infinite;
+    animation-delay: calc(var(--i) * -1.1s);
+  }
+  @keyframes bob {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-7px);
+    }
+  }
+  @keyframes shadow {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(0.82);
+      opacity: 0.7;
+    }
+  }
+
+  /* The tilted plat map */
+  .plat-button {
+    position: relative;
+    z-index: 1;
+    width: min(720px, 100%);
+    margin-top: -205px;
+    border: 0;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+    perspective: 1500px;
+  }
+  .plat {
+    position: relative;
+    display: block;
+    width: 100%;
+    transform: rotateX(58deg) rotateZ(-5deg);
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .plat-button:hover .plat,
+  .plat-button.active .plat {
+    transform: rotateX(54deg) rotateZ(-5deg) translateZ(6px);
+  }
+  .layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .edge {
+    transform: translateZ(calc(var(--z) * -2.4px));
+  }
+  .edge path {
+    fill: var(--plat-edge);
+  }
+  .top {
+    position: relative;
+    display: block;
+    filter: drop-shadow(0 30px 30px rgb(0 0 0 / 0.12));
+  }
+  .land {
+    fill: var(--plat-top);
+  }
+  .rim {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+    stroke-linejoin: round;
+    opacity: 0.55;
+  }
+
+  .executive {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    max-width: 440px;
+    margin-top: 20px;
+    padding: 12px 16px;
+    text-align: left;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  .executive:hover,
+  .executive.active {
+    border-color: var(--accent);
+  }
+  .executive span span {
+    display: block;
+  }
+
+  .towns {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  .towns ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+  }
+  .towns a {
+    color: var(--text);
+    text-decoration-color: var(--line);
+  }
+  .towns a:hover {
+    color: var(--accent);
+  }
+
+  /* ---------- Left-hand panel ---------- */
+  .panel {
+    position: fixed;
+    z-index: 40;
+    top: 60px;
+    bottom: 0;
+    left: 0;
+    width: min(420px, 92vw);
+    overflow-y: auto;
+    padding: 28px 28px 0;
+    background: var(--surface);
+    border-right: 1px solid var(--line);
+    box-shadow: 24px 0 48px -32px rgb(0 0 0 / 0.35);
+    transform: translateX(-104%);
+    transition: transform 0.32s cubic-bezier(0.2, 0.7, 0.2, 1);
+    outline: none;
+  }
+  .panel.open {
+    transform: translateX(0);
+  }
+  .panel-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--bg);
+    cursor: pointer;
+  }
+  .panel-close svg {
+    width: 16px;
+    height: 16px;
+  }
+  .view {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+  }
+  .view h3 {
+    margin-top: 1.4rem;
+    font-size: 0.95rem;
+  }
+  .who {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding-right: 36px;
+  }
+  .who p {
+    margin: 0 0 4px;
+  }
+  .avatar.big {
+    width: 64px;
+    height: 64px;
+    font-size: 1.2rem;
+  }
+  .panel-title {
+    margin: 0 0 2px;
+    font-size: 1.5rem;
+    padding-right: 36px;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .details {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 16px;
+    margin: 20px 0 0;
+    font-size: 0.95rem;
+  }
+  .details dt {
+    color: var(--muted);
+  }
+  .details dd {
+    margin: 0;
+  }
+  .plain {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .race li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .race li.won span:first-child {
+    font-weight: 700;
+  }
+  .sources {
+    margin-top: 1.2rem;
+  }
+  .learn-more {
+    position: sticky;
+    bottom: 0;
+    margin: auto -28px 0;
+    padding: 18px 28px;
+    background: var(--surface);
+    border-top: 1px solid var(--line);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .learn-more:hover {
+    text-decoration: underline;
+  }
+
+  /* ---------- Phones ---------- */
+  .phone {
+    padding: 20px 16px 40px;
+  }
+  .phone-head h1 {
+    font-size: 2rem;
+  }
+  .search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+    padding: 0 14px;
+    height: 50px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+  }
+  .search:focus-within {
+    border-color: var(--accent);
+  }
+  .search svg {
+    width: 20px;
+    height: 20px;
+    flex: none;
+    color: var(--muted);
+  }
+  .search input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    color: var(--text);
+    outline: none;
+  }
+  .phone-election {
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+    background: var(--notice);
+    color: var(--notice-text);
+    font-size: 0.95rem;
+  }
+  .phone-election a {
+    color: inherit;
+    font-weight: 700;
+  }
+  .phone-list h2 {
+    margin-top: 1.8rem;
+    font-size: 1.1rem;
+  }
+  .people,
+  .towns-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+  }
+  .person-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    color: var(--text);
+    text-decoration: none;
+  }
+  .person-row.presiding {
+    border: 2px solid var(--accent);
+  }
+  .person-row .meta {
+    display: grid;
+    gap: 2px;
+  }
+  .person-row .chips {
+    margin-top: 4px;
+  }
+  .towns-list a {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 4px;
+    border-bottom: 1px solid var(--line);
+    color: var(--text);
+    text-decoration: none;
+  }
+  .no-results {
+    margin-top: 16px;
   }
 </style>

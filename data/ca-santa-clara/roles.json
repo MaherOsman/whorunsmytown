@@ -1,0 +1,16 @@
+[
+  {
+    "id": "role-ca-santa-clara-county-board-president-2026-otto-lee",
+    "person_id": "otto-lee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "title": "President",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-scc-d3-state-of-county-2026"
+    ],
+    "last_verified": "2026-10-22"
+  }
+]
