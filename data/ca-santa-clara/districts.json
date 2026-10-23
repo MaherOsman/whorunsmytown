@@ -4,50 +4,60 @@
     "body_id": "ca-santa-clara-county-board-of-supervisors",
     "name": "Supervisorial District 1",
     "number": 1,
+    "boundary_file": "ca-santa-clara/boundaries/supervisorial-districts/d1.geojson",
     "source_ids": [
-      "src-scc-d1"
+      "src-scc-d1",
+      "src-scc-gis-supervisorial-districts"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23"
   },
   {
     "id": "ca-santa-clara-county-supervisorial-d2",
     "body_id": "ca-santa-clara-county-board-of-supervisors",
     "name": "Supervisorial District 2",
     "number": 2,
+    "boundary_file": "ca-santa-clara/boundaries/supervisorial-districts/d2.geojson",
     "source_ids": [
-      "src-scc-d2"
+      "src-scc-d2",
+      "src-scc-gis-supervisorial-districts"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23"
   },
   {
     "id": "ca-santa-clara-county-supervisorial-d3",
     "body_id": "ca-santa-clara-county-board-of-supervisors",
     "name": "Supervisorial District 3",
     "number": 3,
+    "boundary_file": "ca-santa-clara/boundaries/supervisorial-districts/d3.geojson",
     "source_ids": [
-      "src-scc-d3"
+      "src-scc-d3",
+      "src-scc-gis-supervisorial-districts"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23"
   },
   {
     "id": "ca-santa-clara-county-supervisorial-d4",
     "body_id": "ca-santa-clara-county-board-of-supervisors",
     "name": "Supervisorial District 4",
     "number": 4,
+    "boundary_file": "ca-santa-clara/boundaries/supervisorial-districts/d4.geojson",
     "source_ids": [
-      "src-scc-d4"
+      "src-scc-d4",
+      "src-scc-gis-supervisorial-districts"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23"
   },
   {
     "id": "ca-santa-clara-county-supervisorial-d5",
     "body_id": "ca-santa-clara-county-board-of-supervisors",
     "name": "Supervisorial District 5",
     "number": 5,
+    "boundary_file": "ca-santa-clara/boundaries/supervisorial-districts/d5.geojson",
     "source_ids": [
-      "src-scc-d5"
+      "src-scc-d5",
+      "src-scc-gis-supervisorial-districts"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23"
   },
   {
     "id": "ca-san-jose-council-d1",

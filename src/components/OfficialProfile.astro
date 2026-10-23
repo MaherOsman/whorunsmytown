@@ -1,0 +1,331 @@
+---
+// The in-depth view of one official on a place page: seat, how they got it, when the
+// term ends, what is changing for the seat, and the committees they lead or sit on.
+// Every line is computed from records; nothing is typed in by hand here.
+import {
+  personUrl, seatStatus, assignmentsOf, termEnd, terms, districts, getSource, formatDate, rings,
+  type Member, type Place,
+} from "../lib/data";
+import { project, simplify, toPath, type Pt } from "../lib/geo";
+import Face from "./Face.astro";
+
+interface Props {
+  member: Member;
+  place: Place;
+  /** Body name, for "Appointed by the …" lines. */
+  bodyName: string;
+}
+const { member, place, bodyName } = Astro.props;
+const { person, seat, term, role, presiding } = member;
+
+const status = seatStatus(seat, person);
+const end = termEnd(term, seat);
+const district = seat.district_id ? districts.find((d) => d.id === seat.district_id) : undefined;
+
+// Earlier terms are not always on record yet, so this shows when the current term began,
+// not when the person first took the seat.
+const mine = terms.filter((t) => t.person_id === person.id && t.seat_id === seat.id).sort((a, b) => a.start_date.localeCompare(b.start_date));
+const next = mine.find((t) => t.start_date > term.start_date);
+const nextEnd = next && termEnd(next, seat);
+
+const how =
+  seat.selection === "appointed"
+    ? `Appointed by the ${bodyName}`
+    : district
+      ? `Elected by the voters of ${district.name}`
+      : `Elected by voters across ${place.name}`;
+const party = seat.partisan ? (term.party ?? "Not recorded") : "Nonpartisan office";
+
+const { year: asgYear, list: asg } = assignmentsOf(person);
+const asgSources = [...new Set(asg.flatMap((a) => a.source_ids))].map((id) => getSource(id)).filter(Boolean);
+const leads = asg.filter((a) => a.role === "Chair" || a.role === "Vice Chair");
+const others = asg.filter((a) => !leads.includes(a));
+
+// A small locator: the place outline with this member's district filled in.
+let thumb: { w: number; h: number; place: string; district: string } | undefined;
+if (district?.boundary_file && place.boundary_file) {
+  const outer = rings(place.boundary_file);
+  const inner = rings(district.boundary_file);
+  if (outer.length && inner.length) {
+    const p = project([outer, inner], 132, 4);
+    const draw = (rs: number[][][]) =>
+      toPath(rs.map((r) => simplify(r.map(([lon, lat]) => p.point(lon, lat) as Pt), 0.6)).filter((r) => r.length > 2));
+    thumb = { w: p.width, h: p.height, place: draw(outer), district: draw(inner) };
+  }
+}
+const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
+---
+
+<article class:list={["official", { presiding }]} id={person.id}>
+  <header class="head">
+    <Face person={person} class="face" />
+    <div class="ident">
+      <h3><a href={personUrl(person)}>{person.name}</a></h3>
+      <p class="seat">{seat.title}</p>
+      <p class="chips">
+        {role && <span class="chip lead">{role.title}</span>}
+        {presiding && !role && <span class="chip lead">Presiding</span>}
+        {status && <span class="chip status" title={status.detail}>{status.label}</span>}
+      </p>
+    </div>
+    {
+      thumb && (
+        <svg class="locator" viewBox={`0 0 ${thumb.w} ${thumb.h}`} role="img" aria-label={`${district!.name} within ${place.name}`}>
+          <path d={thumb.place} class="loc-place" />
+          <path d={thumb.district} class="loc-district" />
+        </svg>
+      )
+    }
+  </header>
+
+  <dl class="facts">
+    <div>
+      <dt>Seat</dt>
+      <dd>{how}</dd>
+    </div>
+    <div>
+      <dt>Current term began</dt>
+      <dd>{formatDate(term.start_date)}</dd>
+    </div>
+    <div>
+      <dt>Current term ends</dt>
+      <dd>
+        {end?.date ? formatDate(end.date) : end?.month ? <>{end.month} <span class="muted">(four-year term)</span></> : "No fixed term"}
+      </dd>
+    </div>
+    {
+      next && (
+        <div>
+          <dt>Next term</dt>
+          <dd>
+            Begins {formatDate(next.start_date)}
+            {nextEnd?.month && <>, runs to {nextEnd.month}</>}
+          </dd>
+        </div>
+      )
+    }
+    {
+      seat.selection === "elected" && !status && end?.ballotYear && (
+        <div>
+          <dt>Seat next on the ballot</dt>
+          <dd>{end.ballotYear}</dd>
+        </div>
+      )
+    }
+    {
+      seat.selection === "elected" && (
+        <div>
+          <dt>Party</dt>
+          <dd>{party}</dd>
+        </div>
+      )
+    }
+  </dl>
+
+  {status && <p class="status-line">{status.detail}</p>}
+
+  {
+    asg.length > 0 && (
+      <div class="affil">
+        <h4>Committees and boards{asgYear ? `, ${asgYear}` : ""}</h4>
+        <ul>
+          {leads.map((a) => (
+            <li>
+              <span class="role">{a.role}</span>
+              <span>{a.organization}</span>
+            </li>
+          ))}
+          {others.map((a) => (
+            <li>
+              <span class="role">{a.role}</span>
+              <span>{a.organization}</span>
+            </li>
+          ))}
+        </ul>
+        {asgSources.length > 0 && (
+          <p class="small muted">
+            {asgSources.map((s, i) => (
+              <>
+                {i > 0 && " · "}
+                <a href={s!.url} rel="noopener">
+                  Full list of {person.name.split(" ")[0]}'s assignments
+                </a>
+              </>
+            ))}
+          </p>
+        )}
+      </div>
+    )
+  }
+
+  <footer class="links small">
+    <a href={personUrl(person)}>Profile, statements and votes</a>
+    {person.official_contact?.page && <a href={person.official_contact.page} rel="noopener">Official page</a>}
+    {person.official_contact?.phone && <span class="muted">Office {person.official_contact.phone}</span>}
+    {
+      sourceList.length > 0 && (
+        <span class="muted">
+          Term sources:{" "}
+          {sourceList.map((s, i) => (
+            <>
+              {i > 0 && ", "}
+              <a href={s!.url} rel="noopener">{s!.publisher}</a>
+            </>
+          ))}
+        </span>
+      )
+    }
+  </footer>
+</article>
+
+<style>
+  .official {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    scroll-margin-top: 80px;
+  }
+  .presiding {
+    border: 2px solid var(--accent);
+  }
+  .head {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  .head :global(.face) {
+    flex: none;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+  .head :global(.face img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .ident {
+    flex: 1;
+    min-width: 0;
+  }
+  .ident h3 {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+  .ident h3 a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .ident h3 a:hover {
+    text-decoration: underline;
+  }
+  .seat {
+    margin: 2px 0 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .chips {
+    margin: 6px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .chips:empty {
+    display: none;
+  }
+  .chip.lead {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+  .locator {
+    flex: none;
+    width: 92px;
+    height: auto;
+    max-height: 80px;
+  }
+  .loc-place {
+    fill: var(--line);
+    stroke: var(--plat-edge);
+    stroke-width: 1;
+  }
+  .loc-district {
+    fill: var(--accent);
+    opacity: 0.85;
+  }
+  .facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 10px 18px;
+    margin: 0;
+    padding: 14px 0 0;
+    border-top: 1px solid var(--line);
+  }
+  .facts dt {
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .facts dd {
+    margin: 2px 0 0;
+    font-size: 0.95rem;
+  }
+  .status-line {
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--notice);
+    color: var(--notice-text);
+    font-size: 0.9rem;
+  }
+  .affil h4 {
+    margin: 0 0 6px;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .affil ul {
+    list-style: none;
+    margin: 0 0 6px;
+    padding: 0;
+  }
+  .affil li {
+    display: flex;
+    gap: 10px;
+    padding: 5px 0;
+    font-size: 0.95rem;
+  }
+  .affil .role {
+    flex: none;
+    width: 6.5rem;
+    color: var(--muted);
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 560px) {
+    .locator {
+      display: none;
+    }
+    .affil .role {
+      width: 5.5rem;
+    }
+  }
+</style>

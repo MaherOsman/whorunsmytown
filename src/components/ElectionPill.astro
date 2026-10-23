@@ -1,7 +1,7 @@
 ---
 // A small notice in the header when an election is coming up for this place.
 // Says what is (and is not) on this year's ballot for the seats we track.
-import { nextElection, racesFor, formatDay, today, type Place, type Body } from "../lib/data";
+import { nextElection, racesFor, measuresFor, propositionsUrl, formatDay, today, type Place, type Body } from "../lib/data";
 
 interface Props {
   place: Place;
@@ -16,6 +16,7 @@ const election = nextElection(place);
 const daysAway = election ? Math.round((Date.parse(election.date) - Date.parse(today)) / 864e5) : Infinity;
 const show = election && daysAway <= within;
 const races = body && election ? racesFor(body, election.date.slice(0, 4)) : [];
+const ballotMeasures = election ? measuresFor(election.id) : [];
 ---
 
 {
@@ -34,6 +35,7 @@ const races = body && election ? racesFor(body, election.date.slice(0, 4)) : [];
             {races.some((r) => r.entries.some((e) => e.candidacy.result === "pending")) ? "See who's running" : "See who ran"}
           </button>
         ))}
+      {ballotMeasures.length > 0 && <a href={propositionsUrl}>Propositions</a>}
       {election.voter_info_url && (
         <a href={election.voter_info_url} rel="noopener">
           Find your ballot

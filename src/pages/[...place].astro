@@ -4,11 +4,13 @@
 // highlighted, any executive beneath them, and the places inside.
 import Base from "../layouts/Base.astro";
 import MemberCard from "../components/MemberCard.astro";
+import OfficialProfile from "../components/OfficialProfile.astro";
+import Face from "../components/Face.astro";
 import Outline from "../components/Outline.astro";
 import ElectionPill from "../components/ElectionPill.astro";
 import {
   places, placeSlug, placeUrl, ancestry, childPlaces, bodiesOfPlace, getBody, getSource, governance,
-  placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, type Place,
+  placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, seatStatus, termEnd, type Place,
 } from "../lib/data";
 
 export function getStaticPaths() {
@@ -66,8 +68,38 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
           {mainGov.body.name}. {mainGov.body.description} Members are elected separately and answer to voters, not to
           each other.
         </p>
-        <div class="grid">
-          {mainGov.members.map((m) => <MemberCard member={m} />)}
+        <div class="table-wrap">
+          <table class="roster">
+            <caption class="sr-only">Seats on the {mainGov.body.name}</caption>
+            <thead>
+              <tr><th scope="col">Official</th><th scope="col">Seat</th><th scope="col">Term ends</th><th scope="col">Status</th></tr>
+            </thead>
+            <tbody>
+              {[...mainGov.members, ...mainGov.executives].map((m) => {
+                const end = termEnd(m.term, m.seat);
+                const st = seatStatus(m.seat, m.person);
+                return (
+                  <tr class:list={{ presiding: m.presiding }}>
+                    <th scope="row">
+                      <a href={`#${m.person.id}`}>
+                        <Face person={m.person} class="mini" />
+                        <span>{m.person.name}</span>
+                      </a>
+                    </th>
+                    <td>
+                      {m.seat.title}
+                      {m.role && <span class="chip">{m.role.title}</span>}
+                    </td>
+                    <td>{end?.date ? formatDate(end.date) : end?.month ?? "No fixed term"}</td>
+                    <td>{st ? <span class="chip status">{st.label}</span> : <span class="muted">{m.seat.selection === "appointed" ? "Appointed" : "Serving"}</span>}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <div class="profiles">
+          {mainGov.members.map((m) => <OfficialProfile member={m} place={place} bodyName={mainGov.body.name} />)}
         </div>
         {mainGov.vacancies.filter((s) => s.kind === "member").length > 0 && (
           <p class="muted small">
@@ -77,13 +109,9 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
         {mainGov.executives.length > 0 && (
           <div class="executives">
             <h3>Runs day-to-day operations</h3>
-            <div class="grid">
-              {mainGov.executives.map((m) => (
-                <MemberCard
-                  member={m}
-                  note={`${m.term.how === "appointed" ? "Appointed" : "Elected"}; works with the ${mainGov.body.name}; does not vote`}
-                />
-              ))}
+            <p class="muted small">Works for the {mainGov.body.name} and does not vote.</p>
+            <div class="profiles">
+              {mainGov.executives.map((m) => <OfficialProfile member={m} place={place} bodyName={mainGov.body.name} />)}
             </div>
           </div>
         )}
@@ -207,5 +235,89 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
   .executives h3 {
     font-size: 0.95rem;
     color: var(--muted);
+    margin-bottom: 2px;
+  }
+  .profiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+    gap: 16px;
+    margin-top: 16px;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 8px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .roster {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.93rem;
+  }
+  .roster th,
+  .roster td {
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+  .roster thead th {
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .roster tbody tr:last-child > * {
+    border-bottom: 0;
+  }
+  .roster tr.presiding th a span {
+    font-weight: 700;
+  }
+  .roster th a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .roster th a:hover span {
+    text-decoration: underline;
+  }
+  .roster td .chip {
+    margin-left: 8px;
+  }
+  .roster :global(.mini) {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-grid;
+    place-items: center;
+    overflow: hidden;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+  }
+  .roster :global(.mini img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  /* On phones the profiles below carry the same facts; the table would need sideways scrolling. */
+  @media (max-width: 640px) {
+    .table-wrap {
+      display: none;
+    }
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
   }
 </style>

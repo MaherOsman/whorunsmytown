@@ -1,0 +1,317 @@
+---
+// Every statewide proposition on the next California ballot: a plain summary, what a
+// YES and a NO vote would do, and the official cost estimate. Wording follows the
+// official voter guide. We never recommend a vote.
+import Base from "../../layouts/Base.astro";
+import ElectionPill from "../../components/ElectionPill.astro";
+import {
+  places, elections, measuresFor, measureTypeLabel, originLabel, topicLabel, formatDay, formatDate, getSource, today,
+} from "../../lib/data";
+
+const state = places.find((p) => p.id === "ca")!;
+// The next statewide election with measures on record; after Election Day, the most recent one.
+const withMeasures = elections.filter((e) => e.place_id === state.id && measuresFor(e.id).length > 0).sort((a, b) => a.date.localeCompare(b.date));
+const election = withMeasures.find((e) => e.date >= today) ?? withMeasures[withMeasures.length - 1];
+const list = election ? measuresFor(election.id) : [];
+const past = election ? election.date < today : false;
+const topics = [...new Set(list.map((m) => m.topic).filter(Boolean))] as string[];
+const sourceIds = [...new Set(list.flatMap((m) => m.source_ids))];
+const srcs = sourceIds.map((id) => getSource(id)).filter(Boolean);
+const verified = list.map((m) => (m as unknown as { last_verified: string }).last_verified).sort().pop();
+---
+
+<Base
+  title={election ? `California propositions, ${formatDate(election.date)}` : "California propositions"}
+  description="Every statewide proposition on the California ballot: what it does, and what a yes or no vote means."
+>
+  <ElectionPill slot="header" place={state} />
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> / California
+  </nav>
+
+  <h1>California propositions</h1>
+  {
+    election ? (
+      <p class="lede">
+        {list.length} statewide measures {past ? "were" : "are"} on the ballot for the {election.name.replace("California ", "").toLowerCase()} on{" "}
+        {formatDay(election.date)}, {election.date.slice(0, 4)}. Every California voter sees all of them.
+      </p>
+    ) : (
+      <p class="lede">No statewide measures are on record yet.</p>
+    )
+  }
+  <p class="muted">
+    Each summary follows the state's Official Voter Information Guide in plain words. We don't recommend how to vote; the
+    official guide also has the arguments for and against, written by each side.
+  </p>
+  <p class="muted small">
+    A <em>statute</em> changes state law. A <em>constitutional amendment</em> changes the California Constitution, which
+    only voters can change again. Each measure passes with a majority of the votes cast on it.
+  </p>
+
+  {
+    list.length > 0 && (
+      <>
+        <div class="toolbar" role="group" aria-label="Filter by topic">
+          <button type="button" class="filter on" data-topic="all" aria-pressed="true">All {list.length}</button>
+          {topics.map((t) => (
+            <button type="button" class="filter" data-topic={t} aria-pressed="false">
+              {topicLabel(t)} {list.filter((m) => m.topic === t).length}
+            </button>
+          ))}
+        </div>
+
+        <ol class="index" aria-label="Jump to a proposition">
+          {list.map((m) => (
+            <li data-topic={m.topic}>
+              <a href={`#prop-${m.number}`}>
+                <span class="num">{m.number}</span>
+                <span>{m.title}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+
+        <div class="measures">
+          {list.map((m) => (
+            <article class="measure" id={`prop-${m.number}`} data-topic={m.topic}>
+              <header>
+                <span class="badge" aria-hidden="true">{m.number}</span>
+                <div>
+                  <h2>
+                    <span class="sr">Proposition {m.number}: </span>
+                    {m.title}
+                  </h2>
+                  <p class="meta">
+                    Proposition {m.number} · {measureTypeLabel[m.type] ?? m.type} · {originLabel[m.origin]}
+                  </p>
+                </div>
+              </header>
+              <p class="summary">{m.summary}</p>
+              <div class="means">
+                <div class="yes">
+                  <h3>A yes vote means</h3>
+                  <p>{m.yes_means}</p>
+                </div>
+                <div class="no">
+                  <h3>A no vote means</h3>
+                  <p>{m.no_means}</p>
+                </div>
+              </div>
+              <p class="fiscal">
+                <span>Cost estimate</span> {m.fiscal_effect}
+              </p>
+              <p class="small">
+                <a href={m.url} rel="noopener">Full text, analysis and arguments for Prop {m.number}</a>
+              </p>
+            </article>
+          ))}
+        </div>
+
+        <p class="muted small sources">
+          Sources:{" "}
+          {srcs.map((s, i) => (
+            <>
+              {i > 0 && "; "}
+              <a href={s!.url} rel="noopener">{s!.title}</a> ({s!.publisher})
+            </>
+          ))}
+          .{verified && <> Checked {formatDate(verified)}.</>}
+          {election?.voter_info_url && (
+            <>
+              {" "}
+              Local measures and races differ by address; <a href={election.voter_info_url} rel="noopener">find your full ballot</a>.
+            </>
+          )}
+        </p>
+      </>
+    )
+  }
+</Base>
+
+<script is:inline>
+  // Topic filter: hides cards and index entries that don't match. Everything shows without JavaScript.
+  const buttons = document.querySelectorAll(".filter");
+  buttons.forEach((b) =>
+    b.addEventListener("click", () => {
+      const t = b.dataset.topic;
+      buttons.forEach((o) => {
+        const on = o === b;
+        o.classList.toggle("on", on);
+        o.setAttribute("aria-pressed", String(on));
+      });
+      document.querySelectorAll(".measure, .index li").forEach((el) => {
+        el.hidden = t !== "all" && el.dataset.topic !== t;
+      });
+    }),
+  );
+</script>
+
+<style>
+  .lede {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+  }
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 22px 0 14px;
+  }
+  .filter {
+    font: inherit;
+    font-size: 0.88rem;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .filter:hover {
+    border-color: var(--accent);
+  }
+  .filter.on {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
+  .index {
+    list-style: none;
+    margin: 0 0 28px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    gap: 4px 20px;
+  }
+  .index a {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    padding: 6px 0;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.93rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .index a:hover span:last-child {
+    text-decoration: underline;
+  }
+  .num {
+    flex: none;
+    min-width: 2.2rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .measures {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .measure {
+    padding: 22px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    scroll-margin-top: 80px;
+  }
+  .measure header {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .badge {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 800;
+    font-size: 1.35rem;
+  }
+  .measure h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.3;
+  }
+  .meta {
+    margin: 4px 0 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .summary {
+    margin: 16px 0;
+  }
+  .means {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .means > div {
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    border: 1px solid var(--line);
+  }
+  /* Yes and No get the same weight; only a small marker tells them apart. */
+  .means h3 {
+    margin: 0 0 6px;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .means h3::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    border: 2px solid var(--muted);
+  }
+  .yes h3::before {
+    background: var(--muted);
+  }
+  .means p {
+    margin: 0;
+  }
+  .fiscal {
+    margin: 14px 0 8px;
+    font-size: 0.93rem;
+  }
+  .fiscal span {
+    font-weight: 650;
+    margin-right: 4px;
+  }
+  .sources {
+    margin-top: 28px;
+  }
+  .sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  @media (max-width: 640px) {
+    .means {
+      grid-template-columns: 1fr;
+    }
+    .measure {
+      padding: 18px;
+    }
+    .badge {
+      width: 44px;
+      height: 44px;
+      font-size: 1.1rem;
+    }
+    .measure h2 {
+      font-size: 1.1rem;
+    }
+  }
+</style>

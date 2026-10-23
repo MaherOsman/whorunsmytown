@@ -1,17 +1,19 @@
 ---
 // Landing page.
-// Desktop: Santa Clara County drawn as a tilted plat map with its supervisors hovering above it.
-//          Clicking anyone opens a panel on the left with a summary and a link to their full page.
+// Desktop: the Bay Area seen from above. Counties with data are raised; select one to zoom in.
+//          In the county view its supervisors hover above it, hovering one lights up their district,
+//          and cities can be hovered and opened. Everything opens in a panel on the left.
 // Phones:  no map. A search box and a short, scrollable list of everyone who governs the county.
 import Base from "../layouts/Base.astro";
 import ElectionPill from "../components/ElectionPill.astro";
 import Face from "../components/Face.astro";
 import PhotoCredit from "../components/PhotoCredit.astro";
-import { project } from "../lib/geo";
+import RegionMap from "../components/RegionMap.astro";
 import {
-  places, getBody, governance, childPlaces, placeUrl, personUrl, rings, shapes, coveredGeoids, seatStatus, racesFor, nextElection,
+  places, getBody, governance, childPlaces, placeUrl, personUrl, seatStatus, racesFor, nextElection, districts,
   candidaciesOf, statementsOf, votesOf, getSource, initials, formatDate, governmentLabel, placeTypeLabel, today,
   type Member,
+  measuresFor, propositionsUrl,
 } from "../lib/data";
 
 // The pilot county: the first published county with a governing body and an outline.
@@ -27,40 +29,21 @@ const covered = towns.filter((t) => t.leader);
 const election = nextElection(county);
 const races = racesFor(body, (election?.date ?? today).slice(0, 4));
 
-// Map geometry. Areas we have data for are raised and bright; the rest sit lower, muted.
-const context = shapes(county.map_context_file);
-const isCovered = (geoid?: string) => !!geoid && coveredGeoids.has(geoid);
-const raised = [{ name: county.name, rings: rings(county.boundary_file) }, ...context.filter((c) => isCovered(c.geoid) && c.geoid !== county.geoid)];
-const ground = context.filter((c) => !isCovered(c.geoid));
-const W = 1000;
-const proj = project([...raised, ...ground].map((x) => x.rings), W);
-const raisedPaths = proj.paths.slice(0, raised.length);
-const groundPaths = proj.paths.slice(raised.length);
-// Frame the featured county with a margin of its neighbors around it.
-const pts = raised[0].rings.flat().map(([lon, lat]) => proj.point(lon, lat));
-const [minX, maxX] = [Math.min(...pts.map((q) => q[0])), Math.max(...pts.map((q) => q[0]))];
-const [minY, maxY] = [Math.min(...pts.map((q) => q[1])), Math.max(...pts.map((q) => q[1]))];
-const padX = (maxX - minX) * 0.38, padY = (maxY - minY) * 0.3;
-const crop = { x: minX - padX, y: minY - padY, w: maxX - minX + 2 * padX, h: maxY - minY + 2 * padY };
-const viewBox = `${crop.x.toFixed(1)} ${crop.y.toFixed(1)} ${crop.w.toFixed(1)} ${crop.h.toFixed(1)}`;
-// Neighbor labels sit at the middle of each shape's visible part.
-const groundLabels = ground
-  .map((g) => {
-    const vis = g.rings[0].map(([lon, lat]) => proj.point(lon, lat)).filter(([x, y]) => x > crop.x && x < crop.x + crop.w && y > crop.y && y < crop.y + crop.h);
-    if (vis.length < 4) return undefined;
-    const x = vis.reduce((a, q) => a + q[0], 0) / vis.length;
-    const y = vis.reduce((a, q) => a + q[1], 0) / vis.length;
-    // Skip labels that would sit under the raised county.
-    if (x > minX && x < maxX && y > minY && y < maxY) return undefined;
-    return { name: (g.name ?? "").replace(/ County$/, ""), x, y };
-  })
-  .filter((l) => l !== undefined);
-const labelSize = crop.w / 62;
-const LAYERS = 9; // stacked copies give the raised land its thickness
-
 // Leaders sit in a shallow arc; the presiding member is at the top of it when in the middle.
-const arc = [34, 12, 0, 12, 34];
-const members = gov.members.map((m, i) => ({ ...m, lift: arc[i] ?? 0, status: seatStatus(m.seat, m.person) }));
+const arc = [26, 8, 0, 8, 26];
+const members = gov.members.map((m, i) => ({
+  ...m,
+  lift: arc[i] ?? 0,
+  status: seatStatus(m.seat, m.person),
+  districtNumber: districts.find((d) => d.id === m.seat.district_id)?.number,
+}));
+// What each city's panel shows: its governing body today, if we have it, and any seats on the next ballot.
+const townViews = towns.map((t) => {
+  const b = t.governing_body_id ? getBody(t.governing_body_id) : undefined;
+  const g = b ? governance(b) : undefined;
+  const ballot = b && election ? racesFor(b, election.date.slice(0, 4)).filter((r) => r.entries.some((e) => e.election.id === election.id)) : [];
+  return { town: t, body: b, gov: g, ballot };
+});
 
 const district = (m: Member) => m.seat.title.replace(/^.*, /, "");
 const sourcesFor = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined);
@@ -73,20 +56,34 @@ const describeTerm = (m: Member) =>
 
   <!-- ===================== Desktop ===================== -->
   <main class="desk" id="main">
-    <section class="intro">
-      <h1>{county.name}</h1>
+    <section class="intro region-only">
+      <h1>The Bay Area</h1>
       <p class="muted">
-        Governed by a five-member {body.name.replace(`${county.name} `, "")}, each elected by one district. Select anyone
-        to see who they are and how they got there.
+        See who governs each county and city. {county.name} is covered so far: select it on the map to explore. More
+        counties are on the way.
+      </p>
+      <button type="button" class="zoom-btn" data-zoom="county">Explore {county.name}</button>
+    </section>
+    <section class="intro county-only">
+      <div class="title-row">
+        <button type="button" class="back-btn" data-zoom="region" aria-label="Zoom out to the Bay Area">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+          Bay Area
+        </button>
+        <h1><a href={placeUrl(county)} class="title-link">{county.name}</a></h1>
+      </div>
+      <p class="muted">
+        Five supervisors, each elected by one district. Hover a supervisor to see their district, or a city to see who
+        leads it. Select the county name for the full county page.
       </p>
     </section>
 
-    <section class="stage" aria-label={`${body.name} above a map of ${county.name}`}>
-      <ol class="leaders">
+    <section class="stage" aria-label={`Map of the Bay Area with ${county.name}`}>
+      <ol class="leaders" aria-label={body.name}>
         {
           members.map((m, i) => (
             <li style={`--lift:${m.lift}px; --i:${i}`} class:list={{ presiding: m.presiding }}>
-              <button type="button" class="leader" data-open-panel={m.person.id} aria-haspopup="dialog">
+              <button type="button" class="leader" data-open-panel={m.person.id} data-district={m.districtNumber} aria-haspopup="dialog">
                 <span class="bob">
                   <Face person={m.person} class="face" />
                   <span class="name">{m.person.name}</span>
@@ -102,35 +99,10 @@ const describeTerm = (m: Member) =>
         }
       </ol>
 
-      <button type="button" class="plat-button" data-open-panel="county" aria-label={`About ${county.name}`}>
-        <span class="plat" style={`aspect-ratio:${crop.w.toFixed(1)}/${crop.h.toFixed(1)}`}>
-          <svg class="layer ground" viewBox={viewBox} aria-hidden="true">
-            {groundPaths.map((d) => <path d={d} />)}
-            {groundLabels.map((l) => (
-              <text x={l.x.toFixed(1)} y={l.y.toFixed(1)} font-size={labelSize.toFixed(1)} text-anchor="middle">{l.name}</text>
-            ))}
-          </svg>
-          {
-            Array.from({ length: LAYERS }, (_, i) => (
-              <svg class="layer edge" viewBox={viewBox} style={`--z:${LAYERS - i}`} aria-hidden="true">
-                {raisedPaths.map((d) => <path d={d} />)}
-              </svg>
-            ))
-          }
-          <svg class="layer top" viewBox={viewBox} aria-hidden="true">
-            <defs>
-              <pattern id="contours" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
-                <path d="M0 14 Q7 9 14 14 T28 14" fill="none" stroke="var(--contour)" stroke-width="1.2" />
-              </pattern>
-              <clipPath id="raised-clip">{raisedPaths.map((d) => <path d={d} />)}</clipPath>
-            </defs>
-            {raisedPaths.map((d) => <path d={d} class="land" />)}
-            <rect x={crop.x} y={crop.y} width={crop.w} height={crop.h} fill="url(#contours)" clip-path="url(#raised-clip)" />
-            {raisedPaths.map((d) => <path d={d} class="rim" />)}
-          </svg>
-        </span>
-      </button>
+      <RegionMap county={county} towns={towns} />
+      <button type="button" class="visually-hidden" data-open-panel="county" data-panel-county tabindex="-1">About {county.name}</button>
 
+      <div class="county-only exec-row">
       {
         gov.executives.map((m) => (
           <button type="button" class="executive" data-open-panel={m.person.id} aria-haspopup="dialog">
@@ -144,9 +116,10 @@ const describeTerm = (m: Member) =>
           </button>
         ))
       }
+      </div>
     </section>
 
-    <section class="towns">
+    <section class="towns county-only">
       <h2 class="visually-hidden">Cities and towns</h2>
       <p class="muted small">
         {towns.length} cities and towns in {county.name}.
@@ -286,6 +259,74 @@ const describeTerm = (m: Member) =>
     </article>
 
     {
+      townViews.map(({ town, body: tb, gov: tg, ballot }) => (
+        <article class="view" data-view={`place-${town.id}`} hidden>
+          <h2 class="panel-title">{town.name}</h2>
+          <p class="muted">
+            {placeTypeLabel[town.type]} in {county.name}
+            {town.population ? `, population ${town.population.count.toLocaleString("en-US")} (${town.population.year})` : ""}
+          </p>
+          {tg && tb ? (
+            <>
+              {tg.members.filter((m) => m.presiding).map((m) => (
+                <a class="lead-person" href={personUrl(m.person)}>
+                  <Face person={m.person} class="avatar big" />
+                  <span>
+                    <strong>{m.person.name}</strong>
+                    <span class="muted">{m.seat.title}</span>
+                  </span>
+                </a>
+              ))}
+              <h3>{tb.name}</h3>
+              <ul class="plain roster">
+                {tg.members.filter((m) => !m.presiding).map((m) => {
+                  const st = seatStatus(m.seat, m.person);
+                  return (
+                    <li>
+                      <a href={personUrl(m.person)}>{m.person.name}</a>
+                      <span class="muted small">
+                        {m.seat.title.replace(/^Council Member, /, "")}
+                        {m.role ? `, ${m.role.title}` : ""}
+                      </span>
+                      {st && <span class="chip status">{st.label}</span>}
+                    </li>
+                  );
+                })}
+              </ul>
+              {tg.executives.map((m) => (
+                <p class="small">
+                  <a href={personUrl(m.person)}>{m.person.name}</a>
+                  <span class="muted">, {m.seat.title} (appointed; does not vote)</span>
+                </p>
+              ))}
+              {ballot.length > 0 && election && (
+                <>
+                  <h3>On the {formatDate(election.date)} ballot</h3>
+                  <ul class="plain roster">
+                    {ballot.map((r) => (
+                      <li>
+                        <span>{r.seat.title.replace(/^Council Member, /, "")}</span>
+                        <span class="muted small">
+                          {r.entries.filter((e) => e.election.id === election.id).map((e) => e.person.name).join(" vs. ")}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
+              <a class="learn-more" href={placeUrl(town)}>Open the {town.name} page</a>
+            </>
+          ) : (
+            <>
+              <p class="empty">We haven't added {town.name}'s {town.type === "town" ? "town" : "city"} council yet. It's on the list for {county.name}.</p>
+              <a class="learn-more" href={placeUrl(town)}>Open the {town.name} page</a>
+            </>
+          )}
+        </article>
+      ))
+    }
+
+    {
       races.length > 0 && (
         <article class="view" data-view="races" hidden>
           <h2 class="panel-title">Who ran for the board in {races[0].entries[0].election.date.slice(0, 4)}</h2>
@@ -334,6 +375,7 @@ const describeTerm = (m: Member) =>
       {election && (
         <p class="phone-election">
           Election Day is {formatDate(election.date)}.{" "}
+          {measuresFor(election.id).length > 0 && <><a href={propositionsUrl}>Statewide propositions</a> · </>}
           {election.voter_info_url && <a href={election.voter_info_url} rel="noopener">Find your ballot</a>}
         </p>
       )}
@@ -397,6 +439,144 @@ const describeTerm = (m: Member) =>
 </Base>
 
 <script is:inline>
+  // ---- Map: zoom between the region and the county, tooltips, and district highlights.
+  (() => {
+    const desk = document.querySelector(".desk");
+    const map = document.querySelector(".map");
+    if (!desk || !map) return;
+    const svgs = [...map.querySelectorAll("svg.layer")];
+    const tip = map.querySelector(".map-tip");
+    const boxes = {
+      region: map.dataset.vbRegion.split(" ").map(Number),
+      county: map.dataset.vbCounty.split(" ").map(Number),
+    };
+    let current = boxes.region.slice();
+
+    // Labels are page text placed at the screen position of invisible anchors on the tilted map.
+    const layer = map.querySelector(".map-labels");
+    const PRIORITY = { "county-raised": 0, "city-data": 1, county: 2, city: 3, pt: 4 };
+    const labels = [...map.querySelectorAll(".anchor")]
+      .map((a) => {
+        const el = document.createElement("span");
+        el.className = `lbl ${a.dataset.kind}`;
+        el.textContent = a.dataset.label;
+        if (a.dataset.for) el.dataset.for = a.dataset.for;
+        layer.append(el);
+        return { a, el, kind: a.dataset.kind, in: a.dataset.in, w: 0, h: 0 };
+      })
+      .sort((x, y) => PRIORITY[x.kind] - PRIORITY[y.kind]);
+    const placeLabels = () => {
+      const view = desk.dataset.view;
+      const r = map.getBoundingClientRect();
+      // Labels never sit under the floating supervisors.
+      const taken = view === "county"
+        ? [...document.querySelectorAll(".leaders .bob")].map((el) => {
+            const q = el.getBoundingClientRect();
+            return [q.left - r.left, q.top - r.top, q.right - r.left, q.bottom - r.top + 24];
+          })
+        : [];
+      for (const l of labels) {
+        if (!l.w) { l.w = l.el.offsetWidth; l.h = l.el.offsetHeight; }
+        const show = l.in === "both" || l.in === view;
+        const p = l.a.getBoundingClientRect();
+        const cx = p.left + p.width / 2 - r.left, cy = p.top + p.height / 2 - r.top;
+        const x = l.kind === "pt" ? cx + 5 : cx - l.w / 2, y = cy - l.h / 2;
+        // Keep labels inside the visible, unfaded middle of the map, and off each other.
+        const nx = (cx - r.width / 2) / (r.width * 0.5), ny = (cy - r.height * 0.55) / (r.height * 0.62);
+        const inside = nx * nx + ny * ny < 0.85;
+        const box = [x - 3, y - 1, x + l.w + 3, y + l.h + 1];
+        const clear = !taken.some((t) => box[0] < t[2] && box[2] > t[0] && box[1] < t[3] && box[3] > t[1]);
+        const on = show && inside && clear;
+        if (on) taken.push(box);
+        l.el.classList.toggle("off", !on);
+        l.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+      }
+    };
+
+    const apply = (b) => {
+      current = b;
+      const v = b.map((n) => n.toFixed(2)).join(" ");
+      for (const el of svgs) el.setAttribute("viewBox", v);
+      placeLabels();
+    };
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let anim = 0;
+    const zoomTo = (view, instant = false) => {
+      const to = boxes[view];
+      desk.dataset.view = view;
+      try { history.replaceState(null, "", view === "county" ? "#county" : location.pathname); } catch (e) {}
+      cancelAnimationFrame(anim);
+      if (instant || reduce) return apply(to.slice());
+      const from = current.slice(), t0 = performance.now(), dur = 850;
+      const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+      const step = (now) => {
+        const k = ease(Math.min(1, (now - t0) / dur));
+        apply(from.map((a, i) => a + (to[i] - a) * k));
+        if (k < 1) anim = requestAnimationFrame(step);
+      };
+      anim = requestAnimationFrame(step);
+    };
+    zoomTo(location.hash === "#county" ? "county" : "region", true);
+    window.addEventListener("resize", () => apply(current));
+    // The map's height can change while the leaders slide in, so re-place labels as that settles.
+    map.addEventListener("transitionend", () => placeLabels());
+    let settle = 0;
+    const settleLabels = () => { placeLabels(); if (++settle < 50) requestAnimationFrame(settleLabels); };
+    document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => { settle = 0; requestAnimationFrame(settleLabels); }));
+    document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => zoomTo(b.dataset.zoom)));
+
+    // Clicking the county zooms in from the region view; in the county view it opens the county panel.
+    map.addEventListener("click", (e) => {
+      const el = e.target.closest("[data-select='county']");
+      if (!el) return;
+      if (desk.dataset.view === "region") {
+        e.stopImmediatePropagation();
+        zoomTo("county");
+        settle = 0;
+        requestAnimationFrame(settleLabels);
+      } else {
+        document.querySelector("[data-panel-county]")?.click();
+      }
+    }, true);
+
+    // Tooltip that follows the pointer over anything with a data-tip-title.
+    map.addEventListener("pointermove", (e) => {
+      const el = e.target.closest("[data-tip-title]");
+      const visible = el && getComputedStyle(el).pointerEvents !== "none" && getComputedStyle(el).opacity !== "0";
+      if (!visible) { tip.hidden = true; return; }
+      const r = map.getBoundingClientRect();
+      tip.innerHTML = "";
+      const t = document.createElement("strong"); t.textContent = el.dataset.tipTitle;
+      const s = document.createElement("span"); s.textContent = el.dataset.tipSub || "";
+      tip.append(t, s);
+      tip.style.left = `${e.clientX - r.left}px`;
+      tip.style.top = `${e.clientY - r.top}px`;
+      tip.hidden = false;
+    });
+    map.addEventListener("pointerleave", () => (tip.hidden = true));
+
+    // Hovering a city also brightens its label.
+    map.querySelectorAll("path.city").forEach((c) => {
+      const id = c.dataset.hover.slice(5);
+      const lbl = layer.querySelector(`[data-for="${id}"]`);
+      c.addEventListener("pointerenter", () => lbl?.classList.add("hl"));
+      c.addEventListener("pointerleave", () => lbl?.classList.remove("hl"));
+    });
+
+    // Hovering a supervisor lights up their district and dims the others.
+    const leaders = [...document.querySelectorAll(".leader[data-district]")];
+    const light = (n) => {
+      map.querySelectorAll(".district").forEach((d) => d.classList.toggle("on", d.dataset.district === n));
+      leaders.forEach((l) => l.closest("li").classList.toggle("dim", !!n && l.dataset.district !== n));
+    };
+    leaders.forEach((l) => {
+      l.addEventListener("pointerenter", () => light(l.dataset.district));
+      l.addEventListener("pointerleave", () => light(null));
+      l.addEventListener("focus", () => light(l.dataset.district));
+      l.addEventListener("blur", () => light(null));
+    });
+  })();
+
   // ---- Panel: open the view a button names, close with the X, Escape, or a second click.
   (() => {
     const panel = document.getElementById("panel");
@@ -478,8 +658,12 @@ const describeTerm = (m: Member) =>
     max-width: 36rem;
   }
   .intro h1 {
-    font-size: clamp(2.4rem, 4.6vw, 3.6rem);
-    margin-bottom: 0.6rem;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    margin-bottom: 0.4rem;
+  }
+  .desk[data-view="county"] .intro p {
+    max-width: 40rem;
+    margin-bottom: 0;
   }
 
   .stage {
@@ -487,6 +671,95 @@ const describeTerm = (m: Member) =>
     display: grid;
     justify-items: center;
     margin-top: 8px;
+  }
+
+  /* Region view vs county view. The script sets data-view on .desk. */
+  .desk[data-view="region"] .county-only,
+  .desk[data-view="county"] .region-only {
+    display: none;
+  }
+  .stage :global(.map) {
+    transition: margin-top 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .desk[data-view="county"] .stage :global(.map) {
+    margin-top: -200px;
+  }
+  /* Region view: the map rises behind the intro, which sits over the ocean on the left */
+  .desk[data-view="region"] .stage {
+    margin-top: -250px;
+  }
+  .desk[data-view="region"] .stage :global(.map) {
+    margin-top: 0;
+  }
+  .desk[data-view="region"] .intro {
+    max-width: 20rem;
+  }
+  .intro {
+    position: relative;
+    z-index: 3;
+  }
+  .leaders {
+    transition: opacity 0.45s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .desk[data-view="region"] .leaders {
+    opacity: 0;
+    transform: translateY(24px);
+    pointer-events: none;
+    visibility: hidden;
+    height: 0;
+  }
+  .zoom-btn,
+  .back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 4px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: var(--on-accent);
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .title-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .title-row h1 {
+    margin: 0;
+  }
+  .back-btn {
+    margin: 0;
+    padding: 6px 12px 6px 8px;
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--line);
+    font-size: 0.9rem;
+  }
+  .back-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+  .title-link {
+    color: inherit;
+    text-decoration: none;
+    background-image: linear-gradient(var(--accent), var(--accent));
+    background-size: 0 3px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.3s ease;
+  }
+  .title-link:hover,
+  .title-link:focus-visible {
+    background-size: 100% 3px;
+  }
+  .exec-row {
+    position: relative;
+    z-index: 2;
+    margin-top: -40px;
   }
 
   /* Leaders hovering above the map */
@@ -499,6 +772,9 @@ const describeTerm = (m: Member) =>
     gap: 12px;
     position: relative;
     z-index: 2;
+  }
+  .leaders li.dim {
+    opacity: 0.45;
   }
   .leaders li {
     position: relative;
@@ -530,8 +806,8 @@ const describeTerm = (m: Member) =>
   :global(.face) {
     display: grid;
     place-items: center;
-    width: 76px;
-    height: 76px;
+    width: 66px;
+    height: 66px;
     border-radius: 50%;
     background: var(--surface);
     border: 1px solid var(--line);
@@ -541,8 +817,8 @@ const describeTerm = (m: Member) =>
     box-shadow: 0 10px 24px -14px rgb(0 0 0 / 0.45);
   }
   .presiding :global(.face) {
-    width: 92px;
-    height: 92px;
+    width: 80px;
+    height: 80px;
     font-size: 1.55rem;
     background: var(--accent);
     color: var(--on-accent);
@@ -593,76 +869,28 @@ const describeTerm = (m: Member) =>
     }
   }
 
-  /* The tilted plat map */
-  .plat-button {
-    position: relative;
-    z-index: 1;
-    width: min(1120px, 100vw);
-    margin-top: -250px;
-    border: 0;
-    background: none;
-    padding: 0;
-    cursor: pointer;
-    perspective: 1500px;
+  .lead-person {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin: 16px 0 4px;
+    color: var(--text);
+    text-decoration: none;
   }
-  .plat {
-    position: relative;
+  .lead-person span span {
     display: block;
-    width: 100%;
-    transform: rotateX(58deg) rotateZ(-5deg);
-    transform-style: preserve-3d;
-    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
   }
-  .plat-button:hover .plat,
-  .plat-button.active .plat {
-    transform: rotateX(54deg) rotateZ(-5deg) translateZ(6px);
+  .roster li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 10px;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--line);
   }
-  .layer {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    overflow: visible;
+  .roster .chip {
+    margin-left: auto;
   }
-  .edge {
-    transform: translateZ(calc(var(--z) * -2.4px));
-  }
-  /* Neighbors without data: lower, muted, fading out at the edges */
-  .ground {
-    transform: translateZ(-70px);
-    -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
-    mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
-  }
-  .ground path {
-    fill: var(--ground);
-    stroke: var(--ground-line);
-    stroke-width: 1.2;
-    stroke-linejoin: round;
-  }
-  .ground text {
-    fill: var(--muted);
-    opacity: 0.75;
-    font-weight: 600;
-  }
-  .edge path {
-    fill: var(--plat-edge);
-  }
-  .top {
-    position: relative;
-    display: block;
-    filter: drop-shadow(0 30px 30px rgb(0 0 0 / 0.12));
-  }
-  .land {
-    fill: var(--plat-top);
-  }
-  .rim {
-    fill: none;
-    stroke: var(--accent);
-    stroke-width: 2;
-    stroke-linejoin: round;
-    opacity: 0.55;
-  }
-
   .executive {
     display: flex;
     gap: 12px;

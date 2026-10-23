@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/assignment.schema.json",
+  "title": "Assignment",
+  "description": "A committee, board or agency an official serves on because of their office, exactly as the official's own government lists it. Assignments change every year; add new records for each year instead of editing old ones.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "person_id", "organization", "group", "role", "year", "source_ids", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "person_id": { "$ref": "common.schema.json#/$defs/id" },
+    "organization": {
+      "description": "The committee or organization's name as the source writes it.",
+      "type": "string",
+      "minLength": 1
+    },
+    "body_id": {
+      "description": "Set for a committee of the official's own body (e.g. a Board of Supervisors policy committee).",
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "group": {
+      "description": "committee: a committee of the official's own body. outside: a regional agency, joint authority, commission or association the body appoints them to.",
+      "enum": ["committee", "outside"]
+    },
+    "role": {
+      "description": "The role exactly as the source lists it: Chair, Vice Chair, Member, Delegate, Alternate, Liaison.",
+      "type": "string",
+      "minLength": 1
+    },
+    "year": {
+      "description": "The calendar year the source's assignment list covers.",
+      "type": "integer",
+      "minimum": 1900
+    },
+    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

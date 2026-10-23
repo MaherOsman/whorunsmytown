@@ -42,6 +42,7 @@
     },
     "form_of_government": "council-manager",
     "governing_body_id": "ca-san-jose-city-council",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-san-jose.geojson",
     "website": "https://www.sanjoseca.gov/",
     "last_verified": "2026-10-22"
   },
@@ -51,6 +52,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0677000",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-sunnyvale.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -59,6 +62,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0669084",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-santa-clara.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -67,6 +72,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0649670",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-mountain-view.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -75,6 +82,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0647766",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-milpitas.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -83,6 +92,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0655282",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-palo-alto.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -91,6 +102,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0617610",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-cupertino.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -99,6 +112,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0629504",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-gilroy.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -107,6 +122,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0649278",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-morgan-hill.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -115,6 +132,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0610345",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-campbell.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -123,6 +142,8 @@
     "type": "town",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0644112",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-los-gatos.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -131,6 +152,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0643280",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-los-altos.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -139,6 +162,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0670280",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-saratoga.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -147,6 +172,8 @@
     "type": "town",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0643294",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-los-altos-hills.geojson",
     "last_verified": "2026-10-22"
   },
   {
@@ -155,6 +182,8 @@
     "type": "city",
     "parent_id": "ca-santa-clara-county",
     "state_code": "CA",
+    "geoid": "0648956",
+    "boundary_file": "ca-santa-clara/boundaries/cities/ca-monte-sereno.geojson",
     "last_verified": "2026-10-22"
   }
 ]

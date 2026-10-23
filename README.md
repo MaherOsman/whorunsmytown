@@ -30,6 +30,8 @@ Who runs your town, what they ran on, and how they voted.
 | Statement | A word-for-word quote of what a person said they stand for |
 | Election | One election date, such as a statewide primary |
 | Candidacy | One person on the ballot for one seat in one election, and the result |
+| Measure | One ballot proposition in one election: official title, a plain summary, what a yes and a no vote mean, and the official cost estimate |
+| Assignment | A committee or outside board an official serves on, with their role (Chair, Vice Chair, Delegate), as their government lists it for a year |
 | Source | The public document behind a record |
 
 Seats and people are kept separate and linked by Terms. When an election changes who holds a seat, a new Term is added and nothing is overwritten, so every past vote stays attached to the right person.
@@ -42,6 +44,18 @@ Each place names its governing body. The site shows that body **as a group**, wi
 - A **board chair or council-selected mayor** usually rotates each year: each turn is its own Role with dates.
 - A **city manager or county executive** is an `executive` seat. They lead operations but do not vote.
 
+### The standard for every county and city
+
+Santa Clara County sets the pattern the rest of the site follows. To add a county or city, gather:
+
+1. **Outlines.** The place outline from U.S. Census TIGERweb (`boundaries/<place>.geojson`, with its `geoid` on the Place), every city inside it (`boundaries/cities/`), and, for bodies elected by district, the official district map from the government's own GIS (e.g. `boundaries/supervisorial-districts/`, credited as a `dataset` Source).
+2. **Neighbors.** A map context file of surrounding counties and a few label points, so the place sits in real geography.
+3. **People.** Every current Term with sources, any Role (chair, vice mayor), and photos only under free licenses.
+4. **Elections.** Candidacies for the current cycle, so seat status (on the ballot, re-elected, successor elected) is computed.
+5. **Assignments.** Each member's committee chair and vice chair roles for the year, from their official page.
+
+The landing map, the hover highlights for each district, the place page profiles (term end, next ballot year, committees) and the district map all appear automatically once those records exist.
+
 ## Folder layout
 
 ```
@@ -51,6 +65,8 @@ data/ca-santa-clara/  Real data for Santa Clara County, California
 data/sample/     Example County and Sampleton, fictional places used to test the model (never published)
 scripts/         Tools, starting with the validator
 src/pages/       One file per kind of page; Astro turns each into HTML
+                 (index: landing map; [...place]: state, county and city pages;
+                 people/[id]: one official; propositions: statewide measures)
 src/lib/data.ts  Loads the data and works out who sits on each body today
 src/components/  Reusable pieces such as a member card and the place outline
 src/layouts/     The frame around every page
@@ -67,6 +83,8 @@ src/styles/      Shared styles (placeholder look until the brand is designed)
 - **Split votes are computed** from Vote records, never typed in.
 - **Topics come from one fixed list** in `schema/common.schema.json`. Add a topic there before using it.
 - **Party is left null** for nonpartisan offices, which includes California city, county and school offices.
+- **Ballot measures never carry a recommendation.** Titles are the official ballot titles; the yes/no lines follow the Official Voter Information Guide.
+- **Term end dates** come from `end_date` when known; otherwise the page counts the seat's `term_years` from the start and says so.
 - **Every record has a `last_verified` date** so stale data is easy to find.
 - **Unconfirmed start dates are flagged.** When a source shows someone in a role but not when they started, `start_date` is the source's date and `start_date_estimated` is true.
 

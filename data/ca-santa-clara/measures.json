@@ -1,0 +1,268 @@
+[
+  {
+    "id": "ca-2026-prop-1",
+    "election_id": "ca-2026-11-03-general",
+    "number": "1",
+    "title": "Authorizes bonds for housing affordability programs",
+    "type": "legislative-statute",
+    "origin": "legislature",
+    "summary": "Lets the state borrow $11.25 billion through general obligation bonds for housing programs, including multifamily rental housing, home loans for veterans, supportive housing, preserving existing affordable housing, and down-payment help.",
+    "yes_means": "The state could borrow $11.25 billion to support veterans and affordable housing.",
+    "no_means": "The state could not borrow the $11.25 billion for these housing programs.",
+    "fiscal_effect": "Added state cost of about $500 million to $600 million a year for about 25 years to repay the bonds.",
+    "topic": "housing",
+    "url": "https://voterguide.sos.ca.gov/propositions/1/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-2",
+    "election_id": "ca-2026-11-03-general",
+    "number": "2",
+    "title": "Increases the state's Rainy Day Fund",
+    "type": "legislative-constitutional-amendment",
+    "origin": "legislature",
+    "summary": "Changes the rules for the state's Rainy Day Fund, which voters created in 2014, so the state sets aside more money in reserve for economic downturns and keeps making extra payments on state debts for longer.",
+    "yes_means": "Rules for building state budget reserves and paying down extra state debts would change. Reserves would be higher, and extra debt payments would continue for longer.",
+    "no_means": "Rules for building state budget reserves and paying down extra state debts would stay the same.",
+    "fiscal_effect": "State budget reserves would be higher.",
+    "topic": "budget",
+    "url": "https://voterguide.sos.ca.gov/propositions/2/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-3",
+    "election_id": "ca-2026-11-03-general",
+    "number": "3",
+    "title": "Provides permanent funding for schools and health care by extending existing tax on high incomes",
+    "type": "initiative-constitutional-amendment",
+    "origin": "petition",
+    "summary": "Makes permanent the higher state income tax rates on individuals earning over about $371,000 a year (adjusted for inflation), first approved by voters in 2012 and now set to end in 2031. The money goes mainly to public schools and health care.",
+    "yes_means": "The income tax increase on high earners in place since 2012 would become permanent instead of ending in 2031.",
+    "no_means": "The income tax increase on high earners would end in 2031 as currently scheduled.",
+    "fiscal_effect": "Keeps $5 billion to $15 billion a year in state income tax revenue that would otherwise end after 2031.",
+    "topic": "budget",
+    "url": "https://voterguide.sos.ca.gov/propositions/3/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-4",
+    "election_id": "ca-2026-11-03-general",
+    "number": "4",
+    "title": "Repeals prohibition against public funding of election campaigns",
+    "type": "legislative-statute",
+    "origin": "legislature",
+    "summary": "Removes the state ban on state and local governments offering public money to candidates' election campaigns. Programs could not use money set aside for education, transportation or public safety.",
+    "yes_means": "State and local governments could create public campaign financing programs for candidates, within limits on which public funds could be used, how, and by whom.",
+    "no_means": "The state and most local governments would still be unable to create public campaign financing programs.",
+    "fiscal_effect": "State costs of a few hundred thousand dollars a year for the Fair Political Practices Commission.",
+    "topic": "governance",
+    "url": "https://voterguide.sos.ca.gov/propositions/4/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-5",
+    "election_id": "ca-2026-11-03-general",
+    "number": "5",
+    "title": "Changes recall election process for statewide officers",
+    "type": "legislative-constitutional-amendment",
+    "origin": "legislature",
+    "summary": "Today, a recall ballot for a statewide officer also asks voters who should replace that officer. This measure removes the replacement question; a vacancy would be filled later by special election or appointment.",
+    "yes_means": "Recall elections would no longer ask who should fill the vacancy. Vacancies would usually be filled by a later special election or by appointment, depending on the office and timing.",
+    "no_means": "Recall elections would continue to ask voters who should fill the vacancy.",
+    "fiscal_effect": "Unknown overall. If a recall happens, savings or costs of millions of dollars to run elections, depending on the office.",
+    "topic": "governance",
+    "url": "https://voterguide.sos.ca.gov/propositions/5/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-37",
+    "election_id": "ca-2026-11-03-general",
+    "number": "37",
+    "title": "Creates loan program for middle-income buyers of qualified new homes",
+    "type": "initiative-statute",
+    "origin": "petition",
+    "summary": "Creates a state program offering eligible buyers a fixed-rate loan for up to 17% of the price of a newly built home priced below about $1.5 million, funded by up to $25 billion in revenue bonds.",
+    "yes_means": "The state would create a new homebuying assistance program and could sell up to $25 billion in revenue bonds, repaid by homeowners' loan payments.",
+    "no_means": "The state would not be required to create the new homebuying assistance program.",
+    "fiscal_effect": "No direct state or local costs.",
+    "topic": "housing",
+    "url": "https://voterguide.sos.ca.gov/propositions/37/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-38",
+    "election_id": "ca-2026-11-03-general",
+    "number": "38",
+    "title": "Authorizes bonds for immunology medical research",
+    "type": "initiative-statute",
+    "origin": "petition",
+    "summary": "Lets the state borrow $8.4 billion through general obligation bonds for immunology and immunotherapy research. Half would go to a single University of California-affiliated nonprofit research institute and half to research grants.",
+    "yes_means": "The state could borrow $8.4 billion for immunology and immunotherapy research by California research institutes and universities.",
+    "no_means": "The state could not borrow the $8.4 billion for this research.",
+    "fiscal_effect": "Added state cost of about $500 million to $600 million a year for about 20 years to repay the bonds, possibly offset in part if the research earns revenue.",
+    "topic": "public-health",
+    "url": "https://voterguide.sos.ca.gov/propositions/38/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-39",
+    "election_id": "ca-2026-11-03-general",
+    "number": "39",
+    "title": "Prohibits citizens from voting unless they present government-issued identification",
+    "type": "initiative-constitutional-amendment",
+    "origin": "petition",
+    "summary": "Requires in-person voters to show government-issued identification, and requires mail ballots to include the last four digits of a designated government-issued ID; mail ballots without it would not be counted.",
+    "yes_means": "Voters would have to give election officials additional identifying information each time they vote.",
+    "no_means": "A voter's identity would continue to be confirmed with their signature.",
+    "fiscal_effect": "Costs of tens of millions to low hundreds of millions of dollars a year to carry out the new requirements.",
+    "topic": "governance",
+    "url": "https://voterguide.sos.ca.gov/propositions/39/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-40",
+    "election_id": "ca-2026-11-03-general",
+    "number": "40",
+    "title": "Imposes one-time tax on certain taxpayers",
+    "type": "initiative-constitutional-amendment-and-statute",
+    "origin": "petition",
+    "summary": "Imposes a one-time 5% tax on the wealth of taxpayers with assets over $1 billion, with the money going mainly to health care. The revenue would not count toward the state's school funding and spending limit rules.",
+    "yes_means": "The state would collect a one-time tax from billionaires equal to 5% of their wealth.",
+    "no_means": "The state would not collect this one-time tax.",
+    "fiscal_effect": "A temporary revenue increase of tens of billions of dollars spread over several years, and possibly an ongoing drop in income tax revenue of less than $1 billion a year.",
+    "topic": "budget",
+    "url": "https://voterguide.sos.ca.gov/propositions/40/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-41",
+    "election_id": "ca-2026-11-03-general",
+    "number": "41",
+    "title": "Prohibits new state taxes that exclude revenues from state spending limit; requires audits for new state special taxes",
+    "type": "initiative-constitutional-amendment",
+    "origin": "petition",
+    "summary": "Cancels state taxes passed after January 1, 2026 whose revenue is excluded from the voter-approved state spending limit. Requires the State Auditor to review programs funded by proposed and approved special taxes.",
+    "yes_means": "The State Auditor would review programs funded by special taxes proposed by initiative before they reach the ballot, and regularly review approved ones. The state might be unable to exclude new special-tax spending from its spending limit.",
+    "no_means": "The State Auditor's duties and the state spending limit rules would not change.",
+    "fiscal_effect": "Unknown; it depends on future decisions by voters, the Legislature and other policymakers.",
+    "topic": "budget",
+    "url": "https://voterguide.sos.ca.gov/propositions/41/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-42",
+    "election_id": "ca-2026-11-03-general",
+    "number": "42",
+    "title": "Prohibits new state personal property taxes and certain retroactive state taxes",
+    "type": "initiative-constitutional-amendment",
+    "origin": "petition",
+    "summary": "Bars any new state tax on owning personal property, such as financial assets, and new taxes that apply to past activity. Cancels conflicting state taxes passed after January 1, 2026.",
+    "yes_means": "The state could not create new taxes on owning financial assets or other personal property.",
+    "no_means": "The state would keep the option to create new taxes on owning financial assets or other personal property.",
+    "fiscal_effect": "Tax revenues might not rise as much in the future.",
+    "topic": "budget",
+    "url": "https://voterguide.sos.ca.gov/propositions/42/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-43",
+    "election_id": "ca-2026-11-03-general",
+    "number": "43",
+    "title": "Limits voters' ability to raise revenues for local government services",
+    "type": "legislative-constitutional-amendment",
+    "origin": "legislature",
+    "summary": "Starting January 1, 2027, local special taxes proposed by voters (through citizen initiatives) would need two-thirds of the vote to pass, instead of a simple majority.",
+    "yes_means": "Certain local taxes would need two-thirds voter approval.",
+    "no_means": "Certain local taxes could still pass with a majority vote.",
+    "fiscal_effect": "Local tax revenues might not rise as much in the future because of the higher vote threshold.",
+    "topic": "budget",
+    "url": "https://voterguide.sos.ca.gov/propositions/43/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-44",
+    "election_id": "ca-2026-11-03-general",
+    "number": "44",
+    "title": "Requires community health clinics spend 90% of revenue on program services",
+    "type": "initiative-statute",
+    "origin": "petition",
+    "summary": "Penalizes nonprofit Federally Qualified Health Centers (community clinics) that spend less than 90% of their revenue on program services tied to their charitable purpose.",
+    "yes_means": "Certain private nonprofit health clinics would have to spend at least 90% of their revenue each year on providing services.",
+    "no_means": "The new spending requirement for these clinics would not take effect.",
+    "fiscal_effect": "Added state costs in the low tens of millions of dollars a year, paid for by fees.",
+    "topic": "public-health",
+    "url": "https://voterguide.sos.ca.gov/propositions/44/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "ca-2026-prop-45",
+    "election_id": "ca-2026-11-03-general",
+    "number": "45",
+    "title": "Modifies environmental review for certain projects",
+    "type": "initiative-statute",
+    "origin": "petition",
+    "summary": "Changes the California Environmental Quality Act (CEQA) to speed up review of certain projects, including most housing, transportation, water and health projects, by setting deadlines to finish environmental review and to resolve lawsuits over project approvals.",
+    "yes_means": "Certain public and private projects could use new, faster review and court-challenge procedures.",
+    "no_means": "Projects would continue to use the existing review and court-challenge procedures.",
+    "fiscal_effect": "Initial state and local costs likely in the high tens of millions of dollars a year, possibly over $100 million, partly covered by fees; uncertain longer-term effects that could be positive or negative.",
+    "topic": "environment",
+    "url": "https://voterguide.sos.ca.gov/propositions/45/index.htm",
+    "source_ids": [
+      "src-ca-sos-vig-2026-general",
+      "src-ca-sos-qualified-measures-2026"
+    ],
+    "last_verified": "2026-10-23"
+  }
+]

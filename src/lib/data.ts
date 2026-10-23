@@ -43,7 +43,7 @@ export interface Statement {
   quote: string; date: string; source_ids: Id[];
 }
 export interface Source { id: Id; kind: string; title: string; publisher: string; url: string; archived_url?: string; retrieved: string }
-export interface District { id: Id; body_id: Id; name: string; number?: number; boundary_file?: string }
+export interface District { id: Id; body_id: Id; name: string; number?: number; boundary_file?: string; source_ids?: Id[] }
 export interface Election {
   id: Id; name: string; date: string; kind: "primary" | "general" | "special" | "runoff"; place_id: Id;
   voter_info_url?: string; source_ids: Id[];
@@ -53,6 +53,14 @@ export interface Candidacy {
   result: "pending" | "won" | "lost" | "advanced" | "withdrawn"; votes?: number; vote_percent?: number;
   unopposed?: boolean; source_ids: Id[];
 }
+export interface Measure {
+  id: Id; election_id: Id; number: string; title: string; type: string; origin: "legislature" | "petition" | "local-body";
+  summary: string; yes_means: string; no_means: string; fiscal_effect: string; topic?: string; url: string; source_ids: Id[];
+}
+export interface Assignment {
+  id: Id; person_id: Id; organization: string; body_id?: Id; group: "committee" | "outside";
+  role: string; year: number; source_ids: Id[];
+}
 
 import { existsSync } from "node:fs";
 import { join } from "node:path";
@@ -61,7 +69,7 @@ import { join } from "node:path";
 // Vite finds every data file at build time. Keys look like "../../data/sample/places.json".
 const files = import.meta.glob<unknown[]>("../../data/*/*.json", { eager: true, import: "default" });
 // Boundary outlines are read as text and parsed, since .geojson is not a type Vite knows.
-const boundaryFiles = import.meta.glob<string>("../../data/*/boundaries/*.geojson", {
+const boundaryFiles = import.meta.glob<string>("../../data/*/boundaries/**/*.geojson", {
   eager: true,
   import: "default",
   query: "?raw",
@@ -90,6 +98,8 @@ export const statements = load<Statement>("statements.json");
 export const sources = load<Source>("sources.json");
 export const elections = load<Election>("elections.json");
 export const candidacies = load<Candidacy>("candidacies.json");
+export const assignments = load<Assignment>("assignments.json");
+export const measures = load<Measure>("measures.json");
 
 const index = <T extends { id: Id }>(list: T[]) => new Map(list.map((r) => [r.id, r]));
 const placeById = index(places);
@@ -226,6 +236,42 @@ export function officesOf(person: Person, asOf = today): Office[] {
     .sort((a, b) => b.term.start_date.localeCompare(a.term.start_date));
 }
 
+/** The most recent year's committee and board assignments for a person, leadership roles first. */
+export function assignmentsOf(person: Person) {
+  const mine = assignments.filter((a) => a.person_id === person.id);
+  const year = Math.max(0, ...mine.map((a) => a.year));
+  const rank = (r: string) => (r === "Chair" ? 0 : r === "Vice Chair" ? 1 : 2);
+  return {
+    year: year || undefined,
+    list: mine.filter((a) => a.year === year).sort((a, b) => rank(a.role) - rank(b.role) || a.organization.localeCompare(b.organization)),
+  };
+}
+
+export interface TermEnd {
+  /** Exact date when a source gives one. */
+  date?: string;
+  /** "January 2029" when only the length of the term is known. */
+  month?: string;
+  /** The year the seat is next on the ballot (the year before the term ends). */
+  ballotYear?: number;
+}
+/**
+ * When the current holder's term ends. Uses the recorded end date when there is one;
+ * otherwise counts the seat's fixed term length from the start date. Appointed seats
+ * with no fixed term return nothing.
+ */
+export function termEnd(term: Term, seat: Seat): TermEnd | undefined {
+  if (term.end_date) {
+    return { date: term.end_date, ballotYear: seat.selection === "elected" ? Number(term.end_date.slice(0, 4)) - 1 : undefined };
+  }
+  if (!seat.term_years) return undefined;
+  const endYear = Number(term.start_date.slice(0, 4)) + seat.term_years;
+  return {
+    month: `${longMonths[Number(term.start_date.slice(5, 7)) - 1]} ${endYear}`,
+    ballotYear: seat.selection === "elected" ? endYear - 1 : undefined,
+  };
+}
+
 export interface Tally { yes: number; no: number; abstain: number; absent: number; recused: number; split: boolean }
 export function tally(itemId: Id): Tally {
   const v = votes.filter((x) => x.agenda_item_id === itemId);
@@ -266,6 +312,26 @@ export function nextElection(place: Place, asOf = today): Election | undefined {
     .filter((e) => e.date >= asOf && chain.has(e.place_id))
     .sort((a, b) => a.date.localeCompare(b.date))[0];
 }
+/** Measures on an election's ballot, in ballot order. */
+export const measuresFor = (electionId: Id) =>
+  measures.filter((m) => m.election_id === electionId).sort((a, b) => Number(a.number) - Number(b.number) || a.number.localeCompare(b.number));
+export const measureTypeLabel: Record<string, string> = {
+  "initiative-statute": "Initiative statute",
+  "initiative-constitutional-amendment": "Initiative constitutional amendment",
+  "initiative-constitutional-amendment-and-statute": "Initiative constitutional amendment and statute",
+  "legislative-statute": "Legislative statute",
+  "legislative-constitutional-amendment": "Legislative constitutional amendment",
+  bond: "Bond measure",
+  referendum: "Referendum",
+  local: "Local measure",
+};
+export const originLabel: Record<string, string> = {
+  legislature: "Placed on the ballot by the Legislature",
+  petition: "Placed on the ballot by voter petition signatures",
+  "local-body": "Placed on the ballot by the local governing body",
+};
+export const propositionsUrl = "/propositions/";
+
 export const candidaciesFor = (seatId: Id, electionId?: Id) =>
   candidacies
     .filter((c) => c.seat_id === seatId && (!electionId || c.election_id === electionId))
@@ -358,12 +424,25 @@ export function shapes(file: string | undefined): { name?: string; geoid?: strin
   const entry = Object.entries(boundaryFiles).find(([path]) => path.endsWith(`/data/${file}`));
   if (!entry) return [];
   const g = JSON.parse(entry[1]) as { features: { properties?: { name?: string; geoid?: string }; geometry: { type: string; coordinates: never } }[] };
-  return g.features.map((f) => ({
+  return g.features.filter((f) => f.geometry.type !== "Point").map((f) => ({
     name: f.properties?.name,
     geoid: f.properties?.geoid,
     rings: f.geometry.type === "Polygon" ? (f.geometry.coordinates as number[][][]) : (f.geometry.coordinates as number[][][][]).flat(),
   }));
 }
+/** Named label points (e.g. city names) stored in a map context file. */
+export function labelPoints(file: string | undefined): { name: string; geoid?: string; point: [number, number] }[] {
+  if (!file) return [];
+  const entry = Object.entries(boundaryFiles).find(([path]) => path.endsWith(`/data/${file}`));
+  if (!entry) return [];
+  const g = JSON.parse(entry[1]) as { features: { properties?: { name?: string; geoid?: string }; geometry: { type: string; coordinates: [number, number] } }[] };
+  return g.features
+    .filter((f) => f.geometry.type === "Point" && f.properties?.name)
+    .map((f) => ({ name: f.properties!.name!, geoid: f.properties!.geoid, point: f.geometry.coordinates }));
+}
+export const districtsOfBody = (b: Body) =>
+  districts.filter((d) => d.body_id === b.id).sort((a, c) => (a.number ?? 0) - (c.number ?? 0));
+
 /** Places that have a governing body on record, by Census GEOID, so the map can raise them. */
 export const coveredGeoids = new Set(places.filter((p) => p.geoid && p.governing_body_id).map((p) => p.geoid!));
 

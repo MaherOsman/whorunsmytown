@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/measure.schema.json",
+  "title": "Measure",
+  "description": "A ballot measure (proposition) in one election. Titles are the official ballot titles; summaries and the yes/no meanings follow the official voter guide in plain words, with no recommendation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "election_id", "number", "title", "type", "origin", "summary", "yes_means", "no_means", "fiscal_effect", "url", "source_ids", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "election_id": { "$ref": "common.schema.json#/$defs/id" },
+    "number": {
+      "description": "The measure's number or letter as printed on the ballot: \"1\", \"43\", \"A\".",
+      "type": "string",
+      "pattern": "^[0-9A-Z]{1,4}$"
+    },
+    "title": { "description": "The official ballot title, in sentence case.", "type": "string", "minLength": 1 },
+    "type": {
+      "enum": ["initiative-statute", "initiative-constitutional-amendment", "initiative-constitutional-amendment-and-statute", "legislative-statute", "legislative-constitutional-amendment", "bond", "referendum", "local"]
+    },
+    "origin": { "description": "How it reached the ballot.", "enum": ["legislature", "petition", "local-body"] },
+    "summary": { "description": "Two or three neutral sentences on what the measure does.", "type": "string", "maxLength": 600 },
+    "yes_means": { "type": "string", "maxLength": 400 },
+    "no_means": { "type": "string", "maxLength": 400 },
+    "fiscal_effect": { "description": "The official fiscal estimate, in plain words.", "type": "string", "maxLength": 400 },
+    "topic": { "$ref": "common.schema.json#/$defs/topic" },
+    "url": { "description": "The measure's page in the official voter guide.", "$ref": "common.schema.json#/$defs/url" },
+    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

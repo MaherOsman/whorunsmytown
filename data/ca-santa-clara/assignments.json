@@ -1,0 +1,132 @@
+[
+  {
+    "id": "asg-2026-sylvia-arenas-children-seniors-and-families",
+    "person_id": "sylvia-arenas",
+    "organization": "Children, Seniors and Families Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d1-assignments"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "asg-2026-sylvia-arenas-housing-land-use-environment-and-transportation",
+    "person_id": "sylvia-arenas",
+    "organization": "Housing, Land Use, Environment and Transportation Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Vice Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d1-assignments"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "asg-2026-betty-duong-finance-and-government-operations",
+    "person_id": "betty-duong",
+    "organization": "Finance and Government Operations Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d2-assignments"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "asg-2026-betty-duong-children-seniors-and-families",
+    "person_id": "betty-duong",
+    "organization": "Children, Seniors and Families Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Vice Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d2-assignments"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "asg-2026-otto-lee-health-and-hospital",
+    "person_id": "otto-lee",
+    "organization": "Health and Hospital Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d3-assignments"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "asg-2026-otto-lee-public-safety-and-justice",
+    "person_id": "otto-lee",
+    "organization": "Public Safety and Justice Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Vice Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d3-assignments"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "asg-2026-susan-ellenberg-public-safety-and-justice",
+    "person_id": "susan-ellenberg",
+    "organization": "Public Safety and Justice Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d4"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "asg-2026-susan-ellenberg-finance-and-government-operations",
+    "person_id": "susan-ellenberg",
+    "organization": "Finance and Government Operations Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Vice Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d4"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "asg-2026-margaret-abe-koga-housing-land-use-environment-and-transportation",
+    "person_id": "margaret-abe-koga",
+    "organization": "Housing, Land Use, Environment and Transportation Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d5-assignments"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "asg-2026-margaret-abe-koga-health-and-hospital",
+    "person_id": "margaret-abe-koga",
+    "organization": "Health and Hospital Committee",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "group": "committee",
+    "role": "Vice Chair",
+    "year": 2026,
+    "source_ids": [
+      "src-scc-d5-assignments"
+    ],
+    "last_verified": "2026-10-23"
+  }
+]

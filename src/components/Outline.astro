@@ -1,7 +1,10 @@
 ---
-// Draws a place's outline with the places inside it, as a simple SVG.
-// A stand-in for the real interactive map that comes later.
-import { rings, placeUrl, type Place } from "../lib/data";
+// Draws a place's outline as a simple, flat SVG for its page.
+// When the place's governing body is elected by district and the district lines are on
+// record, the districts are drawn and numbered, each linking to its member's profile;
+// the cities inside are drawn as thin lines. Otherwise the places inside are drawn and named.
+import { rings, placeUrl, getBody, getSource, governance, districtsOfBody, type Place } from "../lib/data";
+import { project, simplify, toPath, labelPoint, type Pt } from "../lib/geo";
 
 interface Props {
   place: Place;
@@ -10,51 +13,89 @@ interface Props {
 const { place, inside } = Astro.props;
 
 const outer = rings(place.boundary_file);
-const shapes = inside.map((p) => ({ place: p, rings: rings(p.boundary_file) })).filter((s) => s.rings.length);
+const body = place.governing_body_id ? getBody(place.governing_body_id) : undefined;
+const gov = body && governance(body);
+const districtShapes = body
+  ? districtsOfBody(body)
+      .map((d) => ({ district: d, rings: rings(d.boundary_file) }))
+      .filter((d) => d.rings.length)
+  : [];
+const byDistrict = districtShapes.length > 0;
+// Credit whoever published the district lines (the dataset among the districts' sources).
+const lineSource = districtShapes
+  .flatMap((d) => d.district.source_ids ?? [])
+  .map((id) => getSource(id))
+  .find((s) => s?.kind === "dataset");
+const placeShapes = inside.map((p) => ({ place: p, rings: rings(p.boundary_file) })).filter((s) => s.rings.length);
 
-// Fit everything into a 600-wide frame. Longitude is shrunk by cos(latitude)
-// so shapes are not stretched sideways.
-const all = [...outer, ...shapes.flatMap((s) => s.rings)].flat();
-const lons = all.map((c) => c[0]);
-const lats = all.map((c) => c[1]);
-const [minLon, maxLon, minLat, maxLat] = [Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats)];
-const k = Math.cos((((minLat + maxLat) / 2) * Math.PI) / 180);
 const W = 600;
-const pad = 12;
-const scale = (W - 2 * pad) / Math.max((maxLon - minLon) * k, 1e-9);
-const H = Math.round((maxLat - minLat) * scale + 2 * pad);
-const x = (lon: number) => (pad + (lon - minLon) * k * scale).toFixed(1);
-const y = (lat: number) => (pad + (maxLat - lat) * scale).toFixed(1);
-// Labels should read at about 14px however the drawing is scaled.
-// The figure is at most 340px tall and at most about 928px wide.
-const shownWidth = Math.min(928, (340 * W) / H);
+const proj = project([outer, ...districtShapes.map((d) => d.rings), ...placeShapes.map((s) => s.rings)], W, 12);
+const H = proj.height;
+const pts = (rs: number[][][]) => rs.map((r) => simplify(r.map(([lon, lat]) => proj.point(lon, lat) as Pt), 0.4)).filter((r) => r.length > 2);
+const path = (rs: number[][][]) => toPath(pts(rs));
+const biggest = (rs: Pt[][]) => rs.reduce((a, b) => (b.length > a.length ? b : a), rs[0]);
+// Labels should read at about 14px however the drawing is scaled (at most 380px tall, about 928px wide).
+const shownWidth = Math.min(928, (380 * W) / H);
 const labelSize = (14 * W) / shownWidth;
-const path = (rs: number[][][]) => rs.map((r) => "M" + r.map(([lon, lat]) => `${x(lon)} ${y(lat)}`).join("L") + "Z").join("");
-const center = (rs: number[][][]) => {
-  const pts = rs[0].slice(0, -1);
-  return [pts.reduce((s, p) => s + p[0], 0) / pts.length, pts.reduce((s, p) => s + p[1], 0) / pts.length];
-};
+
+const districts = districtShapes.map((d) => {
+  const member = gov?.members.find((m) => m.seat.district_id === d.district.id);
+  const [lx, ly] = labelPoint(biggest(pts(d.rings)));
+  return { ...d, member, d: path(d.rings), lx, ly };
+});
+const placesDrawn = placeShapes.map((s) => {
+  const [lx, ly] = labelPoint(biggest(pts(s.rings)));
+  return { ...s, d: path(s.rings), lx, ly };
+});
 ---
 
 {
   outer.length > 0 && (
     <figure class="outline">
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Outline of ${place.name}`}>
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={byDistrict ? `${body!.name} districts in ${place.name}` : `Outline of ${place.name}`}>
         <path d={path(outer)} class="outer" />
-        {shapes.map((s) => {
-          const [cx, cy] = center(s.rings);
-          return (
-            <a href={placeUrl(s.place)}>
-              <path d={path(s.rings)} class="inner" />
-              <text x={x(cx)} y={y(cy)} text-anchor="middle" dominant-baseline="middle" font-size={labelSize.toFixed(1)}>
-                {s.place.name}
+        {byDistrict &&
+          districts.map((x) => (
+            <a href={x.member ? `#${x.member.person.id}` : undefined} aria-label={`${x.district.name}${x.member ? `: ${x.member.person.name}` : ""}`}>
+              <path d={x.d} class="district" />
+            </a>
+          ))}
+        {byDistrict && placesDrawn.map((x) => <path d={x.d} class="city-line" />)}
+        {byDistrict &&
+          districts.map((x) => (
+            <g class="num" aria-hidden="true">
+              <circle cx={x.lx.toFixed(1)} cy={x.ly.toFixed(1)} r={(labelSize * 1.05).toFixed(1)} />
+              <text x={x.lx.toFixed(1)} y={x.ly.toFixed(1)} text-anchor="middle" dominant-baseline="central" font-size={labelSize.toFixed(1)}>
+                {x.district.number ?? ""}
+              </text>
+            </g>
+          ))}
+        {!byDistrict &&
+          placesDrawn.map((x) => (
+            <a href={placeUrl(x.place)}>
+              <path d={x.d} class="inner" />
+              <text x={x.lx.toFixed(1)} y={x.ly.toFixed(1)} text-anchor="middle" dominant-baseline="middle" font-size={labelSize.toFixed(1)}>
+                {x.place.name}
               </text>
             </a>
-          );
-        })}
+          ))}
       </svg>
+      {byDistrict && gov && (
+        <ul class="legend">
+          {districts.map((x) => (
+            <li>
+              <a href={x.member ? `#${x.member.person.id}` : undefined}>
+                <span class="key">{x.district.number}</span>
+                {x.member ? x.member.person.name : "Vacant"}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
       <figcaption class="muted small">
-        Simplified outline from U.S. Census Bureau boundary files.{shapes.length > 0 && " Select a place inside to go there."}
+        {byDistrict
+          ? <>District lines from {lineSource ? <a href={lineSource.url} rel="noopener">{lineSource.publisher}</a> : "official maps"}; thin lines are city limits from the U.S. Census Bureau. Select a district to read about who represents it.</>
+          : `Simplified outline from U.S. Census Bureau boundary files.${placesDrawn.length > 0 ? " Select a place inside to go there." : ""}`}
       </figcaption>
     </figure>
   )
@@ -66,7 +107,7 @@ const center = (rs: number[][][]) => {
   }
   svg {
     width: 100%;
-    max-height: 340px;
+    max-height: 380px;
     display: block;
   }
   .outer {
@@ -74,20 +115,76 @@ const center = (rs: number[][][]) => {
     stroke: var(--text);
     stroke-width: 1.5;
   }
-  .inner {
+  .inner,
+  .district {
     fill: var(--accent-soft);
-    stroke: var(--accent);
-    stroke-width: 1.5;
+    stroke: var(--bg);
+    stroke-width: 2.5;
     transition: fill 0.2s ease;
   }
-  a:hover .inner {
-    fill: color-mix(in srgb, var(--accent) 30%, var(--accent-soft));
+  .inner {
+    stroke: var(--accent);
+    stroke-width: 1.5;
+  }
+  a:hover .inner,
+  a:hover .district,
+  a:focus-visible .district {
+    fill: color-mix(in srgb, var(--accent) 35%, var(--accent-soft));
+  }
+  .city-line {
+    fill: none;
+    stroke: var(--accent);
+    stroke-opacity: 0.35;
+    stroke-width: 0.8;
+    pointer-events: none;
+  }
+  .num {
+    pointer-events: none;
+  }
+  .num circle {
+    fill: var(--accent);
+  }
+  .num text {
+    fill: var(--on-accent);
+    font-weight: 700;
   }
   text {
     font-weight: 600;
     fill: var(--text);
   }
+  .legend {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 18px;
+    margin: 12px 0 0;
+    padding: 0;
+    font-size: 0.9rem;
+  }
+  .legend a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .legend a:hover {
+    text-decoration: underline;
+  }
+  .key {
+    display: inline-grid;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--on-accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
   figcaption {
-    margin-top: 6px;
+    margin-top: 8px;
+    text-align: center;
   }
 </style>

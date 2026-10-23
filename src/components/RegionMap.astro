@@ -1,0 +1,375 @@
+---
+// The landing page map: the whole region seen from above at a tilt.
+// Counties we have data for are raised and bright; the rest sit lower and muted.
+// It starts on the region and zooms into the featured county when selected,
+// where its cities and supervisorial districts appear. index.astro drives the zoom.
+import { project, simplify, boxOf, frame, labelPoint, toPath, type Pt } from "../lib/geo";
+import {
+  shapes, rings, labelPoints, coveredGeoids, getBody, districtsOfBody, type Place, type Member,
+} from "../lib/data";
+
+interface Town extends Place {
+  leader?: Member;
+}
+interface Props {
+  county: Place;
+  towns: Town[];
+}
+const { county, towns } = Astro.props;
+const body = getBody(county.governing_body_id!)!;
+
+// ---------- Shapes ----------
+const context = shapes(county.map_context_file).filter((c) => c.geoid !== county.geoid);
+const covered = (geoid?: string) => !!geoid && coveredGeoids.has(geoid);
+const featured = { name: county.name, geoid: county.geoid, rings: rings(county.boundary_file) };
+const raisedCounties = [featured, ...context.filter((c) => covered(c.geoid))];
+const groundCounties = context.filter((c) => !covered(c.geoid));
+const cityShapes = towns
+  .filter((t) => t.boundary_file)
+  .map((t) => ({ town: t, rings: rings(t.boundary_file) }));
+const districtShapes = districtsOfBody(body)
+  .filter((d) => d.boundary_file)
+  .map((d) => ({ district: d, rings: rings(d.boundary_file) }));
+
+// One projection for everything, so all layers line up exactly.
+const W = 1000;
+const all = [...raisedCounties, ...groundCounties, ...cityShapes, ...districtShapes].map((s) => s.rings);
+const proj = project(all, W);
+const toXY = (rs: number[][][]): Pt[][] => rs.map((r) => r.map(([lon, lat]) => proj.point(lon, lat)));
+const TOL = 0.35; // drop detail finer than this (in map units) to keep the page light
+const shape = (rs: number[][][]) => {
+  const xy = toXY(rs).map((r) => simplify(r, TOL)).filter((r) => r.length > 3);
+  return { d: toPath(xy), xy };
+};
+
+const raised = raisedCounties.map((c) => ({ ...c, ...shape(c.rings) }));
+const ground = groundCounties.map((c) => ({ ...c, ...shape(c.rings) }));
+const cities = cityShapes.map((c) => ({ ...c, ...shape(c.rings) }));
+const dists = districtShapes.map((c) => ({ ...c, ...shape(c.rings) }));
+
+// ---------- Frames: the whole region, and the featured county ----------
+const ASPECT = 1.75;
+const BAY = new Set(["06001", "06013", "06041", "06055", "06075", "06081", "06085", "06095", "06097"]);
+const bayPoints = [...raised, ...ground].filter((c) => c.geoid && BAY.has(c.geoid)).flatMap((c) => c.xy.flat());
+const regionBox = frame(boxOf(bayPoints), ASPECT, 0.03);
+const countyBox = frame(boxOf(raised[0].xy.flat()), ASPECT, 0.03);
+const vb = (b: { x: number; y: number; w: number; h: number }) => [b.x, b.y, b.w, b.h].map((v) => v.toFixed(1)).join(" ");
+
+// ---------- Labels ----------
+const largest = (xy: Pt[][]) => xy.reduce((a, r) => (boxOf(r).w * boxOf(r).h > boxOf(a).w * boxOf(a).h ? r : a), xy[0]);
+const countyLabels = [...raised, ...ground]
+  .filter((c) => c.xy.length && c.geoid && (BAY.has(c.geoid) || ["06087", "06069", "06047", "06099", "06077"].includes(c.geoid)))
+  .map((c) => ({ name: (c.name ?? "").replace(/ County$/, ""), geoid: c.geoid, raised: covered(c.geoid), at: labelPoint(largest(c.xy)) }));
+const cityLabels = cities.filter((c) => c.xy.length).map((c) => ({ town: c.town, at: labelPoint(largest(c.xy)) }));
+// Major cities elsewhere, shown as small dots with names in the region view.
+const bigCities = new Set(["San Francisco", "Oakland", "Fremont", "Hayward", "Berkeley", "Richmond", "Concord", "Walnut Creek", "Vallejo", "Fairfield", "Napa", "Santa Rosa", "Petaluma", "San Rafael", "Daly City", "San Mateo", "Redwood City", "Half Moon Bay", "Santa Cruz", "Watsonville", "Hollister", "Livermore", "Pleasanton", "Antioch", "Stockton", "Tracy"]);
+const countyNames = new Set([...raised, ...ground].map((c) => (c.name ?? "").replace(/ County$/, "")));
+const pointLabels = labelPoints(county.map_context_file)
+  .filter((l) => bigCities.has(l.name) && !countyNames.has(l.name))
+  .map((l) => ({ name: l.name, at: proj.point(l.point[0], l.point[1]) }));
+
+const LAYERS = 8; // stacked copies give raised land its thickness
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+---
+
+<div
+  class="map"
+  data-vb-region={vb(regionBox)}
+  data-vb-county={vb(countyBox)}
+  data-w-region={regionBox.w.toFixed(1)}
+  data-w-county={countyBox.w.toFixed(1)}
+>
+  <div class="plat" style={`aspect-ratio:${ASPECT}`}>
+    <!-- Counties without data: lower and muted -->
+    <svg class="layer ground" viewBox={vb(regionBox)} aria-hidden="true">
+      {
+        ground.map((c) => (
+          <path d={c.d} class="county" fill-rule="evenodd" data-hover={`county:${c.geoid}`} data-tip-title={c.name} data-tip-sub="Coming soon" />
+        ))
+      }
+    </svg>
+
+    <svg class="layer shadow-layer" viewBox={vb(regionBox)} aria-hidden="true">
+      {raised.map((c) => <path d={c.d} fill-rule="evenodd" transform="translate(0 6)" />)}
+    </svg>
+
+    <!-- Raised counties: stacked edges for thickness -->
+    {
+      Array.from({ length: LAYERS }, (_, i) => (
+        <svg class="layer edge" viewBox={vb(regionBox)} style={`--z:${LAYERS - i}`} aria-hidden="true">
+          {raised.map((c) => <path d={c.d} fill-rule="evenodd" />)}
+        </svg>
+      ))
+    }
+
+    <!-- Raised counties: the surface, cities, districts and labels -->
+    <svg class="layer top" viewBox={vb(regionBox)} role="img" aria-label={`Map of the Bay Area with ${county.name} highlighted`}>
+      <defs>
+        <pattern id="contours" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+          <path d="M0 7 Q3.5 4.5 7 7 T14 7" fill="none" stroke="var(--contour)" stroke-width="0.7" />
+        </pattern>
+        <clipPath id="raised-clip">{raised.map((c) => <path d={c.d} fill-rule="evenodd" />)}</clipPath>
+      </defs>
+
+      {
+        raised.map((c) => (
+          <path
+            d={c.d}
+            class="land"
+            fill-rule="evenodd"
+            data-hover={`county:${c.geoid}`}
+            data-tip-title={c.name}
+            data-tip-sub={c.geoid === county.geoid ? `${body.name.replace(`${county.name} `, "")}, ${body.seat_count} members. Select to explore.` : "Select to explore"}
+            data-select={c.geoid === county.geoid ? "county" : undefined}
+          />
+        ))
+      }
+      <rect x={regionBox.x - 200} y={regionBox.y - 200} width={regionBox.w + 400} height={regionBox.h + 400} fill="url(#contours)" clip-path="url(#raised-clip)" class="contours" />
+
+      <g class="districts" clip-path="url(#raised-clip)">
+        {dists.map((d) => <path d={d.d} class="district" fill-rule="evenodd" data-district={d.district.number} />)}
+      </g>
+
+      <g class="cities">
+        {
+          cities.map((c) => (
+            <path
+              d={c.d}
+              class:list={["city", { "has-data": c.town.leader }]}
+              fill-rule="evenodd"
+              data-hover={`city:${c.town.id}`}
+              data-tip-title={c.town.name}
+              data-tip-sub={c.town.leader ? `${c.town.leader.seat.title} ${c.town.leader.person.name}` : "City council coming soon"}
+              data-open-panel={`place-${c.town.id}`}
+            />
+          ))
+        }
+      </g>
+
+      {raised.map((c) => <path d={c.d} class="rim" fill-rule="evenodd" />)}
+
+      <!-- Label anchors: invisible points the page reads to place sharp, upright HTML labels -->
+      <g class="anchors" aria-hidden="true">
+        {pointLabels.map((l) => (
+          <>
+            <circle class="dot" cx={l.at[0].toFixed(1)} cy={l.at[1].toFixed(1)} r="1.2" />
+            <circle class="anchor" cx={l.at[0].toFixed(1)} cy={l.at[1].toFixed(1)} r="0.01" data-label={l.name} data-kind="pt" data-in="region" />
+          </>
+        ))}
+        {countyLabels.map((l) => (
+          <circle class="anchor" cx={l.at[0].toFixed(1)} cy={l.at[1].toFixed(1)} r="0.01" data-label={l.name} data-kind={l.raised ? "county-raised" : "county"} data-in={l.raised ? "region" : "both"} />
+        ))}
+        {cityLabels.map((l) => (
+          <circle class="anchor" cx={l.at[0].toFixed(1)} cy={l.at[1].toFixed(1)} r="0.01" data-label={l.town.name} data-kind={l.town.leader ? "city-data" : "city"} data-in="county" data-for={l.town.id} />
+        ))}
+      </g>
+    </svg>
+  </div>
+  <div class="map-labels" aria-hidden="true"></div>
+  <div class="map-tip" role="status" aria-live="polite" hidden></div>
+</div>
+
+<style>
+  .map {
+    position: relative;
+    width: min(1120px, 100vw);
+    perspective: 1700px;
+  }
+  .plat {
+    position: relative;
+    display: block;
+    width: 100%;
+    transform: rotateX(38deg);
+    transform-origin: 50% 60%;
+    transform-style: preserve-3d;
+  }
+  .layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .ground {
+    transform: translateZ(-34px);
+    -webkit-mask-image: radial-gradient(ellipse 52% 54% at 50% 50%, #000 70%, transparent 100%);
+    mask-image: radial-gradient(ellipse 52% 54% at 50% 50%, #000 70%, transparent 100%);
+  }
+  .ground .county {
+    fill: var(--ground);
+    stroke: var(--ground-line);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+    transition: fill 0.2s ease;
+  }
+  .ground .county:hover,
+  .ground .county.hl {
+    fill: color-mix(in srgb, var(--ground) 70%, var(--muted));
+  }
+  .edge {
+    transform: translateZ(calc(var(--z) * -1.6px));
+  }
+  .edge path {
+    fill: var(--plat-edge);
+  }
+  .top {
+    position: relative;
+    display: block;
+  }
+  /* Soft shadow under the raised land, drawn as its own blurred layer so the surface and labels stay sharp */
+  .shadow-layer {
+    transform: translateZ(-30px);
+    filter: blur(14px);
+    opacity: 0.16;
+  }
+  .shadow-layer path {
+    fill: #000;
+  }
+  .land {
+    fill: var(--plat-top);
+    cursor: pointer;
+  }
+  .contours {
+    pointer-events: none;
+  }
+  .rim {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 1.6;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+    pointer-events: none;
+    opacity: 0.7;
+  }
+
+  /* Districts: faint lines in the county view, filled when a supervisor is hovered */
+  .district {
+    fill: transparent;
+    stroke: var(--accent);
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+    vector-effect: non-scaling-stroke;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, fill 0.25s ease;
+  }
+  :global(.desk[data-view="county"]) .district {
+    opacity: 0.45;
+  }
+  .district.on {
+    opacity: 1 !important;
+    fill: color-mix(in srgb, var(--accent) 22%, transparent);
+    stroke-dasharray: none;
+    stroke-width: 2;
+  }
+
+  /* Cities: outlines in the county view */
+  .city {
+    fill: transparent;
+    stroke: var(--muted);
+    stroke-width: 0.8;
+    vector-effect: non-scaling-stroke;
+    opacity: 0;
+    pointer-events: none;
+    cursor: pointer;
+    transition: opacity 0.3s ease, fill 0.2s ease, stroke 0.2s ease;
+  }
+  :global(.desk[data-view="county"]) .city {
+    opacity: 0.85;
+    pointer-events: auto;
+  }
+  .city.has-data {
+    fill: color-mix(in srgb, var(--accent) 8%, transparent);
+    stroke: var(--accent);
+  }
+  .city:hover,
+  .city.hl,
+  .city.active {
+    fill: color-mix(in srgb, var(--accent) 24%, transparent);
+    stroke: var(--accent);
+    stroke-width: 2;
+    opacity: 1;
+  }
+
+  /* City dots in the region view */
+  .dot {
+    fill: var(--muted);
+    transition: opacity 0.3s ease;
+  }
+  .anchor {
+    fill: none;
+    pointer-events: none;
+  }
+  :global(.desk[data-view="county"]) .dot {
+    opacity: 0;
+  }
+
+  /* Labels: plain page text placed over the map by the script, so they stay sharp and upright */
+  .map-labels {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .map-labels :global(.lbl) {
+    position: absolute;
+    left: 0;
+    top: 0;
+    white-space: nowrap;
+    font-weight: 600;
+    color: var(--muted);
+    text-shadow: 0 0 3px var(--bg), 0 0 3px var(--bg), 0 0 6px var(--bg);
+    transition: opacity 0.25s ease, color 0.2s ease;
+    will-change: transform;
+  }
+  .map-labels :global(.lbl.county) {
+    font-size: 0.82rem;
+    letter-spacing: 0.02em;
+  }
+  .map-labels :global(.lbl.county-raised) {
+    font-size: 0.95rem;
+    font-weight: 750;
+    color: var(--accent);
+  }
+  .map-labels :global(.lbl.pt) {
+    font-size: 0.72rem;
+    font-weight: 500;
+  }
+  .map-labels :global(.lbl.city) {
+    font-size: 0.74rem;
+  }
+  .map-labels :global(.lbl.city-data) {
+    font-size: 0.8rem;
+    font-weight: 750;
+    color: var(--accent);
+  }
+  .map-labels :global(.lbl.hl) {
+    color: var(--text);
+  }
+  .map-labels :global(.lbl.off) {
+    opacity: 0;
+  }
+
+  /* Tooltip that follows the pointer */
+  .map-tip {
+    position: absolute;
+    z-index: 5;
+    pointer-events: none;
+    max-width: 260px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: 0 10px 30px -14px rgb(0 0 0 / 0.4);
+    font-size: 0.88rem;
+    line-height: 1.35;
+    /* Below and to the right of the pointer, so it doesn't sit on the label being hovered */
+    transform: translate(18px, 20px);
+  }
+  .map-tip :global(strong) {
+    display: block;
+  }
+  .map-tip :global(span) {
+    color: var(--muted);
+  }
+</style>

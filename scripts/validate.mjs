@@ -31,6 +31,8 @@ const RECORD_TYPES = {
   "roles.json": "role",
   "elections.json": "election",
   "candidacies.json": "candidacy",
+  "assignments.json": "assignment",
+  "measures.json": "measure",
 };
 
 const errors = [];
@@ -126,14 +128,15 @@ for (const [type, list] of Object.entries(records)) {
 }
 
 // A boundary file must exist and hold a polygon outline.
-const checkBoundary = (where, file) => {
+const checkBoundary = (where, file, { allowPoints = false } = {}) => {
   const full = join(dataDir, file);
   if (!existsSync(full)) return error(where, `boundary_file ${file} not found`);
   try {
     const g = JSON.parse(readFileSync(full, "utf8"));
     const geoms = g.type === "FeatureCollection" ? g.features.map((f) => f.geometry) : g.type === "Feature" ? [g.geometry] : [g];
-    if (!geoms.length || !geoms.every((x) => x && (x.type === "Polygon" || x.type === "MultiPolygon"))) {
-      error(where, `boundary_file ${file} must contain Polygon or MultiPolygon shapes`);
+    const ok = (x) => x && (x.type === "Polygon" || x.type === "MultiPolygon" || (allowPoints && x.type === "Point"));
+    if (!geoms.length || !geoms.every(ok)) {
+      error(where, `${file} must contain Polygon or MultiPolygon shapes${allowPoints ? " (or Point labels)" : ""}`);
     }
   } catch (e) {
     error(where, `boundary_file ${file} is not valid GeoJSON (${e.message})`);
@@ -166,7 +169,7 @@ for (const { record: p, where } of records.place) {
   if (p.population) checkSources(where, [p.population.source_id]);
   if (p.boundary_file) checkBoundary(where, p.boundary_file);
   else if (p.governing_body_id && p.type === "county") warn(where, "no boundary_file, so the map cannot outline this place");
-  if (p.map_context_file) checkBoundary(where, p.map_context_file);
+  if (p.map_context_file) checkBoundary(where, p.map_context_file, { allowPoints: true });
   if (p.governing_body_id) {
     const body = get(p.governing_body_id, "body");
     if (!body) mustRef(where, "governing_body_id", p.governing_body_id, "body");
@@ -364,6 +367,37 @@ for (const e of records.election.map((x) => x.record)) {
   }
   for (const [seatId, list] of bySeat) {
     if (list.filter((c) => c.result === "won").length > 1) error(`election ${e.id}`, `more than one winner recorded for ${seatId}`);
+  }
+}
+
+// Assignments: committees of a body are held by its members; one chair and one vice chair per committee a year
+const asgList = records.assignment.map((x) => x.record);
+for (const { record: a, where } of records.assignment) {
+  mustRef(where, "person_id", a.person_id, "person");
+  checkSources(where, a.source_ids);
+  if (a.group === "committee" && !a.body_id) error(where, "a committee assignment needs the body_id it belongs to");
+  if (a.body_id) {
+    mustRef(where, "body_id", a.body_id, "body");
+    const yearStart = `${a.year}-01-01`, yearEnd = `${a.year + 1}-01-01`;
+    const served = termList.some(
+      (t) => t.person_id === a.person_id && memberOf(t, a.body_id) && t.start_date < yearEnd && (t.end_date === null || t.end_date > yearStart),
+    );
+    if (!served) error(where, `${a.person_id} did not serve on ${a.body_id} in ${a.year}`);
+  }
+  if (a.year > Number(today.slice(0, 4))) error(where, `year ${a.year} is in the future`);
+  for (const lead of ["Chair", "Vice Chair"]) {
+    if (a.role === lead && asgList.some((o) => o !== a && o.organization === a.organization && o.year === a.year && o.role === lead)) {
+      error(where, `two people are listed as ${lead} of ${a.organization} in ${a.year}`);
+    }
+  }
+}
+
+// Measures: one per number in an election
+for (const { record: m, where } of records.measure) {
+  mustRef(where, "election_id", m.election_id, "election");
+  checkSources(where, m.source_ids);
+  if (records.measure.some(({ record: o }) => o !== m && o.election_id === m.election_id && o.number === m.number)) {
+    error(where, `two measures numbered ${m.number} in ${m.election_id}`);
   }
 }
 
