@@ -195,6 +195,52 @@ button {
   width: 18px;
   height: 18px;
 }
+/* Preview notice under the header */
+.preview-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 8px 48px 8px 16px;
+  position: relative;
+  background: var(--notice);
+  color: var(--notice-text);
+  font-size: 0.9rem;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+.preview-bar[hidden] {
+  display: none;
+}
+.preview-bar p {
+  margin: 0;
+}
+.preview-bar a {
+  color: inherit;
+  font-weight: 700;
+}
+.preview-close {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.preview-close:hover {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+.preview-close svg {
+  width: 14px;
+  height: 14px;
+}
 .footer-links {
   display: flex;
   flex-wrap: wrap;

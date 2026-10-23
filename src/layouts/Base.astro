@@ -1,6 +1,7 @@
 ---
 // The frame around every page: header (with an optional election notice), footer and shared styles.
 import "../styles/global.css";
+import { PREVIEW, FEEDBACK } from "../lib/site";
 
 interface Props {
   title: string;
@@ -43,18 +44,52 @@ const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My
         </button>
       </div>
     </header>
+    {
+      PREVIEW && (
+        <aside class="preview-bar" data-preview hidden>
+          <p>
+            <strong>Preview.</strong> Santa Clara County only for now, with more on the way. See something wrong or missing?{" "}
+            <a href={FEEDBACK} data-feedback>Tell us</a>
+          </p>
+          <button type="button" class="preview-close" aria-label="Hide this notice">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+          </button>
+        </aside>
+      )
+    }
     {bare ? <slot /> : <main class="wrap page"><slot /></main>}
     <footer class="site-footer">
       <div class="wrap">
         <nav class="footer-links" aria-label="More">
           <a href="/propositions/">Ballot measures</a>
           <a href="/elections/">Election archive</a>
+          <a href={FEEDBACK} data-feedback>Send feedback</a>
         </nav>
         Every fact links to a public source. Who holds each seat is updated as records change; tell us if something is
         out of date.
       </div>
     </footer>
     <script is:inline>
+      // Preview notice: shown until someone closes it (remembered in this browser only).
+      (() => {
+        const bar = document.querySelector("[data-preview]");
+        if (bar) {
+          let closed = false;
+          try { closed = localStorage.getItem("preview-closed") === "1"; } catch (e) {}
+          bar.hidden = closed;
+          bar.querySelector(".preview-close")?.addEventListener("click", () => {
+            bar.hidden = true;
+            try { localStorage.setItem("preview-closed", "1"); } catch (e) {}
+          });
+        }
+        // Feedback emails start with the page they were sent from, so reports are easy to act on.
+        document.querySelectorAll("[data-feedback]").forEach((a) => {
+          if (!a.href.startsWith("mailto:")) return;
+          const subject = "Who Runs My Town feedback";
+          const body = `Page: ${location.href}\n\nWhat's wrong or missing:\n`;
+          a.href = `${a.href.split("?")[0]}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        });
+      })();
       document.querySelector(".theme-toggle")?.addEventListener("click", () => {
         const root = document.documentElement;
         const dark = root.dataset.theme

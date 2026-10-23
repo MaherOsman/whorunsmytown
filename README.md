@@ -147,4 +147,4 @@ Pages:
 
 ## License
 
-Code is released under the [MIT License](LICENSE). A license for the data will be chosen before real data is published.
+Copyright (c) 2026 Maher Osman. All rights reserved. See [LICENSE](LICENSE). Photos keep their own licenses, credited on the site.
