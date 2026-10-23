@@ -14,7 +14,7 @@ export interface Place {
 }
 export interface Body {
   id: Id; name: string; place_id: Id; level: string; description?: string; seat_count: number;
-  election_method: "at-large" | "by-district" | "mixed"; website?: string; minutes_url?: string;
+  election_method: "at-large" | "by-district" | "mixed"; website?: string; minutes_url?: string; partial?: boolean;
 }
 export interface Seat {
   id: Id; body_id: Id; title: string; kind: "member" | "executive"; presides?: boolean;
@@ -27,6 +27,7 @@ export interface Person {
 export interface Term {
   id: Id; person_id: Id; seat_id: Id; start_date: string; end_date: string | null;
   how: "elected" | "appointed"; party: string | null; source_ids: Id[];
+  start_date_estimated?: boolean; scheduled_end?: string;
 }
 export interface Role {
   id: Id; person_id: Id; body_id: Id; title: string; kind: "presiding" | "vice-presiding";
@@ -211,6 +212,8 @@ export function governance(body: Body, asOf = today): Governance {
     vacancies,
   };
 }
+/** What to call someone's leading job: "Mayor" for a council-chosen mayor, otherwise the seat title. */
+export const leadTitle = (m: Member) => m.role?.title ?? m.seat.title;
 export const bodiesOfPlace = (p: Place) => bodies.filter((b) => b.place_id === p.id);
 
 // ---------- One person ----------
@@ -261,16 +264,27 @@ export interface TermEnd {
  * with no fixed term return nothing.
  */
 export function termEnd(term: Term, seat: Seat): TermEnd | undefined {
+  // Terms that end in November or December are filled at that year's November election;
+  // terms that end in January were filled the November before.
+  const ballot = (y: number, m: number) => (seat.selection === "elected" ? (m >= 11 ? y : y - 1) : undefined);
   if (term.end_date) {
-    return { date: term.end_date, ballotYear: seat.selection === "elected" ? Number(term.end_date.slice(0, 4)) - 1 : undefined };
+    return { date: term.end_date, ballotYear: ballot(Number(term.end_date.slice(0, 4)), Number(term.end_date.slice(5, 7))) };
   }
-  if (!seat.term_years) return undefined;
+  if (term.scheduled_end) {
+    const [y, m] = term.scheduled_end.split("-").map(Number);
+    return { month: `${longMonths[m - 1]} ${y}`, ballotYear: ballot(y, m) };
+  }
+  // Counting from a start date we haven't confirmed would only guess, so say nothing instead.
+  if (!seat.term_years || term.start_date_estimated) return undefined;
   const endYear = Number(term.start_date.slice(0, 4)) + seat.term_years;
-  return {
-    month: `${longMonths[Number(term.start_date.slice(5, 7)) - 1]} ${endYear}`,
-    ballotYear: seat.selection === "elected" ? endYear - 1 : undefined,
-  };
+  const month = Number(term.start_date.slice(5, 7));
+  return { month: `${longMonths[month - 1]} ${endYear}`, ballotYear: ballot(endYear, month) };
 }
+/** "Jan 6, 2025", or "December 2022" when only the month is confirmed. */
+export const formatStart = (span: { start_date: string; start_date_estimated?: boolean }) =>
+  span.start_date_estimated
+    ? `${longMonths[Number(span.start_date.slice(5, 7)) - 1]} ${span.start_date.slice(0, 4)}`
+    : formatDate(span.start_date);
 
 export interface Tally { yes: number; no: number; abstain: number; absent: number; recused: number; split: boolean }
 export function tally(itemId: Id): Tally {

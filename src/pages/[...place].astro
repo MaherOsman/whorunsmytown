@@ -68,6 +68,12 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
           {mainGov.body.name}. {mainGov.body.description} Members are elected separately and answer to voters, not to
           each other.
         </p>
+        {mainGov.body.partial && (
+          <p class="empty small">
+            We've added the {mainGov.members.length === 1 ? "mayor" : `first ${mainGov.members.length} members`} so far. The other{" "}
+            {mainGov.body.seat_count - mainGov.members.length} seats on the {mainGov.body.name} are coming next.
+          </p>
+        )}
         <div class="table-wrap">
           <table class="roster">
             <caption class="sr-only">Seats on the {mainGov.body.name}</caption>
@@ -90,7 +96,7 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
                       {m.seat.title}
                       {m.role && <span class="chip">{m.role.title}</span>}
                     </td>
-                    <td>{end?.date ? formatDate(end.date) : end?.month ?? "No fixed term"}</td>
+                    <td>{end?.date ? formatDate(end.date) : end?.month ?? (m.seat.selection === "appointed" ? "No fixed term" : <span class="muted">Not yet recorded</span>)}</td>
                     <td>{st ? <span class="chip status">{st.label}</span> : <span class="muted">{m.seat.selection === "appointed" ? "Appointed" : "Serving"}</span>}</td>
                   </tr>
                 );

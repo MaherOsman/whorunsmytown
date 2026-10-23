@@ -5,7 +5,7 @@
 // where its cities and supervisorial districts appear. index.astro drives the zoom.
 import { project, simplify, boxOf, frame, labelPoint, toPath, type Pt } from "../lib/geo";
 import {
-  shapes, rings, labelPoints, coveredGeoids, getBody, districtsOfBody, type Place, type Member,
+  shapes, rings, labelPoints, coveredGeoids, getBody, districtsOfBody, leadTitle, type Place, type Member,
 } from "../lib/data";
 
 interface Town extends Place {
@@ -60,7 +60,11 @@ const largest = (xy: Pt[][]) => xy.reduce((a, r) => (boxOf(r).w * boxOf(r).h > b
 const countyLabels = [...raised, ...ground]
   .filter((c) => c.xy.length && c.geoid && (BAY.has(c.geoid) || ["06087", "06069", "06047", "06099", "06077"].includes(c.geoid)))
   .map((c) => ({ name: (c.name ?? "").replace(/ County$/, ""), geoid: c.geoid, raised: covered(c.geoid), at: labelPoint(largest(c.xy)) }));
-const cityLabels = cities.filter((c) => c.xy.length).map((c) => ({ town: c.town, at: labelPoint(largest(c.xy)) }));
+// Shoelace area of a ring; bigger cities get first pick of label space when names would collide.
+const area = (r: Pt[]) => Math.abs(r.reduce((s, [x, y], i) => { const [x2, y2] = r[(i + 1) % r.length]; return s + x * y2 - x2 * y; }, 0)) / 2;
+const cityLabels = cities
+  .filter((c) => c.xy.length)
+  .map((c) => ({ town: c.town, at: labelPoint(largest(c.xy)), size: c.xy.reduce((s, r) => s + area(r), 0) }));
 // Major cities elsewhere, shown as small dots with names in the region view.
 const bigCities = new Set(["San Francisco", "Oakland", "Fremont", "Hayward", "Berkeley", "Richmond", "Concord", "Walnut Creek", "Vallejo", "Fairfield", "Napa", "Santa Rosa", "Petaluma", "San Rafael", "Daly City", "San Mateo", "Redwood City", "Half Moon Bay", "Santa Cruz", "Watsonville", "Hollister", "Livermore", "Pleasanton", "Antioch", "Stockton", "Tracy"]);
 const countyNames = new Set([...raised, ...ground].map((c) => (c.name ?? "").replace(/ County$/, "")));
@@ -139,7 +143,7 @@ const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
               fill-rule="evenodd"
               data-hover={`city:${c.town.id}`}
               data-tip-title={c.town.name}
-              data-tip-sub={c.town.leader ? `${c.town.leader.seat.title} ${c.town.leader.person.name}` : "City council coming soon"}
+              data-tip-sub={c.town.leader ? `${leadTitle(c.town.leader)} ${c.town.leader.person.name}` : "City council coming soon"}
               data-open-panel={`place-${c.town.id}`}
             />
           ))
@@ -160,7 +164,7 @@ const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
           <circle class="anchor" cx={l.at[0].toFixed(1)} cy={l.at[1].toFixed(1)} r="0.01" data-label={l.name} data-kind={l.raised ? "county-raised" : "county"} data-in={l.raised ? "region" : "both"} />
         ))}
         {cityLabels.map((l) => (
-          <circle class="anchor" cx={l.at[0].toFixed(1)} cy={l.at[1].toFixed(1)} r="0.01" data-label={l.town.name} data-kind={l.town.leader ? "city-data" : "city"} data-in="county" data-for={l.town.id} />
+          <circle class="anchor" cx={l.at[0].toFixed(1)} cy={l.at[1].toFixed(1)} r="0.01" data-label={l.town.name} data-kind={l.town.leader ? "city-data" : "city"} data-in="county" data-for={l.town.id} data-size={l.size.toFixed(0)} />
         ))}
       </g>
     </svg>

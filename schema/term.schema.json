@@ -67,6 +67,11 @@
     },
     "last_verified": {
       "$ref": "common.schema.json#/$defs/lastVerified"
+    },
+    "scheduled_end": {
+      "description": "Month the term is scheduled to end (YYYY-MM), when the source gives the month but not the day. Leave end_date null until the term actually ends.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
     }
   }
 }

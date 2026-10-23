@@ -3,7 +3,7 @@
 // term ends, what is changing for the seat, and the committees they lead or sit on.
 // Every line is computed from records; nothing is typed in by hand here.
 import {
-  personUrl, seatStatus, assignmentsOf, termEnd, terms, districts, getSource, formatDate, rings,
+  personUrl, seatStatus, assignmentsOf, termEnd, terms, districts, getSource, getBody, formatDate, formatStart, rings,
   type Member, type Place,
 } from "../lib/data";
 import { project, simplify, toPath, type Pt } from "../lib/geo";
@@ -28,12 +28,20 @@ const mine = terms.filter((t) => t.person_id === person.id && t.seat_id === seat
 const next = mine.find((t) => t.start_date > term.start_date);
 const nextEnd = next && termEnd(next, seat);
 
+const body = getBody(seat.body_id);
 const how =
   seat.selection === "appointed"
     ? `Appointed by the ${bodyName}`
-    : district
-      ? `Elected by the voters of ${district.name}`
-      : `Elected by voters across ${place.name}`;
+    : term.how === "appointed"
+      ? `Appointed by the ${bodyName} to fill a vacant seat`
+      : district
+        ? `Elected by the voters of ${district.name}`
+        : seat.presides || body?.election_method === "at-large"
+          ? `Elected by voters across ${place.name}`
+          : `Elected to the ${bodyName}`;
+const words = ["", "one", "two", "three", "four", "five", "six"];
+const length = seat.term_years ? `(${words[seat.term_years] ?? seat.term_years}-year term)` : "";
+const noEnd = seat.selection === "appointed" ? "No fixed term" : "Not yet recorded";
 const party = seat.partisan ? (term.party ?? "Not recorded") : "Nonpartisan office";
 
 const { year: asgYear, list: asg } = assignmentsOf(person);
@@ -84,13 +92,13 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
       <dd>{how}</dd>
     </div>
     <div>
-      <dt>Current term began</dt>
-      <dd>{formatDate(term.start_date)}</dd>
+      <dt>{term.start_date_estimated ? "In office by" : "Current term began"}</dt>
+      <dd>{formatStart(term)}</dd>
     </div>
     <div>
       <dt>Current term ends</dt>
       <dd>
-        {end?.date ? formatDate(end.date) : end?.month ? <>{end.month} <span class="muted">(four-year term)</span></> : "No fixed term"}
+        {end?.date ? formatDate(end.date) : end?.month ? <>{end.month} <span class="muted">{length}</span></> : noEnd}
       </dd>
     </div>
     {

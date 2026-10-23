@@ -54,7 +54,10 @@
     "state_code": "CA",
     "geoid": "0677000",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-sunnyvale.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-sunnyvale-city-council",
+    "website": "https://www.sunnyvale.ca.gov/"
   },
   {
     "id": "ca-santa-clara",
@@ -64,7 +67,10 @@
     "state_code": "CA",
     "geoid": "0669084",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-santa-clara.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-santa-clara-city-council",
+    "website": "https://www.santaclaraca.gov/"
   },
   {
     "id": "ca-mountain-view",
@@ -74,7 +80,10 @@
     "state_code": "CA",
     "geoid": "0649670",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-mountain-view.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-mountain-view-city-council",
+    "website": "https://www.mountainview.gov/"
   },
   {
     "id": "ca-milpitas",
@@ -84,7 +93,10 @@
     "state_code": "CA",
     "geoid": "0647766",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-milpitas.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-milpitas-city-council",
+    "website": "https://www.milpitas.gov/"
   },
   {
     "id": "ca-palo-alto",
@@ -94,7 +106,10 @@
     "state_code": "CA",
     "geoid": "0655282",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-palo-alto.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-palo-alto-city-council",
+    "website": "https://www.paloalto.gov/"
   },
   {
     "id": "ca-cupertino",
@@ -104,7 +119,10 @@
     "state_code": "CA",
     "geoid": "0617610",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-cupertino.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-cupertino-city-council",
+    "website": "https://www.cupertino.gov/"
   },
   {
     "id": "ca-gilroy",
@@ -114,7 +132,10 @@
     "state_code": "CA",
     "geoid": "0629504",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-gilroy.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-gilroy-city-council",
+    "website": "https://www.cityofgilroy.org/"
   },
   {
     "id": "ca-morgan-hill",
@@ -124,7 +145,10 @@
     "state_code": "CA",
     "geoid": "0649278",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-morgan-hill.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-morgan-hill-city-council",
+    "website": "https://www.morganhill.ca.gov/"
   },
   {
     "id": "ca-campbell",
@@ -134,7 +158,10 @@
     "state_code": "CA",
     "geoid": "0610345",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-campbell.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-campbell-city-council",
+    "website": "https://www.campbellca.gov/"
   },
   {
     "id": "ca-los-gatos",
@@ -144,7 +171,10 @@
     "state_code": "CA",
     "geoid": "0644112",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-los-gatos.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-los-gatos-town-council",
+    "website": "https://www.losgatosca.gov/"
   },
   {
     "id": "ca-los-altos",
@@ -154,7 +184,10 @@
     "state_code": "CA",
     "geoid": "0643280",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-los-altos.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-los-altos-city-council",
+    "website": "https://www.losaltosca.gov/"
   },
   {
     "id": "ca-saratoga",
@@ -164,7 +197,10 @@
     "state_code": "CA",
     "geoid": "0670280",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-saratoga.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-saratoga-city-council",
+    "website": "https://www.saratoga.ca.us/"
   },
   {
     "id": "ca-los-altos-hills",
@@ -174,7 +210,10 @@
     "state_code": "CA",
     "geoid": "0643294",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-los-altos-hills.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-los-altos-hills-town-council",
+    "website": "https://www.losaltoshills.ca.gov/"
   },
   {
     "id": "ca-monte-sereno",
@@ -184,6 +223,9 @@
     "state_code": "CA",
     "geoid": "0648956",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-monte-sereno.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-23",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-monte-sereno-city-council",
+    "website": "https://www.montesereno.org/"
   }
 ]

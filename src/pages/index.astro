@@ -13,7 +13,7 @@ import {
   places, getBody, governance, childPlaces, placeUrl, personUrl, seatStatus, racesFor, nextElection, districts,
   candidaciesOf, statementsOf, votesOf, getSource, initials, formatDate, governmentLabel, placeTypeLabel, today,
   type Member,
-  measuresFor, propositionsUrl,
+  measuresFor, propositionsUrl, leadTitle,
 } from "../lib/data";
 
 // The pilot county: the first published county with a governing body and an outline.
@@ -26,6 +26,8 @@ const towns = childPlaces(county).map((t) => {
   return Object.assign(t, { leader });
 });
 const covered = towns.filter((t) => t.leader);
+// Cities whose whole council is on record, not just the mayor.
+const complete = towns.filter((t) => t.governing_body_id && !getBody(t.governing_body_id)?.partial);
 const election = nextElection(county);
 const races = racesFor(body, (election?.date ?? today).slice(0, 4));
 
@@ -123,13 +125,15 @@ const describeTerm = (m: Member) =>
       <h2 class="visually-hidden">Cities and towns</h2>
       <p class="muted small">
         {towns.length} cities and towns in {county.name}.
-        {covered.length > 0 && ` ${covered.map((t) => t.name).join(" and ")} ${covered.length === 1 ? "is" : "are"} covered so far; the rest are being added.`}
+        {covered.length === towns.length
+          ? ` Every mayor is listed. Full councils so far: ${complete.map((t) => t.name).join(", ")}; the rest are being added.`
+          : covered.length > 0 && ` ${covered.map((t) => t.name).join(" and ")} ${covered.length === 1 ? "is" : "are"} covered so far; the rest are being added.`}
       </p>
       <ul>
         {towns.map((t) => (
           <li class:list={{ covered: t.leader }}>
             <a href={placeUrl(t)}>{t.name}</a>
-            {t.leader && <span class="muted small"> {t.leader.seat.title} {t.leader.person.name}</span>}
+            {t.leader && <span class="muted small"> {leadTitle(t.leader)} {t.leader.person.name}</span>}
           </li>
         ))}
       </ul>
@@ -150,11 +154,11 @@ const describeTerm = (m: Member) =>
         const status = seatStatus(m.seat, m.person);
         return (
           <article class="view" data-view={m.person.id} hidden>
-            <header class="who">
-              <Face person={m.person} class="portrait" />
-              <div>
+            <header class="hero">
+              <Face person={m.person} class="hero-photo" />
+              <div class="hero-text">
                 <h2 class="panel-title">{m.person.name}</h2>
-                <p class="muted">{m.seat.title}</p>
+                <p class="hero-seat">{m.seat.title}</p>
                 <p class="chips">
                   {m.role && (
                     <span class="chip">
@@ -273,11 +277,16 @@ const describeTerm = (m: Member) =>
                   <Face person={m.person} class="portrait sm" />
                   <span>
                     <strong>{m.person.name}</strong>
-                    <span class="muted">{m.seat.title}</span>
+                    <span class="muted">{leadTitle(m)}</span>
                   </span>
                 </a>
               ))}
               <h3>{tb.name}</h3>
+              {tb.partial && (
+                <p class="empty small">
+                  We've added the mayor so far. The other {tb.seat_count - tg.members.length} council members are coming next.
+                </p>
+              )}
               <ul class="plain roster">
                 {tg.members.filter((m) => !m.presiding).map((m) => {
                   const st = seatStatus(m.seat, m.person);
@@ -426,7 +435,7 @@ const describeTerm = (m: Member) =>
               <a href={placeUrl(t)}>
                 <span>{t.name}</span>
                 <span class="muted small">
-                  {t.leader ? `${t.leader.seat.title} ${t.leader.person.name}` : placeTypeLabel[t.type]}
+                  {t.leader ? `${leadTitle(t.leader)} ${t.leader.person.name}` : placeTypeLabel[t.type]}
                 </span>
               </a>
             </li>
@@ -462,9 +471,9 @@ const describeTerm = (m: Member) =>
         el.textContent = a.dataset.label;
         if (a.dataset.for) el.dataset.for = a.dataset.for;
         layer.append(el);
-        return { a, el, kind: a.dataset.kind, in: a.dataset.in, w: 0, h: 0 };
+        return { a, el, kind: a.dataset.kind, in: a.dataset.in, size: Number(a.dataset.size ?? 0), w: 0, h: 0 };
       })
-      .sort((x, y) => PRIORITY[x.kind] - PRIORITY[y.kind]);
+      .sort((x, y) => PRIORITY[x.kind] - PRIORITY[y.kind] || y.size - x.size);
     const placeLabels = () => {
       const view = desk.dataset.view;
       const r = map.getBoundingClientRect();
@@ -476,18 +485,28 @@ const describeTerm = (m: Member) =>
           })
         : [];
       for (const l of labels) {
-        if (!l.w) { l.w = l.el.offsetWidth; l.h = l.el.offsetHeight; }
+        // Measure each time: label sizes change between the region and county views.
+        l.w = l.el.offsetWidth; l.h = l.el.offsetHeight;
         const show = l.in === "both" || l.in === view;
         const p = l.a.getBoundingClientRect();
         const cx = p.left + p.width / 2 - r.left, cy = p.top + p.height / 2 - r.top;
-        const x = l.kind === "pt" ? cx + 5 : cx - l.w / 2, y = cy - l.h / 2;
         // Keep labels inside the visible, unfaded middle of the map, and off each other.
         const nx = (cx - r.width / 2) / (r.width * 0.5), ny = (cy - r.height * 0.55) / (r.height * 0.62);
         const inside = nx * nx + ny * ny < 0.85;
-        const box = [x - 3, y - 1, x + l.w + 3, y + l.h + 1];
-        const clear = !taken.some((t) => box[0] < t[2] && box[2] > t[0] && box[1] < t[3] && box[3] > t[1]);
-        const on = show && inside && clear;
-        if (on) taken.push(box);
+        // Try the label centered on its place first, then just above, below, right or left of it.
+        const x0 = l.kind === "pt" ? cx + 5 : cx - l.w / 2, y0 = cy - l.h / 2;
+        const tries = l.kind === "pt" ? [[0, 0]] : [[0, 0], [0, -l.h * 0.85], [0, l.h * 0.85], [l.w * 0.5, 0], [-l.w * 0.5, 0]];
+        let x = x0, y = y0, on = false;
+        if (show && inside) {
+          for (const [dx, dy] of tries) {
+            const bx = x0 + dx, by = y0 + dy;
+            const box = [bx - 3, by - 1, bx + l.w + 3, by + l.h + 1];
+            if (!taken.some((t) => box[0] < t[2] && box[2] > t[0] && box[1] < t[3] && box[3] > t[1])) {
+              x = bx; y = by; on = true; taken.push(box);
+              break;
+            }
+          }
+        }
         l.el.classList.toggle("off", !on);
         l.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
       }
@@ -698,6 +717,78 @@ const describeTerm = (m: Member) =>
   }
   .desk[data-view="county"] .stage :global(.map) {
     margin-top: -200px;
+  }
+
+  /* County view: everything in the middle is 15% larger than the base sizes, so the small
+     cities and district lines are easier to see. */
+  .desk[data-view="county"] {
+    max-width: 1360px;
+  }
+  .desk[data-view="county"] .stage :global(.map) {
+    width: min(1288px, 100vw);
+    margin-top: -200px;
+  }
+  .desk[data-view="county"] .intro h1 {
+    font-size: clamp(2.5rem, 4.6vw, 3.7rem);
+  }
+  .desk[data-view="county"] .intro {
+    max-width: 62rem;
+  }
+  .desk[data-view="county"] .intro p {
+    font-size: 1.12rem;
+    max-width: 46rem;
+  }
+  .desk[data-view="county"] .back-btn {
+    font-size: 1rem;
+  }
+  .desk[data-view="county"] .leaders {
+    grid-template-columns: repeat(5, minmax(0, 207px));
+    gap: 14px;
+  }
+  .desk[data-view="county"] :global(.face) {
+    width: 76px;
+    height: 76px;
+    font-size: 1.5rem;
+  }
+  .desk[data-view="county"] .presiding :global(.face) {
+    width: 92px;
+    height: 92px;
+    font-size: 1.8rem;
+  }
+  .desk[data-view="county"] .name {
+    font-size: 1.15rem;
+  }
+  .desk[data-view="county"] .seat {
+    font-size: 0.98rem;
+  }
+  .desk[data-view="county"] .leaders :global(.chip) {
+    font-size: 0.86rem;
+  }
+  .desk[data-view="county"] .shadow {
+    width: 62px;
+  }
+  .desk[data-view="county"] :global(.map-labels .lbl.city),
+  .desk[data-view="county"] :global(.map-labels .lbl.city-data) {
+    font-size: 0.84rem;
+  }
+  .desk[data-view="county"] :global(.map-labels .lbl.county) {
+    font-size: 0.94rem;
+  }
+  .desk[data-view="county"] :global(.map-tip) {
+    font-size: 1rem;
+  }
+  .desk[data-view="county"] .towns {
+    font-size: 1.1rem;
+  }
+
+  /* On wide screens, slide the middle over so the open panel never covers it. */
+  @media (min-width: 1900px) {
+    .desk {
+      transition: margin-left 0.32s cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+    :global(body:has(.panel.open)) .desk {
+      margin-left: calc(min(525px, 92vw) + max(24px, (100vw - min(525px, 92vw) - 1360px) / 2));
+    }
   }
   /* Region view: the map rises behind the intro, which sits over the ocean on the left */
   .desk[data-view="region"] .stage {
@@ -969,7 +1060,7 @@ const describeTerm = (m: Member) =>
     top: 60px;
     bottom: 0;
     left: 0;
-    width: min(420px, 92vw);
+    width: min(525px, 92vw);
     overflow-y: auto;
     padding: 28px 28px 0;
     background: var(--surface);
@@ -984,8 +1075,10 @@ const describeTerm = (m: Member) =>
   }
   .panel-close {
     position: absolute;
+    z-index: 3;
     top: 14px;
     right: 14px;
+    color: var(--text);
     width: 34px;
     height: 34px;
     display: grid;
@@ -1016,6 +1109,59 @@ const describeTerm = (m: Member) =>
   }
   .who p {
     margin: 0 0 4px;
+  }
+  /* A supervisor's panel opens with a large photo (a bit over a third of the panel's height)
+     and their name and status over the bottom of it, so they are easy to recognize. */
+  .hero {
+    position: relative;
+    margin: -28px -28px 4px;
+    height: max(240px, calc((100vh - 60px) * 0.38));
+    overflow: hidden;
+    background: var(--accent-soft);
+  }
+  .hero :global(.hero-photo) {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding-bottom: 22%;
+    color: var(--accent);
+    font-size: 4.5rem;
+    font-weight: 750;
+    letter-spacing: 0.04em;
+  }
+  .hero :global(.hero-photo.has-photo) {
+    padding: 0;
+  }
+  .hero :global(.hero-photo img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+  }
+  .hero-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 56px 28px 18px;
+    background: linear-gradient(to bottom, transparent, rgb(12 14 18 / 0.55) 38%, rgb(12 14 18 / 0.82));
+    color: #fff;
+  }
+  .hero-text .panel-title {
+    color: #fff;
+    font-size: 1.9rem;
+    line-height: 1.15;
+    padding-right: 0;
+    text-shadow: 0 1px 12px rgb(0 0 0 / 0.35);
+  }
+  .hero-seat {
+    margin: 2px 0 8px;
+    color: rgb(255 255 255 / 0.86);
+    font-size: 1.02rem;
+  }
+  .hero-text .chips {
+    margin: 0;
   }
   :global(.avatar.big) {
     width: 64px;

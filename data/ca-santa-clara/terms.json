@@ -317,5 +317,216 @@
       "src-sj-staff-roster-2026"
     ],
     "last_verified": "2026-10-22"
+  },
+  {
+    "id": "term-ca-campbell-council-seat-dan-furtado-2022-dan-furtado",
+    "person_id": "dan-furtado",
+    "seat_id": "ca-campbell-council-seat-dan-furtado",
+    "start_date": "2022-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-campbell-furtado"
+    ],
+    "last_verified": "2026-10-23",
+    "scheduled_end": "2026-12"
+  },
+  {
+    "id": "term-ca-cupertino-council-seat-kitty-moore-2024-kitty-moore",
+    "person_id": "kitty-moore",
+    "seat_id": "ca-cupertino-council-seat-kitty-moore",
+    "start_date": "2024-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-cupertino-council",
+      "src-cupertino-elections"
+    ],
+    "last_verified": "2026-10-23",
+    "scheduled_end": "2028-12"
+  },
+  {
+    "id": "term-ca-gilroy-mayor-2024-greg-bozzo",
+    "person_id": "greg-bozzo",
+    "seat_id": "ca-gilroy-mayor",
+    "start_date": "2024-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-gilroy-districts",
+      "src-svathome-2026-leadership"
+    ],
+    "last_verified": "2026-10-23",
+    "scheduled_end": "2028-12"
+  },
+  {
+    "id": "term-ca-los-altos-council-seat-sally-meadows-2026-sally-meadows",
+    "person_id": "sally-meadows",
+    "seat_id": "ca-los-altos-council-seat-sally-meadows",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-losaltos-online-2026-mayor"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "term-ca-los-altos-hills-council-seat-rajiv-bhateja-2026-rajiv-bhateja",
+    "person_id": "rajiv-bhateja",
+    "seat_id": "ca-los-altos-hills-council-seat-rajiv-bhateja",
+    "start_date": "2026-01-27",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-svathome-2026-leadership"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "term-ca-los-gatos-council-seat-rob-moore-2022-rob-moore",
+    "person_id": "rob-moore",
+    "seat_id": "ca-los-gatos-council-seat-rob-moore",
+    "start_date": "2022-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-losgatos-council"
+    ],
+    "last_verified": "2026-10-23",
+    "scheduled_end": "2026-12"
+  },
+  {
+    "id": "term-ca-milpitas-mayor-2024-carmen-montano",
+    "person_id": "carmen-montano",
+    "seat_id": "ca-milpitas-mayor",
+    "start_date": "2024-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-scc-rov-milpitas",
+      "src-milpitas-2026-election"
+    ],
+    "last_verified": "2026-10-23",
+    "scheduled_end": "2026-12"
+  },
+  {
+    "id": "term-ca-monte-sereno-council-seat-lon-allan-2025-lon-allan",
+    "person_id": "lon-allan",
+    "seat_id": "ca-monte-sereno-council-seat-lon-allan",
+    "start_date": "2025-10-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-montesereno-council",
+      "src-montesereno-elections"
+    ],
+    "last_verified": "2026-10-23",
+    "scheduled_end": "2026-12"
+  },
+  {
+    "id": "term-ca-morgan-hill-mayor-2024-mark-turner",
+    "person_id": "mark-turner",
+    "seat_id": "ca-morgan-hill-mayor",
+    "start_date": "2024-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-morganhill-council",
+      "src-cascc-city-selection-2026"
+    ],
+    "last_verified": "2026-10-23",
+    "scheduled_end": "2026-12"
+  },
+  {
+    "id": "term-ca-mountain-view-council-seat-emily-ann-ramos-2026-emily-ann-ramos",
+    "person_id": "emily-ann-ramos",
+    "seat_id": "ca-mountain-view-council-seat-emily-ann-ramos",
+    "start_date": "2026-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-svathome-2026-leadership"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "term-ca-palo-alto-council-seat-vicki-veenker-2026-vicki-veenker",
+    "person_id": "vicki-veenker",
+    "seat_id": "ca-palo-alto-council-seat-vicki-veenker",
+    "start_date": "2026-01-05",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-paloalto-2026-mayor"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "term-ca-santa-clara-mayor-2022-lisa-gillmor",
+    "person_id": "lisa-gillmor",
+    "seat_id": "ca-santa-clara-mayor",
+    "start_date": "2022-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-santaclara-gillmor"
+    ],
+    "last_verified": "2026-10-23",
+    "scheduled_end": "2026-12"
+  },
+  {
+    "id": "term-ca-saratoga-council-seat-chuck-page-2022-chuck-page",
+    "person_id": "chuck-page",
+    "seat_id": "ca-saratoga-council-seat-chuck-page",
+    "start_date": "2022-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-saratoga-page"
+    ],
+    "last_verified": "2026-10-23",
+    "scheduled_end": "2026-11"
+  },
+  {
+    "id": "term-ca-sunnyvale-mayor-2025-larry-klein",
+    "person_id": "larry-klein",
+    "seat_id": "ca-sunnyvale-mayor",
+    "start_date": "2025-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjspotlight-sunnyvale-2024",
+      "src-cascc-city-selection-2026"
+    ],
+    "last_verified": "2026-10-23"
   }
 ]

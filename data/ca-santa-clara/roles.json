@@ -27,5 +27,136 @@
       "src-wikipedia-sj-council"
     ],
     "last_verified": "2026-10-22"
+  },
+  {
+    "id": "role-ca-campbell-city-council-mayor-2025-dan-furtado",
+    "person_id": "dan-furtado",
+    "body_id": "ca-campbell-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-16",
+    "end_date": null,
+    "source_ids": [
+      "src-campbell-furtado",
+      "src-svathome-2026-leadership"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "role-ca-cupertino-city-council-mayor-2025-kitty-moore",
+    "person_id": "kitty-moore",
+    "body_id": "ca-cupertino-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-cupertino-council",
+      "src-svathome-2026-leadership"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "role-ca-los-altos-city-council-mayor-2026-sally-meadows",
+    "person_id": "sally-meadows",
+    "body_id": "ca-los-altos-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-losaltos-online-2026-mayor",
+      "src-svathome-2026-leadership"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "role-ca-los-altos-hills-town-council-mayor-2026-rajiv-bhateja",
+    "person_id": "rajiv-bhateja",
+    "body_id": "ca-los-altos-hills-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-01-27",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-svathome-2026-leadership",
+      "src-lah-minutes-2026-02-10"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "role-ca-los-gatos-town-council-mayor-2025-rob-moore",
+    "person_id": "rob-moore",
+    "body_id": "ca-los-gatos-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-losgatos-council",
+      "src-svathome-2026-leadership"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "role-ca-monte-sereno-city-council-mayor-2025-lon-allan",
+    "person_id": "lon-allan",
+    "body_id": "ca-monte-sereno-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-montesereno-council",
+      "src-svathome-2026-leadership"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "role-ca-mountain-view-city-council-mayor-2026-emily-ann-ramos",
+    "person_id": "emily-ann-ramos",
+    "body_id": "ca-mountain-view-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-svathome-2026-leadership",
+      "src-mountainview-council"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "role-ca-palo-alto-city-council-mayor-2026-vicki-veenker",
+    "person_id": "vicki-veenker",
+    "body_id": "ca-palo-alto-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-01-05",
+    "end_date": null,
+    "source_ids": [
+      "src-paloalto-2026-mayor"
+    ],
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "role-ca-saratoga-city-council-mayor-2025-chuck-page",
+    "person_id": "chuck-page",
+    "body_id": "ca-saratoga-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-saratoga-page",
+      "src-saratoga-council"
+    ],
+    "last_verified": "2026-10-23"
   }
 ]

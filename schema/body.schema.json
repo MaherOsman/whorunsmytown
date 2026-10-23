@@ -5,23 +5,56 @@
   "description": "A governing body: a city council, county board, school board, special district board or legislature.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "name", "place_id", "level", "seat_count", "election_method", "last_verified"],
+  "required": [
+    "id",
+    "name",
+    "place_id",
+    "level",
+    "seat_count",
+    "election_method",
+    "last_verified"
+  ],
   "properties": {
-    "id": { "$ref": "common.schema.json#/$defs/id" },
-    "name": { "type": "string", "minLength": 1 },
-    "place_id": { "$ref": "common.schema.json#/$defs/id" },
-    "level": { "enum": ["federal", "state", "county", "city", "school", "special"] },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "place_id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "level": {
+      "enum": [
+        "federal",
+        "state",
+        "county",
+        "city",
+        "school",
+        "special"
+      ]
+    },
     "description": {
       "description": "One plain sentence on what this body decides.",
       "type": "string",
       "maxLength": 280
     },
-    "seat_count": { "type": "integer", "minimum": 1 },
+    "seat_count": {
+      "type": "integer",
+      "minimum": 1
+    },
     "election_method": {
       "description": "How seats are filled: everyone votes for every seat, each district elects its own, or a mix.",
-      "enum": ["at-large", "by-district", "mixed"]
+      "enum": [
+        "at-large",
+        "by-district",
+        "mixed"
+      ]
     },
-    "website": { "$ref": "common.schema.json#/$defs/url" },
+    "website": {
+      "$ref": "common.schema.json#/$defs/url"
+    },
     "minutes_url": {
       "description": "Where the body publishes meeting minutes.",
       "$ref": "common.schema.json#/$defs/url"
@@ -30,6 +63,12 @@
       "description": "The body's Legistar client name, if it publishes through Legistar (the part before .legistar.com).",
       "type": "string"
     },
-    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+    "last_verified": {
+      "$ref": "common.schema.json#/$defs/lastVerified"
+    },
+    "partial": {
+      "description": "True while only some of the body's seats are recorded (for example, just the mayor so far). Pages then say the rest of the members are still being added.",
+      "type": "boolean"
+    }
   }
 }

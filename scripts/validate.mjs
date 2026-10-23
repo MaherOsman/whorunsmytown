@@ -187,7 +187,10 @@ for (const { record: b, where } of records.body) {
   mustRef(where, "place_id", b.place_id, "place");
   const all = seatsByBody.get(b.id) ?? [];
   const members = all.filter((s) => s.kind === "member");
-  if (members.length !== b.seat_count) error(where, `seat_count is ${b.seat_count} but ${members.length} member seats are listed`);
+  if (members.length > b.seat_count || (members.length < b.seat_count && !b.partial)) {
+    error(where, `seat_count is ${b.seat_count} but ${members.length} member seats are listed${b.partial ? "" : " (set partial: true while seats are still being added)"}`);
+  }
+  if (b.partial && members.length === b.seat_count) warn(where, "every seat is listed; remove partial");
   if (members.filter((s) => s.presides).length > 1) error(where, "only one seat can automatically preside over a body");
 }
 

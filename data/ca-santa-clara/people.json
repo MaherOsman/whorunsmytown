@@ -29,14 +29,14 @@
     "official_contact": {
       "page": "https://d3.santaclaracounty.gov/"
     },
+    "last_verified": "2026-10-23",
     "photo": {
       "file": "photos/otto-lee.jpg",
       "credit": "Consultlawrencesu",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source_id": "src-commons-photo-otto-lee"
-    },
-    "last_verified": "2026-10-23"
+    }
   },
   {
     "id": "susan-ellenberg",
@@ -294,5 +294,75 @@
     "id": "rick-ator",
     "name": "Rick Ator",
     "last_verified": "2026-10-22"
+  },
+  {
+    "id": "dan-furtado",
+    "name": "Dan Furtado",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "kitty-moore",
+    "name": "Kitty Moore",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "greg-bozzo",
+    "name": "Greg Bozzo",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "sally-meadows",
+    "name": "Sally Meadows",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "rajiv-bhateja",
+    "name": "Rajiv Bhateja",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "rob-moore",
+    "name": "Rob Moore",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "carmen-montano",
+    "name": "Carmen Montano",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "lon-allan",
+    "name": "Lon Allan",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "mark-turner",
+    "name": "Mark Turner",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "emily-ann-ramos",
+    "name": "Emily Ann Ramos",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "vicki-veenker",
+    "name": "Vicki Veenker",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "lisa-gillmor",
+    "name": "Lisa M. Gillmor",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "chuck-page",
+    "name": "Chuck Page",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "larry-klein",
+    "name": "Larry Klein",
+    "last_verified": "2026-10-23"
   }
 ]
