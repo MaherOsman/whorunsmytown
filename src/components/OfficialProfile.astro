@@ -205,13 +205,18 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
     gap: 16px;
     align-items: flex-start;
   }
+  /* Big enough to recognize someone at a glance */
+  .head :global(.portrait) {
+    --pw: 148px;
+  }
   .ident {
     flex: 1;
     min-width: 0;
+    padding-top: 6px;
   }
   .ident h3 {
     margin: 0;
-    font-size: 1.2rem;
+    font-size: 1.35rem;
   }
   .ident h3 a {
     color: var(--text);
@@ -311,6 +316,9 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
     border-top: 1px solid var(--line);
   }
   @media (max-width: 560px) {
+    .head :global(.portrait) {
+      --pw: 112px;
+    }
     .locator {
       display: none;
     }

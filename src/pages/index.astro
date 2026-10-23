@@ -102,6 +102,12 @@ const describeTerm = (m: Member) =>
       </ol>
 
       <RegionMap county={county} towns={towns} />
+      <div class="map-tools county-only" role="group" aria-label="Map zoom">
+        <button type="button" data-mapzoom="in" aria-label="Zoom in">+</button>
+        <button type="button" data-mapzoom="out" aria-label="Zoom out">&minus;</button>
+        <button type="button" data-mapzoom="reset" class="reset">Reset</button>
+        <span class="hint">Drag to move · Ctrl + scroll or pinch to zoom</span>
+      </div>
       <button type="button" class="visually-hidden" data-open-panel="county" data-panel-county tabindex="-1">About {county.name}</button>
 
       <div class="county-only exec-row">
@@ -155,7 +161,7 @@ const describeTerm = (m: Member) =>
         return (
           <article class="view" data-view={m.person.id} hidden>
             <header class="hero">
-              <Face person={m.person} class="hero-photo" />
+              <Face person={m.person} class="hero-photo" backdrop />
               <div class="hero-text">
                 <h2 class="panel-title">{m.person.name}</h2>
                 <p class="hero-seat">{m.seat.title}</p>
@@ -273,11 +279,11 @@ const describeTerm = (m: Member) =>
           {tg && tb ? (
             <>
               {tg.members.filter((m) => m.presiding).map((m) => (
-                <a class="lead-person" href={personUrl(m.person)}>
-                  <Face person={m.person} class="portrait sm" />
-                  <span>
-                    <strong>{m.person.name}</strong>
-                    <span class="muted">{leadTitle(m)}</span>
+                <a class="hero town-hero" href={personUrl(m.person)}>
+                  <Face person={m.person} class="hero-photo" backdrop />
+                  <span class="hero-text">
+                    <strong class="hero-name">{m.person.name}</strong>
+                    <span class="hero-seat">{leadTitle(m)} of {town.name}</span>
                   </span>
                 </a>
               ))}
@@ -491,8 +497,11 @@ const describeTerm = (m: Member) =>
         const p = l.a.getBoundingClientRect();
         const cx = p.left + p.width / 2 - r.left, cy = p.top + p.height / 2 - r.top;
         // Keep labels inside the visible, unfaded middle of the map, and off each other.
-        const nx = (cx - r.width / 2) / (r.width * 0.5), ny = (cy - r.height * 0.55) / (r.height * 0.62);
-        const inside = nx * nx + ny * ny < 0.85;
+        const zoomed = desk.classList.contains("zoomed");
+        // Zoomed in, only the unfaded middle of the window counts (matches the CSS mask on the map).
+        const nx = zoomed ? (cx - r.width / 2) / (r.width * 0.58) : (cx - r.width / 2) / (r.width * 0.5);
+        const ny = zoomed ? (cy - r.height * 0.6) / (r.height * 0.52) : (cy - r.height * 0.55) / (r.height * 0.62);
+        const inside = nx * nx + ny * ny < (zoomed ? 0.5 : 0.85);
         // Try the label centered on its place first, then just above, below, right or left of it.
         const x0 = l.kind === "pt" ? cx + 5 : cx - l.w / 2, y0 = cy - l.h / 2;
         const tries = l.kind === "pt" ? [[0, 0]] : [[0, 0], [0, -l.h * 0.85], [0, l.h * 0.85], [l.w * 0.5, 0], [-l.w * 0.5, 0]];
@@ -557,6 +566,80 @@ const describeTerm = (m: Member) =>
         document.querySelector("[data-panel-county]")?.click();
       }
     }, true);
+
+    // ---- Zoom and drag inside the county view, so small cities are easy to hover and click.
+    // The view is a viewBox inside the county frame: zoom shrinks it, dragging slides it.
+    const home = () => boxes.county;
+    const MAX = 5;
+    const clampBox = (b) => {
+      const h = home();
+      const w = Math.min(h[2], Math.max(h[2] / MAX, b[2]));
+      const ht = (w * h[3]) / h[2];
+      // Keep the view's center inside the county frame.
+      const cx = Math.min(h[0] + h[2], Math.max(h[0], b[0] + b[2] / 2));
+      const cy = Math.min(h[1] + h[3], Math.max(h[1], b[1] + b[3] / 2));
+      return w >= h[2] ? h.slice() : [cx - w / 2, cy - ht / 2, w, ht];
+    };
+    const topSvg = svgs[svgs.length - 1];
+    const fractionAt = (x, y) => {
+      const r = topSvg.getBoundingClientRect();
+      return [Math.min(1, Math.max(0, (x - r.left) / r.width)), Math.min(1, Math.max(0, (y - r.top) / r.height))];
+    };
+    const zoomBy = (f, fx = 0.5, fy = 0.5) => {
+      if (desk.dataset.view !== "county") return;
+      const c = current;
+      const w = c[2] / f, h = c[3] / f;
+      const next = clampBox([c[0] + fx * c[2] - fx * w, c[1] + fy * c[3] - fy * h, w, h]);
+      desk.classList.toggle("zoomed", next[2] < home()[2] - 0.01);
+      apply(next);
+    };
+    document.querySelectorAll("[data-mapzoom]").forEach((b) =>
+      b.addEventListener("click", () => {
+        const k = b.dataset.mapzoom;
+        if (k === "reset") { desk.classList.remove("zoomed"); apply(home().slice()); }
+        else zoomBy(k === "in" ? 1.5 : 1 / 1.5);
+      }),
+    );
+    // Ctrl/Cmd + wheel (and trackpad pinch, which browsers send as ctrl + wheel) zooms at the pointer;
+    // a plain wheel still scrolls the page.
+    map.addEventListener("wheel", (e) => {
+      if (desk.dataset.view !== "county" || !(e.ctrlKey || e.metaKey)) return;
+      e.preventDefault();
+      const [fx, fy] = fractionAt(e.clientX, e.clientY);
+      zoomBy(Math.exp(-e.deltaY * 0.004), fx, fy);
+    }, { passive: false });
+    map.addEventListener("dblclick", (e) => {
+      if (desk.dataset.view !== "county") return;
+      const [fx, fy] = fractionAt(e.clientX, e.clientY);
+      zoomBy(1.8, fx, fy);
+    });
+    let drag = null;
+    map.addEventListener("pointerdown", (e) => {
+      if (desk.dataset.view !== "county" || e.button !== 0 || !desk.classList.contains("zoomed")) return;
+      drag = { x: e.clientX, y: e.clientY, start: current.slice(), moved: false, id: e.pointerId };
+    });
+    window.addEventListener("pointermove", (e) => {
+      if (!drag || e.pointerId !== drag.id) return;
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (!drag.moved && Math.hypot(dx, dy) < 5) return;
+      if (!drag.moved) { drag.moved = true; desk.classList.add("dragging"); tip.hidden = true; }
+      const r = topSvg.getBoundingClientRect();
+      const s = drag.start;
+      apply(clampBox([s[0] - (dx * s[2]) / r.width, s[1] - (dy * s[3]) / r.height, s[2], s[3]]));
+    });
+    let draggedAt = 0;
+    window.addEventListener("pointerup", () => {
+      if (!drag) return;
+      if (drag.moved) draggedAt = performance.now();
+      drag = null;
+      desk.classList.remove("dragging");
+    });
+    // A drag should not also count as a click on whatever is under the pointer.
+    window.addEventListener("click", (ev) => {
+      if (performance.now() - draggedAt < 350) { ev.stopPropagation(); ev.preventDefault(); }
+    }, true);
+    // Leaving the county view puts the zoom back.
+    document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => desk.classList.remove("zoomed")));
 
     // Tooltip that follows the pointer over anything with a data-tip-title.
     map.addEventListener("pointermove", (e) => {
@@ -781,6 +864,66 @@ const describeTerm = (m: Member) =>
     font-size: 1.1rem;
   }
 
+  /* Zoom controls for the county map */
+  .map-tools {
+    position: absolute;
+    z-index: 4;
+    right: 0;
+    bottom: 150px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: 22rem;
+  }
+  .desk[data-view="region"] .map-tools {
+    display: none;
+  }
+  .map-tools button {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 8px 20px -14px rgb(0 0 0 / 0.5);
+  }
+  .map-tools button:hover {
+    border-color: var(--accent);
+  }
+  .map-tools .reset {
+    font-size: 0.9rem;
+  }
+  .desk:not(.zoomed) .map-tools .reset {
+    visibility: hidden;
+  }
+  .map-tools .hint {
+    flex-basis: 100%;
+    text-align: right;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .desk.zoomed .stage :global(.map) {
+    cursor: grab;
+  }
+  /* Zoomed in, the map fills its whole frame; fade the edges so it reads as a window onto the
+     county and stays clear of the supervisors above it. */
+  .desk.zoomed .stage :global(.plat) {
+    -webkit-mask-image: radial-gradient(ellipse 58% 52% at 50% 60%, #000 62%, transparent 100%);
+    mask-image: radial-gradient(ellipse 58% 52% at 50% 60%, #000 62%, transparent 100%);
+  }
+  .desk.dragging .stage :global(.map) {
+    cursor: grabbing;
+    user-select: none;
+  }
+
   /* On wide screens, slide the middle over so the open panel never covers it. */
   @media (min-width: 1900px) {
     .desk {
@@ -985,6 +1128,27 @@ const describeTerm = (m: Member) =>
     }
   }
 
+  /* The mayor's photo in a city panel: the same big photo as a supervisor's, set below the city name */
+  .hero.town-hero {
+    display: block;
+    margin: 14px -28px 8px;
+    height: max(220px, calc((100vh - 60px) * 0.34));
+    color: #fff;
+    text-decoration: none;
+  }
+  .town-hero:hover .hero-name {
+    text-decoration: underline;
+  }
+  .hero-name {
+    display: block;
+    font-size: 1.6rem;
+    line-height: 1.15;
+    text-shadow: 0 1px 12px rgb(0 0 0 / 0.35);
+  }
+  .town-hero .hero-seat {
+    display: block;
+    margin-bottom: 0;
+  }
   .lead-person {
     display: flex;
     gap: 14px;
@@ -1133,11 +1297,22 @@ const describeTerm = (m: Member) =>
   .hero :global(.hero-photo.has-photo) {
     padding: 0;
   }
+  /* The whole photo is shown (no cropping of faces); a blurred copy fills the frame behind it. */
   .hero :global(.hero-photo img) {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
+  }
+  .hero :global(.hero-photo img.main) {
+    object-fit: contain;
+    object-position: center top;
+  }
+  .hero :global(.hero-photo img.backdrop) {
     object-fit: cover;
-    object-position: center 22%;
+    filter: blur(24px) saturate(1.1);
+    transform: scale(1.15);
+    opacity: 0.85;
   }
   .hero-text {
     position: absolute;

@@ -5,11 +5,14 @@ import { photoOf, initials, type Person } from "../lib/data";
 interface Props {
   person: Person;
   class?: string;
+  /** For large frames: show the whole photo, with a soft blurred copy filling the space around it. */
+  backdrop?: boolean;
 }
-const { person, class: className = "avatar" } = Astro.props;
+const { person, class: className = "avatar", backdrop = false } = Astro.props;
 const photo = photoOf(person);
 ---
 
 <span class:list={[className, { "has-photo": photo }]} aria-hidden="true">
-  {photo ? <img src={photo.src} alt="" loading="lazy" decoding="async" /> : initials(person.name)}
+  {photo && backdrop && <img class="backdrop" src={photo.src} alt="" loading="lazy" decoding="async" />}
+  {photo ? <img class="main" src={photo.src} alt="" loading="lazy" decoding="async" /> : initials(person.name)}
 </span>
