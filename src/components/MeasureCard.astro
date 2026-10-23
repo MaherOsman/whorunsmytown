@@ -1,0 +1,273 @@
+---
+// One ballot measure: number, title, plain summary, what a yes and a no vote mean,
+// the cost estimate, and the outcome once results are recorded. Used on the
+// propositions page, city pages and the election archive.
+import { measureTypeLabel, originLabel, thresholdLabel, measureOutcome, getSource, type Measure } from "../lib/data";
+
+interface Props {
+  measure: Measure;
+  /** Hide the summary and yes/no lines behind a "What it did" toggle (used in the archive). */
+  collapsed?: boolean;
+  /** Heading level for the title, so pages keep a sensible outline. */
+  level?: 2 | 3;
+}
+const { measure: m, collapsed = false, level = 2 } = Astro.props;
+const local = !!m.jurisdiction;
+const name = local ? `Measure ${m.number}` : `Proposition ${m.number}`;
+const anchor = local ? `measure-${m.number.toLowerCase()}` : `prop-${m.number}`;
+const outcome = measureOutcome(m);
+const resultSource = m.result_source_id ? getSource(m.result_source_id) : undefined;
+const H = level === 2 ? "h2" : "h3";
+const meta = [
+  name,
+  local ? m.jurisdiction : measureTypeLabel[m.type] ?? m.type,
+  local && m.threshold ? thresholdLabel[m.threshold] : originLabel[m.origin],
+  local && m.origin === "petition" ? "Placed by voter petition" : undefined,
+].filter(Boolean);
+---
+
+<article class:list={["measure", { local, compact: collapsed }]} id={anchor} data-topic={m.topic}>
+  <header>
+    <span class:list={["badge", { long: m.number.length > 2 }]} aria-hidden="true">{m.number}</span>
+    <div class="head">
+      <H class="title">
+        <span class="sr">{name}: </span>
+        {m.title}
+      </H>
+      <p class="meta">{meta.join(" · ")}</p>
+    </div>
+    {
+      outcome && (
+        <span class:list={["outcome", outcome.passed ? "passed" : "failed"]}>
+          {outcome.label}
+          {!outcome.final && <span class="prelim"> (not final)</span>}
+        </span>
+      )
+    }
+  </header>
+
+  {
+    collapsed ? (
+      <details class="more">
+        <summary>What it does</summary>
+        <p class="summary">{m.summary}</p>
+        <div class="means">
+          <div class="yes">
+            <p class="label">A yes vote means</p>
+            <p>{m.yes_means}</p>
+          </div>
+          <div class="no">
+            <p class="label">A no vote means</p>
+            <p>{m.no_means}</p>
+          </div>
+        </div>
+        <p class="fiscal">
+          <span>Cost estimate</span> {m.fiscal_effect}
+        </p>
+        <p class="small links">
+          <a href={m.url} rel="noopener">{local ? `Impartial analysis of ${name}` : `Full text, analysis and arguments for Prop ${m.number}`}</a>
+          {resultSource && <a href={resultSource.url} rel="noopener">Official results</a>}
+        </p>
+      </details>
+    ) : (
+      <>
+        <p class="summary">{m.summary}</p>
+        <div class="means">
+          <div class="yes">
+            <p class="label">A yes vote means</p>
+            <p>{m.yes_means}</p>
+          </div>
+          <div class="no">
+            <p class="label">A no vote means</p>
+            <p>{m.no_means}</p>
+          </div>
+        </div>
+        <p class="fiscal">
+          <span>Cost estimate</span> {m.fiscal_effect}
+        </p>
+        <p class="small links">
+          <a href={m.url} rel="noopener">{local ? `Impartial analysis of ${name}` : `Full text, analysis and arguments for Prop ${m.number}`}</a>
+          {resultSource && <a href={resultSource.url} rel="noopener">Official results</a>}
+        </p>
+      </>
+    )
+  }
+</article>
+
+<style>
+  .measure {
+    padding: 22px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    scroll-margin-top: 80px;
+  }
+  .measure header {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .head {
+    flex: 1;
+    min-width: 0;
+  }
+  .badge {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 800;
+    font-size: 1.35rem;
+  }
+  .badge.long {
+    font-size: 0.95rem;
+  }
+  .local .badge {
+    background: var(--notice);
+    color: var(--notice-text);
+  }
+  .title {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.3;
+  }
+  h3.title {
+    font-size: 1.1rem;
+  }
+  .meta {
+    margin: 4px 0 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .outcome {
+    flex: none;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    white-space: nowrap;
+    border: 1px solid var(--line);
+  }
+  /* Passed and failed get equal visual weight: same shape, a filled vs. outlined marker. */
+  .outcome.passed {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  .outcome.failed {
+    background: var(--bg);
+    color: var(--text);
+  }
+  .prelim {
+    font-weight: 500;
+    opacity: 0.8;
+  }
+  .summary {
+    margin: 16px 0;
+  }
+  .means {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .means > div {
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    border: 1px solid var(--line);
+  }
+  .means .label {
+    margin: 0 0 6px;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 650;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .means .label::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    border: 2px solid var(--muted);
+  }
+  .yes .label::before {
+    background: var(--muted);
+  }
+  .means p {
+    margin: 0;
+  }
+  .fiscal {
+    margin: 14px 0 8px;
+    font-size: 0.93rem;
+  }
+  .fiscal span {
+    font-weight: 650;
+    margin-right: 4px;
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    margin: 6px 0 0;
+  }
+  .more {
+    margin-top: 8px;
+    padding-left: 56px;
+  }
+  /* Archive rows: tighter, with details tucked away */
+  .compact {
+    padding: 14px 18px;
+  }
+  .compact .badge {
+    width: 40px;
+    height: 40px;
+    font-size: 1.05rem;
+    border-radius: 11px;
+  }
+  .compact .badge.long {
+    font-size: 0.8rem;
+  }
+  .more summary {
+    cursor: pointer;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.93rem;
+  }
+  .sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  @media (max-width: 640px) {
+    .more {
+      padding-left: 0;
+    }
+    .means {
+      grid-template-columns: 1fr;
+    }
+    .measure {
+      padding: 18px;
+    }
+    .measure header {
+      flex-wrap: wrap;
+    }
+    .badge {
+      width: 44px;
+      height: 44px;
+      font-size: 1.1rem;
+    }
+    .title {
+      font-size: 1.1rem;
+    }
+  }
+</style>

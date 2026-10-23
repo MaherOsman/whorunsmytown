@@ -56,6 +56,17 @@ Santa Clara County sets the pattern the rest of the site follows. To add a count
 
 The landing map, the hover highlights for each district, the place page profiles (term end, next ballot year, committees) and the district map all appear automatically once those records exist.
 
+### After an election: recording results
+
+Each election has a permanent page at `/elections/<election id>/`. It previews the ballot beforehand and becomes the archive once results are in. Nothing is typed into the page; it reads the records:
+
+1. **Candidates.** In `candidacies.json`, change each `result` from `pending` to `won`, `lost` or `advanced` (moves on to a runoff), and add `votes` and `vote_percent`. Add the results page as a Source and list it in `source_ids`.
+2. **Winners' terms.** Add a new Term for each winner starting on swearing-in day. Set `end_date` on the term of anyone leaving.
+3. **Measures.** In `measures.json`, set `result` to `passed` or `failed`, add `yes_percent`, `result_source_id` (a Source for the official results page) and `result_final: true` once certified.
+4. **The election.** In `elections.json`, add `results_url`, `turnout_percent` if published, and `certified_date` when the county certifies. Until then the page says results are not final.
+
+The validator flags any election that has passed with results still marked `pending`.
+
 ## Folder layout
 
 ```
@@ -66,7 +77,8 @@ data/sample/     Example County and Sampleton, fictional places used to test the
 scripts/         Tools, starting with the validator
 src/pages/       One file per kind of page; Astro turns each into HTML
                  (index: landing map; [...place]: state, county and city pages;
-                 people/[id]: one official; propositions: statewide measures)
+                 people/[id]: one official; propositions: statewide and local
+                 measures; elections: the archive of past and upcoming elections)
 src/lib/data.ts  Loads the data and works out who sits on each body today
 src/components/  Reusable pieces such as a member card and the place outline
 src/layouts/     The frame around every page

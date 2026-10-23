@@ -47,7 +47,7 @@ export interface Source { id: Id; kind: string; title: string; publisher: string
 export interface District { id: Id; body_id: Id; name: string; number?: number; boundary_file?: string; source_ids?: Id[] }
 export interface Election {
   id: Id; name: string; date: string; kind: "primary" | "general" | "special" | "runoff"; place_id: Id;
-  voter_info_url?: string; source_ids: Id[];
+  voter_info_url?: string; source_ids: Id[]; certified_date?: string; results_url?: string; turnout_percent?: number;
 }
 export interface Candidacy {
   id: Id; election_id: Id; seat_id: Id; person_id: Id; ballot_designation?: string;
@@ -57,6 +57,8 @@ export interface Candidacy {
 export interface Measure {
   id: Id; election_id: Id; number: string; title: string; type: string; origin: "legislature" | "petition" | "local-body";
   summary: string; yes_means: string; no_means: string; fiscal_effect: string; topic?: string; url: string; source_ids: Id[];
+  jurisdiction?: string; place_id?: Id; threshold?: "majority" | "fifty-five-percent" | "two-thirds";
+  result?: "pending" | "passed" | "failed"; yes_percent?: number; result_source_id?: Id; result_final?: boolean;
 }
 export interface Assignment {
   id: Id; person_id: Id; organization: string; body_id?: Id; group: "committee" | "outside";
@@ -326,9 +328,35 @@ export function nextElection(place: Place, asOf = today): Election | undefined {
     .filter((e) => e.date >= asOf && chain.has(e.place_id))
     .sort((a, b) => a.date.localeCompare(b.date))[0];
 }
-/** Measures on an election's ballot, in ballot order. */
+const ballotOrder = (a: Measure, b: Measure) => {
+  const na = Number(a.number), nb = Number(b.number);
+  if (!isNaN(na) && !isNaN(nb)) return na - nb;
+  // Lettered local measures: the regional one (RTM) first, then A, B, C ...
+  return (b.number.length - a.number.length) || a.number.localeCompare(b.number);
+};
+/** Statewide propositions on an election's ballot, in ballot order. */
 export const measuresFor = (electionId: Id) =>
-  measures.filter((m) => m.election_id === electionId).sort((a, b) => Number(a.number) - Number(b.number) || a.number.localeCompare(b.number));
+  measures.filter((m) => m.election_id === electionId && !m.jurisdiction).sort(ballotOrder);
+/** Local measures (city, county, school and special districts) on an election's ballot, in ballot order. */
+export const localMeasuresFor = (electionId: Id) =>
+  measures.filter((m) => m.election_id === electionId && m.jurisdiction).sort(ballotOrder);
+/** Local measures that belong to one place on this site. */
+export const measuresForPlace = (placeId: Id) =>
+  measures.filter((m) => m.place_id === placeId).sort((a, b) => b.election_id.localeCompare(a.election_id) || ballotOrder(a, b));
+export const thresholdLabel: Record<string, string> = {
+  majority: "Passes with more than 50% yes",
+  "fifty-five-percent": "Needs 55% yes to pass",
+  "two-thirds": "Needs two-thirds (66.7%) yes to pass",
+};
+/** "Passed, 58.2% yes" style outcome, or undefined while pending. */
+export function measureOutcome(m: Measure) {
+  if (!m.result || m.result === "pending") return undefined;
+  return {
+    passed: m.result === "passed",
+    label: `${m.result === "passed" ? "Passed" : "Failed"}${m.yes_percent !== undefined ? `, ${m.yes_percent}% yes` : ""}`,
+    final: m.result_final === true,
+  };
+}
 export const measureTypeLabel: Record<string, string> = {
   "initiative-statute": "Initiative statute",
   "initiative-constitutional-amendment": "Initiative constitutional amendment",

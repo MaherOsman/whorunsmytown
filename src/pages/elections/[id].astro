@@ -1,0 +1,360 @@
+---
+// One election, kept as a permanent record: who ran for the seats we track and who won,
+// how every proposition and local measure turned out, and what each one did.
+// Before Election Day the same page works as a preview of the ballot.
+import Base from "../../layouts/Base.astro";
+import MeasureCard from "../../components/MeasureCard.astro";
+import Face from "../../components/Face.astro";
+import {
+  elections, candidacies, seats, bodies, terms, people, getPlace, getSource, measuresFor, localMeasuresFor, measureOutcome,
+  personUrl, placeUrl, formatDay, formatDate, today, type Election, type Measure,
+} from "../../lib/data";
+
+export function getStaticPaths() {
+  return elections.map((election) => ({ params: { id: election.id }, props: { election } }));
+}
+const { election } = Astro.props as { election: Election };
+const place = getPlace(election.place_id);
+const year = election.date.slice(0, 4);
+
+// Where the election stands.
+const daysSince = Math.round((Date.parse(today) - Date.parse(election.date)) / 864e5);
+const status =
+  daysSince < 0 ? "upcoming" : election.certified_date ? "certified" : daysSince <= 45 ? "counting" : "final";
+
+// Races for the seats we track, grouped by body, each seat's candidates by votes.
+const mine = candidacies.filter((c) => c.election_id === election.id);
+const seatIds = [...new Set(mine.map((c) => c.seat_id))];
+const personById = new Map(people.map((p) => [p.id, p]));
+const races = seatIds
+  .map((id) => {
+    const seat = seats.find((s) => s.id === id)!;
+    const entries = mine
+      .filter((c) => c.seat_id === id)
+      .map((c) => {
+        // Who already held this seat when the election happened.
+        const incumbent = terms.some((t) => t.person_id === c.person_id && t.seat_id === id && t.start_date <= election.date && (t.end_date === null || t.end_date > election.date));
+        return { c, person: personById.get(c.person_id)!, incumbent };
+      })
+      .sort((a, b) => (b.c.votes ?? 0) - (a.c.votes ?? 0) || a.person.name.localeCompare(b.person.name));
+    return { seat, entries };
+  })
+  .sort((a, b) => a.seat.title.localeCompare(b.seat.title, "en", { numeric: true }));
+const byBody = bodies
+  .map((b) => ({ body: b, place: getPlace(b.place_id), races: races.filter((r) => r.seat.body_id === b.id) }))
+  .filter((g) => g.races.length > 0);
+
+const winners = mine.filter((c) => c.result === "won");
+const newFaces = races.flatMap((r) => r.entries.filter((e) => e.c.result === "won" && !e.incumbent).map((e) => ({ ...e, seat: r.seat })));
+const runoffs = races.filter((r) => r.entries.some((e) => e.c.result === "advanced"));
+
+const statewide = measuresFor(election.id);
+const local = localMeasuresFor(election.id);
+const tally = (list: Measure[]) => {
+  const o = list.map(measureOutcome).filter(Boolean);
+  return { passed: o.filter((x) => x!.passed).length, failed: o.filter((x) => !x!.passed).length, pending: list.length - o.length };
+};
+const st = tally(statewide);
+const lt = tally(local);
+const jurisdictions = [...new Set(local.map((m) => m.jurisdiction!))].sort((a, b) =>
+  /counties/i.test(a) ? -1 : /counties/i.test(b) ? 1 : a.localeCompare(b),
+);
+
+const resultLabel: Record<string, string> = { won: "Won", lost: "Lost", advanced: "Advanced to runoff", withdrawn: "Withdrew", pending: "On the ballot" };
+const srcIds = [...new Set([...election.source_ids, ...mine.flatMap((c) => c.source_ids)])];
+const srcs = srcIds.map((id) => getSource(id)).filter(Boolean);
+---
+
+<Base title={`${election.name}, ${formatDate(election.date)}`} description={`Results and ballot for the ${election.name} on ${formatDate(election.date)}.`}>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> / <a href="/elections/">Elections</a> / {year}
+  </nav>
+
+  <h1>{election.name}</h1>
+  <p class="lede">{formatDay(election.date)}, {year}{place ? ` · ${place.name}` : ""}</p>
+
+  <p class:list={["status", status]}>
+    {status === "upcoming" && <>This election hasn't happened yet. Below is what's on the ballot; results will appear here after the count.</>}
+    {status === "counting" && <>Votes are still being counted. Results below are not final until the county certifies them.</>}
+    {status === "certified" && <>Official results, certified {formatDate(election.certified_date!)}.</>}
+    {status === "final" && <>Final results as reported by the official sources linked below.</>}
+    {election.results_url && <> <a href={election.results_url} rel="noopener">Official results</a></>}
+    {election.voter_info_url && status === "upcoming" && <> <a href={election.voter_info_url} rel="noopener">Find your ballot</a></>}
+  </p>
+
+  <ul class="summary-tiles">
+    {races.length > 0 && (
+      <li>
+        <strong>{status === "upcoming" ? races.length : winners.length}</strong>
+        <span>{status === "upcoming" ? "seats we track on the ballot" : `seat${winners.length === 1 ? "" : "s"} decided`}</span>
+      </li>
+    )}
+    {runoffs.length > 0 && status !== "upcoming" && (
+      <li>
+        <strong>{runoffs.length}</strong>
+        <span>going to a runoff</span>
+      </li>
+    )}
+    {statewide.length > 0 && (
+      <li>
+        <strong>{statewide.length}</strong>
+        <span>
+          statewide propositions{st.pending < statewide.length ? `: ${st.passed} passed, ${st.failed} failed` : ""}
+        </span>
+      </li>
+    )}
+    {local.length > 0 && (
+      <li>
+        <strong>{local.length}</strong>
+        <span>local measures{lt.pending < local.length ? `: ${lt.passed} passed, ${lt.failed} failed` : ""}</span>
+      </li>
+    )}
+    {election.turnout_percent !== undefined && (
+      <li>
+        <strong>{election.turnout_percent}%</strong>
+        <span>of registered voters voted</span>
+      </li>
+    )}
+  </ul>
+
+  {
+    newFaces.length > 0 && (
+      <section>
+        <h2>New to office</h2>
+        <p class="muted small">Winners who did not already hold the seat.</p>
+        <ul class="faces">
+          {newFaces.map((f) => (
+            <li>
+              <a href={personUrl(f.person)}>
+                <Face person={f.person} class="avatar" />
+                <span>
+                  <strong>{f.person.name}</strong>
+                  <span class="muted small">{f.seat.title}</span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    byBody.map((g) => (
+      <section>
+        <h2>{g.body.name}</h2>
+        <div class="races">
+          {g.races.map((r) => (
+            <div class="race">
+              <h3>{r.seat.title}</h3>
+              <ul>
+                {r.entries.map((e) => (
+                  <li class:list={[e.c.result]}>
+                    <a href={personUrl(e.person)}>{e.person.name}</a>
+                    {e.incumbent && <span class="muted small"> incumbent</span>}
+                    <span class="res">
+                      {e.c.vote_percent !== undefined && <span class="pct">{e.c.vote_percent}%</span>}
+                      <span class="tag">{e.c.unopposed && e.c.result === "won" ? "Won, unopposed" : resultLabel[e.c.result]}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        {g.place && <p class="small"><a href={placeUrl(g.place)}>Who serves on the {g.body.name} today</a></p>}
+      </section>
+    ))
+  }
+
+  {
+    statewide.length > 0 && (
+      <section>
+        <h2>Statewide propositions</h2>
+        <div class="measures">{statewide.map((m) => <MeasureCard measure={m} collapsed level={3} />)}</div>
+      </section>
+    )
+  }
+
+  {
+    local.length > 0 && (
+      <section>
+        <h2>Local measures</h2>
+        {jurisdictions.map((j) => (
+          <div class="jur">
+            <h3 class="jur-name">{j}</h3>
+            <div class="measures">
+              {local.filter((m) => m.jurisdiction === j).map((m) => <MeasureCard measure={m} collapsed level={3} />)}
+            </div>
+          </div>
+        ))}
+      </section>
+    )
+  }
+
+  {
+    races.length === 0 && statewide.length === 0 && local.length === 0 && (
+      <p class="empty">Nothing from this election is on record yet.</p>
+    )
+  }
+
+  <p class="muted small sources">
+    Sources:{" "}
+    {srcs.map((s, i) => (
+      <>
+        {i > 0 && "; "}
+        <a href={s!.url} rel="noopener">{s!.title}</a> ({s!.publisher})
+      </>
+    ))}
+    . Measure sources are linked on each measure.
+  </p>
+</Base>
+
+<style>
+  .lede {
+    font-size: 1.1rem;
+    color: var(--muted);
+    margin-top: -6px;
+  }
+  .status {
+    padding: 12px 16px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--line);
+    background: var(--surface);
+  }
+  .status.upcoming,
+  .status.counting {
+    background: var(--notice);
+    color: var(--notice-text);
+    border-color: transparent;
+  }
+  .status a {
+    margin-left: 6px;
+  }
+  .summary-tiles {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 8px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+  }
+  .summary-tiles li {
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .summary-tiles strong {
+    font-size: 1.6rem;
+    line-height: 1.1;
+  }
+  .summary-tiles span {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  section {
+    margin-top: 32px;
+  }
+  .faces {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 10px;
+  }
+  .faces a {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+  }
+  .faces a > span {
+    display: flex;
+    flex-direction: column;
+  }
+  .races {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    gap: 12px;
+  }
+  .race {
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .race h3 {
+    margin: 0 0 8px;
+    font-size: 1rem;
+  }
+  .race ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .race li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 8px;
+    padding: 7px 0;
+    border-top: 1px solid var(--line);
+  }
+  .race li.lost,
+  .race li.withdrawn {
+    color: var(--muted);
+  }
+  .race li.lost a {
+    color: var(--muted);
+  }
+  .res {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+  }
+  .pct {
+    font-variant-numeric: tabular-nums;
+  }
+  .tag {
+    font-size: 0.8rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+  }
+  .won .tag {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  .advanced .tag {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-color: transparent;
+  }
+  .measures {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .jur {
+    margin-top: 18px;
+  }
+  .jur-name {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+  .sources {
+    margin-top: 32px;
+  }
+</style>

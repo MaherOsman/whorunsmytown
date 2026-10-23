@@ -534,5 +534,21 @@
     "publisher": "Wikimedia Commons",
     "url": "https://commons.wikimedia.org/wiki/File:Otto_Lee_(cropped).jpg",
     "retrieved": "2026-10-23"
+  },
+  {
+    "id": "src-scc-rov-local-measures-2026",
+    "kind": "official-website",
+    "title": "List of Local Measures, November 3, 2026",
+    "publisher": "Santa Clara County Registrar of Voters",
+    "url": "https://vote.santaclaracounty.gov/list-local-measures-4",
+    "retrieved": "2026-10-23"
+  },
+  {
+    "id": "src-lnm-scc-measures-2026",
+    "kind": "news",
+    "title": "Santa Clara County, November 3, 2026",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/santa-clara-november-3-2026/",
+    "retrieved": "2026-10-23"
   }
 ]

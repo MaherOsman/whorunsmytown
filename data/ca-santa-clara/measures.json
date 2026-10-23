@@ -16,7 +16,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-2",
@@ -35,7 +36,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-3",
@@ -54,7 +56,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-4",
@@ -73,7 +76,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-5",
@@ -92,7 +96,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-37",
@@ -111,7 +116,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-38",
@@ -130,7 +136,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-39",
@@ -149,7 +156,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-40",
@@ -168,7 +176,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-41",
@@ -187,7 +196,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-42",
@@ -206,7 +216,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-43",
@@ -225,7 +236,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-44",
@@ -244,7 +256,8 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-23",
+    "result": "pending"
   },
   {
     "id": "ca-2026-prop-45",
@@ -263,6 +276,459 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
+    "last_verified": "2026-10-23",
+    "result": "pending"
+  },
+  {
+    "id": "scc-2026-11-measure-rtm",
+    "election_id": "ca-2026-11-03-general",
+    "number": "RTM",
+    "title": "Connect Bay Area transit measure",
+    "type": "local",
+    "origin": "petition",
+    "jurisdiction": "Public Transit Revenue Measure District (Alameda, Contra Costa, San Francisco, San Mateo and Santa Clara counties)",
+    "threshold": "majority",
+    "summary": "Adds a sales tax for 14 years to fund public transit and road repairs across five Bay Area counties: 0.5% in Alameda, Contra Costa, San Mateo and Santa Clara counties, and 1% in San Francisco.",
+    "yes_means": "The 14-year transit sales tax would take effect in all five counties.",
+    "no_means": "The transit sales tax would not take effect.",
+    "fiscal_effect": "Estimated to raise about $980 million a year across the five counties.",
+    "topic": "transportation",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/public-transit-revenue-measure-district_ia_final-v1_redacted.pdf?VersionId=TbIVC.CrPBgVjFsTCN79UCBLbXA81Cuy",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-a",
+    "election_id": "ca-2026-11-03-general",
+    "number": "A",
+    "title": "Make the city treasurer an appointed position",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Morgan Hill",
+    "place_id": "ca-morgan-hill",
+    "threshold": "majority",
+    "summary": "Asks whether Morgan Hill's City Treasurer should be appointed instead of elected by voters.",
+    "yes_means": "The City Treasurer would become an appointed position instead of an elected one.",
+    "no_means": "The City Treasurer would stay an elected position.",
+    "fiscal_effect": "The ballot question does not state a cost.",
+    "topic": "governance",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-a-city-of-morgan-hill-city-treasurer-ia_08-18-2026_redacted.pdf?VersionId=mTJIuz4UVVSs4UnPLrbcfAeLpwQOq_FK",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-b",
+    "election_id": "ca-2026-11-03-general",
+    "number": "B",
+    "title": "Raise the hotel tax",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Gilroy",
+    "place_id": "ca-gilroy",
+    "threshold": "majority",
+    "summary": "Raises Gilroy's transient occupancy tax, paid by hotel and lodging guests, from 9% to as much as 13%, with the exact rate set by the City Council. Includes annual independent audits and stays in place until voters end it.",
+    "yes_means": "Gilroy could raise its hotel tax from 9% up to 13%.",
+    "no_means": "Gilroy's hotel tax would stay at 9%.",
+    "fiscal_effect": "Estimated at about $700,000 a year, paid by hotel and lodging guests.",
+    "topic": "budget",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-b-city-of-gilroy_ia_8.7.26_redacted.pdf?VersionId=7XiKfX17ZSRj5ai0wLH64KNsqzxW_Zvm",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-c",
+    "election_id": "ca-2026-11-03-general",
+    "number": "C",
+    "title": "Charter change for public works contracts",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Santa Clara",
+    "place_id": "ca-santa-clara",
+    "threshold": "majority",
+    "summary": "Changes Santa Clara's charter rules for public works contracts. Sets $250,000 as the amount above which the City Council must approve contracts and formal bidding is required, keeps awarding standard contracts to the lowest responsive and responsible bidder, and allows \"best value\" contracting.",
+    "yes_means": "The charter's public works contracting rules would change as described, including the $250,000 threshold and allowing best-value contracts.",
+    "no_means": "The charter's current public works contracting rules would stay the same.",
+    "fiscal_effect": "The ballot question does not state a cost.",
+    "topic": "infrastructure",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/meaure-c-city-of-santa-clara-public-works-impartial-analysis_08072026_redacted.pdf?VersionId=_vbcPTy9CR3BaxGxQYH9QtqijQ_sF3bL",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-d",
+    "election_id": "ca-2026-11-03-general",
+    "number": "D",
+    "title": "Voter approval for selling or leasing downtown parking plazas",
+    "type": "local",
+    "origin": "petition",
+    "jurisdiction": "City of Los Altos",
+    "place_id": "ca-los-altos",
+    "threshold": "majority",
+    "summary": "A citizen initiative that bars the city from selling, leasing, transferring or declaring surplus any of the ten downtown parking plazas without approval from a majority of voters. Two plazas could be developed for affordable housing without a vote.",
+    "yes_means": "The city would need voter approval to sell, lease or give up any of the ten downtown parking plazas, except two that could be used for affordable housing.",
+    "no_means": "The City Council could keep deciding what to do with the downtown parking plazas without a citywide vote.",
+    "fiscal_effect": "The ballot question does not state a cost.",
+    "topic": "infrastructure",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-d-city-of-los-altos-ia-08-18-2026_redacted.pdf?VersionId=XrX.nePE_qdiz_JRkVxctYHfM_7pelnZ",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-e",
+    "election_id": "ca-2026-11-03-general",
+    "number": "E",
+    "title": "Charter changes to update city rules",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Mountain View",
+    "place_id": "ca-mountain-view",
+    "threshold": "majority",
+    "summary": "Updates Mountain View's charter, including gender-neutral wording, giving the council 60 days instead of 30 to fill a council vacancy, and ending the requirement to read ordinances and resolutions in full.",
+    "yes_means": "The charter updates would take effect, including the longer time to fill a council vacancy.",
+    "no_means": "The charter would stay as it is.",
+    "fiscal_effect": "The ballot question does not state a cost.",
+    "topic": "governance",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-e-city-of-mountain-view-ia_charter_07-16-2026_redacted.pdf?VersionId=AX25FETrYQ.b_GefKxGABRqSerE74cOd",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-f",
+    "election_id": "ca-2026-11-03-general",
+    "number": "F",
+    "title": "Raise the hotel tax",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Mountain View",
+    "place_id": "ca-mountain-view",
+    "threshold": "majority",
+    "summary": "Raises Mountain View's transient occupancy tax, paid by hotel and short-term rental guests, from 10% to as much as 15%, until voters end it, with independent audits. The money goes to general city services; the ballot question lists streets, police, fire, 911, affordable housing and parks.",
+    "yes_means": "Mountain View could raise its hotel and short-term rental tax from 10% up to 15%.",
+    "no_means": "The tax would stay at 10%.",
+    "fiscal_effect": "Up to about $5.2 million a year, paid by hotel and short-term rental guests.",
+    "topic": "budget",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-f-city-of-mountain-view-tot-ia07-16-2026_redacted.pdf?VersionId=_fU6E.scTxBoTQBBx_XXrlxN0X0ISHaj",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-g",
+    "election_id": "ca-2026-11-03-general",
+    "number": "G",
+    "title": "Charter change for public works contracting",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Sunnyvale",
+    "place_id": "ca-sunnyvale",
+    "threshold": "majority",
+    "summary": "Changes Sunnyvale's charter so the City Council can adopt an ordinance allowing any purchasing or contracting method that state law permits for public works projects, plus small wording changes.",
+    "yes_means": "The council could allow any public works contracting method that state law permits.",
+    "no_means": "Sunnyvale's current charter rules for public works contracting would stay.",
+    "fiscal_effect": "The ballot question does not state a cost.",
+    "topic": "infrastructure",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-g-city-of-sunnyvale_charter-amendment-ia_08-18-2026_redacted.pdf?VersionId=2FIpf3MHgfhEG7rneDG2smFwbjLrc5SX",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-h",
+    "election_id": "ca-2026-11-03-general",
+    "number": "H",
+    "title": "City manager's authority to settle claims",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Sunnyvale",
+    "place_id": "ca-sunnyvale",
+    "threshold": "majority",
+    "summary": "Lets the City Council set, by ordinance, the most the City Manager can approve to settle legal claims against the city, instead of the current $50,000 limit from state law, unchanged since 1989. The council would still approve larger settlements.",
+    "yes_means": "The City Council would set the City Manager's settlement limit by ordinance.",
+    "no_means": "The City Manager's settlement limit would stay at $50,000.",
+    "fiscal_effect": "The ballot question does not state a cost.",
+    "topic": "governance",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-h-city-of-sunnyvale_charter-amendment_city-manager-settlement-ia_08-18-2026_redacted.pdf?VersionId=u0NQH_OffrKMK0muimLYT_.EANViwaMs",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-i",
+    "election_id": "ca-2026-11-03-general",
+    "number": "I",
+    "title": "How long an appointed council member serves",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Sunnyvale",
+    "place_id": "ca-sunnyvale",
+    "threshold": "majority",
+    "summary": "When someone is appointed to fill a council vacancy, they would serve until a successor is elected at the next regular city election in November of an even-numbered year, rather than an earlier election that could be combined with a statewide one.",
+    "yes_means": "An appointed council member would serve until the next regular November city election.",
+    "no_means": "Current rules on when an appointee's replacement is elected would stay.",
+    "fiscal_effect": "The ballot question does not state a cost.",
+    "topic": "governance",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-i-city-of-sunnyvale_charter-amendment-appointed-incumbent-to-serve-ia_08-18-2026_redacted.pdf?VersionId=imvy7ZqTTofyfOsTOOMxSr3kVQoj46UK",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-j",
+    "election_id": "ca-2026-11-03-general",
+    "number": "J",
+    "title": "Half-cent sales tax for city services",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Palo Alto",
+    "place_id": "ca-palo-alto",
+    "threshold": "majority",
+    "summary": "Adds a 0.5% sales tax in Palo Alto until voters end it, for general city services. The ballot question lists repairs to Cubberley Community Center, streets, downtown upkeep and disaster preparedness, with published audits.",
+    "yes_means": "Palo Alto would add a 0.5% sales tax.",
+    "no_means": "Palo Alto would not add the sales tax.",
+    "fiscal_effect": "About $15.6 million a year.",
+    "topic": "budget",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-j_city-of-palo-alto_transactions-and-use-tax_ia_redacted.pdf?VersionId=p7XgaCyq8nw9nJKnRGkOCZx7QMfAXfBX",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-k",
+    "election_id": "ca-2026-11-03-general",
+    "number": "K",
+    "title": "Update the business tax",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "City of Milpitas",
+    "place_id": "ca-milpitas",
+    "threshold": "majority",
+    "summary": "Replaces Milpitas's 50-year-old business tax with a new structure: every business pays an annual flat rate, and larger businesses also pay 0.025% to 0.035% of gross receipts. Smaller businesses would pay less than larger ones.",
+    "yes_means": "Milpitas's business tax would change to the new flat rate plus gross-receipts structure.",
+    "no_means": "Milpitas's current business tax would stay.",
+    "fiscal_effect": "About $3 million a year.",
+    "topic": "budget",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-k-city-of-milpitas-ia-20260818_redacted.pdf?VersionId=kA9GJeyV15SUui1pbwtsvqP05mEhCD0K",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-l",
+    "election_id": "ca-2026-11-03-general",
+    "number": "L",
+    "title": "Voter approval to rezone parks and open space",
+    "type": "local",
+    "origin": "petition",
+    "jurisdiction": "City of Cupertino",
+    "place_id": "ca-cupertino",
+    "threshold": "majority",
+    "summary": "Amends Cupertino's General Plan so that rezoning parks, parkland or open space for homes, businesses or industry, or proposing such development there, would have to go to voters and win two-thirds approval at the next general election.",
+    "yes_means": "Rezoning or developing parks and open space would need two-thirds voter approval.",
+    "no_means": "The City Council would keep its current authority over rezoning parks and open space.",
+    "fiscal_effect": "The ballot question does not state a cost.",
+    "topic": "parks-and-recreation",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-l-cupertino-initiative-ordinance-amendment-impartial-analysis_redacted.pdf?VersionId=KRVrrYaLOec9VgWpYSX.nmjosKv9r0dI",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-m",
+    "election_id": "ca-2026-11-03-general",
+    "number": "M",
+    "title": "School bonds",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "Gilroy Unified School District",
+    "threshold": "fifty-five-percent",
+    "summary": "Lets Gilroy Unified borrow $295 million through bonds for school facilities, with annual audits. The ballot question says none of the money can go to teacher or administrator salaries.",
+    "yes_means": "Gilroy Unified could issue $295 million in school bonds, repaid by property owners in the district.",
+    "no_means": "The district could not issue these bonds.",
+    "fiscal_effect": "About $59 per $100,000 of assessed property value a year, raising about $18.3 million a year while bonds are outstanding.",
+    "topic": "schools",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-m-impartial-analysis-gilroy-unified_redacted.pdf?VersionId=scFxKaSFWmw__kvplf8DbZI0FCWlXCZh",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-n",
+    "election_id": "ca-2026-11-03-general",
+    "number": "N",
+    "title": "School bonds",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "Los Gatos-Saratoga Union High School District",
+    "threshold": "fifty-five-percent",
+    "summary": "Lets the district borrow $321 million through bonds for facilities at Los Gatos High and Saratoga High, with oversight and annual audits.",
+    "yes_means": "The district could issue $321 million in school bonds, repaid by property owners in the district.",
+    "no_means": "The district could not issue these bonds.",
+    "fiscal_effect": "About $30 per $100,000 of assessed property value a year, raising about $23 million a year while bonds are outstanding.",
+    "topic": "schools",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/ia-measure-n-lg-saratoga-union-hsd-bonds-stamped_redacted.pdf?VersionId=sGpQcuU_H2eGu3tXHIzgxBwlNbeQR1sm",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-o",
+    "election_id": "ca-2026-11-03-general",
+    "number": "O",
+    "title": "Parcel tax for schools",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "Alum Rock Union Elementary School District",
+    "threshold": "two-thirds",
+    "summary": "Replaces the district's current parcel tax with a $310-per-parcel tax for seven years, with exemptions for seniors. The money supports students with disabilities, academics, teacher recruitment and students without stable housing.",
+    "yes_means": "The district would collect a $310-per-parcel tax for seven years.",
+    "no_means": "The new parcel tax would not take effect.",
+    "fiscal_effect": "About $6.5 million a year.",
+    "topic": "schools",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/ia-measure-o-alum-rock-union-esd-parcel-tax-stamped_redacted.pdf?VersionId=PmLkocwbXMETRl7Qw2_7KeYkws3_yp2Q",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-p",
+    "election_id": "ca-2026-11-03-general",
+    "number": "P",
+    "title": "School bonds",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "Alum Rock Union Elementary School District",
+    "threshold": "fifty-five-percent",
+    "summary": "Lets the district borrow $100 million through bonds to repair roofs and plumbing, replace heating and cooling systems, and upgrade emergency communication and security. The ballot question says current tax rates would not increase.",
+    "yes_means": "The district could issue $100 million in school bonds, repaid by property owners in the district.",
+    "no_means": "The district could not issue these bonds.",
+    "fiscal_effect": "Average levies below $26 per $100,000 of assessed property value, raising about $6.3 million a year while bonds are outstanding.",
+    "topic": "schools",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/alum-rock-union-esd-bond-measure-ia-nov-26-to-rov-final_redacted.pdf?VersionId=wHC3Gme81VWm0wm_ZojVC4k1MGKwVRah",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-q",
+    "election_id": "ca-2026-11-03-general",
+    "number": "Q",
+    "title": "Parcel tax for schools",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "Cambrian School District",
+    "threshold": "two-thirds",
+    "summary": "A $148-per-parcel tax for eight years, adjusted each year for inflation, with exemptions for seniors. The money goes to core academics, teacher recruitment and class sizes.",
+    "yes_means": "The district would collect a $148-per-parcel tax for eight years.",
+    "no_means": "The parcel tax would not take effect.",
+    "fiscal_effect": "About $1 million a year.",
+    "topic": "schools",
+    "url": "https://vote.santaclaracounty.gov/list-local-measures-4",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-r",
+    "election_id": "ca-2026-11-03-general",
+    "number": "R",
+    "title": "Parcel tax for schools",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "Orchard School District",
+    "threshold": "two-thirds",
+    "summary": "A parcel tax of 4 cents per square foot of building, capped at $89 for homes and $7,500 for other properties, for eight years starting July 1, 2027, with exemptions for seniors and audits. The money supports science, technology, engineering, arts and math, and visual and performing arts.",
+    "yes_means": "The district would collect the parcel tax for eight years.",
+    "no_means": "The parcel tax would not take effect.",
+    "fiscal_effect": "About $1.4 million a year.",
+    "topic": "schools",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-r-orchard-school-district-parcel-tax-ia-redacted-20260818.pdf?VersionId=OxQ5w3LdKR5wiJMFVOX5sGPFd78K1LMo",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
+    "last_verified": "2026-10-23"
+  },
+  {
+    "id": "scc-2026-11-measure-s",
+    "election_id": "ca-2026-11-03-general",
+    "number": "S",
+    "title": "Term limits for district directors",
+    "type": "local",
+    "origin": "local-body",
+    "jurisdiction": "El Camino Healthcare District",
+    "threshold": "majority",
+    "summary": "Changes the district's bylaws so a director can serve no more than four four-year terms.",
+    "yes_means": "El Camino Healthcare District directors would be limited to four four-year terms.",
+    "no_means": "There would be no term limit for the district's directors.",
+    "fiscal_effect": "The ballot question does not state a cost.",
+    "topic": "public-health",
+    "url": "https://files.santaclaracounty.gov/exjcpb1296/2026-08/measure-s-el-camino-healthcare-district-term-limit-ia-redacted-20260818.pdf?VersionId=xmPSrlttoIZIT1LZ.IX2_wKliVkdpmT3",
+    "source_ids": [
+      "src-scc-rov-local-measures-2026",
+      "src-lnm-scc-measures-2026"
+    ],
+    "result": "pending",
     "last_verified": "2026-10-23"
   }
 ]

@@ -6,11 +6,12 @@ import Base from "../layouts/Base.astro";
 import MemberCard from "../components/MemberCard.astro";
 import OfficialProfile from "../components/OfficialProfile.astro";
 import Face from "../components/Face.astro";
+import MeasureCard from "../components/MeasureCard.astro";
 import Outline from "../components/Outline.astro";
 import ElectionPill from "../components/ElectionPill.astro";
 import {
   places, placeSlug, placeUrl, ancestry, childPlaces, bodiesOfPlace, getBody, getSource, governance,
-  placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, seatStatus, termEnd, type Place,
+  placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, seatStatus, termEnd, measuresForPlace, localMeasuresFor, getElection, type Place,
 } from "../lib/data";
 
 export function getStaticPaths() {
@@ -30,6 +31,11 @@ const races = main && upcoming ? racesFor(main, upcoming.date.slice(0, 4)) : [];
 const onBallot = races
   .map((r) => ({ ...r, entries: r.entries.filter((e) => e.election.id === upcoming?.id) }))
   .filter((r) => r.entries.length > 0);
+// This place's own local measures, newest election first; and for a county, how many local measures its voters have.
+const placeMeasures = measuresForPlace(place.id);
+const measureElection = placeMeasures[0] && getElection(placeMeasures[0].election_id);
+const currentMeasures = placeMeasures.filter((m) => m.election_id === measureElection?.id);
+const countyMeasureCount = place.type === "county" && upcoming ? localMeasuresFor(upcoming.id).length : 0;
 const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.entries.filter((e) => e.election.id !== upcoming?.id) ?? [];
 ---
 
@@ -187,6 +193,34 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
   }
 
   {
+    currentMeasures.length > 0 && measureElection && (
+      <section id="measures">
+        <h2>
+          {measureElection.date >= today ? "On the" : "Decided on the"} {formatDate(measureElection.date)} ballot: local measures
+        </h2>
+        <p class="muted">
+          Only {place.name} voters decide {currentMeasures.length === 1 ? "this measure" : "these measures"}. Summaries follow the
+          county's impartial analysis. <a href="/propositions/">Statewide propositions and other local measures</a>
+        </p>
+        <div class="measure-list">{currentMeasures.map((m) => <MeasureCard measure={m} level={3} />)}</div>
+      </section>
+    )
+  }
+
+  {
+    countyMeasureCount > 0 && upcoming && (
+      <section>
+        <h2>Local measures on the {formatDate(upcoming.date)} ballot</h2>
+        <p>
+          Voters in {place.name} decide <a href="/propositions/#cities">{countyMeasureCount} local measures</a> for cities,
+          school districts and special districts, on top of the statewide propositions. Which ones you see depends on where
+          you live.
+        </p>
+      </section>
+    )
+  }
+
+  {
     otherBodies.map((b) => {
       const g = governance(b);
       return (
@@ -227,6 +261,12 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
     gap: 12px;
     padding: 8px 0;
     border-bottom: 1px solid var(--line);
+  }
+  .measure-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 12px;
   }
   .plain {
     list-style: none;

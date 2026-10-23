@@ -5,27 +5,127 @@
   "description": "A ballot measure (proposition) in one election. Titles are the official ballot titles; summaries and the yes/no meanings follow the official voter guide in plain words, with no recommendation.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "election_id", "number", "title", "type", "origin", "summary", "yes_means", "no_means", "fiscal_effect", "url", "source_ids", "last_verified"],
+  "required": [
+    "id",
+    "election_id",
+    "number",
+    "title",
+    "type",
+    "origin",
+    "summary",
+    "yes_means",
+    "no_means",
+    "fiscal_effect",
+    "url",
+    "source_ids",
+    "last_verified"
+  ],
   "properties": {
-    "id": { "$ref": "common.schema.json#/$defs/id" },
-    "election_id": { "$ref": "common.schema.json#/$defs/id" },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "election_id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
     "number": {
       "description": "The measure's number or letter as printed on the ballot: \"1\", \"43\", \"A\".",
       "type": "string",
       "pattern": "^[0-9A-Z]{1,4}$"
     },
-    "title": { "description": "The official ballot title, in sentence case.", "type": "string", "minLength": 1 },
-    "type": {
-      "enum": ["initiative-statute", "initiative-constitutional-amendment", "initiative-constitutional-amendment-and-statute", "legislative-statute", "legislative-constitutional-amendment", "bond", "referendum", "local"]
+    "title": {
+      "description": "The official ballot title, in sentence case.",
+      "type": "string",
+      "minLength": 1
     },
-    "origin": { "description": "How it reached the ballot.", "enum": ["legislature", "petition", "local-body"] },
-    "summary": { "description": "Two or three neutral sentences on what the measure does.", "type": "string", "maxLength": 600 },
-    "yes_means": { "type": "string", "maxLength": 400 },
-    "no_means": { "type": "string", "maxLength": 400 },
-    "fiscal_effect": { "description": "The official fiscal estimate, in plain words.", "type": "string", "maxLength": 400 },
-    "topic": { "$ref": "common.schema.json#/$defs/topic" },
-    "url": { "description": "The measure's page in the official voter guide.", "$ref": "common.schema.json#/$defs/url" },
-    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
-    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+    "type": {
+      "enum": [
+        "initiative-statute",
+        "initiative-constitutional-amendment",
+        "initiative-constitutional-amendment-and-statute",
+        "legislative-statute",
+        "legislative-constitutional-amendment",
+        "bond",
+        "referendum",
+        "local"
+      ]
+    },
+    "origin": {
+      "description": "How it reached the ballot.",
+      "enum": [
+        "legislature",
+        "petition",
+        "local-body"
+      ]
+    },
+    "summary": {
+      "description": "Two or three neutral sentences on what the measure does.",
+      "type": "string",
+      "maxLength": 600
+    },
+    "yes_means": {
+      "type": "string",
+      "maxLength": 400
+    },
+    "no_means": {
+      "type": "string",
+      "maxLength": 400
+    },
+    "fiscal_effect": {
+      "description": "The official fiscal estimate, in plain words.",
+      "type": "string",
+      "maxLength": 400
+    },
+    "topic": {
+      "$ref": "common.schema.json#/$defs/topic"
+    },
+    "url": {
+      "description": "The measure's page in the official voter guide.",
+      "$ref": "common.schema.json#/$defs/url"
+    },
+    "source_ids": {
+      "$ref": "common.schema.json#/$defs/sourceIds"
+    },
+    "last_verified": {
+      "$ref": "common.schema.json#/$defs/lastVerified"
+    },
+    "jurisdiction": {
+      "description": "Who votes on it, as the ballot names it: \"City of Gilroy\", \"Gilroy Unified School District\". Leave out for statewide measures.",
+      "type": "string",
+      "minLength": 1
+    },
+    "place_id": {
+      "description": "The place on this site the measure belongs to, when it matches one (a city). School and special districts usually don't, so leave it out for those.",
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "threshold": {
+      "description": "Share of yes votes needed to pass.",
+      "enum": [
+        "majority",
+        "fifty-five-percent",
+        "two-thirds"
+      ]
+    },
+    "result": {
+      "description": "pending until the official count; then passed or failed.",
+      "enum": [
+        "pending",
+        "passed",
+        "failed"
+      ]
+    },
+    "yes_percent": {
+      "description": "Share of votes that were yes, from the certified (or latest official) count.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "result_source_id": {
+      "description": "The official results page the outcome comes from.",
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "result_final": {
+      "description": "True once the result is certified; false while counting continues.",
+      "type": "boolean"
+    }
   }
 }

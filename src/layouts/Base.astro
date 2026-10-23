@@ -46,6 +46,10 @@ const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My
     {bare ? <slot /> : <main class="wrap page"><slot /></main>}
     <footer class="site-footer">
       <div class="wrap">
+        <nav class="footer-links" aria-label="More">
+          <a href="/propositions/">Ballot measures</a>
+          <a href="/elections/">Election archive</a>
+        </nav>
         Every fact links to a public source. Who holds each seat is updated as records change; tell us if something is
         out of date.
       </div>

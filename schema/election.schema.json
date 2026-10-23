@@ -5,12 +5,34 @@
   "description": "One election date, such as a statewide primary or general election. Candidacies link people and seats to it.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "name", "date", "kind", "place_id", "source_ids", "last_verified"],
+  "required": [
+    "id",
+    "name",
+    "date",
+    "kind",
+    "place_id",
+    "source_ids",
+    "last_verified"
+  ],
   "properties": {
-    "id": { "$ref": "common.schema.json#/$defs/id" },
-    "name": { "type": "string", "minLength": 1 },
-    "date": { "$ref": "common.schema.json#/$defs/date" },
-    "kind": { "enum": ["primary", "general", "special", "runoff"] },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "date": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "kind": {
+      "enum": [
+        "primary",
+        "general",
+        "special",
+        "runoff"
+      ]
+    },
     "place_id": {
       "description": "The widest place holding this election, e.g. the state for a statewide election.",
       "$ref": "common.schema.json#/$defs/id"
@@ -19,7 +41,25 @@
       "description": "Official page where voters can find their ballot and how to vote.",
       "$ref": "common.schema.json#/$defs/url"
     },
-    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
-    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+    "source_ids": {
+      "$ref": "common.schema.json#/$defs/sourceIds"
+    },
+    "last_verified": {
+      "$ref": "common.schema.json#/$defs/lastVerified"
+    },
+    "certified_date": {
+      "description": "The date official results were certified. Until then the archive says results are not final.",
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "results_url": {
+      "description": "Official results page.",
+      "$ref": "common.schema.json#/$defs/url"
+    },
+    "turnout_percent": {
+      "description": "Share of registered voters who voted, from the official results.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    }
   }
 }

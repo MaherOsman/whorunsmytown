@@ -195,6 +195,13 @@ button {
   width: 18px;
   height: 18px;
 }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 24px 0 40px;

@@ -1,0 +1,89 @@
+---
+// Every election on record, newest first: the upcoming one up top, then the archive.
+import Base from "../../layouts/Base.astro";
+import { elections, candidacies, measuresFor, localMeasuresFor, measureOutcome, formatDay, today } from "../../lib/data";
+
+const list = [...elections].sort((a, b) => b.date.localeCompare(a.date));
+const info = list.map((e) => {
+  const mine = candidacies.filter((c) => c.election_id === e.id);
+  const seats = new Set(mine.map((c) => c.seat_id)).size;
+  const won = mine.filter((c) => c.result === "won").length;
+  const ms = [...measuresFor(e.id), ...localMeasuresFor(e.id)];
+  const decided = ms.filter((m) => measureOutcome(m)).length;
+  const upcoming = e.date >= today;
+  return { e, seats, won, measures: ms.length, decided, upcoming };
+});
+const years = [...new Set(info.map((i) => i.e.date.slice(0, 4)))];
+---
+
+<Base title="Elections" description="Every election on record: who ran, who won, and how each ballot measure turned out.">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> / Elections
+  </nav>
+  <h1>Elections</h1>
+  <p class="muted">
+    A permanent record of each election we cover: who ran for the seats we track, who won, and what every proposition and
+    local measure did and how it turned out.
+  </p>
+
+  {
+    years.map((y) => (
+      <section>
+        <h2>{y}</h2>
+        <ul class="list">
+          {info
+            .filter((i) => i.e.date.startsWith(y))
+            .map((i) => (
+              <li>
+                <a href={`/elections/${i.e.id}/`}>
+                  <span class="when">{formatDay(i.e.date)}</span>
+                  <strong>{i.e.name}</strong>
+                  <span class="muted small">
+                    {[
+                      i.seats ? `${i.seats} seat${i.seats === 1 ? "" : "s"} we track` : "",
+                      i.measures ? `${i.measures} ballot measures` : "",
+                      i.upcoming ? "Upcoming" : i.won || i.decided ? "Results recorded" : "Results not yet recorded",
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")}
+                  </span>
+                </a>
+              </li>
+            ))}
+        </ul>
+      </section>
+    ))
+  }
+</Base>
+
+<style>
+  .list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .list a {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+  }
+  .list a:hover {
+    border-color: var(--accent);
+  }
+  .when {
+    font-size: 0.85rem;
+    color: var(--accent);
+    font-weight: 650;
+  }
+  strong {
+    font-size: 1.15rem;
+  }
+</style>

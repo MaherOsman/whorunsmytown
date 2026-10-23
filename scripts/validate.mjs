@@ -399,8 +399,21 @@ for (const { record: a, where } of records.assignment) {
 for (const { record: m, where } of records.measure) {
   mustRef(where, "election_id", m.election_id, "election");
   checkSources(where, m.source_ids);
-  if (records.measure.some(({ record: o }) => o !== m && o.election_id === m.election_id && o.number === m.number)) {
+  if (records.measure.some(({ record: o }) => o !== m && o.election_id === m.election_id && o.number === m.number && o.jurisdiction === m.jurisdiction)) {
     error(where, `two measures numbered ${m.number} in ${m.election_id}`);
+  }
+  if (m.place_id) mustRef(where, "place_id", m.place_id, "place");
+  if (m.type === "local" && !m.jurisdiction) error(where, "a local measure needs the jurisdiction that votes on it");
+  if (m.type === "local" && !m.threshold) error(where, "a local measure needs its vote threshold");
+  if (m.result_source_id) checkSources(where, [m.result_source_id]);
+  const e = get(m.election_id, "election");
+  if (e && e.date > today && m.result && m.result !== "pending") error(where, `result "${m.result}" cannot be known before the ${e.date} election`);
+  if (e && e.date < today && (m.result ?? "pending") === "pending") warn(where, `the ${e.date} election has passed; record the result`);
+  if (m.result && m.result !== "pending" && !m.result_source_id) error(where, "a recorded result needs result_source_id");
+  if (m.result && m.result !== "pending" && m.yes_percent !== undefined) {
+    const need = { majority: 50, "fifty-five-percent": 55, "two-thirds": 66.67 }[m.threshold ?? "majority"];
+    const passed = m.threshold === "majority" || !m.threshold ? m.yes_percent > need : m.yes_percent >= need;
+    if (passed !== (m.result === "passed")) warn(where, `yes_percent ${m.yes_percent} does not match result "${m.result}" for a ${m.threshold ?? "majority"} threshold; double-check`);
   }
 }
 
