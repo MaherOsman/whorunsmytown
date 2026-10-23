@@ -151,7 +151,7 @@ const describeTerm = (m: Member) =>
         return (
           <article class="view" data-view={m.person.id} hidden>
             <header class="who">
-              <Face person={m.person} class="avatar big" />
+              <Face person={m.person} class="portrait" />
               <div>
                 <h2 class="panel-title">{m.person.name}</h2>
                 <p class="muted">{m.seat.title}</p>
@@ -270,7 +270,7 @@ const describeTerm = (m: Member) =>
             <>
               {tg.members.filter((m) => m.presiding).map((m) => (
                 <a class="lead-person" href={personUrl(m.person)}>
-                  <Face person={m.person} class="avatar big" />
+                  <Face person={m.person} class="portrait sm" />
                   <span>
                     <strong>{m.person.name}</strong>
                     <span class="muted">{m.seat.title}</span>
@@ -565,15 +565,24 @@ const describeTerm = (m: Member) =>
 
     // Hovering a supervisor lights up their district and dims the others.
     const leaders = [...document.querySelectorAll(".leader[data-district]")];
+    // A district stays lit while its supervisor's panel is open ("pinned"); hovering another
+    // supervisor previews theirs, and moving away returns to the pinned one.
+    let pinned = null;
     const light = (n) => {
       map.querySelectorAll(".district").forEach((d) => d.classList.toggle("on", d.dataset.district === n));
       leaders.forEach((l) => l.closest("li").classList.toggle("dim", !!n && l.dataset.district !== n));
     };
     leaders.forEach((l) => {
       l.addEventListener("pointerenter", () => light(l.dataset.district));
-      l.addEventListener("pointerleave", () => light(null));
-      l.addEventListener("focus", () => light(l.dataset.district));
-      l.addEventListener("blur", () => light(null));
+      l.addEventListener("pointerleave", () => light(pinned));
+      // Keyboard focus previews too; focus returned by a mouse click on the close button does not.
+      l.addEventListener("focus", () => l.matches(":focus-visible") && light(l.dataset.district));
+      l.addEventListener("blur", () => light(pinned));
+    });
+    // The panel announces which view is open; pin that supervisor's district, or clear it.
+    document.addEventListener("panel:change", (e) => {
+      pinned = e.detail?.district ?? null;
+      light(pinned);
     });
   })();
 
@@ -583,11 +592,14 @@ const describeTerm = (m: Member) =>
     if (!panel) return;
     let opener = null;
     let current = null;
+    const announce = (btn) =>
+      document.dispatchEvent(new CustomEvent("panel:change", { detail: { district: btn?.dataset.district ?? null } }));
     const close = () => {
       panel.classList.remove("open");
       panel.setAttribute("aria-hidden", "true");
       document.querySelectorAll("[data-open-panel].active").forEach((b) => b.classList.remove("active"));
       current = null;
+      announce(null);
       opener?.focus();
     };
     const open = (id, btn) => {
@@ -600,6 +612,7 @@ const describeTerm = (m: Member) =>
       panel.scrollTop = 0;
       opener = btn;
       current = id;
+      announce(btn);
       panel.focus({ preventScroll: true });
     };
     document.querySelectorAll("[data-open-panel]").forEach((btn) =>
@@ -679,20 +692,32 @@ const describeTerm = (m: Member) =>
     display: none;
   }
   .stage :global(.map) {
-    transition: margin-top 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition:
+      margin-top 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
+      width 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
   }
   .desk[data-view="county"] .stage :global(.map) {
     margin-top: -200px;
   }
   /* Region view: the map rises behind the intro, which sits over the ocean on the left */
   .desk[data-view="region"] .stage {
-    margin-top: -250px;
+    margin-top: -420px;
   }
   .desk[data-view="region"] .stage :global(.map) {
     margin-top: 0;
+    width: min(1380px, 100vw);
   }
   .desk[data-view="region"] .intro {
     max-width: 20rem;
+    margin-top: 150px;
+  }
+  /* The bigger region map may reach past the content column; trim it at the window edge instead */
+  .desk[data-view="region"] {
+    overflow-x: visible;
+  }
+  :global(html),
+  :global(body) {
+    overflow-x: clip;
   }
   .intro {
     position: relative;
@@ -996,6 +1021,9 @@ const describeTerm = (m: Member) =>
     width: 64px;
     height: 64px;
     font-size: 1.2rem;
+  }
+  .who :global(.portrait) {
+    margin-top: 2px;
   }
   .panel-title {
     margin: 0 0 2px;

@@ -58,7 +58,7 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
 
 <article class:list={["official", { presiding }]} id={person.id}>
   <header class="head">
-    <Face person={person} class="face" />
+    <Face person={person} class="portrait sm" />
     <div class="ident">
       <h3><a href={personUrl(person)}>{person.name}</a></h3>
       <p class="seat">{seat.title}</p>
@@ -194,26 +194,8 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
   }
   .head {
     display: flex;
-    gap: 14px;
-    align-items: center;
-  }
-  .head :global(.face) {
-    flex: none;
-    width: 64px;
-    height: 64px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    overflow: hidden;
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-weight: 700;
-    font-size: 1.1rem;
-  }
-  .head :global(.face img) {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    gap: 16px;
+    align-items: flex-start;
   }
   .ident {
     flex: 1;
