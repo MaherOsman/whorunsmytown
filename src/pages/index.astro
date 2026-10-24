@@ -461,11 +461,22 @@ const describeTerm = (m: Member) =>
     if (!desk || !map) return;
     const svgs = [...map.querySelectorAll("svg.layer")];
     const tip = map.querySelector(".map-tip");
-    const boxes = {
-      region: map.dataset.vbRegion.split(" ").map(Number),
-      county: map.dataset.vbCounty.split(" ").map(Number),
+    const plat = map.querySelector(".plat");
+    const countyBase = map.dataset.vbCounty.split(" ").map(Number);
+    const boxes = { region: map.dataset.vbRegion.split(" ").map(Number), county: countyBase.slice() };
+    // The map keeps one width in both views, so switching views never resizes (and redraws) it.
+    // The county view used to be a slightly narrower map (1288px instead of 1380px); widening its
+    // frame by the same ratio draws the county at exactly the size it had before.
+    const fitCounty = () => {
+      const vw = window.innerWidth, k = Math.min(1380, vw) / Math.min(1288, vw);
+      const [x, y, w, h] = countyBase;
+      boxes.county = [x + w / 2 - (w * k) / 2, y + h / 2 - (h * k) / 2, w * k, h * k];
     };
-    let current = boxes.region.slice();
+    fitCounty();
+    // committed: the viewBox the SVGs are drawn with. current: what the visitor sees, which differs
+    // only while the map is moving.
+    let committed = boxes.region.slice();
+    let current = committed.slice();
 
     // Labels are page text placed at the screen position of invisible anchors on the tilted map.
     const layer = map.querySelector(".map-labels");
@@ -480,24 +491,36 @@ const describeTerm = (m: Member) =>
         return { a, el, kind: a.dataset.kind, in: a.dataset.in, size: Number(a.dataset.size ?? 0), w: 0, h: 0 };
       })
       .sort((x, y) => PRIORITY[x.kind] - PRIORITY[y.kind] || y.size - x.size);
-    const placeLabels = () => {
+    // Performance: all measuring happens first, then all moving, so the browser lays the page out
+    // once per call instead of once per label. Label sizes only change between the region and county
+    // views (and when the web font arrives), so they are measured then and reused.
+    const bobs = [...document.querySelectorAll(".leaders .bob")];
+    let sizedFor = null;
+    document.fonts?.ready.then(() => { sizedFor = null; requestLabels(); });
+    const placeLabelsNow = () => {
       const view = desk.dataset.view;
+      const zoomed = desk.classList.contains("zoomed");
+      // ---- Read
       const r = map.getBoundingClientRect();
+      if (sizedFor !== view) {
+        for (const l of labels) { l.w = l.el.offsetWidth; l.h = l.el.offsetHeight; }
+        sizedFor = view;
+      }
       // Labels never sit under the floating supervisors.
       const taken = view === "county"
-        ? [...document.querySelectorAll(".leaders .bob")].map((el) => {
+        ? bobs.map((el) => {
             const q = el.getBoundingClientRect();
             return [q.left - r.left, q.top - r.top, q.right - r.left, q.bottom - r.top + 24];
           })
         : [];
-      for (const l of labels) {
-        // Measure each time: label sizes change between the region and county views.
-        l.w = l.el.offsetWidth; l.h = l.el.offsetHeight;
+      const points = labels.map((l) => l.a.getBoundingClientRect());
+      // ---- Work out positions, then write them all at the end
+      const out = [];
+      labels.forEach((l, i) => {
         const show = l.in === "both" || l.in === view;
-        const p = l.a.getBoundingClientRect();
+        const p = points[i];
         const cx = p.left + p.width / 2 - r.left, cy = p.top + p.height / 2 - r.top;
         // Keep labels inside the visible, unfaded middle of the map, and off each other.
-        const zoomed = desk.classList.contains("zoomed");
         // Zoomed in, only the unfaded middle of the window counts (matches the CSS mask on the map).
         const nx = zoomed ? (cx - r.width / 2) / (r.width * 0.58) : (cx - r.width / 2) / (r.width * 0.5);
         const ny = zoomed ? (cy - r.height * 0.6) / (r.height * 0.52) : (cy - r.height * 0.55) / (r.height * 0.62);
@@ -516,16 +539,60 @@ const describeTerm = (m: Member) =>
             }
           }
         }
-        l.el.classList.toggle("off", !on);
-        l.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
-      }
+        out.push([on, `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`]);
+      });
+      // ---- Write
+      labels.forEach((l, i) => {
+        const [on, t] = out[i];
+        if (l.on !== on) { l.el.classList.toggle("off", !on); l.on = on; }
+        if (l.t !== t) { l.el.style.transform = t; l.t = t; }
+      });
+    };
+    // Many things can ask for labels in the same frame; place them at most once per frame.
+    let labelsQueued = false;
+    const requestLabels = () => {
+      if (labelsQueued) return;
+      labelsQueued = true;
+      requestAnimationFrame(() => { labelsQueued = false; placeLabelsNow(); });
     };
 
-    const apply = (b) => {
-      current = b;
+    // Redrawing the SVGs is the expensive part, so it happens once when a motion ends (commit).
+    // During the motion the finished drawing is moved and scaled with a CSS transform (preview),
+    // which the graphics card does almost for free.
+    // The land's thickness and shadow are sized in screen pixels; convert them to map units for the
+    // current frame each time the map is redrawn.
+    const edgeSteps = [...map.querySelectorAll("[data-edge-step]")];
+    const blur = map.querySelector("[data-blur-px]");
+    const EDGE_PX = 1.6 * Math.tan((38 * Math.PI) / 180);
+    let depthFor = "";
+    const setDepth = (b) => {
+      const u = b[2] / plat.offsetWidth; // map units per pixel
+      const key = u.toFixed(5);
+      if (key === depthFor) return;
+      depthFor = key;
+      edgeSteps.forEach((g) => g.setAttribute("transform", `translate(0 ${(g.dataset.edgeStep * EDGE_PX * u).toFixed(3)})`));
+      blur?.setAttribute("stdDeviation", (blur.dataset.blurPx * u).toFixed(3));
+    };
+    const draw = (b) => {
+      committed = b.slice();
       const v = b.map((n) => n.toFixed(2)).join(" ");
       for (const el of svgs) el.setAttribute("viewBox", v);
-      placeLabels();
+      setDepth(b);
+    };
+    const commit = (b) => {
+      current = b.slice();
+      if (committed.some((n, i) => Math.abs(n - b[i]) > 0.005)) draw(b);
+      else setDepth(b);
+      plat.style.removeProperty("--zt");
+      map.classList.remove("moving");
+      requestLabels();
+    };
+    const preview = (b) => {
+      current = b.slice();
+      const c = committed, s = c[2] / b[2];
+      const tx = ((c[0] - b[0]) / b[2]) * 100, ty = ((c[1] - b[1]) / b[3]) * 100;
+      plat.style.setProperty("--zt", `translate(${tx.toFixed(3)}%, ${ty.toFixed(3)}%) scale(${s.toFixed(5)})`);
+      map.classList.add("moving");
     };
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let anim = 0;
@@ -534,23 +601,36 @@ const describeTerm = (m: Member) =>
       desk.dataset.view = view;
       try { history.replaceState(null, "", view === "county" ? "#county" : location.pathname); } catch (e) {}
       cancelAnimationFrame(anim);
-      if (instant || reduce) return apply(to.slice());
+      if (instant || reduce) return commit(to);
       const from = current.slice(), t0 = performance.now(), dur = 850;
+      // Draw once at the halfway scale, so the picture is never stretched more than about 2x before
+      // the sharp final drawing replaces it.
+      const w = Math.sqrt(from[2] * to[2]), h = (w * to[3]) / to[2];
+      const cx = (from[0] + from[2] / 2 + to[0] + to[2] / 2) / 2, cy = (from[1] + from[3] / 2 + to[1] + to[3] / 2) / 2;
+      draw([cx - w / 2, cy - h / 2, w, h]);
       const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
       const step = (now) => {
         const k = ease(Math.min(1, (now - t0) / dur));
-        apply(from.map((a, i) => a + (to[i] - a) * k));
-        if (k < 1) anim = requestAnimationFrame(step);
+        if (k < 1) {
+          preview(from.map((a, i) => a + (to[i] - a) * k));
+          anim = requestAnimationFrame(step);
+        } else commit(to);
       };
+      preview(from);
       anim = requestAnimationFrame(step);
     };
     zoomTo(location.hash === "#county" ? "county" : "region", true);
-    window.addEventListener("resize", () => apply(current));
-    // The map's height can change while the leaders slide in, so re-place labels as that settles.
-    map.addEventListener("transitionend", () => placeLabels());
-    let settle = 0;
-    const settleLabels = () => { placeLabels(); if (++settle < 50) requestAnimationFrame(settleLabels); };
-    document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => { settle = 0; requestAnimationFrame(settleLabels); }));
+    window.addEventListener("resize", () => {
+      sizedFor = null;
+      const wasHome = desk.dataset.view === "county" && !desk.classList.contains("zoomed");
+      fitCounty();
+      if (wasHome) commit(boxes.county);
+      else requestLabels();
+    });
+    // The map itself changes size and position when switching views; re-place labels once that
+    // settles. Only the map's own transitions count: transition events bubble up from every hovered
+    // city, district and label inside it, and reacting to those made each hover re-lay out the page.
+    map.addEventListener("transitionend", (e) => { if (e.target === map) { mapRect = null; requestLabels(); } });
     document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => zoomTo(b.dataset.zoom)));
 
     // Clicking the county zooms in from the region view; in the county view it opens the county panel.
@@ -560,8 +640,6 @@ const describeTerm = (m: Member) =>
       if (desk.dataset.view === "region") {
         e.stopImmediatePropagation();
         zoomTo("county");
-        settle = 0;
-        requestAnimationFrame(settleLabels);
       } else {
         document.querySelector("[data-panel-county]")?.click();
       }
@@ -580,9 +658,9 @@ const describeTerm = (m: Member) =>
       const cy = Math.min(h[1] + h[3], Math.max(h[1], b[1] + b[3] / 2));
       return w >= h[2] ? h.slice() : [cx - w / 2, cy - ht / 2, w, ht];
     };
-    const topSvg = svgs[svgs.length - 1];
+    // Measured on the tilted map frame, which doesn't move during a preview.
     const fractionAt = (x, y) => {
-      const r = topSvg.getBoundingClientRect();
+      const r = plat.getBoundingClientRect();
       return [Math.min(1, Math.max(0, (x - r.left) / r.width)), Math.min(1, Math.max(0, (y - r.top) / r.height))];
     };
     const zoomBy = (f, fx = 0.5, fy = 0.5) => {
@@ -591,13 +669,15 @@ const describeTerm = (m: Member) =>
       const w = c[2] / f, h = c[3] / f;
       const next = clampBox([c[0] + fx * c[2] - fx * w, c[1] + fy * c[3] - fy * h, w, h]);
       desk.classList.toggle("zoomed", next[2] < home()[2] - 0.01);
-      apply(next);
+      return next;
     };
+    // Wheel and pinch send many small steps: move the picture for each, redraw once they pause.
+    let wheelTimer = 0;
     document.querySelectorAll("[data-mapzoom]").forEach((b) =>
       b.addEventListener("click", () => {
         const k = b.dataset.mapzoom;
-        if (k === "reset") { desk.classList.remove("zoomed"); apply(home().slice()); }
-        else zoomBy(k === "in" ? 1.5 : 1 / 1.5);
+        if (k === "reset") { desk.classList.remove("zoomed"); commit(home()); }
+        else { const next = zoomBy(k === "in" ? 1.5 : 1 / 1.5); if (next) commit(next); }
       }),
     );
     // Ctrl/Cmd + wheel (and trackpad pinch, which browsers send as ctrl + wheel) zooms at the pointer;
@@ -606,31 +686,36 @@ const describeTerm = (m: Member) =>
       if (desk.dataset.view !== "county" || !(e.ctrlKey || e.metaKey)) return;
       e.preventDefault();
       const [fx, fy] = fractionAt(e.clientX, e.clientY);
-      zoomBy(Math.exp(-e.deltaY * 0.004), fx, fy);
+      const next = zoomBy(Math.exp(-e.deltaY * 0.004), fx, fy);
+      if (!next) return;
+      preview(next);
+      clearTimeout(wheelTimer);
+      wheelTimer = setTimeout(() => commit(current), 160);
     }, { passive: false });
     map.addEventListener("dblclick", (e) => {
       if (desk.dataset.view !== "county") return;
       const [fx, fy] = fractionAt(e.clientX, e.clientY);
-      zoomBy(1.8, fx, fy);
+      const next = zoomBy(1.8, fx, fy);
+      if (next) commit(next);
     });
     let drag = null;
     map.addEventListener("pointerdown", (e) => {
       if (desk.dataset.view !== "county" || e.button !== 0 || !desk.classList.contains("zoomed")) return;
-      drag = { x: e.clientX, y: e.clientY, start: current.slice(), moved: false, id: e.pointerId };
+      drag = { x: e.clientX, y: e.clientY, start: current.slice(), moved: false, id: e.pointerId, rect: plat.getBoundingClientRect() };
     });
     window.addEventListener("pointermove", (e) => {
       if (!drag || e.pointerId !== drag.id) return;
       const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
       if (!drag.moved && Math.hypot(dx, dy) < 5) return;
-      if (!drag.moved) { drag.moved = true; desk.classList.add("dragging"); tip.hidden = true; }
-      const r = topSvg.getBoundingClientRect();
+      if (!drag.moved) { drag.moved = true; desk.classList.add("dragging"); hideTip(); }
+      const r = drag.rect;
       const s = drag.start;
-      apply(clampBox([s[0] - (dx * s[2]) / r.width, s[1] - (dy * s[3]) / r.height, s[2], s[3]]));
+      preview(clampBox([s[0] - (dx * s[2]) / r.width, s[1] - (dy * s[3]) / r.height, s[2], s[3]]));
     });
     let draggedAt = 0;
     window.addEventListener("pointerup", () => {
       if (!drag) return;
-      if (drag.moved) draggedAt = performance.now();
+      if (drag.moved) { draggedAt = performance.now(); commit(current); }
       drag = null;
       desk.classList.remove("dragging");
     });
@@ -642,20 +727,38 @@ const describeTerm = (m: Member) =>
     document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => desk.classList.remove("zoomed")));
 
     // Tooltip that follows the pointer over anything with a data-tip-title.
+    // The text only changes when the pointer reaches a new place, and the tooltip moves with a
+    // transform, so following the pointer never re-lays out the page.
+    const tipTitle = document.createElement("strong"), tipSub = document.createElement("span");
+    tip.append(tipTitle, tipSub);
+    let tipFor = null, mapRect = null, tipX = 0, tipY = 0, tipQueued = false;
+    const hideTip = () => { tip.hidden = true; tipFor = null; };
+    map.addEventListener("pointerenter", () => (mapRect = null));
+    window.addEventListener("scroll", () => (mapRect = null), { passive: true });
+    window.addEventListener("resize", () => (mapRect = null));
     map.addEventListener("pointermove", (e) => {
+      if (desk.classList.contains("dragging")) return;
       const el = e.target.closest("[data-tip-title]");
-      const visible = el && getComputedStyle(el).pointerEvents !== "none" && getComputedStyle(el).opacity !== "0";
-      if (!visible) { tip.hidden = true; return; }
-      const r = map.getBoundingClientRect();
-      tip.innerHTML = "";
-      const t = document.createElement("strong"); t.textContent = el.dataset.tipTitle;
-      const s = document.createElement("span"); s.textContent = el.dataset.tipSub || "";
-      tip.append(t, s);
-      tip.style.left = `${e.clientX - r.left}px`;
-      tip.style.top = `${e.clientY - r.top}px`;
-      tip.hidden = false;
+      if (!el) return hideTip();
+      if (el !== tipFor) {
+        // Hidden shapes (cities in the region view, for example) don't take the pointer, so a target
+        // here is always visible; checking styles on every move was the old, slow way to tell.
+        tipTitle.textContent = el.dataset.tipTitle;
+        tipSub.textContent = el.dataset.tipSub || "";
+        tipFor = el;
+        tip.hidden = false;
+      }
+      mapRect ??= map.getBoundingClientRect();
+      tipX = e.clientX - mapRect.left; tipY = e.clientY - mapRect.top;
+      if (!tipQueued) {
+        tipQueued = true;
+        requestAnimationFrame(() => {
+          tipQueued = false;
+          tip.style.transform = `translate(${(tipX + 18).toFixed(0)}px, ${(tipY + 20).toFixed(0)}px)`;
+        });
+      }
     });
-    map.addEventListener("pointerleave", () => (tip.hidden = true));
+    map.addEventListener("pointerleave", hideTip);
 
     // Hovering a city also brightens its label.
     map.querySelectorAll("path.city").forEach((c) => {
@@ -793,13 +896,15 @@ const describeTerm = (m: Member) =>
   .desk[data-view="county"] .region-only {
     display: none;
   }
-  .stage :global(.map) {
-    transition:
-      margin-top 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
-      width 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  /* The map is the same width in both views (resizing it forces a full redraw on every frame of
+     the zoom). The county view used to be 1288px wide; the script frames the county so it is drawn
+     at that same size, and these margins take up the extra height so nothing around it moves. */
+  .stage {
+    --map-extra: calc((min(1380px, 100vw) - min(1288px, 100vw)) / 1.75);
   }
-  .desk[data-view="county"] .stage :global(.map) {
-    margin-top: -200px;
+  .stage :global(.map) {
+    width: min(1380px, 100vw);
+    transition: margin-top 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
   }
 
   /* County view: everything in the middle is 15% larger than the base sizes, so the small
@@ -807,9 +912,15 @@ const describeTerm = (m: Member) =>
   .desk[data-view="county"] {
     max-width: 1360px;
   }
+  /* The map is now a little wider than the county view's column; keep it centred on the column
+     (rather than letting it widen the column and push the supervisors right). */
+  .desk[data-view="county"] .stage {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .desk[data-view="county"] .stage :global(.map) {
-    width: min(1288px, 100vw);
-    margin-top: -200px;
+    margin-top: calc(-200px - var(--map-extra) / 2);
+    margin-bottom: calc(var(--map-extra) / -2);
+    margin-inline: min(0px, calc((100% - min(1380px, 100vw)) / 2));
   }
   .desk[data-view="county"] .intro h1 {
     font-size: clamp(2.5rem, 4.6vw, 3.7rem);
@@ -913,11 +1024,11 @@ const describeTerm = (m: Member) =>
   .desk.zoomed .stage :global(.map) {
     cursor: grab;
   }
-  /* Zoomed in, the map fills its whole frame; fade the edges so it reads as a window onto the
-     county and stays clear of the supervisors above it. */
-  .desk.zoomed .stage :global(.plat) {
-    -webkit-mask-image: radial-gradient(ellipse 58% 52% at 50% 60%, #000 62%, transparent 100%);
-    mask-image: radial-gradient(ellipse 58% 52% at 50% 60%, #000 62%, transparent 100%);
+  /* Zoomed in, the map fills its whole frame and more; the map's own fade (.vignette in RegionMap)
+     softens the edges, and anything drawn well past the frame is cut off here. */
+  .desk.zoomed .stage :global(.map) {
+    overflow: clip;
+    overflow-clip-margin: 40px;
   }
   .desk.dragging .stage :global(.map) {
     cursor: grabbing;
@@ -939,7 +1050,6 @@ const describeTerm = (m: Member) =>
   }
   .desk[data-view="region"] .stage :global(.map) {
     margin-top: 0;
-    width: min(1380px, 100vw);
   }
   .desk[data-view="region"] .intro {
     max-width: 20rem;
