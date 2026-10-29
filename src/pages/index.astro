@@ -49,7 +49,7 @@ const shape = (rs: number[][][], tol = 0.3) => {
 const largest = (xy: Pt[][]) => xy.reduce((a, r) => (boxOf(r).w * boxOf(r).h > boxOf(a).w * boxOf(a).h ? r : a), xy[0]);
 
 const countyPaths = countyShapes.map((c) => {
-  const s = shape(c.rings, 0.6);
+  const s = shape(c.rings, 0.15);
   const place = counties.find((p) => p.geoid === c.geoid);
   return { ...c, ...s, place, label: labelPoint(largest(s.xy)), color: place ? colorOf(place) : undefined };
 });
@@ -60,7 +60,13 @@ const ASPECT = 1.05;
 const vb = (b: { x: number; y: number; w: number; h: number }) => [b.x, b.y, b.w, b.h].map((v) => v.toFixed(1)).join(" ");
 const bayXY = countyPaths.filter((c) => c.covered).flatMap((c) => c.xy.flat());
 const regionBox = frame(boxOf(bayXY), ASPECT, 0.04);
-const countyBox = Object.fromEntries(countyPaths.filter((c) => c.place).map((c) => [c.place!.id, vb(frame(boxOf(c.xy.flat()), ASPECT, 0.06))]));
+// Frame each county on its main land: tiny far-off islands (the Farallones) would shrink the zoom.
+const area = (r: Pt[]) => boxOf(r).w * boxOf(r).h;
+const mainland = (xy: Pt[][]) => {
+  const big = Math.max(...xy.map(area));
+  return xy.filter((r) => area(r) > big * 0.02).flat();
+};
+const countyBox = Object.fromEntries(countyPaths.filter((c) => c.place).map((c) => [c.place!.id, vb(frame(boxOf(mainland(c.xy)), ASPECT, 0.06))]));
 // Small counties get a bigger label offset so names don't sit on top of each other.
 const labelNudge: Record<string, [number, number]> = { "06075": [-14, 4], "06041": [-10, -6] };
 
@@ -76,14 +82,6 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
       <h1>Where do you live?</h1>
       <p class="lede">Type your city to see your mayor, your county supervisor, when their terms end and what is on your ballot.</p>
       <Search id="hero-search" big placeholder="Try San Jose, Oakland or Daly City" label="Search for your city, county or an official" />
-      <p class="go-label">Or go straight to a county</p>
-      <ul class="county-tags">
-        {counties.map((c) => (
-          <li>
-            <a class="tag-chip" href={placeUrl(c)} style={`--c:${colorOf(c)}`} data-pick={c.id}>{shortName(c)}</a>
-          </li>
-        ))}
-      </ul>
     </section>
 
     <section class="atlas" aria-labelledby="atlas-title">
@@ -171,7 +169,7 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
           {info.map((i) => (
             <section class="cpanel" data-panel={i.county.id} style={`--county:${colorOf(i.county)}`} hidden>
               <div class="band">
-                <span class="up">County</span>
+                <span class="up">{i.county.name === "San Francisco" ? "City and county" : "County"}</span>
                 <h2 class="panel-h"><a href={placeUrl(i.county)}>{i.county.name}</a></h2>
               </div>
               <dl class="panel-facts">
@@ -203,26 +201,30 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
               {districtPaths.some((d) => d.county.id === i.county.id) ? (
                 <p class="muted small hint">Hover a supervisor to see the district they represent.</p>
               ) : (
-                <p class="muted small hint">District maps for {shortName(i.county)} are coming. Hover a city on the map to see its mayor.</p>
+                <p class="muted small hint">District maps for {shortName(i.county)} are coming.{i.towns.length > 0 ? " Hover a city on the map to see its mayor." : ""}</p>
               )}
 
-              {i.towns.length > 0 && (
-                <>
-                  <h3 class="panel-sub">Cities and their mayors</h3>
-                  <ul class="towns">
-                    {i.towns.map((t) => (
-                      <li>
-                        <a href={placeUrl(t.place)} data-place={t.place.id}>
-                          <span class="nm">{t.place.name}</span>
-                          <span class="muted">{t.leader?.person.name ?? "Not yet added"}</span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </>
-              )}
               <a class="open-page" href={placeUrl(i.county)}>Open the {i.county.name === "San Francisco" ? "San Francisco" : i.county.name} page</a>
               <p class="muted small">As of {formatStart({ start_date: today, start_date_estimated: true })}. Every name links to its sources.</p>
+            </section>
+          ))}
+        </aside>
+
+        <aside class="towns-col" aria-label="Cities in the selected county">
+          {info.filter((i) => i.towns.length > 0).map((i) => (
+            <section class="tpanel" data-towns={i.county.id} style={`--county:${colorOf(i.county)}`} hidden>
+              <h3 class="tpanel-h">Cities and their mayors</h3>
+              <p class="muted small">{i.towns.length} in {i.county.name}. Hover one to find it on the map.</p>
+              <ul class="towns">
+                {i.towns.map((t) => (
+                  <li>
+                    <a href={placeUrl(t.place)} data-place={t.place.id}>
+                      <span class="nm">{t.place.name}</span>
+                      <span class="muted">{t.leader?.person.name ?? "Not yet added"}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </section>
           ))}
         </aside>
@@ -258,6 +260,8 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     const select = (id, push = true) => {
       selected = id;
       panels.forEach((p) => (p.hidden = p.dataset.panel !== (id ?? "region")));
+      document.querySelectorAll("[data-towns]").forEach((t) => (t.hidden = t.dataset.towns !== id));
+      document.querySelector(".atlas").classList.toggle("picked", !!id && !!document.querySelector(`[data-towns="${id}"]`));
       svg.classList.toggle("zoomed", !!id);
       svg.querySelectorAll(".county").forEach((c) => c.classList.toggle("on", c.dataset.county === id));
       svg.querySelectorAll("[data-in]").forEach((el) => el.classList.toggle("show", el.dataset.in === id));
@@ -340,7 +344,7 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     text-align: center;
     max-width: 820px;
     padding-top: 64px;
-    padding-bottom: 44px;
+    padding-bottom: 48px;
   }
   .hero h1 {
     font-size: clamp(2.6rem, 7vw, 4.4rem);
@@ -358,22 +362,6 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     margin: 0 auto;
     text-align: left;
   }
-  .go-label {
-    margin: 30px 0 12px;
-    font-weight: 700;
-    color: var(--muted);
-    font-size: 0.95rem;
-  }
-  .county-tags {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-  }
-
   /* ---------- Map and panel ---------- */
   .atlas {
     background: var(--surface-2);
@@ -382,11 +370,63 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     padding: 36px 0 44px;
     scroll-margin-top: 64px;
   }
+  /* The map section uses the full width of large screens. Running text elsewhere stays narrow
+     for easy reading; a map and lists you scan side by side gain from more room. */
+  .atlas .wrap {
+    max-width: 1720px;
+  }
   .atlas-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.25fr) minmax(340px, 1fr);
-    gap: 32px;
+    grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr) 0fr;
+    column-gap: 28px;
     align-items: start;
+    transition: grid-template-columns 0.38s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .atlas.picked .atlas-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(380px, 0.78fr) minmax(280px, 0.5fr);
+  }
+  .map-col {
+    position: sticky;
+    top: 80px;
+  }
+  .towns-col {
+    min-width: 0;
+    overflow: hidden;
+  }
+  .tpanel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 6px solid var(--county);
+    border-radius: var(--radius);
+    padding: 18px 20px 14px;
+    animation: slide-in 0.38s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  @keyframes slide-in {
+    from {
+      opacity: 0;
+      transform: translateX(-28px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .tpanel-h {
+    margin: 0 0 4px;
+    font-size: 1.15rem;
+  }
+  /* Between tablet and wide desktop there is no room for a third column: the cities sit under the board. */
+  @media (max-width: 1399px) {
+    .atlas-grid,
+    .atlas.picked .atlas-grid {
+      grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
+      transition: none;
+    }
+    .towns-col {
+      grid-column: 2;
+      margin-top: 16px;
+      overflow: visible;
+    }
   }
   .map-box {
     position: relative;
@@ -400,6 +440,9 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     width: 100%;
     height: auto;
     aspect-ratio: 1.05;
+  }
+  .bay-map path {
+    vector-effect: non-scaling-stroke;
   }
   .bay-map .ground path {
     fill: var(--ground);
@@ -421,12 +464,12 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
   .bay-map.zoomed .county {
     fill-opacity: 0.12;
     stroke: var(--line-strong);
-    stroke-width: 0.6;
+    stroke-width: 1;
   }
   .bay-map.zoomed .county.on {
     fill-opacity: 0.16;
     stroke: var(--c);
-    stroke-width: 1.4;
+    stroke-width: 2.5;
   }
   .bay-map .city,
   .bay-map .district {
@@ -436,7 +479,7 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     display: inline;
     fill: var(--surface);
     stroke: var(--text);
-    stroke-width: 0.5;
+    stroke-width: 1;
     stroke-linejoin: round;
     cursor: pointer;
   }
@@ -448,7 +491,7 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     display: inline;
     fill: transparent;
     stroke: transparent;
-    stroke-width: 1.6;
+    stroke-width: 2.5;
     pointer-events: visibleFill;
   }
   .bay-map .district.show.lit {
@@ -642,7 +685,7 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
   }
   .sups {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
     gap: 10px;
   }
   .sups a {
@@ -690,17 +733,15 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     margin: 10px 0 0;
   }
   .towns {
-    columns: 2;
-    column-gap: 18px;
     border-top: 1px solid var(--line);
-  }
-  .towns li {
-    break-inside: avoid;
+    margin-top: 10px;
   }
   .towns a {
     display: flex;
-    flex-direction: column;
-    padding: 8px 4px 6px;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 9px 4px 7px;
     border-bottom: 1px solid var(--line);
     color: var(--text);
     text-decoration: none;
@@ -712,7 +753,8 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     font-weight: 750;
   }
   .towns .muted {
-    font-size: 0.85rem;
+    font-size: 0.88rem;
+    text-align: right;
   }
   .open-page {
     display: inline-flex;
@@ -735,10 +777,12 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
     .atlas {
       padding: 24px 0 28px;
     }
-    .atlas-grid {
+    .atlas-grid,
+    .atlas.picked .atlas-grid {
       display: block;
     }
     .map-col,
+    .towns-col,
     .cpanel:not([data-panel="region"]) {
       display: none;
     }
