@@ -1,0 +1,75 @@
+[
+  {
+    "id": "role-ca-alameda-county-board-of-supervisors-president-2026-david-haubert",
+    "person_id": "david-haubert",
+    "body_id": "ca-alameda-county-board-of-supervisors",
+    "title": "President",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-wikipedia-alameda-county"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-alameda-county-board-of-supervisors-vice-president-2026-lena-tam",
+    "person_id": "lena-tam",
+    "body_id": "ca-alameda-county-board-of-supervisors",
+    "title": "Vice President",
+    "kind": "vice-presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-wikipedia-alameda-county"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-albany-city-council-mayor-2026-peggy-mcquaid",
+    "person_id": "peggy-mcquaid",
+    "body_id": "ca-albany-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-albany-council"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-emeryville-city-council-mayor-2026-sukhdeep-kaur",
+    "person_id": "sukhdeep-kaur",
+    "body_id": "ca-emeryville-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-eville-kaur-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-piedmont-city-council-mayor-2026-betsy-smegal-andersen",
+    "person_id": "betsy-smegal-andersen",
+    "body_id": "ca-piedmont-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-piedmont-andersen"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

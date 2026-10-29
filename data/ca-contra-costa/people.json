@@ -1,0 +1,151 @@
+[
+  {
+    "id": "john-gioia",
+    "name": "John Gioia",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/john-gioia.jpg",
+      "credit": "California Air Resources Board",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-john-gioia"
+    }
+  },
+  {
+    "id": "candace-andersen",
+    "name": "Candace Andersen",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/candace-andersen.jpg",
+      "credit": "Contra Costa Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-candace-andersen"
+    }
+  },
+  {
+    "id": "diane-burgis",
+    "name": "Diane Burgis",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ken-carlson",
+    "name": "Ken Carlson",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "shanelle-scales-preston",
+    "name": "Shanelle Scales-Preston",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/shanelle-scales-preston.png",
+      "credit": "Contra Costa Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-shanelle-scales-preston"
+    }
+  },
+  {
+    "id": "monica-nino",
+    "name": "Monica Nino",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ron-bernal",
+    "name": "Ron Bernal",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/ron-bernal.png",
+      "credit": "City of Antioch",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-ron-bernal"
+    }
+  },
+  {
+    "id": "susannah-meyer",
+    "name": "Susannah Meyer",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "jeff-wan",
+    "name": "Jeff Wan",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "laura-nakamura",
+    "name": "Laura Nakamura",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "newell-arnerich",
+    "name": "Newell Arnerich",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "gabe-quinto",
+    "name": "Gabe Quinto",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "chris-kelley",
+    "name": "Chris Kelley",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "carl-anduri",
+    "name": "Carl Anduri",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "brianne-zorn",
+    "name": "Brianne Zorn",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "kerry-hillis",
+    "name": "Kerry Hillis",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "hugh-henderson",
+    "name": "Hugh Henderson",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "brandyn-iverson",
+    "name": "Brandyn Iverson",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "anthony-tave",
+    "name": "Anthony Tave",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "dionne-adams",
+    "name": "Dionne Adams",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "zac-shess",
+    "name": "Zac Shess",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "eduardo-martinez",
+    "name": "Eduardo Martinez",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "elizabeth-pabon-alvarado",
+    "name": "Elizabeth Pabon-Alvarado",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "mark-armstrong",
+    "name": "Mark Armstrong",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "kevin-wilk",
+    "name": "Kevin Wilk",
+    "last_verified": "2026-10-28"
+  }
+]

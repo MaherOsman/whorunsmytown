@@ -1,0 +1,314 @@
+[
+  {
+    "id": "role-ca-san-mateo-county-board-of-supervisors-president-2026-noelia-corzo",
+    "person_id": "noelia-corzo",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "title": "President",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-wikipedia-smc-bos"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-san-mateo-county-board-of-supervisors-vice-president-2026-ray-mueller",
+    "person_id": "ray-mueller",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "title": "Vice President",
+    "kind": "vice-presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-wikipedia-smc-bos"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-atherton-town-council-mayor-2026-stacy-holland",
+    "person_id": "stacy-holland",
+    "body_id": "ca-atherton-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-belmont-city-council-mayor-2026-julia-mates",
+    "person_id": "julia-mates",
+    "body_id": "ca-belmont-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-brisbane-city-council-mayor-2026-coleen-mackin",
+    "person_id": "coleen-mackin",
+    "body_id": "ca-brisbane-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-burlingame-city-council-mayor-2026-michael-brownrigg",
+    "person_id": "michael-brownrigg",
+    "body_id": "ca-burlingame-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-colma-town-council-mayor-2026-carrie-slaughter",
+    "person_id": "carrie-slaughter",
+    "body_id": "ca-colma-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-daly-city-city-council-mayor-2026-glenn-r-sylvester",
+    "person_id": "glenn-r-sylvester",
+    "body_id": "ca-daly-city-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-east-palo-alto-city-council-mayor-2026-webster-lincoln",
+    "person_id": "webster-lincoln",
+    "body_id": "ca-east-palo-alto-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-foster-city-city-council-mayor-2026-art-kiesel",
+    "person_id": "art-kiesel",
+    "body_id": "ca-foster-city-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-half-moon-bay-city-council-mayor-2026-debbie-ruddock",
+    "person_id": "debbie-ruddock",
+    "body_id": "ca-half-moon-bay-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-hillsborough-town-council-mayor-2026-sophie-cole",
+    "person_id": "sophie-cole",
+    "body_id": "ca-hillsborough-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-menlo-park-city-council-mayor-2026-betsy-nash",
+    "person_id": "betsy-nash",
+    "body_id": "ca-menlo-park-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-millbrae-city-council-mayor-2026-stephen-rainaldi",
+    "person_id": "stephen-rainaldi",
+    "body_id": "ca-millbrae-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-05-18",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-pacifica-city-council-mayor-2026-christine-boles",
+    "person_id": "christine-boles",
+    "body_id": "ca-pacifica-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-portola-valley-town-council-mayor-2026-craig-taylor",
+    "person_id": "craig-taylor",
+    "body_id": "ca-portola-valley-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-redwood-city-city-council-mayor-2026-elmer-martinez-saballos",
+    "person_id": "elmer-martinez-saballos",
+    "body_id": "ca-redwood-city-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-san-carlos-city-council-mayor-2026-pranita-venkatesh",
+    "person_id": "pranita-venkatesh",
+    "body_id": "ca-san-carlos-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-san-mateo-city-council-mayor-2026-adam-loraine",
+    "person_id": "adam-loraine",
+    "body_id": "ca-san-mateo-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-south-san-francisco-city-council-mayor-2026-mark-addiego",
+    "person_id": "mark-addiego",
+    "body_id": "ca-south-san-francisco-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-woodside-town-council-mayor-2026-brian-dombkowski",
+    "person_id": "brian-dombkowski",
+    "body_id": "ca-woodside-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

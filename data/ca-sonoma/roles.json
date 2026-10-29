@@ -1,0 +1,131 @@
+[
+  {
+    "id": "role-ca-sonoma-county-board-of-supervisors-chair-2026-rebecca-hermosillo",
+    "person_id": "rebecca-hermosillo",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-sonoma-chair-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-sonoma-county-board-of-supervisors-vice-chair-2026-chris-coursey",
+    "person_id": "chris-coursey",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-sonoma-chair-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-cloverdale-city-council-mayor-2026-brian-wheeler",
+    "person_id": "brian-wheeler",
+    "body_id": "ca-cloverdale-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-cotati-city-council-mayor-2026-sylvia-lemus",
+    "person_id": "sylvia-lemus",
+    "body_id": "ca-cotati-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-healdsburg-city-council-mayor-2026-chris-herrod",
+    "person_id": "chris-herrod",
+    "body_id": "ca-healdsburg-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-rohnert-park-city-council-mayor-2026-gerard-giudice",
+    "person_id": "gerard-giudice",
+    "body_id": "ca-rohnert-park-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-10-28",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-rp-giudice"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-santa-rosa-city-council-mayor-2026-mark-stapp",
+    "person_id": "mark-stapp",
+    "body_id": "ca-santa-rosa-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-wikipedia-santa-rosa-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-sebastopol-city-council-mayor-2026-jill-mclewis",
+    "person_id": "jill-mclewis",
+    "body_id": "ca-sebastopol-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-sebtimes-mclewis"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-sonoma-city-council-mayor-2026-ron-wellander",
+    "person_id": "ron-wellander",
+    "body_id": "ca-sonoma-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-sonoma-city-mayor-2026"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

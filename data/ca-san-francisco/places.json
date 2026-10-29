@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ca-san-francisco",
+    "name": "San Francisco",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06075",
+    "description": "San Francisco is a consolidated city and county: one government, led by an elected mayor and an 11-member Board of Supervisors.",
+    "form_of_government": "mayor-council",
+    "governing_body_id": "ca-san-francisco-board-of-supervisors",
+    "boundary_file": "ca-san-francisco/boundaries/ca-san-francisco.geojson",
+    "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
+    "website": "https://www.sf.gov/",
+    "last_verified": "2026-10-28"
+  }
+]

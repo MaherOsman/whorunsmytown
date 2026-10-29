@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ca-san-francisco-supervisorial-d1",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 1",
+    "number": 1,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d2",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 2",
+    "number": 2,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d3",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 3",
+    "number": 3,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d4",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 4",
+    "number": 4,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d5",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 5",
+    "number": 5,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d6",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 6",
+    "number": 6,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d7",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 7",
+    "number": 7,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d8",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 8",
+    "number": 8,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d9",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 9",
+    "number": 9,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d10",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 10",
+    "number": 10,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisorial-d11",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "name": "Supervisorial District 11",
+    "number": 11,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

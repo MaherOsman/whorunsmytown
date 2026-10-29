@@ -1,0 +1,84 @@
+[
+  {
+    "id": "rebecca-hermosillo",
+    "name": "Rebecca Hermosillo",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "david-rabbitt",
+    "name": "David Rabbitt",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "chris-coursey",
+    "name": "Chris Coursey",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/chris-coursey.jpg",
+      "credit": "City of Santa Rosa",
+      "license": "CC BY 3.0",
+      "source_id": "src-commons-photo-chris-coursey",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
+  {
+    "id": "james-gore",
+    "name": "James Gore",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "lynda-hopkins",
+    "name": "Lynda Hopkins",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "david-guhin",
+    "name": "David Guhin",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "brian-wheeler",
+    "name": "Brian Wheeler",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "sylvia-lemus",
+    "name": "Sylvia Lemus",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "chris-herrod",
+    "name": "Chris Herrod",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "kevin-mcdonnell",
+    "name": "Kevin McDonnell",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "gerard-giudice",
+    "name": "Gerard Giudice",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "mark-stapp",
+    "name": "Mark Stapp",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "jill-mclewis",
+    "name": "Jill McLewis",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ron-wellander",
+    "name": "Ron Wellander",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "rosa-reynoza",
+    "name": "Rosa Reynoza",
+    "last_verified": "2026-10-28"
+  }
+]

@@ -1,0 +1,144 @@
+[
+  {
+    "id": "ca-san-francisco-supervisor-seat-d1",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d2",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d3",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d4",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d5",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d6",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 6",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d6",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d7",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 7",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d7",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d8",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 8",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d8",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d9",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 9",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d9",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d10",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 10",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d10",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-supervisor-seat-d11",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Supervisor, District 11",
+    "kind": "member",
+    "district_id": "ca-san-francisco-supervisorial-d11",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-mayor",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "Mayor",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-francisco-city-administrator",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "City Administrator",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  }
+]

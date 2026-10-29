@@ -1,0 +1,30 @@
+[
+  {
+    "id": "role-ca-napa-county-board-of-supervisors-chair-2026-amber-manfree",
+    "person_id": "amber-manfree",
+    "body_id": "ca-napa-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-napa-chair-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-napa-county-board-of-supervisors-vice-chair-2026-liz-alessio",
+    "person_id": "liz-alessio",
+    "body_id": "ca-napa-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-napa-chair-2026"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

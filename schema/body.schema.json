@@ -45,11 +45,12 @@
       "minimum": 1
     },
     "election_method": {
-      "description": "How seats are filled: everyone votes for every seat, each district elects its own, or a mix.",
+      "description": "How seats are filled: everyone votes for every seat, each district elects its own, or a mix. 'not-recorded' while only some seats are in the data and the method is not yet confirmed.",
       "enum": [
         "at-large",
         "by-district",
-        "mixed"
+        "mixed",
+        "not-recorded"
       ]
     },
     "website": {

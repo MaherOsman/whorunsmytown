@@ -1,0 +1,97 @@
+[
+  {
+    "id": "ca-solano-county-board-of-supervisors",
+    "name": "Solano County Board of Supervisors",
+    "place_id": "ca-solano-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.solanocounty.com/",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-benicia-city-council",
+    "name": "Benicia City Council",
+    "place_id": "ca-benicia",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.ci.benicia.ca.us/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-dixon-city-council",
+    "name": "Dixon City Council",
+    "place_id": "ca-dixon",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofdixonca.gov/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-fairfield-city-council",
+    "name": "Fairfield City Council",
+    "place_id": "ca-fairfield",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://www.fairfield.ca.gov/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-rio-vista-city-council",
+    "name": "Rio Vista City Council",
+    "place_id": "ca-rio-vista",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.riovistacity.com/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-suisun-city-city-council",
+    "name": "Suisun City City Council",
+    "place_id": "ca-suisun-city",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.suisun.com/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-vacaville-city-council",
+    "name": "Vacaville City Council",
+    "place_id": "ca-vacaville",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofvacaville.gov/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-vallejo-city-council",
+    "name": "Vallejo City Council",
+    "place_id": "ca-vallejo",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofvallejo.net/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  }
+]

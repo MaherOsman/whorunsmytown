@@ -1,0 +1,93 @@
+[
+  {
+    "id": "mary-sackett",
+    "name": "Mary Sackett",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "brian-colbert",
+    "name": "Brian Colbert",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "stephanie-moulton-peters",
+    "name": "Stephanie Moulton-Peters",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "dennis-rodoni",
+    "name": "Dennis Rodoni",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "eric-lucan",
+    "name": "Eric Lucan",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/eric-lucan.jpg",
+      "credit": "Marin County LAFCo",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-eric-lucan"
+    }
+  },
+  {
+    "id": "derek-johnson",
+    "name": "Derek Johnson",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "sally-wilkinson",
+    "name": "Sally Wilkinson",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "rosa-thomas",
+    "name": "Rosa Thomas",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "lisel-blash",
+    "name": "Lisel Blash",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "stephanie-andre",
+    "name": "Stephanie Andre",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "max-perret",
+    "name": "Max Perret",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "rachel-farac",
+    "name": "Rachel Farac",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "julie-mcmillan",
+    "name": "Julie McMillan",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "steve-burdo",
+    "name": "Steve Burdo",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "kate-colin",
+    "name": "Kate Colin",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "steven-woodside",
+    "name": "Steven Woodside",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "jon-welner",
+    "name": "Jon Welner",
+    "last_verified": "2026-10-28"
+  }
+]

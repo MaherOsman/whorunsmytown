@@ -4,7 +4,7 @@ Who runs your town, what they ran on, and how they voted.
 
 [whorunsmytown.org](https://whorunsmytown.org) is a free, minimal site where anyone in the U.S. can pick their state, county and city and see every official who governs it: what each one said they stood for, and how they actually voted. No address, account or personal information required.
 
-> **Status:** Phase 3. The site covers Santa Clara County, California (Board of Supervisors and County Executive) and San Jose (Mayor, City Council and City Manager), with 2026 election results and November runoffs, all sourced. The other 14 cities come next.
+> **Status:** Phase 4. The site covers all nine Bay Area counties: every Board of Supervisors and county executive, and the mayor of every one of the 100 cities and towns, all sourced. Santa Clara County also has San Jose's full council, the 2026 elections, ballot measures and district maps. City councils and district maps for the other counties come next.
 
 ## Principles
 
@@ -72,7 +72,8 @@ The validator flags any election that has passed with results still marked `pend
 ```
 schema/          One JSON Schema per record type, plus shared definitions
 data/<region>/   One JSON file per record type, each holding a list of records
-data/ca-santa-clara/  Real data for Santa Clara County, California
+data/ca-<county>/  Real data, one folder per county (ca-alameda, ca-san-francisco, ...)
+data/ca-statewide/  Sources shared by every county, such as the Secretary of State's California Roster
 data/sample/     Example County and Sampleton, fictional places used to test the model (never published)
 scripts/         Tools, starting with the validator
 src/pages/       One file per kind of page; Astro turns each into HTML
@@ -94,6 +95,8 @@ src/styles/      Shared styles (placeholder look until the brand is designed)
 - **Quotes are exact.** Use `[...]` only to mark an omission.
 - **Split votes are computed** from Vote records, never typed in.
 - **Topics come from one fixed list** in `schema/common.schema.json`. Add a topic there before using it.
+- **Election method can be `not-recorded`** for a council where only the mayor is in the data so far. Pages then say "Elected to the ... council" rather than guessing at-large or by district.
+- **Mayors chosen by the council** are stored as a council seat plus a "Mayor" Role. Use this shape whenever you are unsure whether a mayor is directly elected: it stays true either way.
 - **Party is left null** for nonpartisan offices, which includes California city, county and school offices.
 - **Ballot measures never carry a recommendation.** Titles are the official ballot titles; the yes/no lines follow the Official Voter Information Guide.
 - **Term end dates** come from `end_date` when known; otherwise the page counts the seat's `term_years` from the start and says so.

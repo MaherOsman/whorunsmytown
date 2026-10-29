@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ca-contra-costa-county-supervisorial-d1",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "name": "Supervisorial District 1",
+    "number": 1,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-contra-costa-county-supervisorial-d2",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "name": "Supervisorial District 2",
+    "number": 2,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-contra-costa-county-supervisorial-d3",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "name": "Supervisorial District 3",
+    "number": 3,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-contra-costa-county-supervisorial-d4",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "name": "Supervisorial District 4",
+    "number": 4,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-contra-costa-county-supervisorial-d5",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "name": "Supervisorial District 5",
+    "number": 5,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

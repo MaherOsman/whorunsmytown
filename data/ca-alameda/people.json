@@ -1,0 +1,133 @@
+[
+  {
+    "id": "david-haubert",
+    "name": "David Haubert",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "elisa-marquez",
+    "name": "Elisa Márquez",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "lena-tam",
+    "name": "Lena Tam",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "nate-miley",
+    "name": "Nate Miley",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/nate-miley.jpg",
+      "credit": "Kendallh2021",
+      "license": "CC BY-SA 4.0",
+      "source_id": "src-commons-photo-nate-miley",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "nikki-fortunato-bas",
+    "name": "Nikki Fortunato Bas",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/nikki-fortunato-bas.png",
+      "credit": "Alameda County",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-nikki-fortunato-bas"
+    }
+  },
+  {
+    "id": "susan-s-muranishi",
+    "name": "Susan S. Muranishi",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "marilyn-ezzy-ashcraft",
+    "name": "Marilyn Ezzy Ashcraft",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "peggy-mcquaid",
+    "name": "Peggy McQuaid",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "adena-ishii",
+    "name": "Adena Ishii",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/adena-ishii.jpg",
+      "credit": "City of Berkeley",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-adena-ishii"
+    }
+  },
+  {
+    "id": "sherry-hu",
+    "name": "Sherry Hu",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "sukhdeep-kaur",
+    "name": "Sukhdeep Kaur",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "raj-salwan",
+    "name": "Raj Salwan",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/raj-salwan.jpg",
+      "credit": "City of Fremont",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-raj-salwan"
+    }
+  },
+  {
+    "id": "mark-salinas",
+    "name": "Mark Salinas",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "john-marchand",
+    "name": "John Marchand",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "michael-k-hannon",
+    "name": "Michael K. Hannon",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "barbara-lee",
+    "name": "Barbara Lee",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/barbara-lee.jpg",
+      "credit": "United States Congress",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-barbara-lee"
+    }
+  },
+  {
+    "id": "betsy-smegal-andersen",
+    "name": "Betsy Smegal Andersen",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "jack-balch",
+    "name": "Jack Balch",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "juan-gonzalez-iii",
+    "name": "Juan González III",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "gary-singh",
+    "name": "Gary Singh",
+    "last_verified": "2026-10-28"
+  }
+]

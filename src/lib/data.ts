@@ -14,7 +14,7 @@ export interface Place {
 }
 export interface Body {
   id: Id; name: string; place_id: Id; level: string; description?: string; seat_count: number;
-  election_method: "at-large" | "by-district" | "mixed"; website?: string; minutes_url?: string; partial?: boolean;
+  election_method: "at-large" | "by-district" | "mixed" | "not-recorded"; website?: string; minutes_url?: string; partial?: boolean;
 }
 export interface Seat {
   id: Id; body_id: Id; title: string; kind: "member" | "executive"; presides?: boolean;
@@ -166,11 +166,11 @@ export const placeTypeLabel: Record<Place["type"], string> = {
   state: "State", county: "County", city: "City", town: "Town", unincorporated: "Unincorporated area",
 };
 export const governmentLabel: Record<string, string> = {
-  "council-manager": "An elected council sets policy; an appointed manager runs day-to-day operations.",
-  "mayor-council": "An elected mayor runs day-to-day operations; an elected council sets policy.",
+  "council-manager": "The elected council makes the rules. A hired manager carries them out day to day.",
+  "mayor-council": "The elected mayor runs day-to-day operations. The elected council or board makes the laws.",
   commission: "Elected commissioners set policy and each oversee a department.",
   "town-meeting": "Residents vote on major decisions at an annual town meeting.",
-  "board-administrator": "An elected board sets policy; an appointed executive runs day-to-day operations.",
+  "board-administrator": "The elected board makes the rules. A hired county executive carries them out day to day.",
   "board-elected-executive": "An elected board sets policy; an elected executive runs day-to-day operations.",
   other: "",
 };
@@ -432,7 +432,7 @@ export function seatStatus(seat: Seat, holder: Person | undefined, asOf = today)
   if (holder && holder.id === winner.id) {
     return {
       kind: "re-elected",
-      label: `Re-elected · new term ${formatDate(next.start_date)}`,
+      label: `Re-elected, new term ${formatDate(next.start_date)}`,
       detail: `Re-elected${how}${win?.unopposed ? ", unopposed" : win?.vote_percent ? ` with ${win.vote_percent}% of the vote` : ""}. The new four-year term begins ${formatDate(next.start_date)}.`,
     };
   }
@@ -498,4 +498,39 @@ export function rings(boundaryFile: string | undefined): number[][][] {
   return geoms.flatMap((geom: { type: string; coordinates: never }) =>
     geom.type === "Polygon" ? (geom.coordinates as number[][][]) : (geom.coordinates as number[][][][]).flat(),
   );
+}
+
+// ---------- Wayfinding and search ----------
+import { COUNTY_COLORS, NEUTRAL_COLOR } from "./site";
+/** The county a place sits in (the place itself for a county), or undefined for a state. */
+export const countyOf = (p: Place): Place | undefined => ancestry(p).find((a) => a.type === "county");
+/** The wayfinding colour for a place: its county's colour. */
+export const colorOf = (p: Place) => COUNTY_COLORS[countyOf(p)?.geoid ?? ""] ?? NEUTRAL_COLOR;
+/** Counties with a governing body on record, A to Z. */
+export const coveredCounties = () =>
+  places.filter((p) => p.type === "county" && p.governing_body_id).sort((a, b) => a.name.localeCompare(b.name));
+/** "Santa Clara" from "Santa Clara County"; San Francisco stays as is. */
+export const shortName = (p: Place) => p.name.replace(/ County$/, "");
+
+export interface SearchEntry { k: "place" | "person"; n: string; d: string; u: string; c: string }
+/** Everything the search boxes can find: every place and everyone holding a seat today. */
+export function searchIndex(): SearchEntry[] {
+  const out: SearchEntry[] = [];
+  for (const p of places) {
+    if (p.type === "state") continue;
+    const county = countyOf(p);
+    out.push({
+      k: "place", n: p.name, u: placeUrl(p), c: colorOf(p),
+      d: p.type === "county" ? (p.name === "San Francisco" ? "City and county" : "County") : `${placeTypeLabel[p.type]} in ${county?.name ?? ""}`,
+    });
+  }
+  for (const b of bodies) {
+    const place = placeById.get(b.place_id);
+    if (!place) continue;
+    const g = governance(b);
+    for (const m of [...g.members, ...g.executives]) {
+      out.push({ k: "person", n: m.person.name, u: personUrl(m.person), c: colorOf(place), d: `${leadTitle(m)}, ${place.name}` });
+    }
+  }
+  return out;
 }

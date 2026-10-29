@@ -1,0 +1,240 @@
+[
+  {
+    "id": "term-ca-marin-county-supervisor-seat-d1-2026-mary-sackett",
+    "person_id": "mary-sackett",
+    "seat_id": "ca-marin-county-supervisor-seat-d1",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-marin-county-supervisor-seat-d2-2026-brian-colbert",
+    "person_id": "brian-colbert",
+    "seat_id": "ca-marin-county-supervisor-seat-d2",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-marin-county-supervisor-seat-d3-2026-stephanie-moulton-peters",
+    "person_id": "stephanie-moulton-peters",
+    "seat_id": "ca-marin-county-supervisor-seat-d3",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-marin-county-supervisor-seat-d4-2026-dennis-rodoni",
+    "person_id": "dennis-rodoni",
+    "seat_id": "ca-marin-county-supervisor-seat-d4",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-marin-county-supervisor-seat-d5-2026-eric-lucan",
+    "person_id": "eric-lucan",
+    "seat_id": "ca-marin-county-supervisor-seat-d5",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-marin-county-executive-2026-derek-johnson",
+    "person_id": "derek-johnson",
+    "seat_id": "ca-marin-county-executive",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-belvedere-council-seat-sally-wilkinson-2025-sally-wilkinson",
+    "person_id": "sally-wilkinson",
+    "seat_id": "ca-belvedere-council-seat-sally-wilkinson",
+    "start_date": "2025-12-08",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ark-belvedere-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-corte-madera-council-seat-rosa-thomas-2026-rosa-thomas",
+    "person_id": "rosa-thomas",
+    "seat_id": "ca-corte-madera-council-seat-rosa-thomas",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-fairfax-council-seat-lisel-blash-2026-lisel-blash",
+    "person_id": "lisel-blash",
+    "seat_id": "ca-fairfax-council-seat-lisel-blash",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-larkspur-council-seat-stephanie-andre-2026-stephanie-andre",
+    "person_id": "stephanie-andre",
+    "seat_id": "ca-larkspur-council-seat-stephanie-andre",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-mill-valley-council-seat-max-perret-2025-max-perret",
+    "person_id": "max-perret",
+    "seat_id": "ca-mill-valley-council-seat-max-perret",
+    "start_date": "2025-12-08",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-soar-mill-valley-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-novato-council-seat-rachel-farac-2026-rachel-farac",
+    "person_id": "rachel-farac",
+    "seat_id": "ca-novato-council-seat-rachel-farac",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-lnm-novato-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-ross-council-seat-julie-mcmillan-2026-julie-mcmillan",
+    "person_id": "julie-mcmillan",
+    "seat_id": "ca-ross-council-seat-julie-mcmillan",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ross-mcmillan"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-anselmo-council-seat-steve-burdo-2026-steve-burdo",
+    "person_id": "steve-burdo",
+    "seat_id": "ca-san-anselmo-council-seat-steve-burdo",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-rafael-mayor-2026-kate-colin",
+    "person_id": "kate-colin",
+    "seat_id": "ca-san-rafael-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-sausalito-council-seat-steven-woodside-2026-steven-woodside",
+    "person_id": "steven-woodside",
+    "seat_id": "ca-sausalito-council-seat-steven-woodside",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-tiburon-council-seat-jon-welner-2026-jon-welner",
+    "person_id": "jon-welner",
+    "seat_id": "ca-tiburon-council-seat-jon-welner",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

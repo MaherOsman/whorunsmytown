@@ -1,0 +1,13 @@
+[
+  {
+    "id": "ca-san-francisco-board-of-supervisors",
+    "name": "San Francisco Board of Supervisors",
+    "place_id": "ca-san-francisco",
+    "level": "county",
+    "description": "Passes the city and county's laws and budget. Each of the 11 supervisors is elected by one district.",
+    "seat_count": 11,
+    "election_method": "by-district",
+    "website": "https://sfbos.org/",
+    "last_verified": "2026-10-28"
+  }
+]

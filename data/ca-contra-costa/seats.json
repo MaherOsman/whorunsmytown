@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ca-contra-costa-county-supervisor-seat-d1",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-contra-costa-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-contra-costa-county-supervisor-seat-d2",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-contra-costa-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-contra-costa-county-supervisor-seat-d3",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-contra-costa-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-contra-costa-county-supervisor-seat-d4",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-contra-costa-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-contra-costa-county-supervisor-seat-d5",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-contra-costa-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-contra-costa-county-executive",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "title": "County Administrator",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-antioch-mayor",
+    "body_id": "ca-antioch-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-brentwood-mayor",
+    "body_id": "ca-brentwood-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-clayton-council-seat-jeff-wan",
+    "body_id": "ca-clayton-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-concord-council-seat-laura-nakamura",
+    "body_id": "ca-concord-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-danville-council-seat-newell-arnerich",
+    "body_id": "ca-danville-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-el-cerrito-council-seat-gabe-quinto",
+    "body_id": "ca-el-cerrito-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-hercules-council-seat-chris-kelley",
+    "body_id": "ca-hercules-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-lafayette-council-seat-carl-anduri",
+    "body_id": "ca-lafayette-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-martinez-mayor",
+    "body_id": "ca-martinez-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-moraga-council-seat-kerry-hillis",
+    "body_id": "ca-moraga-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-oakley-council-seat-hugh-henderson",
+    "body_id": "ca-oakley-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-orinda-council-seat-brandyn-iverson",
+    "body_id": "ca-orinda-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-pinole-council-seat-anthony-tave",
+    "body_id": "ca-pinole-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-pittsburg-council-seat-dionne-adams",
+    "body_id": "ca-pittsburg-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-pleasant-hill-council-seat-zac-shess",
+    "body_id": "ca-pleasant-hill-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-richmond-mayor",
+    "body_id": "ca-richmond-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-pablo-council-seat-elizabeth-pabon-alvarado",
+    "body_id": "ca-san-pablo-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-ramon-mayor",
+    "body_id": "ca-san-ramon-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-walnut-creek-council-seat-kevin-wilk",
+    "body_id": "ca-walnut-creek-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  }
+]

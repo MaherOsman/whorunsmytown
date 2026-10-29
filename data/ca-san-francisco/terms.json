@@ -1,0 +1,194 @@
+[
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d1-2026-connie-chan",
+    "person_id": "connie-chan",
+    "seat_id": "ca-san-francisco-supervisor-seat-d1",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d2-2026-stephen-sherrill",
+    "person_id": "stephen-sherrill",
+    "seat_id": "ca-san-francisco-supervisor-seat-d2",
+    "start_date": "2026-06-02",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ballotpedia-sf-special-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d3-2026-danny-sauter",
+    "person_id": "danny-sauter",
+    "seat_id": "ca-san-francisco-supervisor-seat-d3",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d4-2026-alan-wong",
+    "person_id": "alan-wong",
+    "seat_id": "ca-san-francisco-supervisor-seat-d4",
+    "start_date": "2026-06-02",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ballotpedia-sf-special-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d5-2026-bilal-mahmood",
+    "person_id": "bilal-mahmood",
+    "seat_id": "ca-san-francisco-supervisor-seat-d5",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d6-2026-matt-dorsey",
+    "person_id": "matt-dorsey",
+    "seat_id": "ca-san-francisco-supervisor-seat-d6",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d7-2026-myrna-melgar",
+    "person_id": "myrna-melgar",
+    "seat_id": "ca-san-francisco-supervisor-seat-d7",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d8-2026-rafael-mandelman",
+    "person_id": "rafael-mandelman",
+    "seat_id": "ca-san-francisco-supervisor-seat-d8",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d9-2026-jackie-fielder",
+    "person_id": "jackie-fielder",
+    "seat_id": "ca-san-francisco-supervisor-seat-d9",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d10-2026-shamann-walton",
+    "person_id": "shamann-walton",
+    "seat_id": "ca-san-francisco-supervisor-seat-d10",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d11-2026-chyanne-chen",
+    "person_id": "chyanne-chen",
+    "seat_id": "ca-san-francisco-supervisor-seat-d11",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sf-bos",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-mayor-2025-daniel-lurie",
+    "person_id": "daniel-lurie",
+    "seat_id": "ca-san-francisco-mayor",
+    "start_date": "2025-01-08",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sfgov-lurie-sworn-in"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-city-administrator-2026-carmen-chu",
+    "person_id": "carmen-chu",
+    "seat_id": "ca-san-francisco-city-administrator",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

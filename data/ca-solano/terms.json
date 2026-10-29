@@ -1,0 +1,184 @@
+[
+  {
+    "id": "term-ca-solano-county-supervisor-seat-d1-2026-cassandra-james",
+    "person_id": "cassandra-james",
+    "seat_id": "ca-solano-county-supervisor-seat-d1",
+    "start_date": "2026-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-dr-solano-officials-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-solano-county-supervisor-seat-d2-2026-monica-brown",
+    "person_id": "monica-brown",
+    "seat_id": "ca-solano-county-supervisor-seat-d2",
+    "start_date": "2026-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-dr-solano-officials-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-solano-county-supervisor-seat-d3-2026-wanda-williams",
+    "person_id": "wanda-williams",
+    "seat_id": "ca-solano-county-supervisor-seat-d3",
+    "start_date": "2026-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-dr-solano-officials-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-solano-county-supervisor-seat-d4-2026-john-vasquez",
+    "person_id": "john-vasquez",
+    "seat_id": "ca-solano-county-supervisor-seat-d4",
+    "start_date": "2026-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-dr-solano-officials-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-solano-county-supervisor-seat-d5-2026-mitch-mashburn",
+    "person_id": "mitch-mashburn",
+    "seat_id": "ca-solano-county-supervisor-seat-d5",
+    "start_date": "2026-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-dr-solano-officials-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-solano-county-executive-2026-ian-goldberg",
+    "person_id": "ian-goldberg",
+    "seat_id": "ca-solano-county-executive",
+    "start_date": "2026-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-dr-solano-officials-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-benicia-mayor-2026-steve-young",
+    "person_id": "steve-young",
+    "seat_id": "ca-benicia-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-dixon-mayor-2026-steven-c-bird",
+    "person_id": "steven-c-bird",
+    "seat_id": "ca-dixon-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-fairfield-mayor-2026-catherine-moy",
+    "person_id": "catherine-moy",
+    "seat_id": "ca-fairfield-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-rio-vista-mayor-2026-edwin-okamura",
+    "person_id": "edwin-okamura",
+    "seat_id": "ca-rio-vista-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-suisun-city-mayor-2026-alma-hernandez",
+    "person_id": "alma-hernandez",
+    "seat_id": "ca-suisun-city-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-vacaville-mayor-2026-john-carli",
+    "person_id": "john-carli",
+    "seat_id": "ca-vacaville-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-vallejo-mayor-2026-andrea-sorce",
+    "person_id": "andrea-sorce",
+    "seat_id": "ca-vallejo-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

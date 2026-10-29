@@ -1,0 +1,390 @@
+[
+  {
+    "id": "term-ca-san-mateo-county-supervisor-seat-d1-2026-jackie-speier",
+    "person_id": "jackie-speier",
+    "seat_id": "ca-san-mateo-county-supervisor-seat-d1",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties",
+      "src-wikipedia-smc-bos"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-mateo-county-supervisor-seat-d2-2026-noelia-corzo",
+    "person_id": "noelia-corzo",
+    "seat_id": "ca-san-mateo-county-supervisor-seat-d2",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties",
+      "src-wikipedia-smc-bos"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-mateo-county-supervisor-seat-d3-2026-ray-mueller",
+    "person_id": "ray-mueller",
+    "seat_id": "ca-san-mateo-county-supervisor-seat-d3",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties",
+      "src-wikipedia-smc-bos"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-mateo-county-supervisor-seat-d4-2026-lisa-gauthier",
+    "person_id": "lisa-gauthier",
+    "seat_id": "ca-san-mateo-county-supervisor-seat-d4",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties",
+      "src-wikipedia-smc-bos"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-mateo-county-supervisor-seat-d5-2026-david-canepa",
+    "person_id": "david-canepa",
+    "seat_id": "ca-san-mateo-county-supervisor-seat-d5",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties",
+      "src-wikipedia-smc-bos"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-mateo-county-executive-2018-mike-callagy",
+    "person_id": "mike-callagy",
+    "seat_id": "ca-san-mateo-county-executive",
+    "start_date": "2018-11-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-smc-callagy"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-atherton-council-seat-stacy-holland-2026-stacy-holland",
+    "person_id": "stacy-holland",
+    "seat_id": "ca-atherton-council-seat-stacy-holland",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-belmont-council-seat-julia-mates-2026-julia-mates",
+    "person_id": "julia-mates",
+    "seat_id": "ca-belmont-council-seat-julia-mates",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-brisbane-council-seat-coleen-mackin-2026-coleen-mackin",
+    "person_id": "coleen-mackin",
+    "seat_id": "ca-brisbane-council-seat-coleen-mackin",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-burlingame-council-seat-michael-brownrigg-2026-michael-brownrigg",
+    "person_id": "michael-brownrigg",
+    "seat_id": "ca-burlingame-council-seat-michael-brownrigg",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-colma-council-seat-carrie-slaughter-2026-carrie-slaughter",
+    "person_id": "carrie-slaughter",
+    "seat_id": "ca-colma-council-seat-carrie-slaughter",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-daly-city-council-seat-glenn-r-sylvester-2026-glenn-r-sylvester",
+    "person_id": "glenn-r-sylvester",
+    "seat_id": "ca-daly-city-council-seat-glenn-r-sylvester",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-east-palo-alto-council-seat-webster-lincoln-2026-webster-lincoln",
+    "person_id": "webster-lincoln",
+    "seat_id": "ca-east-palo-alto-council-seat-webster-lincoln",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-foster-city-council-seat-art-kiesel-2026-art-kiesel",
+    "person_id": "art-kiesel",
+    "seat_id": "ca-foster-city-council-seat-art-kiesel",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-half-moon-bay-council-seat-debbie-ruddock-2026-debbie-ruddock",
+    "person_id": "debbie-ruddock",
+    "seat_id": "ca-half-moon-bay-council-seat-debbie-ruddock",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-hillsborough-council-seat-sophie-cole-2026-sophie-cole",
+    "person_id": "sophie-cole",
+    "seat_id": "ca-hillsborough-council-seat-sophie-cole",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-menlo-park-council-seat-betsy-nash-2026-betsy-nash",
+    "person_id": "betsy-nash",
+    "seat_id": "ca-menlo-park-council-seat-betsy-nash",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-millbrae-council-seat-stephen-rainaldi-2026-stephen-rainaldi",
+    "person_id": "stephen-rainaldi",
+    "seat_id": "ca-millbrae-council-seat-stephen-rainaldi",
+    "start_date": "2026-05-18",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-pacifica-council-seat-christine-boles-2026-christine-boles",
+    "person_id": "christine-boles",
+    "seat_id": "ca-pacifica-council-seat-christine-boles",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-portola-valley-council-seat-craig-taylor-2026-craig-taylor",
+    "person_id": "craig-taylor",
+    "seat_id": "ca-portola-valley-council-seat-craig-taylor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-redwood-city-council-seat-elmer-martinez-saballos-2026-elmer-martinez-saballos",
+    "person_id": "elmer-martinez-saballos",
+    "seat_id": "ca-redwood-city-council-seat-elmer-martinez-saballos",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-bruno-mayor-2026-rico-e-medina",
+    "person_id": "rico-e-medina",
+    "seat_id": "ca-san-bruno-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-carlos-council-seat-pranita-venkatesh-2026-pranita-venkatesh",
+    "person_id": "pranita-venkatesh",
+    "seat_id": "ca-san-carlos-council-seat-pranita-venkatesh",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-mateo-council-seat-adam-loraine-2026-adam-loraine",
+    "person_id": "adam-loraine",
+    "seat_id": "ca-san-mateo-council-seat-adam-loraine",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-south-san-francisco-council-seat-mark-addiego-2026-mark-addiego",
+    "person_id": "mark-addiego",
+    "seat_id": "ca-south-san-francisco-council-seat-mark-addiego",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-woodside-council-seat-brian-dombkowski-2026-brian-dombkowski",
+    "person_id": "brian-dombkowski",
+    "seat_id": "ca-woodside-council-seat-brian-dombkowski",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-smc-city-selection"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

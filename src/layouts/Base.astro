@@ -1,16 +1,28 @@
 ---
-// The frame around every page: header (with an optional election notice), footer and shared styles.
+// The frame around every page: the charcoal bar (menu, name, search, election countdown),
+// the menu drawer that reaches every county and city in two taps, and the footer.
 import "../styles/global.css";
+import Search from "../components/Search.astro";
 import { PREVIEW, FEEDBACK } from "../lib/site";
+import { coveredCounties, childPlaces, placeUrl, colorOf, shortName, getPlace, nextElection, today, formatMonthDay } from "../lib/data";
 
 interface Props {
   title: string;
   description?: string;
-  /** Full-width pages (the map) skip the centered content column. */
+  /** Full-width pages (the home page) skip the centered content column. */
   bare?: boolean;
+  /** The county colour this page wears (its band, chips and map fills). */
+  color?: string;
 }
-const { title, description = "Who runs your town, what they ran on, and how they voted.", bare = false } = Astro.props;
+const { title, description = "Who runs your town, what they ran on, and how they voted.", bare = false, color } = Astro.props;
 const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My Town`;
+
+const counties = coveredCounties();
+const state = getPlace("ca");
+const election = state && nextElection(state);
+const daysAway = election ? Math.round((Date.parse(election.date) - Date.parse(today)) / 864e5) : Infinity;
+const weekday = election ? ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][new Date(`${election.date}T12:00:00Z`).getUTCDay()] : "";
+const showElection = election && daysAway <= 75;
 ---
 
 <!doctype html>
@@ -22,8 +34,9 @@ const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My
     <meta name="description" content={description} />
     <meta name="robots" content="noindex, nofollow" />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
-    <meta name="theme-color" content="#f9f6f0" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta name="theme-color" content="#23262b" />
     <script is:inline>
       // Apply a saved light/dark choice before the page paints, so it never flashes.
       try {
@@ -32,11 +45,26 @@ const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My
       } catch (e) {}
     </script>
   </head>
-  <body>
+  <body style={color ? `--county:${color}` : undefined}>
     <header class="site-header">
-      <div class="wrap bar">
+      <div class="bar">
+        <button class="menu-btn" type="button" aria-controls="site-menu" aria-expanded="false" data-menu-open>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+          Menu
+        </button>
         <a class="brand" href="/">Who Runs My Town</a>
-        <div class="header-middle"><slot name="header" /></div>
+        <span class="bar-spacer"></span>
+        <Search id="bar-search" class="bar-search" />
+        {
+          showElection && election && (
+            <a class="bar-election" href={`/elections/${election.id}/`}>
+              Election Day <strong>{weekday} {formatMonthDay(election.date)}</strong>
+              <span data-countdown data-date={election.date}>
+                {daysAway === 0 ? "today" : daysAway === 1 ? "tomorrow" : `in ${daysAway} days`}
+              </span>
+            </a>
+          )
+        }
         <button class="theme-toggle" type="button" aria-label="Switch between light and dark">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
             <path d="M12 3a9 9 0 1 0 9 9A7 7 0 0 1 12 3Z"></path>
@@ -44,12 +72,52 @@ const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My
         </button>
       </div>
     </header>
+
+    <div class="menu-scrim" data-menu-close hidden></div>
+    <nav class="menu-panel" id="site-menu" aria-label="Site menu">
+      <div class="menu-top">
+        <strong>Menu</strong>
+        <button class="menu-close" type="button" aria-label="Close menu" data-menu-close>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+        </button>
+      </div>
+      <div class="menu-search"><Search id="menu-search" /></div>
+      <div class="menu-body">
+        <p class="menu-label">Counties</p>
+        {
+          counties.map((c) => {
+            const towns = childPlaces(c);
+            return (
+              <details class="menu-county" style={`--c:${colorOf(c)}`}>
+                <summary>
+                  <span class="tag" aria-hidden="true" />
+                  {shortName(c)}
+                  <span class="count">{towns.length ? `${towns.length} ${towns.length === 1 ? "city" : "cities"}` : "City and county"}</span>
+                  <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+                </summary>
+                <div class="menu-cities">
+                  <a class="overview" href={placeUrl(c)}>{c.name === "San Francisco" ? "San Francisco" : `${c.name} overview`}</a>
+                  {towns.map((t) => <a href={placeUrl(t)}>{t.name}</a>)}
+                </div>
+              </details>
+            );
+          })
+        }
+        <div class="menu-links">
+          {election && <a href={`/elections/${election.id}/`}>The {formatMonthDay(election.date)} election</a>}
+          <a href="/propositions/">Ballot measures</a>
+          <a href="/elections/">Past elections</a>
+          <a href={FEEDBACK} data-feedback>Report a mistake</a>
+        </div>
+      </div>
+    </nav>
+
     {
       PREVIEW && (
         <aside class="preview-bar" data-preview hidden>
           <p>
-            <strong>Preview.</strong> Santa Clara County only for now, with more on the way. See something wrong or missing?{" "}
-            <a href={FEEDBACK} data-feedback>Tell us</a>
+            <strong>Preview.</strong> The nine Bay Area counties are in, and city councils are being added. See something
+            wrong or missing? <a href={FEEDBACK} data-feedback>Tell us</a>
           </p>
           <button type="button" class="preview-close" aria-label="Hide this notice">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
@@ -70,37 +138,109 @@ const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My
       </div>
     </footer>
     <script is:inline>
-      // Preview notice: shown until someone closes it (remembered in this browser only).
       (() => {
+        // ---- Preview notice: shown until someone closes it (remembered in this browser only).
         const bar = document.querySelector("[data-preview]");
         if (bar) {
           let closed = false;
-          try { closed = localStorage.getItem("preview-closed") === "1"; } catch (e) {}
+          try { closed = localStorage.getItem("preview-closed-2") === "1"; } catch (e) {}
           bar.hidden = closed;
           bar.querySelector(".preview-close")?.addEventListener("click", () => {
             bar.hidden = true;
-            try { localStorage.setItem("preview-closed", "1"); } catch (e) {}
+            try { localStorage.setItem("preview-closed-2", "1"); } catch (e) {}
           });
         }
-        // Feedback emails start with the page they were sent from, so reports are easy to act on.
+        // ---- Feedback emails start with the page they were sent from.
         document.querySelectorAll("[data-feedback]").forEach((a) => {
           if (!a.href.startsWith("mailto:")) return;
-          const subject = "Who Runs My Town feedback";
           const body = `Page: ${location.href}\n\nWhat's wrong or missing:\n`;
-          a.href = `${a.href.split("?")[0]}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          a.href = `${a.href.split("?")[0]}?subject=${encodeURIComponent("Who Runs My Town feedback")}&body=${encodeURIComponent(body)}`;
+        });
+        // ---- The countdown is written at build time; correct it to today's date in the browser.
+        document.querySelectorAll("[data-countdown]").forEach((el) => {
+          const d = Math.round((Date.parse(el.dataset.date + "T12:00:00") - Date.now()) / 864e5);
+          if (d >= 0) el.textContent = d === 0 ? "today" : d === 1 ? "tomorrow" : `in ${d} days`;
+        });
+        // ---- Light and dark.
+        document.querySelector(".theme-toggle")?.addEventListener("click", () => {
+          const root = document.documentElement;
+          const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+          root.dataset.theme = dark ? "light" : "dark";
+          try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+        });
+
+        // ---- Menu drawer.
+        const panel = document.getElementById("site-menu");
+        const scrim = document.querySelector(".menu-scrim");
+        const opener = document.querySelector("[data-menu-open]");
+        const setMenu = (open) => {
+          panel.classList.toggle("open", open);
+          scrim.hidden = !open;
+          document.body.classList.toggle("menu-open", open);
+          opener.setAttribute("aria-expanded", String(open));
+          if (open) {
+            // Open the current county so its cities are one tap away.
+            const here = location.pathname;
+            panel.querySelectorAll(".menu-county").forEach((d) => {
+              if ([...d.querySelectorAll("a")].some((a) => here.startsWith(new URL(a.href).pathname))) d.open = true;
+            });
+            setTimeout(() => panel.querySelector("input")?.focus(), 60);
+          } else opener.focus();
+        };
+        opener.addEventListener("click", () => setMenu(true));
+        document.querySelectorAll("[data-menu-close]").forEach((b) => b.addEventListener("click", () => setMenu(false)));
+        document.addEventListener("keydown", (e) => { if (e.key === "Escape" && panel.classList.contains("open")) setMenu(false); });
+
+        // ---- Search: every box shares one index, fetched the first time someone types.
+        let index = null, loading = null;
+        const load = () => (index ? Promise.resolve(index) : (loading ||= fetch("/search.json").then((r) => r.json()).then((d) => (index = d))));
+        const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+        const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+        const rank = (e, q) => {
+          const n = norm(e.n);
+          if (n === q) return 0;
+          if (n.startsWith(q)) return 1;
+          if (n.split(/[\s-]+/).some((w) => w.startsWith(q))) return 2;
+          if (n.includes(q)) return 3;
+          return 9;
+        };
+        document.querySelectorAll("[data-search]").forEach((box) => {
+          const input = box.querySelector("input");
+          const list = box.querySelector(".suggest");
+          let items = [], active = -1;
+          const close = () => { list.hidden = true; input.setAttribute("aria-expanded", "false"); active = -1; };
+          const mark = () => items.forEach((a, i) => a.setAttribute("aria-selected", String(i === active)));
+          const show = async () => {
+            const q = norm(input.value.trim());
+            if (q.length < 2) return close();
+            const data = await load();
+            const hits = data
+              .map((e) => [rank(e, q), e])
+              .filter(([r]) => r < 9)
+              .sort((a, b) => a[0] - b[0] || (a[1].k === "place" ? -1 : 1) - (b[1].k === "place" ? -1 : 1) || a[1].n.localeCompare(b[1].n))
+              .slice(0, 8)
+              .map(([, e]) => e);
+            list.innerHTML = hits.length
+              ? hits.map((e, i) => `<li><a role="option" id="${list.id}-${i}" href="${e.u}" style="--c:${e.c}"><span class="tag" aria-hidden="true"></span><span class="who">${esc(e.n)}</span><span class="what">${esc(e.d)}</span></a></li>`).join("")
+              : `<li class="none">No city, county or official matches “${esc(input.value.trim())}”. Try a city name.</li>`;
+            items = [...list.querySelectorAll("a")];
+            active = hits.length ? 0 : -1;
+            mark();
+            list.hidden = false;
+            input.setAttribute("aria-expanded", "true");
+          };
+          input.addEventListener("focus", load, { once: true });
+          input.addEventListener("input", show);
+          input.addEventListener("keydown", (e) => {
+            if (list.hidden || !items.length) return;
+            if (e.key === "ArrowDown") { active = (active + 1) % items.length; mark(); e.preventDefault(); }
+            else if (e.key === "ArrowUp") { active = (active - 1 + items.length) % items.length; mark(); e.preventDefault(); }
+            else if (e.key === "Enter" && active >= 0) { location.href = items[active].href; e.preventDefault(); }
+            else if (e.key === "Escape") close();
+          });
+          document.addEventListener("click", (e) => { if (!box.contains(e.target)) close(); });
         });
       })();
-      document.querySelector(".theme-toggle")?.addEventListener("click", () => {
-        const root = document.documentElement;
-        const dark = root.dataset.theme
-          ? root.dataset.theme === "dark"
-          : window.matchMedia("(prefers-color-scheme: dark)").matches;
-        const next = dark ? "light" : "dark";
-        root.dataset.theme = next;
-        try {
-          localStorage.setItem("theme", next);
-        } catch (e) {}
-      });
     </script>
   </body>
 </html>

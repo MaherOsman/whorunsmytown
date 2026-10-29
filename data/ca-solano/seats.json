@@ -1,0 +1,144 @@
+[
+  {
+    "id": "ca-solano-county-supervisor-seat-d1",
+    "body_id": "ca-solano-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-solano-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-solano-county-supervisor-seat-d2",
+    "body_id": "ca-solano-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-solano-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-solano-county-supervisor-seat-d3",
+    "body_id": "ca-solano-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-solano-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-solano-county-supervisor-seat-d4",
+    "body_id": "ca-solano-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-solano-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-solano-county-supervisor-seat-d5",
+    "body_id": "ca-solano-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-solano-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-solano-county-executive",
+    "body_id": "ca-solano-county-board-of-supervisors",
+    "title": "County Administrator",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-benicia-mayor",
+    "body_id": "ca-benicia-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-dixon-mayor",
+    "body_id": "ca-dixon-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-fairfield-mayor",
+    "body_id": "ca-fairfield-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-rio-vista-mayor",
+    "body_id": "ca-rio-vista-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-suisun-city-mayor",
+    "body_id": "ca-suisun-city-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-vacaville-mayor",
+    "body_id": "ca-vacaville-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-vallejo-mayor",
+    "body_id": "ca-vallejo-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  }
+]

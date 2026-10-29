@@ -1,0 +1,284 @@
+[
+  {
+    "id": "term-ca-alameda-county-supervisor-seat-d1-2026-david-haubert",
+    "person_id": "david-haubert",
+    "seat_id": "ca-alameda-county-supervisor-seat-d1",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-alameda-county-supervisor-seat-d2-2026-elisa-marquez",
+    "person_id": "elisa-marquez",
+    "seat_id": "ca-alameda-county-supervisor-seat-d2",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-alameda-county-supervisor-seat-d3-2026-lena-tam",
+    "person_id": "lena-tam",
+    "seat_id": "ca-alameda-county-supervisor-seat-d3",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-alameda-county-supervisor-seat-d4-2026-nate-miley",
+    "person_id": "nate-miley",
+    "seat_id": "ca-alameda-county-supervisor-seat-d4",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-alameda-county-supervisor-seat-d5-2026-nikki-fortunato-bas",
+    "person_id": "nikki-fortunato-bas",
+    "seat_id": "ca-alameda-county-supervisor-seat-d5",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-alameda-county-executive-2026-susan-s-muranishi",
+    "person_id": "susan-s-muranishi",
+    "seat_id": "ca-alameda-county-executive",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-acgov-cao"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-alameda-mayor-2026-marilyn-ezzy-ashcraft",
+    "person_id": "marilyn-ezzy-ashcraft",
+    "seat_id": "ca-alameda-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-albany-council-seat-peggy-mcquaid-2026-peggy-mcquaid",
+    "person_id": "peggy-mcquaid",
+    "seat_id": "ca-albany-council-seat-peggy-mcquaid",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-albany-council"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-berkeley-mayor-2026-adena-ishii",
+    "person_id": "adena-ishii",
+    "seat_id": "ca-berkeley-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-dublin-mayor-2026-sherry-hu",
+    "person_id": "sherry-hu",
+    "seat_id": "ca-dublin-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-emeryville-council-seat-sukhdeep-kaur-2026-sukhdeep-kaur",
+    "person_id": "sukhdeep-kaur",
+    "seat_id": "ca-emeryville-council-seat-sukhdeep-kaur",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-eville-kaur-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-fremont-mayor-2026-raj-salwan",
+    "person_id": "raj-salwan",
+    "seat_id": "ca-fremont-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-hayward-mayor-2026-mark-salinas",
+    "person_id": "mark-salinas",
+    "seat_id": "ca-hayward-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-livermore-mayor-2026-john-marchand",
+    "person_id": "john-marchand",
+    "seat_id": "ca-livermore-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-newark-mayor-2026-michael-k-hannon",
+    "person_id": "michael-k-hannon",
+    "seat_id": "ca-newark-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-oakland-mayor-2025-barbara-lee",
+    "person_id": "barbara-lee",
+    "seat_id": "ca-oakland-mayor",
+    "start_date": "2025-05-20",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-abc7-lee-sworn-in"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-piedmont-council-seat-betsy-smegal-andersen-2026-betsy-smegal-andersen",
+    "person_id": "betsy-smegal-andersen",
+    "seat_id": "ca-piedmont-council-seat-betsy-smegal-andersen",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-piedmont-andersen"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-pleasanton-mayor-2026-jack-balch",
+    "person_id": "jack-balch",
+    "seat_id": "ca-pleasanton-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-leandro-mayor-2026-juan-gonzalez-iii",
+    "person_id": "juan-gonzalez-iii",
+    "seat_id": "ca-san-leandro-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-union-city-mayor-2026-gary-singh",
+    "person_id": "gary-singh",
+    "seat_id": "ca-union-city-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

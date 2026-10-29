@@ -4,7 +4,7 @@ import Base from "../../layouts/Base.astro";
 import Face from "../../components/Face.astro";
 import PhotoCredit from "../../components/PhotoCredit.astro";
 import {
-  people, officesOf, statementsOf, votesOf, getSource, placeUrl, initials, formatDate, formatYear,
+  people, officesOf, statementsOf, votesOf, getSource, placeUrl, initials, formatDate, formatYear, colorOf,
   topicLabel, contextLabel, candidaciesOf, seatStatus, type Person,
 } from "../../lib/data";
 
@@ -31,7 +31,7 @@ const resultLabel: Record<string, string> = {
 const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abstained", absent: "Absent", recused: "Recused" };
 ---
 
-<Base title={person.name}>
+<Base title={person.name} color={offices[0] ? colorOf(offices[0].place) : undefined}>
   <header class="person">
     <Face person={person} class="portrait lg" />
     <div>

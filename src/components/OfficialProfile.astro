@@ -36,7 +36,7 @@ const how =
       ? `Appointed by the ${bodyName} to fill a vacant seat`
       : district
         ? `Elected by the voters of ${district.name}`
-        : seat.presides || body?.election_method === "at-large"
+        : seat.presides || body?.election_method === "at-large" || seat.kind === "executive"
           ? `Elected by voters across ${place.name}`
           : `Elected to the ${bodyName}`;
 const words = ["", "one", "two", "three", "four", "five", "six"];
@@ -92,7 +92,7 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
       <dd>{how}</dd>
     </div>
     <div>
-      <dt>{term.start_date_estimated ? "In office by" : "Current term began"}</dt>
+      <dt>{term.start_date_estimated ? "Serving as of" : "Current term began"}</dt>
       <dd>{formatStart(term)}</dd>
     </div>
     <div>
@@ -268,8 +268,7 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
   }
   .facts dt {
     font-size: 0.75rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-weight: 700;
     color: var(--muted);
   }
   .facts dd {
@@ -287,8 +286,7 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
   .affil h4 {
     margin: 0 0 6px;
     font-size: 0.75rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-weight: 700;
     color: var(--muted);
     font-weight: 600;
   }

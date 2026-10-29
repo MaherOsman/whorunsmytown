@@ -1,0 +1,30 @@
+---
+// A search box for places and officials. Suggestions come from /search.json (see Base.astro's script).
+interface Props {
+  id: string;
+  big?: boolean;
+  placeholder?: string;
+  label?: string;
+  class?: string;
+}
+const { id, big = false, placeholder = "City, county or official", label = "Search for a city, county or official", class: cls } = Astro.props;
+---
+
+<div class:list={["search", { big }, cls]} data-search role="search">
+  <label class="search-field" for={id}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+    <span class="sr-only">{label}</span>
+    <input
+      id={id}
+      type="search"
+      placeholder={placeholder}
+      autocomplete="off"
+      spellcheck="false"
+      role="combobox"
+      aria-autocomplete="list"
+      aria-expanded="false"
+      aria-controls={`${id}-list`}
+    />
+  </label>
+  <ul class="suggest" id={`${id}-list`} role="listbox" hidden></ul>
+</div>

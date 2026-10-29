@@ -1,0 +1,18 @@
+[
+  {
+    "id": "src-ca-roster-2026-cities",
+    "kind": "official-website",
+    "title": "California Roster 2026: Incorporated City and Town Officials",
+    "publisher": "California Secretary of State",
+    "url": "https://admin.cdn.sos.ca.gov/ca-roster/2026/cities-towns.pdf",
+    "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-ca-roster-2026-counties",
+    "kind": "official-website",
+    "title": "California Roster 2026: County Officials Directory",
+    "publisher": "California Secretary of State",
+    "url": "https://admin.cdn.sos.ca.gov/ca-roster/2026/counties.pdf",
+    "retrieved": "2026-10-28"
+  }
+]

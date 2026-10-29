@@ -1,0 +1,367 @@
+[
+  {
+    "id": "term-ca-contra-costa-county-supervisor-seat-d1-2026-john-gioia",
+    "person_id": "john-gioia",
+    "seat_id": "ca-contra-costa-county-supervisor-seat-d1",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-contra-costa-county-supervisor-seat-d2-2026-candace-andersen",
+    "person_id": "candace-andersen",
+    "seat_id": "ca-contra-costa-county-supervisor-seat-d2",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-contra-costa-county-supervisor-seat-d3-2026-diane-burgis",
+    "person_id": "diane-burgis",
+    "seat_id": "ca-contra-costa-county-supervisor-seat-d3",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-contra-costa-county-supervisor-seat-d4-2026-ken-carlson",
+    "person_id": "ken-carlson",
+    "seat_id": "ca-contra-costa-county-supervisor-seat-d4",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-contra-costa-county-supervisor-seat-d5-2026-shanelle-scales-preston",
+    "person_id": "shanelle-scales-preston",
+    "seat_id": "ca-contra-costa-county-supervisor-seat-d5",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-cc-pafr-2025",
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-contra-costa-county-executive-2026-monica-nino",
+    "person_id": "monica-nino",
+    "seat_id": "ca-contra-costa-county-executive",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-cc-pafr-2025"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-antioch-mayor-2026-ron-bernal",
+    "person_id": "ron-bernal",
+    "seat_id": "ca-antioch-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-brentwood-mayor-2026-susannah-meyer",
+    "person_id": "susannah-meyer",
+    "seat_id": "ca-brentwood-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-clayton-council-seat-jeff-wan-2026-jeff-wan",
+    "person_id": "jeff-wan",
+    "seat_id": "ca-clayton-council-seat-jeff-wan",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-clayton-mayor-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-concord-council-seat-laura-nakamura-2026-laura-nakamura",
+    "person_id": "laura-nakamura",
+    "seat_id": "ca-concord-council-seat-laura-nakamura",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-lnm-concord-mayor-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-danville-council-seat-newell-arnerich-2026-newell-arnerich",
+    "person_id": "newell-arnerich",
+    "seat_id": "ca-danville-council-seat-newell-arnerich",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-el-cerrito-council-seat-gabe-quinto-2026-gabe-quinto",
+    "person_id": "gabe-quinto",
+    "seat_id": "ca-el-cerrito-council-seat-gabe-quinto",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-hercules-council-seat-chris-kelley-2026-chris-kelley",
+    "person_id": "chris-kelley",
+    "seat_id": "ca-hercules-council-seat-chris-kelley",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-lafayette-council-seat-carl-anduri-2026-carl-anduri",
+    "person_id": "carl-anduri",
+    "seat_id": "ca-lafayette-council-seat-carl-anduri",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-anduri-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-martinez-mayor-2026-brianne-zorn",
+    "person_id": "brianne-zorn",
+    "seat_id": "ca-martinez-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-moraga-council-seat-kerry-hillis-2026-kerry-hillis",
+    "person_id": "kerry-hillis",
+    "seat_id": "ca-moraga-council-seat-kerry-hillis",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-oakley-council-seat-hugh-henderson-2026-hugh-henderson",
+    "person_id": "hugh-henderson",
+    "seat_id": "ca-oakley-council-seat-hugh-henderson",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-henderson-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-orinda-council-seat-brandyn-iverson-2026-brandyn-iverson",
+    "person_id": "brandyn-iverson",
+    "seat_id": "ca-orinda-council-seat-brandyn-iverson",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-orinda-news-iverson"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-pinole-council-seat-anthony-tave-2026-anthony-tave",
+    "person_id": "anthony-tave",
+    "seat_id": "ca-pinole-council-seat-anthony-tave",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-pinole-council"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-pittsburg-council-seat-dionne-adams-2026-dionne-adams",
+    "person_id": "dionne-adams",
+    "seat_id": "ca-pittsburg-council-seat-dionne-adams",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-adams-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-pleasant-hill-council-seat-zac-shess-2026-zac-shess",
+    "person_id": "zac-shess",
+    "seat_id": "ca-pleasant-hill-council-seat-zac-shess",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-shess-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-richmond-mayor-2026-eduardo-martinez",
+    "person_id": "eduardo-martinez",
+    "seat_id": "ca-richmond-mayor",
+    "start_date": "2026-05-28",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-lnm-richmond-mayor-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-pablo-council-seat-elizabeth-pabon-alvarado-2026-elizabeth-pabon-alvarado",
+    "person_id": "elizabeth-pabon-alvarado",
+    "seat_id": "ca-san-pablo-council-seat-elizabeth-pabon-alvarado",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-sanpablo-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-ramon-mayor-2026-mark-armstrong",
+    "person_id": "mark-armstrong",
+    "seat_id": "ca-san-ramon-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-walnut-creek-council-seat-kevin-wilk-2026-kevin-wilk",
+    "person_id": "kevin-wilk",
+    "seat_id": "ca-walnut-creek-council-seat-kevin-wilk",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-wilk-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

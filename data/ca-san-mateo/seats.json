@@ -1,0 +1,268 @@
+[
+  {
+    "id": "ca-san-mateo-county-supervisor-seat-d1",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-san-mateo-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-mateo-county-supervisor-seat-d2",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-san-mateo-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-mateo-county-supervisor-seat-d3",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-san-mateo-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-mateo-county-supervisor-seat-d4",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-san-mateo-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-mateo-county-supervisor-seat-d5",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-san-mateo-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-mateo-county-executive",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "title": "County Executive",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-atherton-council-seat-stacy-holland",
+    "body_id": "ca-atherton-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-belmont-council-seat-julia-mates",
+    "body_id": "ca-belmont-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-brisbane-council-seat-coleen-mackin",
+    "body_id": "ca-brisbane-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-burlingame-council-seat-michael-brownrigg",
+    "body_id": "ca-burlingame-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-colma-council-seat-carrie-slaughter",
+    "body_id": "ca-colma-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-daly-city-council-seat-glenn-r-sylvester",
+    "body_id": "ca-daly-city-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-east-palo-alto-council-seat-webster-lincoln",
+    "body_id": "ca-east-palo-alto-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-foster-city-council-seat-art-kiesel",
+    "body_id": "ca-foster-city-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-half-moon-bay-council-seat-debbie-ruddock",
+    "body_id": "ca-half-moon-bay-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-hillsborough-council-seat-sophie-cole",
+    "body_id": "ca-hillsborough-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-menlo-park-council-seat-betsy-nash",
+    "body_id": "ca-menlo-park-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-millbrae-council-seat-stephen-rainaldi",
+    "body_id": "ca-millbrae-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-pacifica-council-seat-christine-boles",
+    "body_id": "ca-pacifica-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-portola-valley-council-seat-craig-taylor",
+    "body_id": "ca-portola-valley-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-redwood-city-council-seat-elmer-martinez-saballos",
+    "body_id": "ca-redwood-city-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-bruno-mayor",
+    "body_id": "ca-san-bruno-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-carlos-council-seat-pranita-venkatesh",
+    "body_id": "ca-san-carlos-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-mateo-council-seat-adam-loraine",
+    "body_id": "ca-san-mateo-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-south-san-francisco-council-seat-mark-addiego",
+    "body_id": "ca-south-san-francisco-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-woodside-council-seat-brian-dombkowski",
+    "body_id": "ca-woodside-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  }
+]

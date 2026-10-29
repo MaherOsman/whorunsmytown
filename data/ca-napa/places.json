@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ca-napa-county",
+    "name": "Napa County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06055",
+    "description": "Napa is the county seat, and the county has 5 incorporated cities and towns.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-napa-county-board-of-supervisors",
+    "boundary_file": "ca-napa/boundaries/ca-napa-county.geojson",
+    "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
+    "website": "https://www.napacounty.gov/",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-american-canyon",
+    "name": "American Canyon",
+    "type": "city",
+    "parent_id": "ca-napa-county",
+    "state_code": "CA",
+    "geoid": "0601640",
+    "boundary_file": "ca-napa/boundaries/cities/ca-american-canyon.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-american-canyon-city-council",
+    "website": "https://www.americancanyon.gov/",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-calistoga",
+    "name": "Calistoga",
+    "type": "city",
+    "parent_id": "ca-napa-county",
+    "state_code": "CA",
+    "geoid": "0609892",
+    "boundary_file": "ca-napa/boundaries/cities/ca-calistoga.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-calistoga-city-council",
+    "website": "https://www.ci.calistoga.ca.us/",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-napa",
+    "name": "Napa",
+    "type": "city",
+    "parent_id": "ca-napa-county",
+    "state_code": "CA",
+    "geoid": "0650258",
+    "boundary_file": "ca-napa/boundaries/cities/ca-napa.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-napa-city-council",
+    "website": "https://www.cityofnapa.org/",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-st-helena",
+    "name": "St. Helena",
+    "type": "city",
+    "parent_id": "ca-napa-county",
+    "state_code": "CA",
+    "geoid": "0664140",
+    "boundary_file": "ca-napa/boundaries/cities/ca-st-helena.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-st-helena-city-council",
+    "website": "https://www.cityofsthelena.gov/",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-yountville",
+    "name": "Yountville",
+    "type": "town",
+    "parent_id": "ca-napa-county",
+    "state_code": "CA",
+    "geoid": "0686930",
+    "boundary_file": "ca-napa/boundaries/cities/ca-yountville.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-yountville-town-council",
+    "website": "https://townofyountville.com/",
+    "last_verified": "2026-10-28"
+  }
+]

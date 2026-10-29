@@ -1,0 +1,73 @@
+[
+  {
+    "id": "ca-napa-county-board-of-supervisors",
+    "name": "Napa County Board of Supervisors",
+    "place_id": "ca-napa-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.napacounty.gov/",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-american-canyon-city-council",
+    "name": "American Canyon City Council",
+    "place_id": "ca-american-canyon",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.americancanyon.gov/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-calistoga-city-council",
+    "name": "Calistoga City Council",
+    "place_id": "ca-calistoga",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.ci.calistoga.ca.us/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-napa-city-council",
+    "name": "Napa City Council",
+    "place_id": "ca-napa",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofnapa.org/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-st-helena-city-council",
+    "name": "St. Helena City Council",
+    "place_id": "ca-st-helena",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofsthelena.gov/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-yountville-town-council",
+    "name": "Yountville Town Council",
+    "place_id": "ca-yountville",
+    "level": "city",
+    "description": "Sets town policy and the budget, passes local laws, and appoints the town manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://townofyountville.com/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  }
+]

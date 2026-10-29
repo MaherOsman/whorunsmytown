@@ -1,0 +1,214 @@
+[
+  {
+    "id": "term-ca-sonoma-county-supervisor-seat-d1-2026-rebecca-hermosillo",
+    "person_id": "rebecca-hermosillo",
+    "seat_id": "ca-sonoma-county-supervisor-seat-d1",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-sonoma-county-supervisor-seat-d2-2026-david-rabbitt",
+    "person_id": "david-rabbitt",
+    "seat_id": "ca-sonoma-county-supervisor-seat-d2",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-sonoma-county-supervisor-seat-d3-2026-chris-coursey",
+    "person_id": "chris-coursey",
+    "seat_id": "ca-sonoma-county-supervisor-seat-d3",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-sonoma-county-supervisor-seat-d4-2026-james-gore",
+    "person_id": "james-gore",
+    "seat_id": "ca-sonoma-county-supervisor-seat-d4",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-sonoma-county-supervisor-seat-d5-2026-lynda-hopkins",
+    "person_id": "lynda-hopkins",
+    "seat_id": "ca-sonoma-county-supervisor-seat-d5",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-sonoma-county-executive-2026-david-guhin",
+    "person_id": "david-guhin",
+    "seat_id": "ca-sonoma-county-executive",
+    "start_date": "2026-04-20",
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-sonoma-guhin"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-cloverdale-council-seat-brian-wheeler-2026-brian-wheeler",
+    "person_id": "brian-wheeler",
+    "seat_id": "ca-cloverdale-council-seat-brian-wheeler",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-cotati-council-seat-sylvia-lemus-2026-sylvia-lemus",
+    "person_id": "sylvia-lemus",
+    "seat_id": "ca-cotati-council-seat-sylvia-lemus",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-healdsburg-council-seat-chris-herrod-2026-chris-herrod",
+    "person_id": "chris-herrod",
+    "seat_id": "ca-healdsburg-council-seat-chris-herrod",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-petaluma-mayor-2026-kevin-mcdonnell",
+    "person_id": "kevin-mcdonnell",
+    "seat_id": "ca-petaluma-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-rohnert-park-council-seat-gerard-giudice-2026-gerard-giudice",
+    "person_id": "gerard-giudice",
+    "seat_id": "ca-rohnert-park-council-seat-gerard-giudice",
+    "start_date": "2026-10-28",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-rp-giudice"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-santa-rosa-council-seat-mark-stapp-2026-mark-stapp",
+    "person_id": "mark-stapp",
+    "seat_id": "ca-santa-rosa-council-seat-mark-stapp",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-wikipedia-santa-rosa-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-sebastopol-council-seat-jill-mclewis-2026-jill-mclewis",
+    "person_id": "jill-mclewis",
+    "seat_id": "ca-sebastopol-council-seat-jill-mclewis",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-sebtimes-mclewis"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-sonoma-council-seat-ron-wellander-2026-ron-wellander",
+    "person_id": "ron-wellander",
+    "seat_id": "ca-sonoma-council-seat-ron-wellander",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-sonoma-city-mayor-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-windsor-mayor-2026-rosa-reynoza",
+    "person_id": "rosa-reynoza",
+    "seat_id": "ca-windsor-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "id": "ca-sonoma-county-supervisor-seat-d1",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-sonoma-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-sonoma-county-supervisor-seat-d2",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-sonoma-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-sonoma-county-supervisor-seat-d3",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-sonoma-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-sonoma-county-supervisor-seat-d4",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-sonoma-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-sonoma-county-supervisor-seat-d5",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-sonoma-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-sonoma-county-executive",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "title": "County Executive",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-cloverdale-council-seat-brian-wheeler",
+    "body_id": "ca-cloverdale-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-cotati-council-seat-sylvia-lemus",
+    "body_id": "ca-cotati-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-healdsburg-council-seat-chris-herrod",
+    "body_id": "ca-healdsburg-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-petaluma-mayor",
+    "body_id": "ca-petaluma-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-rohnert-park-council-seat-gerard-giudice",
+    "body_id": "ca-rohnert-park-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-santa-rosa-council-seat-mark-stapp",
+    "body_id": "ca-santa-rosa-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-sebastopol-council-seat-jill-mclewis",
+    "body_id": "ca-sebastopol-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-sonoma-council-seat-ron-wellander",
+    "body_id": "ca-sonoma-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-windsor-mayor",
+    "body_id": "ca-windsor-town-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  }
+]

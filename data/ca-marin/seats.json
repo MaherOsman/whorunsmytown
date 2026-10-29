@@ -1,0 +1,178 @@
+[
+  {
+    "id": "ca-marin-county-supervisor-seat-d1",
+    "body_id": "ca-marin-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-marin-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-marin-county-supervisor-seat-d2",
+    "body_id": "ca-marin-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-marin-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-marin-county-supervisor-seat-d3",
+    "body_id": "ca-marin-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-marin-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-marin-county-supervisor-seat-d4",
+    "body_id": "ca-marin-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-marin-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-marin-county-supervisor-seat-d5",
+    "body_id": "ca-marin-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-marin-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-marin-county-executive",
+    "body_id": "ca-marin-county-board-of-supervisors",
+    "title": "County Executive",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-belvedere-council-seat-sally-wilkinson",
+    "body_id": "ca-belvedere-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-corte-madera-council-seat-rosa-thomas",
+    "body_id": "ca-corte-madera-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-fairfax-council-seat-lisel-blash",
+    "body_id": "ca-fairfax-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-larkspur-council-seat-stephanie-andre",
+    "body_id": "ca-larkspur-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-mill-valley-council-seat-max-perret",
+    "body_id": "ca-mill-valley-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-novato-council-seat-rachel-farac",
+    "body_id": "ca-novato-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-ross-council-seat-julie-mcmillan",
+    "body_id": "ca-ross-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-anselmo-council-seat-steve-burdo",
+    "body_id": "ca-san-anselmo-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-san-rafael-mayor",
+    "body_id": "ca-san-rafael-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-sausalito-council-seat-steven-woodside",
+    "body_id": "ca-sausalito-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-tiburon-council-seat-jon-welner",
+    "body_id": "ca-tiburon-town-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-10-28"
+  }
+]

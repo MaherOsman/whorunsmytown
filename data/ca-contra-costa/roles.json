@@ -1,0 +1,236 @@
+[
+  {
+    "id": "role-ca-contra-costa-county-board-of-supervisors-chair-2026-diane-burgis",
+    "person_id": "diane-burgis",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-cc-burgis-chair-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-contra-costa-county-board-of-supervisors-vice-chair-2026-ken-carlson",
+    "person_id": "ken-carlson",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-cc-burgis-chair-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-clayton-city-council-mayor-2026-jeff-wan",
+    "person_id": "jeff-wan",
+    "body_id": "ca-clayton-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-clayton-mayor-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-concord-city-council-mayor-2026-laura-nakamura",
+    "person_id": "laura-nakamura",
+    "body_id": "ca-concord-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-lnm-concord-mayor-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-danville-town-council-mayor-2026-newell-arnerich",
+    "person_id": "newell-arnerich",
+    "body_id": "ca-danville-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-el-cerrito-city-council-mayor-2026-gabe-quinto",
+    "person_id": "gabe-quinto",
+    "body_id": "ca-el-cerrito-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-hercules-city-council-mayor-2026-chris-kelley",
+    "person_id": "chris-kelley",
+    "body_id": "ca-hercules-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-lafayette-city-council-mayor-2026-carl-anduri",
+    "person_id": "carl-anduri",
+    "body_id": "ca-lafayette-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-anduri-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-moraga-town-council-mayor-2026-kerry-hillis",
+    "person_id": "kerry-hillis",
+    "body_id": "ca-moraga-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-oakley-city-council-mayor-2026-hugh-henderson",
+    "person_id": "hugh-henderson",
+    "body_id": "ca-oakley-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-henderson-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-orinda-city-council-mayor-2026-brandyn-iverson",
+    "person_id": "brandyn-iverson",
+    "body_id": "ca-orinda-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-orinda-news-iverson"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-pinole-city-council-mayor-2026-anthony-tave",
+    "person_id": "anthony-tave",
+    "body_id": "ca-pinole-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-pinole-council"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-pittsburg-city-council-mayor-2026-dionne-adams",
+    "person_id": "dionne-adams",
+    "body_id": "ca-pittsburg-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-adams-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-pleasant-hill-city-council-mayor-2026-zac-shess",
+    "person_id": "zac-shess",
+    "body_id": "ca-pleasant-hill-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-shess-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-san-pablo-city-council-mayor-2026-elizabeth-pabon-alvarado",
+    "person_id": "elizabeth-pabon-alvarado",
+    "body_id": "ca-san-pablo-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-sanpablo-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-walnut-creek-city-council-mayor-2026-kevin-wilk",
+    "person_id": "kevin-wilk",
+    "body_id": "ca-walnut-creek-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ccn-wilk-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

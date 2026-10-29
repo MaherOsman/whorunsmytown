@@ -1,0 +1,16 @@
+[
+  {
+    "id": "role-ca-san-francisco-board-of-supervisors-president-2025-rafael-mandelman",
+    "person_id": "rafael-mandelman",
+    "body_id": "ca-san-francisco-board-of-supervisors",
+    "title": "President",
+    "kind": "presiding",
+    "start_date": "2026-10-28",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-sf-bos"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ca-sonoma-county-board-of-supervisors",
+    "name": "Sonoma County Board of Supervisors",
+    "place_id": "ca-sonoma-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://sonomacounty.gov/",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-cloverdale-city-council",
+    "name": "Cloverdale City Council",
+    "place_id": "ca-cloverdale",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cloverdale.net/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-cotati-city-council",
+    "name": "Cotati City Council",
+    "place_id": "ca-cotati",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cotaticity.gov/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-healdsburg-city-council",
+    "name": "Healdsburg City Council",
+    "place_id": "ca-healdsburg",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.healdsburg.gov/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-petaluma-city-council",
+    "name": "Petaluma City Council",
+    "place_id": "ca-petaluma",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://cityofpetaluma.org/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-rohnert-park-city-council",
+    "name": "Rohnert Park City Council",
+    "place_id": "ca-rohnert-park",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.rpcity.org/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-santa-rosa-city-council",
+    "name": "Santa Rosa City Council",
+    "place_id": "ca-santa-rosa",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://www.srcity.org/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-sebastopol-city-council",
+    "name": "Sebastopol City Council",
+    "place_id": "ca-sebastopol",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofsebastopol.gov/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-sonoma-city-council",
+    "name": "Sonoma City Council",
+    "place_id": "ca-sonoma",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.sonomacity.org/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  },
+  {
+    "id": "ca-windsor-town-council",
+    "name": "Windsor Town Council",
+    "place_id": "ca-windsor",
+    "level": "city",
+    "description": "Sets town policy and the budget, passes local laws, and appoints the town manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.townofwindsor.com/",
+    "last_verified": "2026-10-28",
+    "partial": true
+  }
+]

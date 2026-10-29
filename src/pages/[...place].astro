@@ -8,10 +8,10 @@ import OfficialProfile from "../components/OfficialProfile.astro";
 import Face from "../components/Face.astro";
 import MeasureCard from "../components/MeasureCard.astro";
 import Outline from "../components/Outline.astro";
-import ElectionPill from "../components/ElectionPill.astro";
 import {
   places, placeSlug, placeUrl, ancestry, childPlaces, bodiesOfPlace, getBody, getSource, governance,
   placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, seatStatus, termEnd, measuresForPlace, localMeasuresFor, getElection, type Place,
+  colorOf, countyOf, formatMonthDay, formatStart,
 } from "../lib/data";
 
 export function getStaticPaths() {
@@ -36,80 +36,107 @@ const placeMeasures = measuresForPlace(place.id);
 const measureElection = placeMeasures[0] && getElection(placeMeasures[0].election_id);
 const currentMeasures = placeMeasures.filter((m) => m.election_id === measureElection?.id);
 const countyMeasureCount = place.type === "county" && upcoming ? localMeasuresFor(upcoming.id).length : 0;
+const parentCounty = place.type === "county" ? undefined : countyOf(place);
+const daysAway = upcoming ? Math.round((Date.parse(upcoming.date) - Date.parse(today)) / 864e5) : undefined;
+const mayorSeat = mainGov && [...mainGov.members, ...mainGov.executives].find((m) => m.seat.title === "Mayor");
+const whoDecides = !main
+  ? undefined
+  : main.level === "county"
+    ? mayorSeat
+      ? `Mayor and ${main.seat_count} supervisors`
+      : `${main.seat_count} supervisors`
+    : mayorSeat && mayorSeat.seat.kind === "member"
+      ? `Mayor and ${main.seat_count - 1} council members`
+      : mayorSeat
+        ? `Mayor and ${main.seat_count} council members`
+        : `${main.seat_count}-member council`;
 const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.entries.filter((e) => e.election.id !== upcoming?.id) ?? [];
 ---
 
-<Base title={place.name} description={place.description}>
-  {main && <ElectionPill slot="header" place={place} body={main} racesHref="#ballot" />}
+<Base title={place.name} description={place.description ?? `Who governs ${place.name}: officials, terms and sources.`} color={colorOf(place)}>
   <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/">Home</a>
-    {crumbs.map((c) => <> / <a href={placeUrl(c)}>{c.name}</a></>)}
+    <a href="/">Bay Area</a>
+    {crumbs.filter((c) => c.type !== "state").map((c) => <> / <a href={placeUrl(c)}>{c.name}</a></>)}
+    {" "}/ {place.name}
   </nav>
 
-  <h1>{place.name}</h1>
-  <ul class="facts">
-    <li>{placeTypeLabel[place.type]}</li>
-    {
-      place.population && (
-        <li>
-          Population {place.population.count.toLocaleString("en-US")} ({place.population.year}
-          {popSource && <>, <a href={popSource.url}>source</a></>})
-        </li>
-      )
-    }
-    {place.website && <li><a href={place.website}>Official website</a></li>}
-  </ul>
-  {place.description && <p>{place.description}</p>}
+  <div class="rack">
+    <div class="rack-name">
+      <span class="up">
+        {parentCounty ? <a href={placeUrl(parentCounty)}>{parentCounty.name}</a> : place.type === "county" ? (place.name === "San Francisco" ? "City and county" : "County") : placeTypeLabel[place.type]}
+      </span>
+      <h1>{place.name}</h1>
+    </div>
+    <dl class="rack-facts">
+      {place.population && (
+        <div><dt>People</dt><dd>{place.population.count.toLocaleString("en-US")}</dd></div>
+      )}
+      {whoDecides && <div><dt>Who decides</dt><dd>{whoDecides}</dd></div>}
+      {upcoming && daysAway !== undefined && daysAway >= 0 && (
+        <div>
+          <dt>Next election</dt>
+          <dd>
+            <a href={`/elections/${upcoming.id}/`}>{formatMonthDay(upcoming.date)}</a>
+            {onBallot.length > 0 ? `: ${onBallot.length} ${onBallot.length === 1 ? "seat" : "seats"}` : ""}
+            {" "}<span class="soon" data-countdown data-date={upcoming.date}>in {daysAway} days</span>
+          </dd>
+        </div>
+      )}
+      {place.website && <div><dt>Official site</dt><dd><a href={place.website}>{new URL(place.website).hostname.replace(/^www\./, "")}</a></dd></div>}
+    </dl>
+  </div>
+  {place.description && <p class="intro">{place.description}</p>}
   {place.form_of_government && governmentLabel[place.form_of_government] && (
     <p class="muted">{governmentLabel[place.form_of_government]}</p>
   )}
 
-  <Outline place={place} inside={inside} />
-
   {
     mainGov && (
       <section>
-        <h2>Who governs {place.name}</h2>
+        <h2>Who runs {place.name}</h2>
         <p class="muted">
           {mainGov.body.name}. {mainGov.body.description} Members are elected separately and answer to voters, not to
           each other.
         </p>
         {mainGov.body.partial && (
           <p class="empty small">
-            We've added the {mainGov.members.length === 1 ? "mayor" : `first ${mainGov.members.length} members`} so far. The other{" "}
-            {mainGov.body.seat_count - mainGov.members.length} seats on the {mainGov.body.name} are coming next.
+            {mainGov.members.length === 0
+              ? `We've added the mayor so far. The ${mainGov.body.seat_count} seats on the ${mainGov.body.name} are coming next.`
+              : `We've added the ${mainGov.members.length === 1 ? "mayor" : `first ${mainGov.members.length} members`} so far. The other ${mainGov.body.seat_count - mainGov.members.length} seats on the ${mainGov.body.name} are coming next.`}
           </p>
         )}
-        <div class="table-wrap">
-          <table class="roster">
-            <caption class="sr-only">Seats on the {mainGov.body.name}</caption>
-            <thead>
-              <tr><th scope="col">Official</th><th scope="col">Seat</th><th scope="col">Term ends</th><th scope="col">Status</th></tr>
-            </thead>
-            <tbody>
-              {[...mainGov.members, ...mainGov.executives].map((m) => {
-                const end = termEnd(m.term, m.seat);
-                const st = seatStatus(m.seat, m.person);
-                return (
-                  <tr class:list={{ presiding: m.presiding }}>
-                    <th scope="row">
-                      <a href={`#${m.person.id}`}>
-                        <Face person={m.person} class="mini" />
-                        <span>{m.person.name}</span>
-                      </a>
-                    </th>
-                    <td>
-                      {m.seat.title}
-                      {m.role && <span class="chip">{m.role.title}</span>}
-                    </td>
-                    <td>{end?.date ? formatDate(end.date) : end?.month ?? (m.seat.selection === "appointed" ? "No fixed term" : <span class="muted">Not yet recorded</span>)}</td>
-                    <td>{st ? <span class="chip status">{st.label}</span> : <span class="muted">{m.seat.selection === "appointed" ? "Appointed" : "Serving"}</span>}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
+        <ul class="people">
+          {[
+            ...mainGov.executives.filter((m) => m.seat.selection === "elected"),
+            ...mainGov.members,
+            ...mainGov.executives.filter((m) => m.seat.selection !== "elected"),
+          ].map((m) => {
+            const end = termEnd(m.term, m.seat);
+            const st = seatStatus(m.seat, m.person);
+            const roleLine =
+              m.role && m.role.title === "Mayor" && m.seat.title !== "Mayor"
+                ? "Mayor, chosen by the council"
+                : m.role
+                  ? `${m.seat.title}, ${m.role.title}`
+                  : m.seat.kind === "executive" && m.seat.selection === "appointed"
+                    ? `${m.seat.title}, appointed`
+                    : m.seat.title;
+            return (
+              <li class:list={{ presiding: m.presiding }}>
+                <Face person={m.person} class="ph" />
+                <a class="nm" href={`#${m.person.id}`}>{m.person.name}</a>
+                <span class="end">
+                  <span class="when">
+                    {end?.date ? `Term ends ${formatDate(end.date)}` : end?.month ? `Term ends ${end.month}` : m.seat.selection === "appointed" ? "No fixed term" : `Serving as of ${formatStart(m.term)}`}
+                  </span>
+                  {st && <span class="chip status">{st.label}</span>}
+                </span>
+                <span class="role">{roleLine}</span>
+              </li>
+            );
+          })}
+        </ul>
+        <h3 class="details-h">About each official</h3>
         <div class="profiles">
           {mainGov.members.map((m) => <OfficialProfile member={m} place={place} bodyName={mainGov.body.name} />)}
         </div>
@@ -121,7 +148,11 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
         {mainGov.executives.length > 0 && (
           <div class="executives">
             <h3>Runs day-to-day operations</h3>
-            <p class="muted small">Works for the {mainGov.body.name} and does not vote.</p>
+            <p class="muted small">
+              {mainGov.executives.some((m) => m.seat.selection === "elected")
+                ? `The mayor is elected by voters and runs the government; ${mainGov.executives.length > 1 ? "the appointed administrator works under the mayor. Neither votes" : "the mayor does not vote"} on the ${mainGov.body.name}.`
+                : `Works for the ${mainGov.body.name} and does not vote.`}
+            </p>
             <div class="profiles">
               {mainGov.executives.map((m) => <OfficialProfile member={m} place={place} bodyName={mainGov.body.name} />)}
             </div>
@@ -237,6 +268,7 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
     inside.length > 0 && (
       <section>
         <h2>{insideLabel} in {place.name}</h2>
+        <Outline place={place} inside={inside} />
         <ul class="link-list">
           {inside.map((c) => (
             <li>
@@ -252,6 +284,23 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
 </Base>
 
 <style>
+  .intro {
+    font-size: 1.1rem;
+    max-width: 70ch;
+  }
+  .details-h {
+    margin: 32px 0 0;
+    font-size: 1.15rem;
+  }
+  .soon {
+    display: inline-block;
+    background: var(--signal);
+    color: var(--on-signal);
+    font-size: 0.78rem;
+    padding: 3px 7px 1px;
+    border-radius: 3px;
+    vertical-align: 3px;
+  }
   .race h3 {
     margin-bottom: 8px;
   }
@@ -311,8 +360,7 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
   }
   .roster thead th {
     font-size: 0.75rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-weight: 700;
     color: var(--muted);
     font-weight: 600;
   }

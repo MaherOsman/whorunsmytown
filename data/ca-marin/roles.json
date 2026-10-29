@@ -1,0 +1,172 @@
+[
+  {
+    "id": "role-ca-marin-county-board-of-supervisors-president-2026-eric-lucan",
+    "person_id": "eric-lucan",
+    "body_id": "ca-marin-county-board-of-supervisors",
+    "title": "President",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-marin-lucan-president"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-marin-county-board-of-supervisors-vice-president-2026-stephanie-moulton-peters",
+    "person_id": "stephanie-moulton-peters",
+    "body_id": "ca-marin-county-board-of-supervisors",
+    "title": "Vice President",
+    "kind": "vice-presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-marin-lucan-president"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-belvedere-city-council-mayor-2025-sally-wilkinson",
+    "person_id": "sally-wilkinson",
+    "body_id": "ca-belvedere-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ark-belvedere-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-corte-madera-town-council-mayor-2026-rosa-thomas",
+    "person_id": "rosa-thomas",
+    "body_id": "ca-corte-madera-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-fairfax-town-council-mayor-2026-lisel-blash",
+    "person_id": "lisel-blash",
+    "body_id": "ca-fairfax-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-larkspur-city-council-mayor-2026-stephanie-andre",
+    "person_id": "stephanie-andre",
+    "body_id": "ca-larkspur-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-mill-valley-city-council-mayor-2025-max-perret",
+    "person_id": "max-perret",
+    "body_id": "ca-mill-valley-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-soar-mill-valley-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-novato-city-council-mayor-2026-rachel-farac",
+    "person_id": "rachel-farac",
+    "body_id": "ca-novato-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-lnm-novato-mayor"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-ross-town-council-mayor-2026-julie-mcmillan",
+    "person_id": "julie-mcmillan",
+    "body_id": "ca-ross-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities",
+      "src-ross-mcmillan"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-san-anselmo-town-council-mayor-2026-steve-burdo",
+    "person_id": "steve-burdo",
+    "body_id": "ca-san-anselmo-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-sausalito-city-council-mayor-2026-steven-woodside",
+    "person_id": "steven-woodside",
+    "body_id": "ca-sausalito-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-tiburon-town-council-mayor-2026-jon-welner",
+    "person_id": "jon-welner",
+    "body_id": "ca-tiburon-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]

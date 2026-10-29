@@ -1,0 +1,128 @@
+[
+  {
+    "id": "connie-chan",
+    "name": "Connie Chan",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "stephen-sherrill",
+    "name": "Stephen Sherrill",
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "danny-sauter",
+    "name": "Danny Sauter",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/danny-sauter.jpg",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-danny-sauter"
+    }
+  },
+  {
+    "id": "alan-wong",
+    "name": "Alan Wong",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/alan-wong.png",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-alan-wong"
+    }
+  },
+  {
+    "id": "bilal-mahmood",
+    "name": "Bilal Mahmood",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/bilal-mahmood.jpg",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-bilal-mahmood"
+    }
+  },
+  {
+    "id": "matt-dorsey",
+    "name": "Matt Dorsey",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/matt-dorsey.jpg",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-matt-dorsey"
+    }
+  },
+  {
+    "id": "myrna-melgar",
+    "name": "Myrna Melgar",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/myrna-melgar.jpg",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-myrna-melgar"
+    }
+  },
+  {
+    "id": "rafael-mandelman",
+    "name": "Rafael Mandelman",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/rafael-mandelman.jpg",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-rafael-mandelman"
+    }
+  },
+  {
+    "id": "jackie-fielder",
+    "name": "Jackie Fielder",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/jackie-fielder.jpg",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-jackie-fielder"
+    }
+  },
+  {
+    "id": "shamann-walton",
+    "name": "Shamann Walton",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/shamann-walton.jpg",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-shamann-walton"
+    }
+  },
+  {
+    "id": "chyanne-chen",
+    "name": "Chyanne Chen",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/chyanne-chen.png",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-chyanne-chen"
+    }
+  },
+  {
+    "id": "daniel-lurie",
+    "name": "Daniel Lurie",
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/daniel-lurie.jpg",
+      "credit": "Hayden Blaz",
+      "license": "CC BY-SA 4.0",
+      "source_id": "src-commons-photo-daniel-lurie",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "carmen-chu",
+    "name": "Carmen Chu",
+    "last_verified": "2026-10-28"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "term-ca-napa-county-supervisor-seat-d1-2026-joelle-gallagher",
+    "person_id": "joelle-gallagher",
+    "seat_id": "ca-napa-county-supervisor-seat-d1",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-napa-county-supervisor-seat-d2-2026-liz-alessio",
+    "person_id": "liz-alessio",
+    "seat_id": "ca-napa-county-supervisor-seat-d2",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-napa-county-supervisor-seat-d3-2026-anne-cottrell",
+    "person_id": "anne-cottrell",
+    "seat_id": "ca-napa-county-supervisor-seat-d3",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-napa-county-supervisor-seat-d4-2026-amber-manfree",
+    "person_id": "amber-manfree",
+    "seat_id": "ca-napa-county-supervisor-seat-d4",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-napa-county-supervisor-seat-d5-2026-belia-ramos",
+    "person_id": "belia-ramos",
+    "seat_id": "ca-napa-county-supervisor-seat-d5",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-counties"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-napa-county-executive-2026-ryan-alsop",
+    "person_id": "ryan-alsop",
+    "seat_id": "ca-napa-county-executive",
+    "start_date": "2026-05-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-napa-ceo-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-american-canyon-mayor-2026-pierre-washington",
+    "person_id": "pierre-washington",
+    "seat_id": "ca-american-canyon-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-calistoga-mayor-2026-donald-williams",
+    "person_id": "donald-williams",
+    "seat_id": "ca-calistoga-mayor",
+    "start_date": "2026-08-21",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-lnm-calistoga-2026"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-napa-mayor-2026-scott-sedgley",
+    "person_id": "scott-sedgley",
+    "seat_id": "ca-napa-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-st-helena-mayor-2026-paul-dohring",
+    "person_id": "paul-dohring",
+    "seat_id": "ca-st-helena-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-yountville-mayor-2026-margie-mohler",
+    "person_id": "margie-mohler",
+    "seat_id": "ca-yountville-mayor",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ca-roster-2026-cities"
+    ],
+    "last_verified": "2026-10-28"
+  }
+]
