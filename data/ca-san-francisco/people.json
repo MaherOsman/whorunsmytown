@@ -2,12 +2,24 @@
   {
     "id": "connie-chan",
     "name": "Connie Chan",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/connie-chan.jpg",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-connie-chan"
+    }
   },
   {
     "id": "stephen-sherrill",
     "name": "Stephen Sherrill",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/stephen-sherrill.jpg",
+      "credit": "San Francisco Board of Supervisors",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-stephen-sherrill"
+    }
   },
   {
     "id": "danny-sauter",
@@ -123,6 +135,13 @@
   {
     "id": "carmen-chu",
     "name": "Carmen Chu",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/carmen-chu.jpg",
+      "credit": "CarmenChu1 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "source_id": "src-commons-photo-carmen-chu",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
   }
 ]

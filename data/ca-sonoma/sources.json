@@ -24,6 +24,14 @@
     "retrieved": "2026-10-28"
   },
   {
+    "id": "src-ksro-cloverdale-reorg-2025",
+    "kind": "news",
+    "title": "Cloverdale City Council reorganizes leadership",
+    "publisher": "KSRO via Ground News",
+    "url": "https://ground.news/article/cloverdale-city-council-reorganizes-leadership",
+    "retrieved": "2026-10-28"
+  },
+  {
     "id": "src-rp-giudice",
     "kind": "official-website",
     "title": "Gerard Giudice, Mayor",
@@ -53,6 +61,14 @@
     "title": "City Council reorganizes for 2026: Ron Wellander selected as Mayor",
     "publisher": "City of Sonoma",
     "url": "https://www.sonomacity.org/city-council-reorganizes-for-2026-ron-wellander-selected-as-mayor-sandra-lowe-as-vice-mayor",
+    "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-sonoma-gis-supervisorial-districts",
+    "kind": "dataset",
+    "title": "Supervisorial Districts",
+    "publisher": "County of Sonoma",
+    "url": "https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Supervisorial_Districts/FeatureServer/0",
     "retrieved": "2026-10-28"
   }
 ]

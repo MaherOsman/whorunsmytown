@@ -46,5 +46,13 @@
     "publisher": "Town of Ross",
     "url": "https://www.townofrossca.gov/towncouncil/page/julie-mcmillan-mayor-2017-2026",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-marin-gis-supervisorial-districts",
+    "kind": "dataset",
+    "title": "Supervisor Districts",
+    "publisher": "County of Marin",
+    "url": "https://gis.marincounty.gov/server/rest/services/PARCEL_BASED/SUPERVISOR_DIST/FeatureServer/0",
+    "retrieved": "2026-10-28"
   }
 ]

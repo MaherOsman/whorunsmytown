@@ -62,5 +62,13 @@
     "publisher": "Wikimedia Commons",
     "url": "https://commons.wikimedia.org/wiki/File:Betsy_Nash_Hi_Res.jpg",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-san-mateo-gis-supervisorial-districts",
+    "kind": "dataset",
+    "title": "Supervisor Districts (land boundaries)",
+    "publisher": "County of San Mateo",
+    "url": "https://services.arcgis.com/yq3FgOI44hYHAFVZ/arcgis/rest/services/Supervisor_Districts_Land_Boundaries/FeatureServer/0",
+    "retrieved": "2026-10-28"
   }
 ]

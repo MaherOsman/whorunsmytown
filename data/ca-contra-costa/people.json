@@ -131,7 +131,13 @@
   {
     "id": "eduardo-martinez",
     "name": "Eduardo Martinez",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "photo": {
+      "file": "photos/eduardo-martinez.jpg",
+      "credit": "City of Richmond",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-eduardo-martinez"
+    }
   },
   {
     "id": "elizabeth-pabon-alvarado",

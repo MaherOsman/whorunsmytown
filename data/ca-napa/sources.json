@@ -22,5 +22,13 @@
     "publisher": "Local News Matters",
     "url": "https://localnewsmatters.org/2026/08/21/calistoga-election-canceled-no-candidates/",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-napa-gis-supervisorial-districts",
+    "kind": "dataset",
+    "title": "Supervisor Districts (2022)",
+    "publisher": "County of Napa",
+    "url": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Supervisor_Districts_2022/FeatureServer/0",
+    "retrieved": "2026-10-28"
   }
 ]

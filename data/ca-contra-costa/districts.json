@@ -4,9 +4,11 @@
     "body_id": "ca-contra-costa-county-board-of-supervisors",
     "name": "Supervisorial District 1",
     "number": 1,
+    "boundary_file": "ca-contra-costa/boundaries/supervisorial-districts/d1.geojson",
     "source_ids": [
       "src-cc-pafr-2025",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-contra-costa-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -15,9 +17,11 @@
     "body_id": "ca-contra-costa-county-board-of-supervisors",
     "name": "Supervisorial District 2",
     "number": 2,
+    "boundary_file": "ca-contra-costa/boundaries/supervisorial-districts/d2.geojson",
     "source_ids": [
       "src-cc-pafr-2025",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-contra-costa-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -26,9 +30,11 @@
     "body_id": "ca-contra-costa-county-board-of-supervisors",
     "name": "Supervisorial District 3",
     "number": 3,
+    "boundary_file": "ca-contra-costa/boundaries/supervisorial-districts/d3.geojson",
     "source_ids": [
       "src-cc-pafr-2025",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-contra-costa-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -37,9 +43,11 @@
     "body_id": "ca-contra-costa-county-board-of-supervisors",
     "name": "Supervisorial District 4",
     "number": 4,
+    "boundary_file": "ca-contra-costa/boundaries/supervisorial-districts/d4.geojson",
     "source_ids": [
       "src-cc-pafr-2025",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-contra-costa-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -48,9 +56,11 @@
     "body_id": "ca-contra-costa-county-board-of-supervisors",
     "name": "Supervisorial District 5",
     "number": 5,
+    "boundary_file": "ca-contra-costa/boundaries/supervisorial-districts/d5.geojson",
     "source_ids": [
       "src-cc-pafr-2025",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-contra-costa-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   }

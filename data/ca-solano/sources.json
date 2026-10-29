@@ -14,5 +14,13 @@
     "publisher": "Daily Republic",
     "url": "https://www.dailyrepublic.com/news/brown-takes-over-as-chair-of-board-of-supervisors/article_fc30a392-217b-4d2e-a902-9dcd22bc8f83.html",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-solano-gis-supervisorial-districts",
+    "kind": "dataset",
+    "title": "Board of Supervisors District Boundaries (2021)",
+    "publisher": "County of Solano",
+    "url": "https://services2.arcgis.com/SCn6czzcqKAFwdGU/arcgis/rest/services/BOS_District_Boundaries_2021/FeatureServer/0",
+    "retrieved": "2026-10-28"
   }
 ]

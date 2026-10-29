@@ -86,5 +86,13 @@
     "publisher": "City of Piedmont",
     "url": "https://piedmont.ca.gov/government/city_council/meet_your_councilmembers/betsy-smegal-andersen",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-alameda-gis-supervisorial-districts",
+    "kind": "dataset",
+    "title": "Political Boundaries: Supervisorial Districts",
+    "publisher": "County of Alameda",
+    "url": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Political_Boundaries/FeatureServer/0",
+    "retrieved": "2026-10-28"
   }
 ]

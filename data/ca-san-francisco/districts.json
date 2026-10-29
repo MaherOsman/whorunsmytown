@@ -4,9 +4,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 1",
     "number": 1,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d1.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -15,9 +17,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 2",
     "number": 2,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d2.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -26,9 +30,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 3",
     "number": 3,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d3.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -37,9 +43,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 4",
     "number": 4,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d4.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -48,9 +56,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 5",
     "number": 5,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d5.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -59,9 +69,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 6",
     "number": 6,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d6.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -70,9 +82,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 7",
     "number": 7,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d7.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -81,9 +95,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 8",
     "number": 8,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d8.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -92,9 +108,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 9",
     "number": 9,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d9.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -103,9 +121,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 10",
     "number": 10,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d10.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   },
@@ -114,9 +134,11 @@
     "body_id": "ca-san-francisco-board-of-supervisors",
     "name": "Supervisorial District 11",
     "number": 11,
+    "boundary_file": "ca-san-francisco/boundaries/supervisorial-districts/d11.geojson",
     "source_ids": [
       "src-sf-bos",
-      "src-ca-roster-2026-counties"
+      "src-ca-roster-2026-counties",
+      "src-san-francisco-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
   }

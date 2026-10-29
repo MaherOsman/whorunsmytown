@@ -92,7 +92,8 @@
     "how": "elected",
     "party": null,
     "source_ids": [
-      "src-ca-roster-2026-cities"
+      "src-ca-roster-2026-cities",
+      "src-ksro-cloverdale-reorg-2025"
     ],
     "last_verified": "2026-10-28"
   },

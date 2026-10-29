@@ -112,6 +112,14 @@
     "retrieved": "2026-10-28"
   },
   {
+    "id": "src-commons-photo-eduardo-martinez",
+    "kind": "other",
+    "title": "File:Eduardo Martinez.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Eduardo_Martinez.jpg",
+    "retrieved": "2026-10-28"
+  },
+  {
     "id": "src-lnm-richmond-mayor-2026",
     "kind": "news",
     "title": "Richmond mayoral election pits incumbent Martinez against divided field of challengers",
@@ -133,6 +141,14 @@
     "title": "Kevin Wilk selected as next mayor of Walnut Creek",
     "publisher": "Contra Costa News",
     "url": "https://contracosta.news/2025/12/03/kevin-wilk-selected-as-next-mayor-of-walnut-creek/",
+    "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-contra-costa-gis-supervisorial-districts",
+    "kind": "dataset",
+    "title": "Supervisor Districts (shoreline)",
+    "publisher": "Contra Costa County Department of Conservation and Development",
+    "url": "https://services3.arcgis.com/42Dx6OWonqK9LoEE/arcgis/rest/services/BND_DCD_SupervisorDistrictsShoreline_AppCopy/FeatureServer/0",
     "retrieved": "2026-10-28"
   }
 ]

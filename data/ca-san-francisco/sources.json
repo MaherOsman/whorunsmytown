@@ -8,6 +8,22 @@
     "retrieved": "2026-10-28"
   },
   {
+    "id": "src-commons-photo-connie-chan",
+    "kind": "other",
+    "title": "File:Connie Chan, 2025 (cropped).jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Connie_Chan,_2025_(cropped).jpg",
+    "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-commons-photo-stephen-sherrill",
+    "kind": "other",
+    "title": "File:Stephen Sherrill, 2025.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Stephen_Sherrill,_2025.jpg",
+    "retrieved": "2026-10-28"
+  },
+  {
     "id": "src-ballotpedia-sf-special-2026",
     "kind": "news",
     "title": "Incumbents Stephen Sherrill and Alan Wong won the special election for two seats on the San Francisco Board of Supervisors",
@@ -101,6 +117,22 @@
     "title": "Mayor Daniel Lurie sworn in as the City's 46th mayor on Jan 8",
     "publisher": "City and County of San Francisco",
     "url": "https://sf.gov/es/node/495",
+    "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-commons-photo-carmen-chu",
+    "kind": "other",
+    "title": "File:2015.04.22 Profile Picture 1.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:2015.04.22_Profile_Picture_1.jpg",
+    "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-san-francisco-gis-supervisorial-districts",
+    "kind": "dataset",
+    "title": "Current Supervisor Districts",
+    "publisher": "City and County of San Francisco",
+    "url": "https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/Current_Supervisor_Districts/FeatureServer/0",
     "retrieved": "2026-10-28"
   }
 ]
