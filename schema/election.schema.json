@@ -60,6 +60,16 @@
       "type": "number",
       "minimum": 0,
       "maximum": 100
+    },
+    "summary": {
+      "description": "One plain sentence on what is decided, for elections whose local races are not on record yet.",
+      "type": "string",
+      "maxLength": 300
+    },
+    "measures_note": {
+      "description": "What is known so far about statewide propositions for a future election, in one or two plain sentences.",
+      "type": "string",
+      "maxLength": 300
     }
   }
 }

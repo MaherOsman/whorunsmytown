@@ -55,14 +55,31 @@ export function locate(lon: number, lat: number): Located | undefined {
 }
 
 /** Every Bay Area ZIP code we can place, keyed by ZIP. The post office's town name comes along so the
- *  page can say "ZIP 95030 (Los Gatos)" even when the center point is in unincorporated county land. */
-export function zipTable(): Record<string, { p: Id; d: Id | null; n: string }> {
-  const out: Record<string, { p: Id; d: Id | null; n: string }> = {};
+ *  page can say "ZIP 95030 (Los Gatos)" even when the center point is in unincorporated county land.
+ *  `o` lists the areas a ZIP may cover (the center point's area first), found by testing points in
+ *  rings up to about 3 km out plus the post office's own town, so the page can offer a clear choice. */
+export function zipTable(): Record<string, { p: Id; d: Id | null; n: string; o?: Id[] }> {
+  const out: Record<string, { p: Id; d: Id | null; n: string; o?: Id[] }> = {};
   const codes = (zipcodes as unknown as { codes: Record<string, { zip: string; latitude: number; longitude: number; city: string; state: string }> }).codes;
+  const byName = new Map(places.filter((p) => p.type === "city" || p.type === "town").map((p) => [p.name.toLowerCase().replace(/^saint /, "st. "), p]));
   for (const z of Object.values(codes)) {
     if (z.state !== "CA" || !/^9[45]\d{3}$/.test(z.zip)) continue;
     const at = locate(z.longitude, z.latitude);
-    if (at) out[z.zip] = { p: at.place, d: at.district, n: z.city };
+    if (!at) continue;
+    const hits = new Map<Id, number>([[at.place, 1000]]);
+    const kmLat = 1 / 111, kmLon = 1 / (111 * Math.cos((z.latitude * Math.PI) / 180));
+    for (const r of [0.8, 1.6, 2.6]) {
+      for (let k = 0; k < 12; k++) {
+        const a = (k / 12) * 2 * Math.PI;
+        const here = locate(z.longitude + Math.cos(a) * r * kmLon, z.latitude + Math.sin(a) * r * kmLat);
+        if (here && here.county === at.county) hits.set(here.place, (hits.get(here.place) ?? 0) + 1);
+      }
+    }
+    const po = byName.get(z.city.toLowerCase().replace(/^saint /, "st. "));
+    if (po && po.parent_id === at.county && !hits.has(po.id)) hits.set(po.id, 1);
+    // Drop areas touched by only one or two far points unless they are the post office's town.
+    const o = [...hits].filter(([id, n]) => n >= 3 || id === po?.id).sort((a, b) => b[1] - a[1]).map(([id]) => id);
+    out[z.zip] = { p: at.place, d: at.district, n: z.city, ...(o.length > 1 ? { o } : {}) };
   }
   return out;
 }

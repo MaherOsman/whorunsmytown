@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ca-2028-03-07-primary",
+    "name": "California Presidential Primary Election",
+    "date": "2028-03-07",
+    "kind": "primary",
+    "place_id": "ca",
+    "voter_info_url": "https://www.sos.ca.gov/elections",
+    "summary": "Voters pick party nominees for President and narrow the field for Congress, the State Legislature, and local offices like county supervisor.",
+    "measures_note": "No statewide propositions have qualified for this election yet.",
+    "source_ids": [
+      "src-sf-future-elections"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "ca-2028-11-07-general",
+    "name": "California General Election",
+    "date": "2028-11-07",
+    "kind": "general",
+    "place_id": "ca",
+    "voter_info_url": "https://www.sos.ca.gov/elections",
+    "summary": "Voters choose the President and settle the top-two races for Congress, the State Legislature, and local offices.",
+    "measures_note": "Three statewide propositions have qualified so far, including a citizen initiative for a home loan program for University of California staff. More may be added before the deadline.",
+    "source_ids": [
+      "src-sf-future-elections",
+      "src-ballotpedia-2028-first-initiative"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

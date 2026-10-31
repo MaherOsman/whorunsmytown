@@ -270,5 +270,21 @@
     "publisher": "County of San Mateo",
     "url": "https://www.smcgov.org/planning/location/planning-and-building-department-main-office",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-san-mateo-city-clerks",
+    "kind": "official-website",
+    "title": "City Clerks within San Mateo County",
+    "publisher": "San Mateo County Assessor-County Clerk-Recorder",
+    "url": "https://smcacre.gov/elections/city-clerks-within-san-mateo-county",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-san-mateo-clerk-board",
+    "kind": "official-website",
+    "title": "Clerk of the Board's Office",
+    "publisher": "County of San Mateo",
+    "url": "https://www.smcgov.org/ceo/contact-us",
+    "retrieved": "2026-10-31"
   }
 ]

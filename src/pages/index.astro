@@ -14,7 +14,7 @@ const election = state && nextElection(state);
   <main>
     <section class="find wrap">
       <h1>Who represents you?</h1>
-      <p class="lede">Enter your ZIP code or city to see your mayor and county supervisor, what they've done lately, your next election, and who to contact about a problem.</p>
+      <p class="lede"> "See who really runs your town".</p>
       <form class="locate" data-locate role="search" autocomplete="off">
         <div class="locate-row">
           <label class="search-field" for="where">
@@ -87,17 +87,19 @@ const election = state && nextElection(state);
         results.innerHTML = "";
         return say("Something went wrong loading those results. Please try again.", true);
       }
-      results.innerHTML = html;
+      const choice = await chooser(placeId, ctx);
+      results.innerHTML = choice + html;
       current = { placeId, district, ctx };
       document.body.dataset.zip = ctx.zip || "";
       narrow(district);
       describe(placeId, ctx);
+      upcoming();
       results.querySelectorAll("[data-countdown]").forEach((el) => {
         const d = Math.round((Date.parse(el.dataset.date + "T12:00:00") - Date.now()) / 864e5);
         if (d >= 0) el.textContent = d === 0 ? "today" : d === 1 ? "tomorrow" : `in ${d} days`;
       });
       document.querySelector("[data-home-more]").hidden = true;
-      const q = ctx.zip ? `?zip=${ctx.zip}` : `?place=${placeId}${district ? `&d=${district}` : ""}`;
+      const q = ctx.zip ? `?zip=${ctx.zip}${ctx.chosen ? `&area=${ctx.chosen}` : ""}` : `?place=${placeId}${district ? `&d=${district}` : ""}`;
       try { history.replaceState(null, "", q); } catch (e) {}
       try { localStorage.setItem("last-place", q); } catch (e) {}
       if (scroll) results.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
@@ -117,34 +119,66 @@ const election = state && nextElection(state);
       results.querySelectorAll(".elec.last").forEach((box) => (box.hidden = ![...box.querySelectorAll("li")].some((li) => !li.hidden)));
     }
 
-    // The line under the place name says how we found it, with a quick fix when a ZIP crosses a border.
-    async function describe(placeId, ctx) {
+    // Elections are written at build time. Hide any that have passed, so the next one steps up.
+    function upcoming() {
+      const d = new Date();
+      const todayIso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      let n = 0;
+      results.querySelectorAll("[data-elec-date]").forEach((box) => {
+        const future = box.dataset.elecDate >= todayIso;
+        box.hidden = !future || n >= 2;
+        if (future && n < 2) box.querySelector("[data-elec-label]").textContent = n === 0 ? "Next" : "After that";
+        if (future) n++;
+      });
+    }
+
+    // The line under the place name says how we found it.
+    function describe(placeId, ctx) {
       const line = results.querySelector("[data-here-where]");
       if (!line) return;
       if (ctx.geo) line.textContent = "Based on your location. It stayed on your device.";
-      else if (ctx.zip) {
-        line.textContent = `Based on the center of ZIP ${ctx.zip}. ZIP codes can cross city lines.`;
-        const all = await places();
-        const here = all.find((p) => p.id === placeId);
-        const alt = ctx.n && all.find((p) => p.n === ctx.n && p.id !== placeId && p.k === (here && here.k));
-        if (alt) {
-          const b = document.createElement("button");
-          b.type = "button";
-          b.textContent = `Live in ${alt.n}?`;
-          b.addEventListener("click", () => show(alt.id, null, {}, false));
-          line.append(b);
-        }
-      }
+      else if (ctx.zip && ctx.chosen) line.textContent = `You chose this area for ZIP ${ctx.zip}.`;
+      else if (ctx.zip) line.textContent = `Based on the center of ZIP ${ctx.zip}.`;
     }
 
+    // A ZIP code that covers more than one area (or the center lands outside any city) gets a clear,
+    // full-size choice above the results, so people can pick the place that matches their address.
+    async function chooser(placeId, ctx) {
+      if (!ctx.zip || !ctx.options) return "";
+      const all = await places();
+      const opts = ctx.options.map((id) => all.find((p) => p.id === id)).filter(Boolean);
+      const isCounty = (p) => p.k === p.id && p.n !== "San Francisco";
+      if (opts.length < 2) return "";
+      const label = (p) => (isCounty(p) ? `Outside city limits` : esc(p.n));
+      const note = (p) => (isCounty(p) ? `Unincorporated ${esc(p.n)}` : "Inside city limits");
+      const selected = ctx.chosen || placeId;
+      const matched = all.find((p) => p.id === (ctx.matched || placeId));
+      return `<section class="area-choice" aria-labelledby="area-h">
+        <h2 id="area-h">${ctx.chosen ? "Showing the area you chose" : "Is this where you live?"}</h2>
+        <p>ZIP ${esc(ctx.zip)} covers more than one area${matched && !ctx.chosen ? `. We started with <strong>${isCounty(matched) ? `unincorporated ${esc(matched.n)}` : esc(matched.n)}</strong>, where the middle of the ZIP code falls` : ""}. Choose the one that matches your address:</p>
+        <div class="area-options" role="group" aria-label="Choose your area">
+          ${opts.map((p) => `<button type="button" class="area-opt" data-area="${p.id}" aria-pressed="${p.id === selected}" style="--c:${p.c}"><span class="ao-name">${label(p)}</span><span class="ao-note">${note(p)}</span></button>`).join("")}
+        </div>
+        <p class="area-help small">Not sure? Your property tax bill or a city utility bill shows whether you're inside city limits. Or <button type="button" class="linklike" data-use-location>use your exact location</button>.</p>
+      </section>`;
+    }
+    results.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-area]");
+      if (!b || !current) return;
+      const ctx = { ...current.ctx, chosen: b.dataset.area, matched: current.ctx.matched || current.placeId };
+      const district = b.dataset.area === ctx.matched ? current.ctx.d0 : null;
+      show(b.dataset.area, district, ctx, false).then(() => results.querySelector(`[data-area="${b.dataset.area}"]`)?.focus());
+    });
+
     // ---------- ZIP codes ----------
-    async function byZip(zip, scroll = true) {
+    async function byZip(zip, scroll = true, area = null) {
       say("Looking up " + zip + "…");
       let table;
       try { table = await get("/lookup/zips.json"); } catch (e) { return say("Couldn't load ZIP codes. Please try again.", true); }
       const hit = table[zip];
       if (!hit) return say(`We don't have ZIP ${zip}. Right now we cover the nine Bay Area counties. Try your city's name.`, true);
-      show(hit.p, hit.d, { zip, n: hit.n }, scroll);
+      const chosen = area && hit.o && hit.o.includes(area) ? area : null;
+      show(chosen || hit.p, chosen && chosen !== hit.p ? null : hit.d, { zip, n: hit.n, options: hit.o, chosen, matched: hit.p, d0: hit.d }, scroll);
     }
 
     // ---------- Your location (matched in the browser, never sent anywhere) ----------
@@ -233,7 +267,7 @@ const election = state && nextElection(state);
 
     // ---------- Open with results when the address has them (shared links, back button) ----------
     const params = new URLSearchParams(location.search);
-    if (params.get("zip")) { input.value = params.get("zip"); byZip(params.get("zip"), false); }
+    if (params.get("zip")) { input.value = params.get("zip"); byZip(params.get("zip"), false, params.get("area")); }
     else if (params.get("place")) show(params.get("place"), params.get("d"), {}, false);
     else if (params.get("locate")) useLocation();
   })();

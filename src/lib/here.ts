@@ -97,22 +97,121 @@ export function lastElection(place: Place): Election | undefined {
   return elections.filter((e) => e.date < today && chain.has(e.place_id)).sort((a, b) => b.date.localeCompare(a.date))[0];
 }
 
-export const concernLabels: Record<Concern, { label: string; hint: string; subject: string }> = {
-  renting: { label: "A renting problem", hint: "Rent increases, evictions, repairs, deposits", subject: "a renting problem" },
-  water: { label: "A water problem", hint: "Bills, outages, water quality, flooding", subject: "a water problem" },
-  zoning: { label: "Zoning or building", hint: "Permits, what can be built, code complaints", subject: "a zoning or building issue" },
-  general: { label: "Something else", hint: "Streets, trash, noise, or any complaint", subject: "a concern" },
+export const concernLabels: Record<Concern, { label: string; hint: string }> = {
+  renting: { label: "Renting or housing", hint: "Rent, evictions, repairs, unfair treatment" },
+  water: { label: "Water", hint: "Bills, water quality, leaks and flooding" },
+  zoning: { label: "Zoning or building", hint: "Permits, construction, code violations" },
+  general: { label: "Something else", hint: "Streets, trash, noise, or any other complaint" },
 };
 export const concerns = Object.keys(concernLabels) as Concern[];
 
-/** Who to contact about a concern here, most local first. County-wide entries fill in for cities. */
-export function helpFor(place: Place, concern: Concern): Help[] {
-  const own = helpContacts.filter((h) => h.place_id === place.id && h.concern === concern);
+/** The follow-up question for each concern. The answer decides who is listed first. */
+export interface Topic { id: string; label: string; subject: string; what: string; ask: string }
+export const topics: Record<Concern, Topic[]> = {
+  renting: [
+    { id: "rent", label: "Rent increase, eviction or deposit", subject: "a rent increase, eviction or deposit problem", what: "What happened (dates, amounts, and any notice you received):", ask: "What I'm asking for:" },
+    { id: "repairs", label: "Repairs or unsafe conditions", subject: "repairs or unsafe conditions in my rental", what: "What needs repair, and when I asked my landlord to fix it:", ask: "What I'm asking for (for example, an inspection):" },
+    { id: "unfair", label: "Treated unfairly or discriminated against", subject: "unfair treatment in housing", what: "What happened, when, and who was involved:", ask: "What I'm asking for:" },
+  ],
+  water: [
+    { id: "bill", label: "Bill or service problem", subject: "a water bill or service problem", what: "What's wrong with my bill or service (account number if you have it):", ask: "What I'm asking for:" },
+    { id: "quality", label: "Water quality or pollution", subject: "water quality or pollution", what: "What I noticed (taste, color, smell, or pollution) and where:", ask: "What I'm asking for:" },
+    { id: "street", label: "Leak, break or flooding in the street", subject: "a water leak or flooding", what: "Where the water is (address or cross streets) and when it started:", ask: "What I'm asking for:" },
+  ],
+  zoning: [
+    { id: "mine", label: "A permit or project of my own", subject: "a permit or project at my property", what: "The property address and what I want to build or change:", ask: "My question:" },
+    { id: "neighbor", label: "A neighbor's project or building", subject: "a construction project near me", what: "The project address and what is being built:", ask: "What I'd like to know or ask for:" },
+    { id: "violation", label: "Something unsafe or built without a permit", subject: "a possible code violation", what: "The address and what I saw (dates help):", ask: "What I'm asking for (for example, an inspection):" },
+  ],
+  general: [
+    { id: "streets", label: "Streets, sidewalks, lights or graffiti", subject: "a street or sidewalk problem", what: "What the problem is and exactly where (address or cross streets):", ask: "What I'm asking for:" },
+    { id: "trash", label: "Trash, dumping, noise or a nuisance", subject: "a trash, noise or nuisance problem", what: "What is happening, where, and how often:", ask: "What I'm asking for:" },
+    { id: "other", label: "Something else", subject: "a concern", what: "What happened:", ask: "What I'm asking for:" },
+  ],
+};
+
+/** One way to get help, ready to show as a card. */
+export interface Route {
+  key: string; name: string; handles: string; phone?: string; email?: string; address?: string;
+  url?: string; urlLabel?: string; level: "local" | "county" | "office" | "state";
+}
+const fits = (h: Help, topic: string) => !h.topics || h.topics.includes(topic);
+const asRoute = (h: Help, level: Route["level"]): Route => ({
+  key: h.id, name: h.name, handles: h.handles, phone: h.phone, email: h.email, address: h.address, url: h.url, urlLabel: "Website", level,
+});
+
+/** What to tell someone calling the city or county office for each kind of problem. */
+function officeAdvice(place: Place, concern: Concern, topic: string, hasLocal: boolean): string {
+  const city = isCity(place);
+  const plan = city ? "the Planning Division" : "the county Planning Department";
+  const code = "Code Enforcement";
+  const a: Record<string, string> = {
+    "renting.rent": hasLocal
+      ? "Call to ask about any local rules on rent increases or evictions, or how to reach the program above."
+      : `We don't know of a rent program run by ${place.name}. California law limits rent increases and requires a reason for most evictions in many rentals. Call to ask whether any local tenant protections apply.`,
+    "renting.repairs": `Ask your landlord for repairs in writing and keep a copy. If nothing gets fixed, call and ask for ${code} or a housing inspection. An inspector can order repairs.`,
+    "renting.unfair": "Call and ask who handles fair housing complaints. You can also file with the state, listed below.",
+    "water.bill": "Your water provider's name and phone number are printed on your bill, so start there. If you're not sure who provides your water, call and ask which agency serves your street.",
+    "water.quality": "For tap water that looks, smells or tastes wrong, call the provider on your water bill first. Call here if you can't reach them.",
+    "water.street": "Call right away and ask for Public Works. If water is flooding a building or a road and someone could get hurt, call 911.",
+    "zoning.mine": `Call and ask for ${plan}. Have the property address ready. Planners can answer questions before you apply.`,
+    "zoning.neighbor": `Ask ${plan} whether the project has a permit and whether there will be a public hearing where you can comment.`,
+    "zoning.violation": `Ask for ${code}. Give the address and what you saw. Many offices accept complaints without your name.`,
+    "general.streets": "Report it online if you can, so you get a tracking number. Otherwise call and ask for Public Works.",
+    "general.trash": `Call and ask for ${code} about dumping or a nuisance. For noise happening right now, call the police non-emergency line.`,
+    "general.other": `This office takes complaints and sends them to the right department. Ask for a reference number so you can follow up.`,
+  };
+  return a[`${concern}.${topic}`] ?? a["general.other"];
+}
+
+/** Everyone who can help with one kind of problem here, in the order to try them: local offices
+ *  first, then county-wide groups, then the city or county office (which every place has), then the state. */
+export function routeFor(place: Place, concern: Concern, topic: string): Route[] {
   const county = countyOf(place);
-  const wide = county && county.id !== place.id
-    ? helpContacts.filter((h) => h.place_id === county.id && h.concern === concern && h.scope === "county-wide")
+  const local = helpContacts.filter((h) => h.place_id === place.id && h.concern === concern && fits(h, topic));
+  // Report lines like 311 also take leaks, flooding and code complaints.
+  const crossover = (concern === "water" && topic === "street") || (concern === "zoning" && topic === "violation") || (concern === "renting" && topic === "repairs")
+    ? helpContacts.filter((h) => h.place_id === place.id && h.concern === "general")
     : [];
-  return [...own, ...wide];
+  const wide = county && county.id !== place.id
+    ? helpContacts.filter((h) => h.place_id === county.id && h.concern === concern && h.scope === "county-wide" && fits(h, topic))
+    : [];
+  const state = helpContacts.filter((h) => h.scope === "statewide" && h.concern === concern && fits(h, topic));
+  const out: Route[] = [...local.map((h) => asRoute(h, "local")), ...crossover.map((h) => asRoute(h, "local")), ...wide.map((h) => asRoute(h, "county"))];
+  const c = place.contact;
+  if (c) {
+    const report = c.report_url && (concern === "general" || topic === "street" || topic === "violation");
+    out.push({
+      key: `${place.id}-office`, name: c.name, handles: officeAdvice(place, concern, topic, local.length > 0),
+      phone: c.phone, email: c.email, address: c.address,
+      url: report ? c.report_url : place.website, urlLabel: report ? "Report online" : isCity(place) ? "City website" : "County website",
+      level: "office",
+    });
+  }
+  out.push(...state.map((h) => asRoute(h, "state")));
+  // Statewide discrimination complaints go first when someone was treated unfairly.
+  if (concern === "renting" && topic === "unfair") out.sort((a, b) => (a.level === "state" ? -1 : 0) - (b.level === "state" ? -1 : 0));
+  return out;
+}
+
+/** Elections from today on that cover this place, soonest first. */
+export function upcomingElections(place: Place, max = 3): Election[] {
+  const chain = new Set<Id>([place.id, countyOf(place)?.id ?? "", place.parent_id ?? "", "ca"]);
+  return elections.filter((e) => e.date >= today && chain.has(e.place_id)).sort((a, b) => a.date.localeCompare(b.date)).slice(0, max);
+}
+
+/** County board seats expected on a future primary ballot. County boards elect about half their seats
+ *  each cycle, so when we have the races from two years earlier, the seats not on that ballot are next. */
+export function seatsUp(place: Place, election: Election): Member[] {
+  if (election.kind !== "primary") return [];
+  const county = countyOf(place);
+  if (!county?.governing_body_id) return [];
+  const prevYear = String(Number(election.date.slice(0, 4)) - 2);
+  const prevIds = new Set(elections.filter((e) => e.date.startsWith(prevYear)).map((e) => e.id));
+  const g = governance(getBody(county.governing_body_id)!);
+  const ranBefore = new Set(candidacies.filter((c) => prevIds.has(c.election_id)).map((c) => c.seat_id));
+  if (!g.members.some((m) => ranBefore.has(m.seat.id))) return [];
+  return g.members.filter((m) => m.seat.selection === "elected" && m.seat.district_id && !ranBefore.has(m.seat.id));
 }
 
 export interface HereData {

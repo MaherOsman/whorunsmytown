@@ -11,7 +11,10 @@
     "source_ids": [
       "src-help-ca-alameda-county-water-san-francisco-bay-regional-water-quality-contr"
     ],
-    "last_verified": "2026-10-31"
+    "last_verified": "2026-10-31",
+    "topics": [
+      "quality"
+    ]
   },
   {
     "id": "help-ca-oakland-renting-oakland-rent-adjustment-program",

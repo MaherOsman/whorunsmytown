@@ -14,5 +14,45 @@
     "publisher": "California Secretary of State",
     "url": "https://admin.cdn.sos.ca.gov/ca-roster/2026/counties.pdf",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-help-ca-crd-fair-housing",
+    "kind": "official-website",
+    "title": "Fair Housing Fact Sheet",
+    "publisher": "California Civil Rights Department",
+    "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2022/11/Fair-Housing-Fact-Sheet_ENG.pdf",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-cpuc-complaints",
+    "kind": "official-website",
+    "title": "Contact the CPUC",
+    "publisher": "California Public Utilities Commission",
+    "url": "https://webproda.cpuc.ca.gov/about-cpuc/contacting-the-puc",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-hcd-fair-housing-orgs-2021",
+    "kind": "official-website",
+    "title": "Fair Housing Organizations List",
+    "publisher": "California Department of Housing and Community Development",
+    "url": "https://www.hcd.ca.gov/community-development/affh/docs/FairHousingOrganizationsList_0521.pdf",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-sf-future-elections",
+    "kind": "official-website",
+    "title": "Future elections",
+    "publisher": "San Francisco Department of Elections",
+    "url": "https://www.sf.gov/future",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-ballotpedia-2028-first-initiative",
+    "kind": "news",
+    "title": "Homebuyer loan program for University of California staff is the first initiative to qualify for California's 2028 ballot",
+    "publisher": "Ballotpedia News",
+    "url": "https://news.ballotpedia.org/2026/10/08/homebuyer-loan-program-for-university-of-california-staff-is-the-first-initiative-to-qualify-for-californias-2028-ballot/",
+    "retrieved": "2026-10-31"
   }
 ]

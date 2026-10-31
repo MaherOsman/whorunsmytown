@@ -5,14 +5,13 @@
 import Base from "../layouts/Base.astro";
 import MemberCard from "../components/MemberCard.astro";
 import OfficialProfile from "../components/OfficialProfile.astro";
-import Face from "../components/Face.astro";
 import MeasureCard from "../components/MeasureCard.astro";
 import Outline from "../components/Outline.astro";
 import ConcernGuide from "../components/ConcernGuide.astro";
 import {
   places, placeSlug, placeUrl, ancestry, childPlaces, bodiesOfPlace, getBody, getSource, governance,
-  placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, seatStatus, termEnd, measuresForPlace, localMeasuresFor, getElection, type Place,
-  colorOf, countyOf, formatMonthDay, formatStart,
+  placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, measuresForPlace, localMeasuresFor, getElection, type Place,
+  colorOf, countyOf, formatMonthDay,
 } from "../lib/data";
 
 export function getStaticPaths() {
@@ -106,56 +105,31 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
               : `We've added the ${mainGov.members.length === 1 ? "mayor" : `first ${mainGov.members.length} members`} so far. The other ${mainGov.body.seat_count - mainGov.members.length} seats on the ${mainGov.body.name} are coming next.`}
           </p>
         )}
-        <ul class="people">
-          {[
-            ...mainGov.executives.filter((m) => m.seat.selection === "elected"),
-            ...mainGov.members,
-            ...mainGov.executives.filter((m) => m.seat.selection !== "elected"),
-          ].map((m) => {
-            const end = termEnd(m.term, m.seat);
-            const st = seatStatus(m.seat, m.person);
-            const roleLine =
-              m.role && m.role.title === "Mayor" && m.seat.title !== "Mayor"
-                ? "Mayor, chosen by the council"
-                : m.role
-                  ? `${m.seat.title}, ${m.role.title}`
-                  : m.seat.kind === "executive" && m.seat.selection === "appointed"
-                    ? `${m.seat.title}, appointed`
-                    : m.seat.title;
-            return (
-              <li class:list={{ presiding: m.presiding }}>
-                <Face person={m.person} class="ph" />
-                <a class="nm" href={`#${m.person.id}`}>{m.person.name}</a>
-                <span class="end">
-                  <span class="when">
-                    {end?.date ? `Term ends ${formatDate(end.date)}` : end?.month ? `Term ends ${end.month}` : m.seat.selection === "appointed" ? "No fixed term" : `Serving as of ${formatStart(m.term)}`}
-                  </span>
-                  {st && <span class="chip status">{st.label}</span>}
-                </span>
-                <span class="role">{roleLine}</span>
-              </li>
-            );
-          })}
-        </ul>
-        <h3 class="details-h">About each official</h3>
         <div class="profiles">
-          {mainGov.members.map((m) => <OfficialProfile member={m} place={place} bodyName={mainGov.body.name} />)}
+          {[...mainGov.executives.filter((m) => m.seat.selection === "elected"), ...mainGov.members].map((m) => (
+            <OfficialProfile member={m} place={place} bodyName={mainGov.body.name} />
+          ))}
         </div>
         {mainGov.vacancies.filter((s) => s.kind === "member").length > 0 && (
           <p class="muted small">
             Vacant: {mainGov.vacancies.filter((s) => s.kind === "member").map((s) => s.title).join(", ")}
           </p>
         )}
-        {mainGov.executives.length > 0 && (
+        {mainGov.executives.some((m) => m.seat.selection === "elected") && (
+          <p class="muted small">
+            The mayor is elected by voters and runs the government, and does not vote on the {mainGov.body.name}.
+          </p>
+        )}
+        {mainGov.executives.some((m) => m.seat.selection !== "elected") && (
           <div class="executives">
             <h3>Runs day-to-day operations</h3>
             <p class="muted small">
               {mainGov.executives.some((m) => m.seat.selection === "elected")
-                ? `The mayor is elected by voters and runs the government; ${mainGov.executives.length > 1 ? "the appointed administrator works under the mayor. Neither votes" : "the mayor does not vote"} on the ${mainGov.body.name}.`
+                ? "Appointed to run city departments, working under the mayor."
                 : `Works for the ${mainGov.body.name} and does not vote.`}
             </p>
             <div class="profiles">
-              {mainGov.executives.map((m) => <OfficialProfile member={m} place={place} bodyName={mainGov.body.name} />)}
+              {mainGov.executives.filter((m) => m.seat.selection !== "elected").map((m) => <OfficialProfile member={m} place={place} bodyName={mainGov.body.name} />)}
             </div>
           </div>
         )}
@@ -270,7 +244,6 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
       <ConcernGuide
         place={place}
         supervisors={place.type === "county" && mainGov ? mainGov.members : []}
-        heading={`Need help in ${place.name}?`}
       />
     )
   }

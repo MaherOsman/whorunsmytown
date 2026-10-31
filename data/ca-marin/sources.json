@@ -158,5 +158,85 @@
     "publisher": "County of Marin",
     "url": "https://marincounty.gov/departments/cda/planning",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-marin-lafco-fairfax",
+    "kind": "official-website",
+    "title": "Fairfax",
+    "publisher": "Marin LAFCO",
+    "url": "https://marinlafco.specialdistrict.org/fairfax",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-marin-lafco-larkspur",
+    "kind": "official-website",
+    "title": "Larkspur",
+    "publisher": "Marin LAFCO",
+    "url": "https://marinlafco.specialdistrict.org/larkspur",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-marin-lafco-mill-valley",
+    "kind": "official-website",
+    "title": "Mill Valley",
+    "publisher": "Marin LAFCO",
+    "url": "https://marinlafco.specialdistrict.org/mill-valley",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-novato-contact",
+    "kind": "official-website",
+    "title": "Contact City Hall",
+    "publisher": "City of Novato",
+    "url": "https://www.novato.gov/government/contact-city-hall",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-marin-lafco-ross",
+    "kind": "official-website",
+    "title": "Ross",
+    "publisher": "Marin LAFCO",
+    "url": "https://marinlafco.specialdistrict.org/ross",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-marin-lafco-san-anselmo",
+    "kind": "official-website",
+    "title": "San Anselmo",
+    "publisher": "Marin LAFCO",
+    "url": "https://marinlafco.specialdistrict.org/san-anselmo",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-san-rafael-clerk-muckrock",
+    "kind": "other",
+    "title": "San Rafael City Clerk",
+    "publisher": "MuckRock",
+    "url": "https://muckrock.com/agency/san-rafael-3427/san-rafael-city-clerk-15699",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-marin-lafco-sausalito",
+    "kind": "official-website",
+    "title": "Sausalito",
+    "publisher": "Marin LAFCO",
+    "url": "https://marinlafco.specialdistrict.org/sausalito",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-tiburon-resources",
+    "kind": "official-website",
+    "title": "Resources",
+    "publisher": "Town of Tiburon",
+    "url": "https://www.townoftiburon.org/628/Resources",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-marin-lafco-county-of-marin",
+    "kind": "official-website",
+    "title": "County Of Marin",
+    "publisher": "Marin LAFCO",
+    "url": "https://marinlafco.specialdistrict.org/county-of-marin",
+    "retrieved": "2026-10-31"
   }
 ]

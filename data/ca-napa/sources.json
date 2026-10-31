@@ -94,5 +94,37 @@
     "publisher": "County of Napa",
     "url": "https://www.napacounty.gov/Directory.aspx?DID=82",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-napa-city-clerk",
+    "kind": "official-website",
+    "title": "City Clerk's Office",
+    "publisher": "City of Napa",
+    "url": "https://www.cityofnapa.org/m/directory/department?did=6",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-st-helena-city-hall-move",
+    "kind": "news",
+    "title": "St. Helena City Hall Move: 6 Things to Know",
+    "publisher": "Patch",
+    "url": "https://patch.com/california/napavalley/st-helena-city-hall-move-6-things-know",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-citydirectory-yountville",
+    "kind": "other",
+    "title": "Information on Yountville",
+    "publisher": "CityDirectory.us",
+    "url": "https://www.citydirectory.us/town-yountville.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-napa-county-clerk-board",
+    "kind": "official-website",
+    "title": "Clerk of the Board",
+    "publisher": "County of Napa",
+    "url": "https://www.napacounty.gov/1409",
+    "retrieved": "2026-10-31"
   }
 ]

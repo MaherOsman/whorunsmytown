@@ -1,0 +1,37 @@
+[
+  {
+    "id": "help-ca-renting-california-civil-rights-department",
+    "place_id": "ca",
+    "concern": "renting",
+    "scope": "statewide",
+    "name": "California Civil Rights Department",
+    "handles": "Takes complaints about housing discrimination, like being refused a rental, harassed, or treated differently because of race, disability, family status, source of income or other protected traits. TTY 800-700-2320.",
+    "url": "https://calcivilrights.ca.gov/complaintprocess/",
+    "phone": "800-884-1684",
+    "topics": [
+      "unfair"
+    ],
+    "source_ids": [
+      "src-help-ca-crd-fair-housing"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-water-california-public-utilities-commission",
+    "place_id": "ca",
+    "concern": "water",
+    "scope": "statewide",
+    "name": "California Public Utilities Commission",
+    "handles": "If your water comes from a private company (such as California Water Service or San Jose Water) and the company didn't fix a billing or service problem, the CPUC takes complaints. City and district water agencies are not covered.",
+    "url": "https://webproda.cpuc.ca.gov/consumer-support/file-a-complaint",
+    "phone": "800-649-7570",
+    "address": "505 Van Ness Avenue, San Francisco, CA 94102",
+    "topics": [
+      "bill"
+    ],
+    "source_ids": [
+      "src-help-ca-cpuc-complaints"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

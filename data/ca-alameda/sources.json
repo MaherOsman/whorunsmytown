@@ -246,5 +246,101 @@
     "publisher": "County of Alameda",
     "url": "https://alamedacountyca.gov/cda/aboutus.htm",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-dublin-civic-center",
+    "kind": "official-website",
+    "title": "Dublin Civic Center",
+    "publisher": "City of Dublin",
+    "url": "https://dublin.ca.gov/Directory.aspx?DID=12",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-emeryville-contact",
+    "kind": "official-website",
+    "title": "Contact Us",
+    "publisher": "City of Emeryville",
+    "url": "https://www.emeryville.org/Government/About-Emeryville/Contact-Us",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-fremont-city-hall",
+    "kind": "official-website",
+    "title": "City Hall & Facilities",
+    "publisher": "City of Fremont",
+    "url": "https://www.fremont.gov/government/city-hall-facilities",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-hayward-211",
+    "kind": "other",
+    "title": "City of Hayward",
+    "publisher": "211 Alameda County",
+    "url": "https://211alamedacounty.org/resources/city-of-hayward-38898634/",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-citydirectory-livermore",
+    "kind": "other",
+    "title": "Information on Livermore",
+    "publisher": "CityDirectory.us",
+    "url": "https://www.citydirectory.us/city-livermore-california.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-newark-staff-directory",
+    "kind": "official-website",
+    "title": "Staff Directory",
+    "publisher": "City of Newark",
+    "url": "https://www.newarkca.gov/Home/Components/StaffDirectory/StaffDirectory/248/181",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-oakland-language-access",
+    "kind": "official-website",
+    "title": "Find Language Access Services",
+    "publisher": "City of Oakland",
+    "url": "https://www.oaklandca.gov/Community/Language-Access-Services/Find-Language-Access-Services",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-piedmont-home",
+    "kind": "official-website",
+    "title": "City of Piedmont",
+    "publisher": "City of Piedmont",
+    "url": "https://piedmont.ca.gov/",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-pleasanton-home",
+    "kind": "official-website",
+    "title": "City of Pleasanton",
+    "publisher": "City of Pleasanton",
+    "url": "https://www.cityofpleasantonca.gov/",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-san-leandro-211",
+    "kind": "other",
+    "title": "City of San Leandro City Hall",
+    "publisher": "211 Alameda County",
+    "url": "https://211alamedacounty.org/resources/city-hall-72709981/",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-union-city-contact",
+    "kind": "official-website",
+    "title": "Contact Us",
+    "publisher": "City of Union City",
+    "url": "https://www.unioncityca.gov/151/Contact-Us",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-alameda-county-clerk-board",
+    "kind": "official-website",
+    "title": "Contact Us",
+    "publisher": "Alameda County Clerk of the Board",
+    "url": "https://alamedacountyca.gov/clerk/contactus.htm",
+    "retrieved": "2026-10-31"
   }
 ]

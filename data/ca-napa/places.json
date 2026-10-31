@@ -12,7 +12,15 @@
     "boundary_file": "ca-napa/boundaries/ca-napa-county.geojson",
     "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
     "website": "https://www.napacounty.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Napa County Clerk of the Board of Supervisors",
+      "address": "1195 Third Street, Suite 310, Napa, CA 94559",
+      "phone": "707-253-4580",
+      "source_ids": [
+        "src-contact-napa-county-clerk-board"
+      ]
+    }
   },
   {
     "id": "ca-american-canyon",
@@ -25,7 +33,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-american-canyon-city-council",
     "website": "https://www.americancanyon.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "American Canyon City Hall",
+      "address": "4381 Broadway Street, Suite 201, American Canyon, CA 94503",
+      "phone": "707-647-4369",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-calistoga",
@@ -38,7 +54,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-calistoga-city-council",
     "website": "https://www.ci.calistoga.ca.us/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Calistoga City Hall",
+      "address": "1232 Washington Street, Calistoga, CA 94515",
+      "phone": "707-942-2807",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-napa",
@@ -51,7 +75,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-napa-city-council",
     "website": "https://www.cityofnapa.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Napa City Clerk",
+      "address": "955 School Street, Napa, CA 94559",
+      "phone": "707-257-9503",
+      "source_ids": [
+        "src-contact-napa-city-clerk"
+      ]
+    }
   },
   {
     "id": "ca-st-helena",
@@ -64,7 +96,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-st-helena-city-council",
     "website": "https://www.cityofsthelena.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "St. Helena City Hall",
+      "address": "1088 College Avenue, St. Helena, CA 94574",
+      "source_ids": [
+        "src-contact-st-helena-city-hall-move"
+      ]
+    }
   },
   {
     "id": "ca-yountville",
@@ -77,6 +116,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-yountville-town-council",
     "website": "https://townofyountville.com/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Yountville Town Hall",
+      "address": "6550 Yount Street, Yountville, CA 94599",
+      "phone": "707-944-8851",
+      "source_ids": [
+        "src-contact-citydirectory-yountville"
+      ]
+    }
   }
 ]

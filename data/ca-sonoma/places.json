@@ -12,7 +12,15 @@
     "boundary_file": "ca-sonoma/boundaries/ca-sonoma-county.geojson",
     "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
     "website": "https://sonomacounty.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Sonoma County Board of Supervisors",
+      "address": "575 Administration Drive, Room 100A, Santa Rosa, CA 95403",
+      "phone": "707-565-2241",
+      "source_ids": [
+        "src-contact-sonoma-bos-muckrock"
+      ]
+    }
   },
   {
     "id": "ca-cloverdale",
@@ -25,7 +33,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-cloverdale-city-council",
     "website": "https://www.cloverdale.net/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Cloverdale City Hall",
+      "address": "124 N. Cloverdale Boulevard, Cloverdale, CA 95425",
+      "phone": "707-894-2521",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-cotati",
@@ -38,7 +54,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-cotati-city-council",
     "website": "https://www.cotaticity.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Cotati City Hall",
+      "address": "201 W. Sierra Avenue, Cotati, CA 94931",
+      "phone": "707-792-4600",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-healdsburg",
@@ -51,7 +75,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-healdsburg-city-council",
     "website": "https://www.healdsburg.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Healdsburg City Hall",
+      "address": "401 Grove Street, Healdsburg, CA 95448",
+      "phone": "707-431-3317",
+      "source_ids": [
+        "src-contact-citydirectory-healdsburg"
+      ]
+    }
   },
   {
     "id": "ca-petaluma",
@@ -64,7 +96,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-petaluma-city-council",
     "website": "https://cityofpetaluma.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Petaluma City Hall",
+      "address": "11 English Street, Petaluma, CA 94952",
+      "phone": "707-778-4345",
+      "source_ids": [
+        "src-contact-citydirectory-petaluma"
+      ]
+    }
   },
   {
     "id": "ca-rohnert-park",
@@ -77,7 +117,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-rohnert-park-city-council",
     "website": "https://www.rpcity.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Rohnert Park City Hall",
+      "address": "130 Avram Avenue, Rohnert Park, CA 94928",
+      "source_ids": [
+        "src-contact-rohnert-park-clerk"
+      ]
+    }
   },
   {
     "id": "ca-santa-rosa",
@@ -90,7 +137,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-santa-rosa-city-council",
     "website": "https://www.srcity.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Santa Rosa City Hall",
+      "address": "100 Santa Rosa Avenue, Santa Rosa, CA 95404",
+      "phone": "707-543-3010",
+      "source_ids": [
+        "src-contact-citydirectory-santa-rosa"
+      ]
+    }
   },
   {
     "id": "ca-sebastopol",
@@ -103,7 +158,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-sebastopol-city-council",
     "website": "https://www.cityofsebastopol.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Sebastopol City Hall",
+      "address": "7120 Bodega Avenue, Sebastopol, CA 95472",
+      "source_ids": [
+        "src-contact-sebastopol-city-hall"
+      ]
+    }
   },
   {
     "id": "ca-sonoma",
@@ -116,7 +178,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-sonoma-city-council",
     "website": "https://www.sonomacity.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Sonoma City Clerk",
+      "address": "No. 1 The Plaza, Sonoma, CA 95476",
+      "source_ids": [
+        "src-contact-sonoma-city-clerk"
+      ]
+    }
   },
   {
     "id": "ca-windsor",
@@ -129,6 +198,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-windsor-town-council",
     "website": "https://www.townofwindsor.com/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Windsor Town Hall",
+      "address": "9291 Old Redwood Highway, Building 400, Windsor, CA 95492",
+      "phone": "707-838-1000",
+      "source_ids": [
+        "src-contact-citydirectory-windsor"
+      ]
+    }
   }
 ]

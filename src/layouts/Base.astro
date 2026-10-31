@@ -184,65 +184,145 @@ const showElection = election && daysAway <= 75;
         document.querySelectorAll("[data-menu-close]").forEach((b) => b.addEventListener("click", () => setMenu(false)));
         document.addEventListener("keydown", (e) => { if (e.key === "Escape" && panel.classList.contains("open")) setMenu(false); });
 
-        // ---- Concern guide ("What's your concern?"): works for guides already on the page and for
-        //      ones loaded later into the home page results, so it listens at the document level.
-        const templateFor = (guide, panel, name) => {
+        // ---- Concern guide ("Have a concern in this area?"): a four-step flow. It works for guides already
+        //      on the page and for ones loaded later into the home page results, so it listens at the
+        //      document level. Nothing is sent from the site: messages open in the visitor's own email app.
+        const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const step = (guide, n) => guide.querySelector(`[data-cstep="${n}"]`);
+        const reveal = (guide, n) => {
+          const el = step(guide, n);
+          el.hidden = false;
+          const h = el.querySelector(".cstep-h");
+          h.focus({ preventScroll: true });
+          el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        };
+        const shown = (el) => el && !el.hidden && !el.closest("[hidden]");
+        const recipients = (guide) => {
+          const route = guide.querySelector(".route:not([hidden])");
+          const cards = route ? [...route.querySelectorAll("[data-recipient]")] : [];
+          const officials = [...guide.querySelectorAll(".official-contacts [data-recipient]")].filter((li) => !li.hidden);
+          return [...cards, ...officials].filter((el) => el.dataset.email || el.dataset.address);
+        };
+        const templateFor = (guide, who) => {
+          const route = guide.querySelector(".route:not([hidden])");
           const where = guide.dataset.placeName || "my area";
           const zip = document.body.dataset.zip;
-          return `Hello${name ? ` ${name}` : ""},\n\nI live in ${where}${zip ? ` (ZIP ${zip})` : ""} and I'm writing about ${panel.dataset.subject}.\n\nWhat happened:\n[Describe the problem, where it is, and when it started.]\n\nWhat I'm asking for:\n[What you would like them to do.]\n\nThank you,\n[Your name]\n[Your street or cross streets, if you want to share it]`;
+          const hello = who && who.dataset.title ? `Dear ${who.dataset.name}` : "Hello";
+          return `${hello},\n\nI live in ${where}${zip ? ` (ZIP ${zip})` : ""} and I'm writing about ${route.dataset.subject}.\n\n${route.dataset.what}\n[Describe it here.]\n\n${route.dataset.ask}\n[What you would like them to do.]\n\nThank you,\n[Your name]\n[Your address or cross streets]\n[Phone or email, if you'd like a reply]`;
         };
-        const openWriter = (panel, to, name) => {
-          const guide = panel.closest("[data-concerns]");
-          const box = panel.querySelector("details.write");
+        const pick = (guide, key) => {
+          const box = step(guide, 4);
+          const who = recipients(guide).find((el) => el.dataset.recipient === key) || recipients(guide)[0];
+          box.querySelectorAll("[data-to]").forEach((i) => (i.checked = who && i.value === who.dataset.recipient));
+          box.dataset.key = who ? who.dataset.recipient : "";
           const area = box.querySelector("[data-write-body]");
-          box.open = true;
-          box.dataset.to = to || "";
-          box.dataset.name = name || "";
-          if (!area.value || area.dataset.auto === "1") { area.value = templateFor(guide, panel, name); area.dataset.auto = "1"; }
-          const hint = box.querySelector("[data-write-hint]");
-          hint.textContent = to ? `To: ${name} (${to})` : "Tip: use an Email button above to choose who it goes to.";
-          hint.classList.toggle("write-to", !!to);
-          return box;
+          if (!area.value || area.dataset.auto === "1") { area.value = templateFor(guide, who); area.dataset.auto = "1"; }
+          const email = who && who.dataset.email;
+          const send = box.querySelector("[data-write-send]");
+          const copy = box.querySelector("[data-write-copy]");
+          const mail = box.querySelector("[data-write-mail]");
+          send.hidden = !email;
+          copy.textContent = email ? "Copy message" : "Copy as a letter";
+          mail.hidden = !!email || !who;
+          if (who && !email) mail.innerHTML = "";
+          if (who && !email) {
+            mail.append("This office takes letters by mail. Send it to:");
+            const b = document.createElement("strong"); b.textContent = who.dataset.address; mail.append(document.createElement("br"), b);
+          }
+          return who;
+        };
+        const buildTo = (guide) => {
+          const box = step(guide, 4);
+          const list = box.querySelector("[data-write-to-list]");
+          const name = `to-${Math.random().toString(36).slice(2, 8)}`;
+          list.innerHTML = "";
+          for (const el of recipients(guide)) {
+            const label = document.createElement("label");
+            label.className = "to-chip";
+            const input = document.createElement("input");
+            input.type = "radio"; input.name = name; input.value = el.dataset.recipient; input.dataset.to = "";
+            const nm = document.createElement("span"); nm.className = "to-name"; nm.textContent = el.dataset.name;
+            const how = document.createElement("span"); how.className = "to-how"; how.textContent = el.dataset.email ? `Email${el.dataset.title ? `, ${el.dataset.title}` : ""}` : "By mail";
+            label.append(input, nm, how);
+            list.append(label);
+          }
         };
         document.addEventListener("click", (e) => {
-          const tab = e.target.closest("[data-concern]");
-          if (tab) {
-            const guide = tab.closest("[data-concerns]");
-            guide.querySelectorAll("[data-concern]").forEach((b) => b.setAttribute("aria-selected", String(b === tab)));
-            guide.querySelectorAll("[data-panel-concern]").forEach((p) => (p.hidden = p.dataset.panelConcern !== tab.dataset.concern));
+          const guide = e.target.closest("[data-concerns]");
+          if (!guide) {
+            // "Use my location" outside the home page goes to the home page lookup.
+            if (e.target.closest("[data-use-location]") && !document.querySelector("[data-locate]")) location.href = "/?locate=1";
             return;
           }
-          const to = e.target.closest("[data-write-to]");
+          const c = e.target.closest("[data-concern]");
+          if (c) {
+            guide.querySelectorAll("[data-concern]").forEach((b) => b.setAttribute("aria-pressed", String(b === c)));
+            guide.querySelectorAll("[data-topics-for]").forEach((g) => (g.hidden = g.dataset.topicsFor !== c.dataset.concern));
+            guide.querySelectorAll("[data-topic]").forEach((b) => b.setAttribute("aria-pressed", "false"));
+            step(guide, 3).hidden = step(guide, 4).hidden = true;
+            guide.querySelector("[data-concern-reset-wrap]").hidden = false;
+            reveal(guide, 2);
+            return;
+          }
+          const t = e.target.closest("[data-topic]");
+          if (t) {
+            guide.querySelectorAll("[data-topic]").forEach((b) => b.setAttribute("aria-pressed", String(b === t)));
+            const key = `${t.dataset.topicConcern}.${t.dataset.topic}`;
+            guide.querySelectorAll("[data-route]").forEach((r) => (r.hidden = r.dataset.route !== key));
+            step(guide, 4).hidden = false;
+            const area = step(guide, 4).querySelector("[data-write-body]");
+            if (area.dataset.auto !== "0") area.value = "";
+            buildTo(guide);
+            const first = recipients(guide).find((el) => el.dataset.email) || recipients(guide)[0];
+            pick(guide, first && first.dataset.recipient);
+            reveal(guide, 3);
+            return;
+          }
+          const to = e.target.closest("[data-write-to-key]");
           if (to) {
-            e.preventDefault();
-            const box = openWriter(to.closest("[data-panel-concern]"), to.dataset.writeTo, to.dataset.writeName);
-            box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            pick(guide, to.dataset.writeToKey);
+            const box = step(guide, 4);
+            box.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+            box.querySelector("[data-write-body]").focus({ preventScroll: true });
             return;
           }
           const send = e.target.closest("[data-write-send]");
           if (send) {
-            const box = send.closest("details.write");
-            const panel = send.closest("[data-panel-concern]");
-            const guide = send.closest("[data-concerns]");
-            const subject = `About ${panel.dataset.subject} in ${guide.dataset.placeName}`;
-            send.href = `mailto:${box.dataset.to || ""}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(box.querySelector("[data-write-body]").value)}`;
+            const box = step(guide, 4);
+            const who = recipients(guide).find((el) => el.dataset.recipient === box.dataset.key);
+            const route = guide.querySelector(".route:not([hidden])");
+            const subject = `About ${route.dataset.subject} in ${guide.dataset.placeName}`;
+            send.href = `mailto:${who && who.dataset.email ? who.dataset.email : ""}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(box.querySelector("[data-write-body]").value)}`;
             return;
           }
           const copy = e.target.closest("[data-write-copy]");
           if (copy) {
-            const text = copy.closest("details.write").querySelector("[data-write-body]").value;
-            navigator.clipboard?.writeText(text).then(() => { copy.textContent = "Copied"; setTimeout(() => (copy.textContent = "Copy message"), 1800); });
+            const box = step(guide, 4);
+            const who = recipients(guide).find((el) => el.dataset.recipient === box.dataset.key);
+            let text = box.querySelector("[data-write-body]").value;
+            if (who && !who.dataset.email) {
+              const date = new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+              text = `[Your name]\n[Your address]\n\n${date}\n\n${who.dataset.name}\n${who.dataset.address}\n\n${text}`;
+            }
+            const label = copy.textContent;
+            navigator.clipboard?.writeText(text).then(() => { copy.textContent = "Copied"; setTimeout(() => (copy.textContent = label), 1800); });
             return;
           }
-          // "Use my location" outside the home page goes to the home page lookup.
+          if (e.target.closest("[data-concern-reset]")) {
+            guide.querySelectorAll("[aria-pressed]").forEach((b) => b.setAttribute("aria-pressed", "false"));
+            [2, 3, 4].forEach((n) => (step(guide, n).hidden = true));
+            const area = step(guide, 4).querySelector("[data-write-body]");
+            area.value = ""; area.dataset.auto = "1";
+            guide.querySelector("[data-concern-reset-wrap]").hidden = true;
+            reveal(guide, 1);
+            return;
+          }
           if (e.target.closest("[data-use-location]") && !document.querySelector("[data-locate]")) location.href = "/?locate=1";
         });
-        document.addEventListener("toggle", (e) => {
-          const box = e.target;
-          if (!(box instanceof HTMLDetailsElement) || !box.classList.contains("write") || !box.open) return;
-          const area = box.querySelector("[data-write-body]");
-          if (!area.value) { area.value = templateFor(box.closest("[data-concerns]"), box.closest("[data-panel-concern]"), box.dataset.name); area.dataset.auto = "1"; }
-        }, true);
+        document.addEventListener("change", (e) => {
+          if (!e.target.matches?.("[data-to]")) return;
+          pick(e.target.closest("[data-concerns]"), e.target.value);
+        });
         document.addEventListener("input", (e) => { if (e.target.matches?.("[data-write-body]")) e.target.dataset.auto = "0"; });
 
         // ---- Search: every box shares one index, fetched the first time someone types.

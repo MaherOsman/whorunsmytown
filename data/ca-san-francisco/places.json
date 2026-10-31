@@ -12,6 +12,15 @@
     "boundary_file": "ca-san-francisco/boundaries/ca-san-francisco.geojson",
     "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
     "website": "https://www.sf.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Clerk of the Board of Supervisors",
+      "address": "1 Dr. Carlton B. Goodlett Place, City Hall, Room 244, San Francisco, CA 94102",
+      "phone": "415-554-5184",
+      "email": "Board.of.Supervisors@sfgov.org",
+      "source_ids": [
+        "src-contact-sf-clerk-board-contacts"
+      ]
+    }
   }
 ]

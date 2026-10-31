@@ -5,21 +5,92 @@
   "description": "Who is most likely to hear and act on a common problem in one place: a renting problem, a water problem, a zoning or building question, or a general complaint. Listed in the order a resident should try them.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "place_id", "concern", "scope", "name", "handles", "url", "source_ids", "last_verified"],
+  "required": [
+    "id",
+    "place_id",
+    "concern",
+    "scope",
+    "name",
+    "handles",
+    "url",
+    "source_ids",
+    "last_verified"
+  ],
   "properties": {
-    "id": { "$ref": "common.schema.json#/$defs/id" },
-    "place_id": { "$ref": "common.schema.json#/$defs/id" },
-    "concern": { "enum": ["renting", "water", "zoning", "general"] },
-    "scope": {
-      "description": "place: only this place (for a county, its unincorporated areas). county-wide: every city in the county as well, used when nothing more local is on record.",
-      "enum": ["place", "county-wide"]
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
     },
-    "name": { "description": "The office or group, e.g. \"Oakland Rent Adjustment Program\".", "type": "string", "minLength": 1 },
-    "handles": { "description": "One plain sentence: what they can help with.", "type": "string", "minLength": 1 },
-    "url": { "$ref": "common.schema.json#/$defs/url" },
-    "phone": { "type": "string" },
-    "email": { "type": "string", "format": "email" },
-    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
-    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+    "place_id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "concern": {
+      "enum": [
+        "renting",
+        "water",
+        "zoning",
+        "general"
+      ]
+    },
+    "scope": {
+      "description": "place: only this place (for a county, its unincorporated areas). county-wide: every city in the county as well, used when nothing more local is on record. statewide: every place in the state (place_id is the state), shown after local options.",
+      "enum": [
+        "place",
+        "county-wide",
+        "statewide"
+      ]
+    },
+    "name": {
+      "description": "The office or group, e.g. \"Oakland Rent Adjustment Program\".",
+      "type": "string",
+      "minLength": 1
+    },
+    "handles": {
+      "description": "One plain sentence: what they can help with.",
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "$ref": "common.schema.json#/$defs/url"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "source_ids": {
+      "$ref": "common.schema.json#/$defs/sourceIds"
+    },
+    "last_verified": {
+      "$ref": "common.schema.json#/$defs/lastVerified"
+    },
+    "topics": {
+      "description": "Which kinds of problem within the concern this contact is for. Leave out when it helps with all of them. renting: rent, repairs, unfair. water: bill, quality, street. zoning: mine, neighbor, violation. general: streets, trash, other.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "rent",
+          "repairs",
+          "unfair",
+          "bill",
+          "quality",
+          "street",
+          "mine",
+          "neighbor",
+          "violation",
+          "streets",
+          "trash",
+          "other"
+        ]
+      }
+    },
+    "address": {
+      "description": "Mailing address for a letter, one line.",
+      "type": "string",
+      "minLength": 5
+    }
   }
 }

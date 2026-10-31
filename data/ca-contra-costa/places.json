@@ -12,7 +12,15 @@
     "boundary_file": "ca-contra-costa/boundaries/ca-contra-costa-county.geojson",
     "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
     "website": "https://www.contracosta.ca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Contra Costa County Clerk of the Board of Supervisors",
+      "address": "1025 Escobar Street, 1st Floor, Martinez, CA 94553",
+      "phone": "925-655-2000",
+      "source_ids": [
+        "src-contact-contra-costa-clerk-board"
+      ]
+    }
   },
   {
     "id": "ca-antioch",
@@ -25,7 +33,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-antioch-city-council",
     "website": "https://www.antiochca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Antioch City Clerk",
+      "address": "P.O. Box 5007, Antioch, CA 94531",
+      "phone": "925-779-7000",
+      "email": "cityclerk@antiochca.gov",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-brentwood",
@@ -38,7 +55,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-brentwood-city-council",
     "website": "https://www.brentwoodca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Brentwood City Hall",
+      "address": "150 City Park Way, Brentwood, CA 94513",
+      "phone": "925-516-5440",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-clayton",
@@ -51,7 +76,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-clayton-city-council",
     "website": "https://claytonca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Clayton City Hall",
+      "address": "6000 Heritage Trail, Clayton, CA 94517",
+      "phone": "925-673-7300",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-concord",
@@ -64,7 +97,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-concord-city-council",
     "website": "https://cityofconcord.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Concord City Hall",
+      "address": "1950 Parkside Drive, Concord, CA 94519",
+      "phone": "925-671-3000",
+      "email": "cityinfo@cityofconcord.org",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-danville",
@@ -77,7 +119,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-danville-town-council",
     "website": "https://www.danville.ca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Danville Town Hall",
+      "address": "500 La Gonda Way, Danville, CA 94526",
+      "phone": "925-314-3388",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-el-cerrito",
@@ -90,7 +140,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-el-cerrito-city-council",
     "website": "https://www.elcerrito.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "El Cerrito City Clerk",
+      "address": "10890 San Pablo Avenue, El Cerrito, CA 94530",
+      "phone": "510-215-4300",
+      "email": "CityClerk@ci.el-cerrito.ca.us",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-hercules",
@@ -103,7 +162,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-hercules-city-council",
     "website": "https://www.herculesca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Hercules City Hall",
+      "address": "111 Civic Drive, Hercules, CA 94547",
+      "phone": "510-799-8200",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-lafayette",
@@ -116,7 +183,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-lafayette-city-council",
     "website": "https://lovelafayette.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Lafayette City Hall",
+      "address": "3675 Mt. Diablo Boulevard, Suite 210, Lafayette, CA 94549",
+      "phone": "925-284-1968",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-martinez",
@@ -129,7 +204,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-martinez-city-council",
     "website": "https://www.cityofmartinez.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Martinez City Clerk",
+      "address": "525 Henrietta Street, Martinez, CA 94553",
+      "phone": "925-372-3500",
+      "email": "cityclerk@cityofmartinez.org",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-moraga",
@@ -142,7 +226,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-moraga-town-council",
     "website": "https://www.moraga.ca.us/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Moraga Town Clerk",
+      "address": "329 Rheem Boulevard, Moraga, CA 94556",
+      "phone": "925-888-7022",
+      "email": "townclerk@moraga.ca.us",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-oakley",
@@ -155,7 +248,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-oakley-city-council",
     "website": "https://www.oakleyca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Oakley City Clerk",
+      "address": "3231 Main Street, Oakley, CA 94561",
+      "phone": "925-625-7000",
+      "email": "cityclerk@ci.oakley.ca.us",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-orinda",
@@ -168,7 +270,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-orinda-city-council",
     "website": "https://www.cityoforinda.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Orinda City Hall",
+      "address": "22 Orinda Way, Orinda, CA 94563",
+      "phone": "925-253-4220",
+      "email": "cityoffices@cityoforinda.org",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-pinole",
@@ -181,7 +292,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-pinole-city-council",
     "website": "https://www.pinole.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Pinole City Hall",
+      "address": "2131 Pear Street, Pinole, CA 94564",
+      "phone": "510-724-9837",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-pittsburg",
@@ -194,7 +313,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-pittsburg-city-council",
     "website": "https://www.pittsburgca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Pittsburg City Hall",
+      "address": "65 Civic Avenue, Pittsburg, CA 94565",
+      "phone": "925-252-4850",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-pleasant-hill",
@@ -207,7 +334,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-pleasant-hill-city-council",
     "website": "https://www.phillca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Pleasant Hill City Clerk",
+      "address": "100 Gregory Lane, Pleasant Hill, CA 94523",
+      "phone": "925-671-5267",
+      "email": "cityclerk@pleasanthillca.org",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-richmond",
@@ -220,7 +356,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-richmond-city-council",
     "website": "https://www.ci.richmond.ca.us/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Richmond City Clerk",
+      "address": "P.O. Box 4046, Richmond, CA 94804",
+      "phone": "510-620-6512",
+      "email": "cityclerkdept@ci.richmond.ca.us",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-san-pablo",
@@ -233,7 +378,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-san-pablo-city-council",
     "website": "https://sanpabloca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "San Pablo City Clerk",
+      "address": "100 Gateway Avenue, San Pablo, CA 94806",
+      "phone": "510-215-3000",
+      "email": "cityclerk@sanpabloca.gov",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-san-ramon",
@@ -246,7 +400,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-san-ramon-city-council",
     "website": "https://www.sanramon.ca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "San Ramon City Clerk",
+      "address": "7000 Bollinger Canyon Road, San Ramon, CA 94583",
+      "phone": "925-973-2500",
+      "email": "CityClerk@sanramon.ca.gov",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   },
   {
     "id": "ca-walnut-creek",
@@ -259,6 +422,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-walnut-creek-city-council",
     "website": "https://www.walnutcreekca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Walnut Creek City Clerk",
+      "address": "1666 North Main Street, Walnut Creek, CA 94596",
+      "phone": "925-943-5818",
+      "email": "CityClerk@walnut-creek.org",
+      "source_ids": [
+        "src-contact-contra-costa-lafco-directory-2024"
+      ]
+    }
   }
 ]

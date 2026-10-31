@@ -86,5 +86,21 @@
     "publisher": "County of Solano",
     "url": "https://admin.solanocounty.com/contact/departments.asp",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-solano-city-clerks",
+    "kind": "official-website",
+    "title": "City Clerks",
+    "publisher": "Solano County Registrar of Voters",
+    "url": "https://app.solanocounty.gov/depts/rov/elected_and_appointed_officials/city_clerks.asp",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-solano-clerk-board",
+    "kind": "official-website",
+    "title": "Clerk of the Board",
+    "publisher": "Solano County",
+    "url": "https://admin.solanocounty.com/depts/clerk_of_the_board/default.asp",
+    "retrieved": "2026-10-31"
   }
 ]

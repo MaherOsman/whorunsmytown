@@ -11,7 +11,10 @@
     "source_ids": [
       "src-help-ca-san-francisco-water-san-francisco-bay-regional-water-quality-contro"
     ],
-    "last_verified": "2026-10-31"
+    "last_verified": "2026-10-31",
+    "topics": [
+      "quality"
+    ]
   },
   {
     "id": "help-ca-san-francisco-renting-san-francisco-rent-board",

@@ -12,7 +12,15 @@
     "boundary_file": "ca-solano/boundaries/ca-solano-county.geojson",
     "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
     "website": "https://www.solanocounty.com/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Solano County Clerk of the Board of Supervisors",
+      "address": "675 Texas Street, Suite 6500, Fairfield, CA 94533",
+      "phone": "707-784-6100",
+      "source_ids": [
+        "src-contact-solano-clerk-board"
+      ]
+    }
   },
   {
     "id": "ca-benicia",
@@ -25,7 +33,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-benicia-city-council",
     "website": "https://www.ci.benicia.ca.us/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Benicia City Clerk",
+      "address": "250 East L Street, Benicia, CA 94510",
+      "phone": "707-746-4200",
+      "source_ids": [
+        "src-contact-solano-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-dixon",
@@ -38,7 +54,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-dixon-city-council",
     "website": "https://www.cityofdixonca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Dixon City Clerk",
+      "address": "600 East A Street, Dixon, CA 95620",
+      "phone": "707-678-7000",
+      "source_ids": [
+        "src-contact-solano-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-fairfield",
@@ -51,7 +75,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-fairfield-city-council",
     "website": "https://www.fairfield.ca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Fairfield City Clerk",
+      "address": "1000 Webster Street, Fairfield, CA 94533",
+      "phone": "707-428-7384",
+      "source_ids": [
+        "src-contact-solano-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-rio-vista",
@@ -64,7 +96,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-rio-vista-city-council",
     "website": "https://www.riovistacity.com/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Rio Vista City Clerk",
+      "address": "1 Main Street, Rio Vista, CA 94571",
+      "phone": "707-374-6567",
+      "source_ids": [
+        "src-contact-solano-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-suisun-city",
@@ -77,7 +117,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-suisun-city-city-council",
     "website": "https://www.suisun.com/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Suisun City City Clerk",
+      "address": "701 Civic Center Boulevard, Suisun City, CA 94585",
+      "phone": "707-421-7300",
+      "source_ids": [
+        "src-contact-solano-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-vacaville",
@@ -90,7 +138,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-vacaville-city-council",
     "website": "https://www.cityofvacaville.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Vacaville City Clerk",
+      "address": "650 Merchant Street, Vacaville, CA 95688",
+      "phone": "707-449-5110",
+      "source_ids": [
+        "src-contact-solano-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-vallejo",
@@ -103,6 +159,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-vallejo-city-council",
     "website": "https://www.cityofvallejo.net/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Vallejo City Clerk",
+      "address": "555 Santa Clara Street, Vallejo, CA 94590",
+      "phone": "707-648-4527",
+      "source_ids": [
+        "src-contact-solano-city-clerks"
+      ]
+    }
   }
 ]

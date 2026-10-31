@@ -11,7 +11,10 @@
     "source_ids": [
       "src-help-ca-sonoma-county-water-san-francisco-bay-regional-water-quality-contro"
     ],
-    "last_verified": "2026-10-31"
+    "last_verified": "2026-10-31",
+    "topics": [
+      "quality"
+    ]
   },
   {
     "id": "help-ca-sonoma-county-zoning-permit-sonoma-planning",
@@ -25,6 +28,36 @@
     "email": "Planner@sonomacounty.gov",
     "source_ids": [
       "src-help-ca-sonoma-county-zoning-permit-sonoma-planning"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-sonoma-county-renting-fair-housing-advocates-of-northern-california",
+    "place_id": "ca-sonoma-county",
+    "concern": "renting",
+    "scope": "county-wide",
+    "name": "Fair Housing Advocates of Northern California",
+    "handles": "Free help with housing discrimination and tenant rights questions for renters in Sonoma County.",
+    "url": "https://www.fairhousingnorcal.org/",
+    "phone": "415-457-5025",
+    "address": "1314 Lincoln Avenue, Suite A, San Rafael, CA 94901",
+    "source_ids": [
+      "src-help-hcd-fair-housing-orgs-2021"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-petaluma-renting-fair-housing-of-sonoma-county-at-petaluma-people-s",
+    "place_id": "ca-petaluma",
+    "concern": "renting",
+    "scope": "place",
+    "name": "Fair Housing of Sonoma County at Petaluma People Services",
+    "handles": "Tenant and landlord counseling and fair housing help for Petaluma renters.",
+    "url": "https://petalumapeople.org/housing/",
+    "phone": "707-765-8488",
+    "address": "1500 Petaluma Boulevard South, Suite A, Petaluma, CA 94952",
+    "source_ids": [
+      "src-help-hcd-fair-housing-orgs-2021"
     ],
     "last_verified": "2026-10-31"
   }

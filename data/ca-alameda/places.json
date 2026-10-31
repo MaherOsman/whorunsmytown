@@ -12,7 +12,15 @@
     "boundary_file": "ca-alameda/boundaries/ca-alameda-county.geojson",
     "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
     "website": "https://www.acgov.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Alameda County Clerk of the Board of Supervisors",
+      "address": "1221 Oak Street, Suite 536, Oakland, CA 94612",
+      "phone": "510-208-4949",
+      "source_ids": [
+        "src-contact-alameda-county-clerk-board"
+      ]
+    }
   },
   {
     "id": "ca-alameda",
@@ -25,7 +33,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-alameda-city-council",
     "website": "https://www.alamedaca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Alameda City Hall",
+      "address": "2263 Santa Clara Avenue, Alameda, CA 94501",
+      "phone": "510-747-7400",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-albany",
@@ -38,7 +54,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-albany-city-council",
     "website": "https://www.albanyca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Albany City Hall",
+      "address": "1000 San Pablo Avenue, Albany, CA 94706",
+      "phone": "510-528-5710",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-berkeley",
@@ -51,7 +75,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-berkeley-city-council",
     "website": "https://www.berkeleyca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Berkeley City Hall",
+      "address": "2180 Milvia Street, Berkeley, CA 94704",
+      "phone": "510-981-2489",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-dublin",
@@ -64,7 +96,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-dublin-city-council",
     "website": "https://dublin.ca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Dublin City Hall",
+      "address": "100 Civic Plaza, Dublin, CA 94568",
+      "phone": "925-833-6650",
+      "report_url": "https://dublin.ca.gov/2314",
+      "source_ids": [
+        "src-contact-dublin-civic-center"
+      ]
+    }
   },
   {
     "id": "ca-emeryville",
@@ -77,7 +118,17 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-emeryville-city-council",
     "website": "https://www.emeryville.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Emeryville City Clerk",
+      "address": "1333 Park Avenue, Emeryville, CA 94608",
+      "phone": "510-596-4300",
+      "email": "city_clerk@emeryville.org",
+      "report_url": "https://www.emeryville.org/Services/Report-A-Concern",
+      "source_ids": [
+        "src-contact-emeryville-contact"
+      ]
+    }
   },
   {
     "id": "ca-fremont",
@@ -90,7 +141,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-fremont-city-council",
     "website": "https://www.fremont.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Fremont City Hall",
+      "address": "3300 Capitol Avenue, Fremont, CA 94538",
+      "phone": "510-284-4000",
+      "source_ids": [
+        "src-contact-fremont-city-hall"
+      ]
+    }
   },
   {
     "id": "ca-hayward",
@@ -103,7 +162,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-hayward-city-council",
     "website": "https://www.hayward-ca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Hayward City Hall",
+      "address": "777 B Street, Hayward, CA 94541",
+      "phone": "510-583-4000",
+      "email": "info@hayward-ca.gov",
+      "source_ids": [
+        "src-contact-hayward-211"
+      ]
+    }
   },
   {
     "id": "ca-livermore",
@@ -116,7 +184,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-livermore-city-council",
     "website": "https://www.livermoreca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Livermore City Hall",
+      "address": "1052 S. Livermore Avenue, Livermore, CA 94550",
+      "phone": "925-960-4000",
+      "source_ids": [
+        "src-contact-citydirectory-livermore"
+      ]
+    }
   },
   {
     "id": "ca-newark",
@@ -129,7 +205,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-newark-city-council",
     "website": "https://newarkca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Newark City Hall",
+      "address": "37101 Newark Boulevard, Newark, CA 94560",
+      "phone": "510-578-4000",
+      "source_ids": [
+        "src-contact-newark-staff-directory"
+      ]
+    }
   },
   {
     "id": "ca-oakland",
@@ -142,7 +226,16 @@
     "form_of_government": "mayor-council",
     "governing_body_id": "ca-oakland-city-council",
     "website": "https://www.oaklandca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Oakland City Clerk",
+      "address": "1 Frank H. Ogawa Plaza, Oakland, CA 94612",
+      "phone": "510-238-3226",
+      "email": "CityClerk@oaklandca.gov",
+      "source_ids": [
+        "src-contact-oakland-language-access"
+      ]
+    }
   },
   {
     "id": "ca-piedmont",
@@ -155,7 +248,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-piedmont-city-council",
     "website": "https://piedmont.ca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Piedmont City Hall",
+      "address": "120 Vista Avenue, Piedmont, CA 94611",
+      "phone": "510-420-3040",
+      "source_ids": [
+        "src-contact-piedmont-home"
+      ]
+    }
   },
   {
     "id": "ca-pleasanton",
@@ -168,7 +269,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-pleasanton-city-council",
     "website": "https://www.cityofpleasantonca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Pleasanton City Clerk",
+      "address": "123 Main Street, P.O. Box 520, Pleasanton, CA 94566",
+      "phone": "925-931-5027",
+      "report_url": "https://www.cityofpleasantonca.gov/how-do-i/report-a-concern/",
+      "source_ids": [
+        "src-contact-pleasanton-home"
+      ]
+    }
   },
   {
     "id": "ca-san-leandro",
@@ -181,7 +291,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-san-leandro-city-council",
     "website": "https://www.sanleandro.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "San Leandro City Hall",
+      "address": "835 East 14th Street, San Leandro, CA 94577",
+      "phone": "510-577-3351",
+      "source_ids": [
+        "src-contact-san-leandro-211"
+      ]
+    }
   },
   {
     "id": "ca-union-city",
@@ -194,6 +312,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-union-city-city-council",
     "website": "https://www.unioncityca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Union City City Hall",
+      "address": "34009 Alvarado-Niles Road, Union City, CA 94587",
+      "phone": "510-471-3232",
+      "source_ids": [
+        "src-contact-union-city-contact"
+      ]
+    }
   }
 ]

@@ -25,7 +25,15 @@
     "governing_body_id": "ca-santa-clara-county-board-of-supervisors",
     "boundary_file": "ca-santa-clara/boundaries/ca-santa-clara-county.geojson",
     "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-22",
+    "contact": {
+      "name": "Santa Clara County Clerk of the Board of Supervisors",
+      "address": "70 W. Hedding Street, East Wing, 10th Floor, San José, CA 95110",
+      "phone": "408-299-5001",
+      "source_ids": [
+        "src-contact-santa-clara-clerk-board"
+      ]
+    }
   },
   {
     "id": "ca-san-jose",
@@ -44,7 +52,16 @@
     "governing_body_id": "ca-san-jose-city-council",
     "boundary_file": "ca-santa-clara/boundaries/cities/ca-san-jose.geojson",
     "website": "https://www.sanjoseca.gov/",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-22",
+    "contact": {
+      "name": "San José City Clerk",
+      "address": "200 E. Santa Clara Street, Tower 14th Floor, San José, CA 95113",
+      "phone": "408-535-1260",
+      "email": "city.clerk@sanjoseca.gov",
+      "source_ids": [
+        "src-contact-san-jose-city-clerk"
+      ]
+    }
   },
   {
     "id": "ca-sunnyvale",
@@ -57,7 +74,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-sunnyvale-city-council",
-    "website": "https://www.sunnyvale.ca.gov/"
+    "website": "https://www.sunnyvale.ca.gov/",
+    "contact": {
+      "name": "Sunnyvale City Clerk",
+      "address": "456 W. Olive Avenue, Sunnyvale, CA 94086",
+      "phone": "408-730-7483",
+      "source_ids": [
+        "src-contact-sunnyvale-city-clerk"
+      ]
+    }
   },
   {
     "id": "ca-santa-clara",
@@ -70,7 +95,14 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-santa-clara-city-council",
-    "website": "https://www.santaclaraca.gov/"
+    "website": "https://www.santaclaraca.gov/",
+    "contact": {
+      "name": "Santa Clara City Hall",
+      "address": "1500 Warburton Avenue, Santa Clara, CA 95050",
+      "source_ids": [
+        "src-contact-santa-clara-directions"
+      ]
+    }
   },
   {
     "id": "ca-mountain-view",
@@ -83,7 +115,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-mountain-view-city-council",
-    "website": "https://www.mountainview.gov/"
+    "website": "https://www.mountainview.gov/",
+    "contact": {
+      "name": "Mountain View City Clerk",
+      "address": "500 Castro Street, 3rd Floor, Mountain View, CA 94041",
+      "phone": "650-903-6304",
+      "source_ids": [
+        "src-contact-mountain-view-city-clerk"
+      ]
+    }
   },
   {
     "id": "ca-milpitas",
@@ -96,7 +136,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-milpitas-city-council",
-    "website": "https://www.milpitas.gov/"
+    "website": "https://www.milpitas.gov/",
+    "contact": {
+      "name": "Milpitas City Hall",
+      "address": "455 East Calaveras Boulevard, Milpitas, CA 95035",
+      "report_url": "https://www.milpitas.gov/1067/Submit-a-Service-Request",
+      "source_ids": [
+        "src-contact-milpitas-contact"
+      ]
+    }
   },
   {
     "id": "ca-palo-alto",
@@ -109,7 +157,16 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-palo-alto-city-council",
-    "website": "https://www.paloalto.gov/"
+    "website": "https://www.paloalto.gov/",
+    "contact": {
+      "name": "Palo Alto City Hall",
+      "address": "250 Hamilton Avenue, Palo Alto, CA 94301",
+      "phone": "650-329-2100",
+      "report_url": "https://www.paloalto.gov/Residents/Services/Report-an-Issue",
+      "source_ids": [
+        "src-contact-palo-alto-contact"
+      ]
+    }
   },
   {
     "id": "ca-cupertino",
@@ -122,7 +179,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-cupertino-city-council",
-    "website": "https://www.cupertino.gov/"
+    "website": "https://www.cupertino.gov/",
+    "contact": {
+      "name": "Cupertino City Hall",
+      "address": "10300 Torre Avenue, Cupertino, CA 95014",
+      "phone": "408-777-3200",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-gilroy",
@@ -135,7 +200,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-gilroy-city-council",
-    "website": "https://www.cityofgilroy.org/"
+    "website": "https://www.cityofgilroy.org/",
+    "contact": {
+      "name": "Gilroy City Hall",
+      "address": "7351 Rosanna Street, Gilroy, CA 95020",
+      "phone": "408-846-0400",
+      "source_ids": [
+        "src-contact-citydirectory-gilroy"
+      ]
+    }
   },
   {
     "id": "ca-morgan-hill",
@@ -148,7 +221,14 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-morgan-hill-city-council",
-    "website": "https://www.morganhill.ca.gov/"
+    "website": "https://www.morganhill.ca.gov/",
+    "contact": {
+      "name": "Morgan Hill City Hall",
+      "address": "17575 Peak Avenue, Morgan Hill, CA 95037",
+      "source_ids": [
+        "src-contact-morgan-hill-directory"
+      ]
+    }
   },
   {
     "id": "ca-campbell",
@@ -161,7 +241,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-campbell-city-council",
-    "website": "https://www.campbellca.gov/"
+    "website": "https://www.campbellca.gov/",
+    "contact": {
+      "name": "Campbell City Hall",
+      "address": "70 N. First Street, Campbell, CA 95008",
+      "phone": "408-866-2100",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-los-gatos",
@@ -174,7 +262,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-los-gatos-town-council",
-    "website": "https://www.losgatosca.gov/"
+    "website": "https://www.losgatosca.gov/",
+    "contact": {
+      "name": "Los Gatos Town Clerk",
+      "address": "110 E. Main Street, Los Gatos, CA 95030",
+      "phone": "408-354-6888",
+      "source_ids": [
+        "src-contact-los-gatos-clerk"
+      ]
+    }
   },
   {
     "id": "ca-los-altos",
@@ -187,7 +283,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-los-altos-city-council",
-    "website": "https://www.losaltosca.gov/"
+    "website": "https://www.losaltosca.gov/",
+    "contact": {
+      "name": "Los Altos City Hall",
+      "address": "1 North San Antonio Road, Los Altos, CA 94022",
+      "phone": "650-947-2700",
+      "source_ids": [
+        "src-contact-los-altos-city-hall"
+      ]
+    }
   },
   {
     "id": "ca-saratoga",
@@ -200,7 +304,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-saratoga-city-council",
-    "website": "https://www.saratoga.ca.us/"
+    "website": "https://www.saratoga.ca.us/",
+    "contact": {
+      "name": "Saratoga City Hall",
+      "address": "13777 Fruitvale Avenue, Saratoga, CA 95070",
+      "phone": "408-868-1200",
+      "source_ids": [
+        "src-contact-citydirectory-saratoga"
+      ]
+    }
   },
   {
     "id": "ca-los-altos-hills",
@@ -213,7 +325,15 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-los-altos-hills-town-council",
-    "website": "https://www.losaltoshills.ca.gov/"
+    "website": "https://www.losaltoshills.ca.gov/",
+    "contact": {
+      "name": "Los Altos Hills Town Hall",
+      "address": "26379 Fremont Road, Los Altos Hills, CA 94022",
+      "phone": "650-941-7222",
+      "source_ids": [
+        "src-contact-los-altos-hills-town-hall"
+      ]
+    }
   },
   {
     "id": "ca-monte-sereno",
@@ -226,6 +346,14 @@
     "last_verified": "2026-10-23",
     "form_of_government": "council-manager",
     "governing_body_id": "ca-monte-sereno-city-council",
-    "website": "https://www.montesereno.org/"
+    "website": "https://www.montesereno.org/",
+    "contact": {
+      "name": "Monte Sereno City Hall",
+      "address": "18041 Saratoga-Los Gatos Road, Monte Sereno, CA 95030",
+      "phone": "408-354-7635",
+      "source_ids": [
+        "src-contact-citydirectory-monte-sereno"
+      ]
+    }
   }
 ]

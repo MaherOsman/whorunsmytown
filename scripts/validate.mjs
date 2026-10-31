@@ -234,8 +234,12 @@ for (const { record: h, where } of records["help"]) {
   mustRef(where, "place_id", h.place_id, "place");
   const place = get(h.place_id, "place");
   if (h.scope === "county-wide" && place && place.type !== "county") error(where, "only a county can have county-wide help contacts");
+  if (h.scope === "statewide" && place && place.type !== "state") error(where, "only a state can have statewide help contacts");
   checkSources(where, h.source_ids);
 }
+
+// Place contacts (city hall or Clerk of the Board) cite their sources too
+for (const { record: p, where } of records["place"]) if (p.contact) checkSources(where, p.contact.source_ids);
 
 // Current work: shared by everyone on it
 for (const { record: w, where } of records["work-item"]) {

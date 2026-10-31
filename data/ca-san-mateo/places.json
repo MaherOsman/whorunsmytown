@@ -12,7 +12,15 @@
     "boundary_file": "ca-san-mateo/boundaries/ca-san-mateo-county.geojson",
     "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
     "website": "https://www.smcgov.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "San Mateo County Clerk of the Board of Supervisors",
+      "address": "500 County Center, 5th Floor, Redwood City, CA 94063",
+      "phone": "650-363-4123",
+      "source_ids": [
+        "src-contact-san-mateo-clerk-board"
+      ]
+    }
   },
   {
     "id": "ca-atherton",
@@ -25,7 +33,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-atherton-town-council",
     "website": "https://www.athertonca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Atherton Town Clerk",
+      "address": "80 Fair Oaks Lane, Atherton, CA 94027",
+      "phone": "650-752-0529",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-belmont",
@@ -38,7 +54,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-belmont-city-council",
     "website": "https://www.belmont.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Belmont City Clerk",
+      "address": "One Twin Pines Lane, Suite 340, Belmont, CA 94002",
+      "phone": "650-595-7414",
+      "email": "cclerk@belmont.gov",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-brisbane",
@@ -51,7 +76,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-brisbane-city-council",
     "website": "https://www.brisbaneca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Brisbane City Clerk",
+      "address": "50 Park Place, Brisbane, CA 94005",
+      "phone": "415-508-2113",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-burlingame",
@@ -64,7 +97,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-burlingame-city-council",
     "website": "https://www.burlingame.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Burlingame City Clerk",
+      "address": "501 Primrose Road, Burlingame, CA 94010",
+      "phone": "650-558-7203",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-colma",
@@ -77,7 +118,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-colma-town-council",
     "website": "https://www.colma.ca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Colma Town Clerk",
+      "address": "1198 El Camino Real, Colma, CA 94014",
+      "phone": "650-997-8311",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-daly-city",
@@ -90,7 +139,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-daly-city-city-council",
     "website": "https://www.dalycity.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Daly City City Clerk",
+      "address": "333 90th Street, Daly City, CA 94015",
+      "phone": "650-991-8078",
+      "email": "cityclerk@dalycity.org",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-east-palo-alto",
@@ -103,7 +161,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-east-palo-alto-city-council",
     "website": "https://www.cityofepa.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "East Palo Alto City Clerk",
+      "address": "2415 University Avenue, East Palo Alto, CA 94303",
+      "phone": "650-853-3118",
+      "email": "cityclerk@cityofepa.org",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-foster-city",
@@ -116,7 +183,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-foster-city-city-council",
     "website": "https://www.fostercity.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Foster City City Clerk",
+      "address": "610 Foster City Boulevard, Foster City, CA 94404",
+      "phone": "650-286-3250",
+      "email": "clerk@fostercity.org",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-half-moon-bay",
@@ -129,7 +205,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-half-moon-bay-city-council",
     "website": "https://www.half-moon-bay.ca.us/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Half Moon Bay City Clerk",
+      "address": "501 Main Street, Half Moon Bay, CA 94019",
+      "phone": "650-726-8266",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-hillsborough",
@@ -142,7 +226,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-hillsborough-town-council",
     "website": "https://www.hillsborough.net/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Hillsborough Town Clerk",
+      "address": "1600 Floribunda Avenue, Hillsborough, CA 94010",
+      "phone": "650-375-7412",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-menlo-park",
@@ -155,7 +247,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-menlo-park-city-council",
     "website": "https://www.menlopark.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Menlo Park City Clerk",
+      "address": "701 Laurel Street, Menlo Park, CA 94025",
+      "phone": "650-330-6621",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-millbrae",
@@ -168,7 +268,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-millbrae-city-council",
     "website": "https://www.ci.millbrae.ca.us/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Millbrae City Clerk",
+      "address": "621 Magnolia Avenue, Millbrae, CA 94030",
+      "phone": "650-259-2414",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-pacifica",
@@ -181,7 +289,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-pacifica-city-council",
     "website": "https://www.cityofpacifica.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Pacifica City Clerk",
+      "address": "540 Crespi Drive, Pacifica, CA 94044",
+      "phone": "650-738-7307",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-portola-valley",
@@ -194,7 +310,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-portola-valley-town-council",
     "website": "https://www.portolavalley.net/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Portola Valley Town Clerk",
+      "address": "765 Portola Road, Portola Valley, CA 94028",
+      "phone": "650-851-1700",
+      "email": "pvtownclerk@portolavalley.net",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-redwood-city",
@@ -207,7 +332,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-redwood-city-city-council",
     "website": "https://www.redwoodcity.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Redwood City City Clerk",
+      "address": "1017 Middlefield Road, Redwood City, CA 94063",
+      "phone": "650-780-7220",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-san-bruno",
@@ -220,7 +353,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-san-bruno-city-council",
     "website": "https://www.sanbruno.ca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "San Bruno City Clerk",
+      "address": "567 El Camino Real, San Bruno, CA 94066",
+      "phone": "650-616-7070",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-san-carlos",
@@ -233,7 +374,16 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-san-carlos-city-council",
     "website": "https://www.cityofsancarlos.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "San Carlos City Clerk",
+      "address": "600 Elm Street, San Carlos, CA 94070",
+      "phone": "650-802-4222",
+      "email": "cityclerk@cityofsancarlos.org",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-san-mateo",
@@ -246,7 +396,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-san-mateo-city-council",
     "website": "https://www.cityofsanmateo.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "San Mateo City Clerk",
+      "address": "330 West 20th Avenue, San Mateo, CA 94403",
+      "phone": "650-522-7040",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-south-san-francisco",
@@ -259,7 +417,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-south-san-francisco-city-council",
     "website": "https://www.ssf.net/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "South San Francisco City Clerk",
+      "address": "400 Grand Avenue, P.O. Box 711, South San Francisco, CA 94083",
+      "phone": "650-877-8518",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   },
   {
     "id": "ca-woodside",
@@ -272,6 +438,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-woodside-town-council",
     "website": "https://www.woodsideca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Woodside Town Clerk",
+      "address": "2955 Woodside Road, P.O. Box 620005, Woodside, CA 94062",
+      "phone": "650-851-6790",
+      "source_ids": [
+        "src-contact-san-mateo-city-clerks"
+      ]
+    }
   }
 ]

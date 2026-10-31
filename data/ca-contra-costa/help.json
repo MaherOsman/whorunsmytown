@@ -11,7 +11,10 @@
     "source_ids": [
       "src-help-ca-contra-costa-county-water-san-francisco-bay-regional-water-quality"
     ],
-    "last_verified": "2026-10-31"
+    "last_verified": "2026-10-31",
+    "topics": [
+      "quality"
+    ]
   },
   {
     "id": "help-ca-richmond-renting-richmond-rent-program",

@@ -11,7 +11,10 @@
     "source_ids": [
       "src-help-ca-solano-county-water-san-francisco-bay-regional-water-quality-contro"
     ],
-    "last_verified": "2026-10-31"
+    "last_verified": "2026-10-31",
+    "topics": [
+      "quality"
+    ]
   },
   {
     "id": "help-ca-vallejo-renting-fair-housing-napa-valley",
@@ -38,6 +41,54 @@
     "phone": "707-784-6765",
     "source_ids": [
       "src-help-ca-solano-county-zoning-solano-county-resource-management"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-fairfield-renting-fair-housing-advocates-of-northern-california",
+    "place_id": "ca-fairfield",
+    "concern": "renting",
+    "scope": "place",
+    "name": "Fair Housing Advocates of Northern California",
+    "handles": "Free help with housing discrimination and tenant rights questions.",
+    "url": "https://www.fairhousingnorcal.org/",
+    "phone": "415-457-5025",
+    "address": "1314 Lincoln Avenue, Suite A, San Rafael, CA 94901",
+    "source_ids": [
+      "src-help-hcd-fair-housing-orgs-2021"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-vallejo-renting-fair-housing-advocates-of-northern-california",
+    "place_id": "ca-vallejo",
+    "concern": "renting",
+    "scope": "place",
+    "name": "Fair Housing Advocates of Northern California",
+    "handles": "Free help with housing discrimination and tenant rights questions.",
+    "url": "https://www.fairhousingnorcal.org/",
+    "phone": "415-457-5025",
+    "address": "1314 Lincoln Avenue, Suite A, San Rafael, CA 94901",
+    "source_ids": [
+      "src-help-hcd-fair-housing-orgs-2021"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-solano-county-renting-fair-housing-council-of-central-california",
+    "place_id": "ca-solano-county",
+    "concern": "renting",
+    "scope": "county-wide",
+    "name": "Fair Housing Council of Central California",
+    "handles": "Investigates housing discrimination complaints for Solano County renters and homebuyers.",
+    "url": "http://www.fhccc.org/",
+    "phone": "559-244-2950",
+    "address": "333 W. Shaw Avenue, Suite 14, Fresno, CA 93704",
+    "topics": [
+      "unfair"
+    ],
+    "source_ids": [
+      "src-help-hcd-fair-housing-orgs-2021"
     ],
     "last_verified": "2026-10-31"
   }

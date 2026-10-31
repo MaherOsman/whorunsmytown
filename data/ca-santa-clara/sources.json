@@ -790,5 +790,125 @@
     "publisher": "Valley Water",
     "url": "https://www.valleywater.org/floodready/report-creek-blockages-and-local-street-flooding",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-san-jose-city-clerk",
+    "kind": "official-website",
+    "title": "City Clerk",
+    "publisher": "City of San José",
+    "url": "https://www.sanjoseca.gov/your-government/appointees/city-clerk",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-sunnyvale-city-clerk",
+    "kind": "official-website",
+    "title": "City Clerk",
+    "publisher": "City of Sunnyvale",
+    "url": "https://sunnyvale.prod.govaccess.org/your-government/city-clerk",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-santa-clara-directions",
+    "kind": "official-website",
+    "title": "Directions to City Hall",
+    "publisher": "City of Santa Clara",
+    "url": "https://santaclaraca.gov/our-city/about-santa-clara/directions-to-city-hall",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-mountain-view-city-clerk",
+    "kind": "official-website",
+    "title": "City Clerk's Office",
+    "publisher": "City of Mountain View",
+    "url": "https://developmentpermits.prod.govaccess.org/our-city/departments/city-clerks-office",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-milpitas-contact",
+    "kind": "official-website",
+    "title": "Contact Us",
+    "publisher": "City of Milpitas",
+    "url": "https://milpitas.gov/1023/Contact-Us",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-palo-alto-contact",
+    "kind": "official-website",
+    "title": "Contact Us",
+    "publisher": "City of Palo Alto",
+    "url": "https://www.paloalto.gov/About/Contact-Us",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-citydirectory-gilroy",
+    "kind": "other",
+    "title": "Information on Gilroy",
+    "publisher": "CityDirectory.us",
+    "url": "https://www.citydirectory.us/city-gilroy.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-morgan-hill-directory",
+    "kind": "official-website",
+    "title": "Development Services",
+    "publisher": "City of Morgan Hill",
+    "url": "https://morganhill.ca.gov/Directory.aspx?did=112",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-los-gatos-clerk",
+    "kind": "official-website",
+    "title": "Clerk Department",
+    "publisher": "Town of Los Gatos",
+    "url": "https://losgatosca.gov/Directory.aspx?DID=75",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-los-altos-city-hall",
+    "kind": "official-website",
+    "title": "City Hall",
+    "publisher": "City of Los Altos",
+    "url": "https://www.losaltosca.gov/m/directory/department?did=26",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-citydirectory-saratoga",
+    "kind": "other",
+    "title": "Information on Saratoga",
+    "publisher": "CityDirectory.us",
+    "url": "https://www.citydirectory.us/city-saratoga-california.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-los-altos-hills-town-hall",
+    "kind": "official-website",
+    "title": "Town Hall",
+    "publisher": "Town of Los Altos Hills",
+    "url": "https://losaltoshills.ca.gov/Directory.aspx?DID=13",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-citydirectory-monte-sereno",
+    "kind": "other",
+    "title": "Information on Monte Sereno",
+    "publisher": "CityDirectory.us",
+    "url": "https://www.citydirectory.us/city-monte-sereno.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-santa-clara-clerk-board",
+    "kind": "other",
+    "title": "Office of the Clerk of the Board of Supervisors",
+    "publisher": "California Local",
+    "url": "https://californialocal.com/localnews/alameda/ca/government/show/46-county-of-santa-clara/department/55-office-of-the-clerk-of-the-board-of-supervisor",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-santa-clara-county-planning",
+    "kind": "other",
+    "title": "Planning and Development",
+    "publisher": "California Local",
+    "url": "https://californialocal.com/localnews/alameda/ca/government/show/46-county-of-santa-clara/department/46-planning-and-development",
+    "retrieved": "2026-10-31"
   }
 ]

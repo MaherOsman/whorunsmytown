@@ -12,7 +12,15 @@
     "boundary_file": "ca-marin/boundaries/ca-marin-county.geojson",
     "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
     "website": "https://www.marincounty.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "County of Marin, Civic Center",
+      "address": "3501 Civic Center Drive, San Rafael, CA 94903",
+      "phone": "415-473-7331",
+      "source_ids": [
+        "src-contact-marin-lafco-county-of-marin"
+      ]
+    }
   },
   {
     "id": "ca-belvedere",
@@ -25,7 +33,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-belvedere-city-council",
     "website": "https://www.cityofbelvedere.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Belvedere City Hall",
+      "address": "450 San Rafael Avenue, Belvedere, CA 94920",
+      "phone": "415-435-3838",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-corte-madera",
@@ -38,7 +54,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-corte-madera-town-council",
     "website": "https://www.cortemadera.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Corte Madera Town Hall",
+      "address": "300 Tamalpais Drive, Corte Madera, CA 94925",
+      "phone": "415-927-5050",
+      "source_ids": [
+        "src-ca-roster-2026-cities"
+      ]
+    }
   },
   {
     "id": "ca-fairfax",
@@ -51,7 +75,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-fairfax-town-council",
     "website": "https://www.townoffairfax.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Fairfax Town Hall",
+      "address": "142 Bolinas Road, Fairfax, CA 94930",
+      "phone": "415-453-1584",
+      "source_ids": [
+        "src-contact-marin-lafco-fairfax"
+      ]
+    }
   },
   {
     "id": "ca-larkspur",
@@ -64,7 +96,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-larkspur-city-council",
     "website": "https://www.cityoflarkspur.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Larkspur City Hall",
+      "address": "400 Magnolia Avenue, Larkspur, CA 94939",
+      "phone": "415-927-5110",
+      "source_ids": [
+        "src-contact-marin-lafco-larkspur"
+      ]
+    }
   },
   {
     "id": "ca-mill-valley",
@@ -77,7 +117,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-mill-valley-city-council",
     "website": "https://www.cityofmillvalley.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Mill Valley City Hall",
+      "address": "26 Corte Madera Avenue, Mill Valley, CA 94941",
+      "phone": "415-388-4033",
+      "source_ids": [
+        "src-contact-marin-lafco-mill-valley"
+      ]
+    }
   },
   {
     "id": "ca-novato",
@@ -90,7 +138,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-novato-city-council",
     "website": "https://novato.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Novato City Hall",
+      "address": "922 Machin Avenue, Novato, CA 94945",
+      "source_ids": [
+        "src-contact-novato-contact"
+      ]
+    }
   },
   {
     "id": "ca-ross",
@@ -103,7 +158,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-ross-town-council",
     "website": "https://www.townofrossca.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Ross Town Hall",
+      "address": "31 Sir Francis Drake Boulevard, Ross, CA 94957",
+      "phone": "415-453-1453",
+      "source_ids": [
+        "src-contact-marin-lafco-ross"
+      ]
+    }
   },
   {
     "id": "ca-san-anselmo",
@@ -116,7 +179,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-san-anselmo-town-council",
     "website": "https://www.sananselmo.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "San Anselmo Town Hall",
+      "address": "525 San Anselmo Avenue, San Anselmo, CA 94960",
+      "phone": "415-258-4600",
+      "source_ids": [
+        "src-contact-marin-lafco-san-anselmo"
+      ]
+    }
   },
   {
     "id": "ca-san-rafael",
@@ -129,7 +200,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-san-rafael-city-council",
     "website": "https://www.cityofsanrafael.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "San Rafael City Clerk",
+      "address": "1400 Fifth Avenue, Room 209, San Rafael, CA 94901",
+      "phone": "415-485-3066",
+      "source_ids": [
+        "src-contact-san-rafael-clerk-muckrock"
+      ]
+    }
   },
   {
     "id": "ca-sausalito",
@@ -142,7 +221,15 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-sausalito-city-council",
     "website": "https://www.sausalito.gov/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Sausalito City Hall",
+      "address": "420 Litho Street, Sausalito, CA 94965",
+      "phone": "415-289-4100",
+      "source_ids": [
+        "src-contact-marin-lafco-sausalito"
+      ]
+    }
   },
   {
     "id": "ca-tiburon",
@@ -155,6 +242,14 @@
     "form_of_government": "council-manager",
     "governing_body_id": "ca-tiburon-town-council",
     "website": "https://www.townoftiburon.org/",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "contact": {
+      "name": "Tiburon Town Hall",
+      "address": "1505 Tiburon Boulevard, Tiburon, CA 94920",
+      "phone": "415-435-7373",
+      "source_ids": [
+        "src-contact-tiburon-resources"
+      ]
+    }
   }
 ]

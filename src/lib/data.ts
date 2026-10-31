@@ -11,7 +11,9 @@ export interface Place {
   parent_id: Id | null; state_code: string; geoid?: string; description?: string;
   population?: { count: number; year: number; source_id: Id };
   form_of_government?: string; governing_body_id?: Id; boundary_file?: string; website?: string;
+  contact?: PlaceContact;
 }
+export interface PlaceContact { name: string; address: string; phone?: string; email?: string; report_url?: string; source_ids: Id[] }
 export interface Body {
   id: Id; name: string; place_id: Id; level: string; description?: string; seat_count: number;
   election_method: "at-large" | "by-district" | "mixed" | "not-recorded"; website?: string; minutes_url?: string; partial?: boolean;
@@ -36,8 +38,8 @@ export interface WorkItem {
 }
 export type Concern = "renting" | "water" | "zoning" | "general";
 export interface Help {
-  id: Id; place_id: Id; concern: Concern; scope: "place" | "county-wide"; name: string; handles: string;
-  url: string; phone?: string; email?: string; source_ids: Id[];
+  id: Id; place_id: Id; concern: Concern; scope: "place" | "county-wide" | "statewide"; name: string; handles: string;
+  url: string; phone?: string; email?: string; address?: string; topics?: string[]; source_ids: Id[];
 }
 export interface Term {
   id: Id; person_id: Id; seat_id: Id; start_date: string; end_date: string | null;
@@ -63,6 +65,7 @@ export interface District { id: Id; body_id: Id; name: string; number?: number; 
 export interface Election {
   id: Id; name: string; date: string; kind: "primary" | "general" | "special" | "runoff"; place_id: Id;
   voter_info_url?: string; source_ids: Id[]; certified_date?: string; results_url?: string; turnout_percent?: number;
+  summary?: string; measures_note?: string;
 }
 export interface Candidacy {
   id: Id; election_id: Id; seat_id: Id; person_id: Id; ballot_designation?: string;

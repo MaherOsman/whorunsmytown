@@ -1,41 +1,29 @@
 ---
-// "What's your concern?" Pick a common problem and see who is most likely to hear it and act, with
-// ways to reach them and a message you can send. Used under the home page lookup and on place pages.
-// Styles live in styles/here.css and the behavior in Base.astro, because this also renders inside
-// results that are loaded into the home page after it opens.
-import { getBody, personUrl, type Place, type Member } from "../lib/data";
-import { helpFor, concerns, concernLabels, isCity, leaderOf } from "../lib/here";
-import { governance } from "../lib/data";
+// "Have a concern in this area?" A short guided flow: pick what it's about, pick what fits best, and
+// see who is most likely to hear it and act, in the order to try them, with a message ready to send.
+// Every place has at least its city hall or county office here, with a phone or a mailing address.
+// Used under the home page lookup and on place pages. Styles live in styles/here.css and the behavior
+// in Base.astro, because this also renders inside results loaded into the home page after it opens.
+import { getBody, personUrl, governance, type Place, type Member } from "../lib/data";
+import { routeFor, concerns, concernLabels, topics, isCity, leaderOf, type Route } from "../lib/here";
 
 interface Props {
   place: Place;
   /** The county's supervisors, each tagged with a district so the lookup can show only the right one. */
   supervisors?: Member[];
-  heading?: string;
 }
-const { place, supervisors = [], heading = "What's your concern?" } = Astro.props;
+const { place, supervisors = [] } = Astro.props;
+const uid = `cg-${place.id}`;
 const city = isCity(place);
 const leader = leaderOf(place);
 const body = place.governing_body_id ? getBody(place.governing_body_id) : undefined;
 const council = body ? governance(body) : undefined;
 
-const fallback: Record<string, string> = {
-  renting: city
-    ? "Ask whether the city has a tenant or rental housing program. If it doesn't, they can point you to the county's tenant help."
-    : "Ask the county's housing office about tenant help in unincorporated areas.",
-  water: "Your water provider is printed on your water bill. For a water main break or flooding in the street, call the city's public works department.",
-  zoning: city
-    ? "Ask for the Planning Division. It handles permits, what can be built where, and code complaints."
-    : "Ask for the county Planning Department, which handles permits and zoning in unincorporated areas.",
-  general: city
-    ? "The city clerk or city manager's office can take a complaint and send it to the right department."
-    : "The county's main office can take a complaint and send it to the right department.",
-};
-
-// Officials who can push on a problem if the office doesn't respond.
+// Elected officials who can push a department to act if nobody responds.
 const contactOf = (m: Member) => ({
+  key: m.person.id,
   name: m.person.name,
-  title: m.role?.title ?? m.seat.title,
+  title: m.role?.title === "Mayor" ? "Mayor" : m.role?.title ?? m.seat.title,
   url: personUrl(m.person),
   email: m.person.official_contact?.email,
   phone: m.person.official_contact?.phone,
@@ -46,93 +34,141 @@ const officials = [
   ...(leader ? [contactOf(leader)] : []),
   ...(city ? [] : supervisors.filter((s) => s.person.id !== leader?.person.id).map(contactOf)),
 ];
-const countyNote = city ? "" : place.name === "San Francisco" ? "" : `If you live outside any city in ${place.name}, the county runs your local services.`;
+const levelLabel: Record<Route["level"], string> = {
+  local: city ? `${place.name} only` : place.name === "San Francisco" ? "San Francisco" : "Unincorporated areas",
+  county: "Countywide",
+  office: city ? "City office" : "County office",
+  state: "California state agency",
+};
+const tel = (p: string) => (p === "311" ? "tel:311" : `tel:${p.replace(/[^\d+]/g, "")}`);
 ---
 
-<section class="concerns" data-concerns data-place-name={place.name}>
-  <h2>{heading}</h2>
-  <p class="muted">Pick a topic to see who is most likely to listen and act on it in {place.name}.{countyNote && ` ${countyNote}`}</p>
-  <div class="concern-tabs" role="tablist" aria-label="Choose a concern">
+<section class="concerns" data-concerns data-place-name={place.name} aria-labelledby={`${uid}-h`}>
+  <header class="concerns-head">
+    <h2 id={`${uid}-h`}>Have a concern in this area?</h2>
+    <p class="concerns-sub">Let us help direct you to the person who could best help.</p>
+  </header>
+
+  <div class="cstep" data-cstep="1">
+    <h3 class="cstep-h" tabindex="-1"><span class="cstep-n" aria-hidden="true">1</span> What is it about?</h3>
+    <div class="concern-tabs" role="group" aria-label="What is it about?">
+      {
+        concerns.map((c) => (
+          <button type="button" aria-pressed="false" data-concern={c}>
+            <strong>{concernLabels[c].label}</strong>
+            <span>{concernLabels[c].hint}</span>
+          </button>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="cstep" data-cstep="2" hidden>
+    <h3 class="cstep-h" tabindex="-1"><span class="cstep-n" aria-hidden="true">2</span> Which fits best?</h3>
     {
       concerns.map((c) => (
-        <button type="button" role="tab" aria-selected="false" data-concern={c}>
-          <strong>{concernLabels[c].label}</strong>
-          <span>{concernLabels[c].hint}</span>
-        </button>
+        <div class="topic-list" role="group" aria-label="Which fits best?" data-topics-for={c} hidden>
+          {topics[c].map((t) => (
+            <button type="button" aria-pressed="false" data-topic={t.id} data-topic-concern={c}>
+              {t.label}
+            </button>
+          ))}
+        </div>
       ))
     }
   </div>
-  {
-    concerns.map((c) => {
-      const list = helpFor(place, c);
-      return (
-        <div class="concern-panel" role="tabpanel" data-panel-concern={c} data-subject={concernLabels[c].subject} hidden>
-          <h3>Most likely to help</h3>
-          <ul class="help-list">
-            {list.map((h) => (
-              <li class="help-card">
-                <strong class="help-name">{h.name}</strong>
-                <p>{h.handles}</p>
-                <div class="help-actions">
-                  {h.phone && <a class="btn" href={`tel:${h.phone.replace(/[^\d+]/g, "")}`}>Call {h.phone}</a>}
-                  {h.email && <a class="btn" href={`mailto:${h.email}`} data-write-to={h.email} data-write-name={h.name}>Email</a>}
-                  <a class="btn quiet" href={h.url}>Website</a>
-                </div>
+
+  <div class="cstep" data-cstep="3" hidden>
+    <h3 class="cstep-h" tabindex="-1"><span class="cstep-n" aria-hidden="true">3</span> Who can help</h3>
+    <p class="muted small">Start at the top. If you don't hear back in a week or two, try the next one.</p>
+    {
+      concerns.flatMap((c) =>
+        topics[c].map((t) => {
+          const routes = routeFor(place, c, t.id);
+          return (
+            <div class="route" data-route={`${c}.${t.id}`} data-subject={t.subject} data-what={t.what} data-ask={t.ask} hidden>
+              <ol class="help-list">
+                {routes.map((r, i) => (
+                  <li
+                    class:list={["help-card", r.level]}
+                    data-recipient={r.key}
+                    data-name={r.name}
+                    data-email={r.email}
+                    data-address={r.address}
+                  >
+                    <p class="help-top">
+                      {i === 0 && <span class="help-first">Start here</span>}
+                      <span class="help-level">{levelLabel[r.level]}</span>
+                    </p>
+                    <strong class="help-name">{r.name}</strong>
+                    <p>{r.handles}</p>
+                    {r.address && (
+                      <p class="help-addr">
+                        <span class="muted">Mailing address:</span> {r.address}
+                      </p>
+                    )}
+                    <div class="help-actions">
+                      {r.phone && <a class="btn" href={tel(r.phone)}>Call {r.phone}</a>}
+                      {(r.email || r.address) && (
+                        <button type="button" class="btn" data-write-to-key={r.key}>{r.email ? "Email" : "Write a letter"}</button>
+                      )}
+                      {r.url && <a class="btn quiet" href={r.url}>{r.urlLabel ?? "Website"}</a>}
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          );
+        }),
+      )
+    }
+
+    {
+      officials.length > 0 && (
+        <div class="escalate">
+          <h4>If you don't hear back</h4>
+          <p class="muted small">Your elected officials can push a department to act. Tell them who you contacted and when.</p>
+          <ul class="official-contacts">
+            {officials.map((o) => (
+              <li data-district={o.district || undefined} data-recipient={o.email ? o.key : undefined} data-name={o.name} data-email={o.email} data-title={o.title}>
+                <a href={o.url} class="oc-name">{o.name}</a>
+                <span class="muted">{o.title}</span>
+                <span class="oc-actions">
+                  {o.email && <button type="button" class="linklike" data-write-to-key={o.key}>Email</button>}
+                  {o.phone && <a href={tel(o.phone)}>Call {o.phone}</a>}
+                  {o.page && <a href={o.page}>Contact page</a>}
+                </span>
               </li>
             ))}
-            {(list.length === 0 || c === "water") && (
-              <li class="help-card generic">
-                <strong class="help-name">{list.length === 0 ? (city ? `${place.name} City Hall` : `${place.name} government`) : "Not sure who provides your water?"}</strong>
-                <p>{fallback[c]}</p>
-                {place.website && list.length === 0 && (
-                  <div class="help-actions">
-                    <a class="btn quiet" href={place.website}>{city ? "City website" : "County website"}</a>
-                  </div>
-                )}
+            {city && council && council.members.length > 1 && body?.website && (
+              <li>
+                <a href={body.website} class="oc-name">{body.name}</a>
+                <span class="muted">{council.members.length} members{body.election_method === "by-district" ? ", one for your neighborhood" : ""}</span>
               </li>
             )}
           </ul>
-
-          {officials.length > 0 && (
-            <>
-              <h3>If you don't hear back</h3>
-              <p class="muted small">Elected officials can push departments to act. Tell them what you tried.</p>
-              <ul class="official-contacts">
-                {officials.map((o) => (
-                  <li data-district={o.district || undefined}>
-                    <a href={o.url} class="oc-name">{o.name}</a>
-                    <span class="muted">{o.title}</span>
-                    <span class="oc-actions">
-                      {o.email && <a href={`mailto:${o.email}`} data-write-to={o.email} data-write-name={o.name}>Email</a>}
-                      {o.phone && <a href={`tel:${o.phone.replace(/[^\d+]/g, "")}`}>Call</a>}
-                      {o.page && <a href={o.page}>Contact page</a>}
-                    </span>
-                  </li>
-                ))}
-                {city && council && council.members.length > 1 && body?.website && (
-                  <li>
-                    <a href={body.website} class="oc-name">{body.name}</a>
-                    <span class="muted">{council.members.length} members{body.election_method === "by-district" ? ", one for your neighborhood" : ""}</span>
-                  </li>
-                )}
-              </ul>
-            </>
-          )}
-
-          <details class="write">
-            <summary>Write a message</summary>
-            <label>
-              <span class="small muted">Your message (edit anything)</span>
-              <textarea rows="8" data-write-body></textarea>
-            </label>
-            <div class="help-actions">
-              <a class="btn" href="mailto:" data-write-send>Open in my email app</a>
-              <button type="button" class="btn quiet" data-write-copy>Copy message</button>
-            </div>
-            <p class="muted small" data-write-hint>Tip: use an Email button above to choose who it goes to.</p>
-          </details>
         </div>
-      );
-    })
-  }
+      )
+    }
+  </div>
+
+  <div class="cstep write" data-cstep="4" hidden>
+    <h3 class="cstep-h" tabindex="-1"><span class="cstep-n" aria-hidden="true">4</span> Send your message</h3>
+    <fieldset class="write-to">
+      <legend>Who should it go to?</legend>
+      <div class="to-list" data-write-to-list></div>
+    </fieldset>
+    <label class="write-label" for={`${uid}-body`}>Your message. Fill in the parts in brackets and change anything you like.</label>
+    <textarea id={`${uid}-body`} rows="12" data-write-body></textarea>
+    <p class="write-mail" data-write-mail hidden></p>
+    <div class="help-actions">
+      <a class="btn" href="mailto:" data-write-send>Open in my email app</a>
+      <button type="button" class="btn quiet" data-write-copy>Copy message</button>
+    </div>
+    <p class="muted small" data-write-hint>Nothing is sent from this site. Your message goes from your own email or by mail.</p>
+  </div>
+
+  <p class="concerns-reset" hidden data-concern-reset-wrap>
+    <button type="button" class="linklike" data-concern-reset>Start over</button>
+  </p>
 </section>

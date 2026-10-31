@@ -294,5 +294,13 @@
     "publisher": "San Francisco 311",
     "url": "https://www.sf.gov/departments/311-customer-service-center",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-sf-clerk-board-contacts",
+    "kind": "official-website",
+    "title": "Contacts for the Office of the Clerk of the Board",
+    "publisher": "San Francisco Board of Supervisors",
+    "url": "https://www.sfbos.org/index.aspx?page=36",
+    "retrieved": "2026-10-31"
   }
 ]

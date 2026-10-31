@@ -11,7 +11,10 @@
     "source_ids": [
       "src-help-ca-santa-clara-county-water-san-francisco-bay-regional-water-quality-c"
     ],
-    "last_verified": "2026-10-31"
+    "last_verified": "2026-10-31",
+    "topics": [
+      "quality"
+    ]
   },
   {
     "id": "help-ca-san-jose-renting-san-jos-rent-stabilization-program",
@@ -80,6 +83,21 @@
     "phone": "408-630-2378",
     "source_ids": [
       "src-help-ca-santa-clara-county-water-valley-water"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-santa-clara-county-zoning-santa-clara-county-department-of-planning",
+    "place_id": "ca-santa-clara-county",
+    "concern": "zoning",
+    "scope": "place",
+    "name": "Santa Clara County Department of Planning and Development",
+    "handles": "Permits, zoning and building questions for homes and land outside any city in Santa Clara County.",
+    "url": "https://plandev.santaclaracounty.gov/",
+    "phone": "408-299-5770",
+    "address": "70 W. Hedding Street, East Wing, 7th Floor, San José, CA 95110",
+    "source_ids": [
+      "src-help-ca-santa-clara-county-planning"
     ],
     "last_verified": "2026-10-31"
   }

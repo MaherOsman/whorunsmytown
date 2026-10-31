@@ -334,5 +334,21 @@
     "publisher": "County of Contra Costa",
     "url": "https://www.contracosta.ca.gov/4712/Contact-Location-Hours",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-contra-costa-lafco-directory-2024",
+    "kind": "official-website",
+    "title": "Directory of Local Agencies 2024",
+    "publisher": "Contra Costa LAFCO",
+    "url": "https://www.contracostalafco.org/wp-content/uploads/2024/03/2024-WEBSITE-Master.pdf-FINAL.pdf",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-contra-costa-clerk-board",
+    "kind": "official-website",
+    "title": "Clerk of the Board",
+    "publisher": "Contra Costa County",
+    "url": "https://www.contracosta.ca.gov/Directory.aspx?DID=152",
+    "retrieved": "2026-10-31"
   }
 ]

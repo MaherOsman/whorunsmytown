@@ -182,5 +182,69 @@
     "publisher": "County of Sonoma",
     "url": "https://permitsonoma.org/divisions/planning",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-citydirectory-healdsburg",
+    "kind": "other",
+    "title": "Information on Healdsburg",
+    "publisher": "CityDirectory.us",
+    "url": "https://www.citydirectory.us/city-healdsburg.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-citydirectory-petaluma",
+    "kind": "other",
+    "title": "Information on Petaluma",
+    "publisher": "CityDirectory.us",
+    "url": "https://www.citydirectory.us/city-petaluma.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-rohnert-park-clerk",
+    "kind": "official-website",
+    "title": "City Clerk's Office",
+    "publisher": "City of Rohnert Park",
+    "url": "https://rpcity.org/Directory.aspx?did=45",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-citydirectory-santa-rosa",
+    "kind": "other",
+    "title": "Information on Santa Rosa",
+    "publisher": "CityDirectory.us",
+    "url": "https://www.citydirectory.us/city-santa-rosa-california.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-sebastopol-city-hall",
+    "kind": "official-website",
+    "title": "Where is City Hall located?",
+    "publisher": "City of Sebastopol",
+    "url": "https://cityofsebastopol.gov/?p=7814",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-sonoma-city-clerk",
+    "kind": "official-website",
+    "title": "City Clerk",
+    "publisher": "City of Sonoma",
+    "url": "https://sonomacity.org/departments/city-clerk",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-citydirectory-windsor",
+    "kind": "other",
+    "title": "Information on Windsor",
+    "publisher": "CityDirectory.us",
+    "url": "https://www.citydirectory.us/town-windsor-california.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-contact-sonoma-bos-muckrock",
+    "kind": "other",
+    "title": "Sonoma County Board of Supervisors",
+    "publisher": "MuckRock",
+    "url": "https://www.muckrock.com/agency/santa-rosa-3437/sonoma-county-board-of-supervisors-15072/",
+    "retrieved": "2026-10-31"
   }
 ]

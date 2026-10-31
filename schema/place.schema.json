@@ -109,6 +109,41 @@
     },
     "last_verified": {
       "$ref": "common.schema.json#/$defs/lastVerified"
+    },
+    "contact": {
+      "description": "The office that takes general questions and complaints: a city clerk or city hall, or a county's Clerk of the Board. Used as the fallback in the concern guide, so every place has a phone or address to reach.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "address",
+        "source_ids"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "address": {
+          "description": "Mailing address, one line.",
+          "type": "string",
+          "minLength": 5
+        },
+        "phone": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "report_url": {
+          "description": "Online form or app for reporting problems like potholes or graffiti.",
+          "$ref": "common.schema.json#/$defs/url"
+        },
+        "source_ids": {
+          "$ref": "common.schema.json#/$defs/sourceIds"
+        }
+      }
     }
   }
 }
