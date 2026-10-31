@@ -4,7 +4,6 @@
 import Base from "../../layouts/Base.astro";
 import Face from "../../components/Face.astro";
 import PhotoCredit from "../../components/PhotoCredit.astro";
-import { FEEDBACK } from "../../lib/site";
 import {
   people, officesOf, statementsOf, votesOf, getSource, placeUrl, initials, formatDate, formatYear, colorOf,
   topicLabel, contextLabel, candidaciesOf, seatStatus, type Person,
@@ -42,7 +41,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
 
 <Base title={person.name} color={offices[0] ? colorOf(offices[0].place) : undefined}>
   <header class="person">
-    <Face person={person} class="portrait lg" />
+    <Face person={person} class="portrait hero-portrait" eager />
     <div>
       <h1>{person.name}</h1>
       {
@@ -64,14 +63,6 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
       <PhotoCredit person={person} />
     </div>
   </header>
-
-  <nav class="jump small" aria-label="On this page">
-    <a href="#about">About</a>
-    <a href="#supports">What they support</a>
-    {ran.length > 0 && <a href="#ballot">On the ballot</a>}
-    {said.length > 0 && <a href="#words">In their own words</a>}
-    {did.length > 0 && <a href="#votes">Voting record</a>}
-  </nav>
 
   <section id="about">
     <h2>About</h2>
@@ -98,9 +89,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     <p class="muted small">From their own campaign materials, public statements and official record. Every line links to where it came from.</p>
     {
       supports.length === 0 ? (
-        <p class="muted empty">
-          Not added yet. Know where to find this? <a href={FEEDBACK} data-feedback>Tell us</a>.
-        </p>
+        <p class="card muted todo">Not added yet.</p>
       ) : (
         <ul class="supports">
           {supports.map((x) => (
@@ -232,18 +221,30 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
 </Base>
 
 <style>
+  /* The photo leads the page, large enough to clearly recognize the person. */
   .person {
     display: flex;
-    gap: 24px;
-    align-items: flex-start;
+    gap: 32px;
+    align-items: flex-end;
+    padding-bottom: 8px;
   }
-  @media (max-width: 560px) {
+  .person :global(.hero-portrait) {
+    --pw: clamp(240px, 30vw, 340px);
+    border-radius: var(--radius);
+  }
+  .person h1 {
+    font-size: clamp(2.4rem, 5vw, 4rem);
+  }
+  @media (max-width: 640px) {
     .person {
       flex-direction: column;
-      gap: 14px;
+      align-items: stretch;
+      gap: 18px;
     }
-    .person :global(.portrait) {
-      --pw: 132px;
+    .person :global(.hero-portrait) {
+      width: 100%;
+      max-width: 420px;
+      font-size: 5rem;
     }
   }
   :global(.avatar.xl) {
@@ -263,26 +264,6 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
   }
   .office .chip {
     margin-left: 6px;
-  }
-  .jump {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 18px;
-    margin: 24px 0 0;
-    padding: 10px 0;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    font-weight: 700;
-  }
-  .jump a {
-    color: var(--text);
-    text-decoration: none;
-  }
-  .jump a:hover {
-    text-decoration: underline;
-  }
-  section {
-    scroll-margin-top: 80px;
   }
   .about {
     display: grid;
