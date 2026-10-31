@@ -64,8 +64,83 @@
         }
       }
     },
+    "bio": {
+      "description": "Who this person is, in plain words, with a source behind every part. Each part is optional; the page shows a placeholder until it is filled in.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "hometown": {
+          "description": "Where they are from, e.g. \"Grew up in East San José; lives in Willow Glen.\"",
+          "allOf": [
+            {
+              "$ref": "#/$defs/sourcedText"
+            }
+          ]
+        },
+        "background": {
+          "description": "Life and work before office: schooling, jobs, community roles.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/sourcedText"
+            }
+          ]
+        },
+        "path_to_office": {
+          "description": "How they came to run: what got them involved and why they say they ran.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/sourcedText"
+            }
+          ]
+        },
+        "supports": {
+          "description": "What they support, one line per issue, drawn from their own campaign materials, statements or official record. Never inferred.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "topic",
+              "summary",
+              "source_ids"
+            ],
+            "properties": {
+              "topic": {
+                "$ref": "common.schema.json#/$defs/topic"
+              },
+              "summary": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "$ref": "common.schema.json#/$defs/sourceIds"
+              }
+            }
+          }
+        }
+      }
+    },
     "last_verified": {
       "$ref": "common.schema.json#/$defs/lastVerified"
+    }
+  },
+  "$defs": {
+    "sourcedText": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "source_ids"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "$ref": "common.schema.json#/$defs/sourceIds"
+        }
+      }
     }
   }
 }

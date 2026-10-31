@@ -2,7 +2,7 @@
   "name": "whorunsmytown",
   "version": "0.1.0",
   "private": true,
-  "description": "Who runs your town, what they ran on, and how they voted.",
+  "description": "Get to know the people who run your town.",
   "type": "module",
   "engines": {
     "node": ">=22.12.0"

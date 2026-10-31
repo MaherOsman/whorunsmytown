@@ -1,15 +1,15 @@
 # Who Runs My Town
 
-Who runs your town, what they ran on, and how they voted.
+Get to know the people who run your town.
 
-[whorunsmytown.org](https://whorunsmytown.org) is a free, minimal site where anyone in the U.S. can pick their state, county and city and see every official who governs it: what each one said they stood for, and how they actually voted. No address, account or personal information required.
+[whorunsmytown.org](https://whorunsmytown.org) is a free, minimal site where anyone in the U.S. can pick their state, county and city and see every official who governs it: who each one is, where they come from, how they came to run, and what they support. No address, account or personal information required.
 
 > **Status:** Phase 4. The site covers all nine Bay Area counties: every Board of Supervisors and county executive, and the mayor of every one of the 100 cities and towns, all sourced. Santa Clara County also has San Jose's full council, the 2026 elections, ballot measures and district maps. City councils and district maps for the other counties come next.
 
 ## Principles
 
 1. **No personal information.** Visitors never give an address, email or account.
-2. **No inference.** We never score, rate or summarize an official's stance. We show what they said and how they voted.
+2. **No inference.** We never score or rate officials, or guess at their views. Everything about what someone supports comes from their own campaign materials, public statements or official record, with a link to it.
 3. **No source, no record.** Every term, vote and statement links to a public, official source.
 4. **Neutral wording.** Summaries are factual and match the official agenda title.
 
@@ -21,7 +21,7 @@ Who runs your town, what they ran on, and how they voted.
 | Body | A governing body, such as a city council or school board |
 | District | One district of a body, with its map boundary |
 | Seat | One office tied to a body: a voting member seat (Mayor, District 3) or an executive who runs day-to-day operations (City Manager, County Executive) |
-| Person | An official or candidate, with official contact links only |
+| Person | An official or candidate: official contact links and a sourced bio (hometown, background, how they came to run, what they support) |
 | Term | One person holding one seat for a span of dates |
 | Role | A leadership role within a body for a span of dates, such as a board chair or a council-selected mayor |
 | Meeting | One meeting of a body, linked to its minutes |
@@ -146,7 +146,7 @@ Pages:
 | --- | --- |
 | `/` | Desktop: Santa Clara County as a tilted map with the board above it and a side panel. Phones: search and a short list. |
 | `/ca/santa-clara-county/` | A place: outline, who governs it, places inside |
-| `/people/otto-lee/` | A person: offices, elections, what they said, how they voted |
+| `/people/otto-lee/` | A person: bio (where they're from, background, how they came to run), what they support, elections, their own words, voting record |
 
 ## License
 

@@ -220,6 +220,8 @@ for (const { record: s, where } of records.seat) {
 
 // People: photos are optional until their files are added to public/
 for (const { record: p, where } of records.person) {
+  const b = p.bio ?? {};
+  for (const part of [b.hometown, b.background, b.path_to_office, ...(b.supports ?? [])]) if (part) checkSources(where, part.source_ids);
   if (!p.photo) continue;
   checkSources(where, [p.photo.source_id]);
   if (!existsSync(join(root, "public", p.photo.file))) warn(where, `photo public/${p.photo.file} not added yet; initials will show`);

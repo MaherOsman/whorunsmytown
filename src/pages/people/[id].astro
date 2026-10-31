@@ -1,8 +1,10 @@
 ---
-// One page per person: their offices, what they said (exact quotes) and how they voted.
+// One page per person, read as a short bio: who they are, where they're from, how they came to run
+// and what they support, then their elections, their own words and (where minutes exist) their votes.
 import Base from "../../layouts/Base.astro";
 import Face from "../../components/Face.astro";
 import PhotoCredit from "../../components/PhotoCredit.astro";
+import { FEEDBACK } from "../../lib/site";
 import {
   people, officesOf, statementsOf, votesOf, getSource, placeUrl, initials, formatDate, formatYear, colorOf,
   topicLabel, contextLabel, candidaciesOf, seatStatus, type Person,
@@ -28,6 +30,13 @@ const resultLabel: Record<string, string> = {
   pending: "On the ballot",
   withdrawn: "Withdrew",
 };
+const bio = person.bio ?? {};
+const about = [
+  { key: "hometown", label: "Where they're from", part: bio.hometown },
+  { key: "background", label: "Background", part: bio.background },
+  { key: "path", label: "How they came to run", part: bio.path_to_office },
+] as const;
+const supports = bio.supports ?? [];
 const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abstained", absent: "Absent", recused: "Recused" };
 ---
 
@@ -56,9 +65,60 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     </div>
   </header>
 
+  <nav class="jump small" aria-label="On this page">
+    <a href="#about">About</a>
+    <a href="#supports">What they support</a>
+    {ran.length > 0 && <a href="#ballot">On the ballot</a>}
+    {said.length > 0 && <a href="#words">In their own words</a>}
+    {did.length > 0 && <a href="#votes">Voting record</a>}
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <dl class="about">
+      {
+        about.map(({ label, part }) => (
+          <div class="card">
+            <dt>{label}</dt>
+            {part ? (
+              <dd>
+                {part.text} {src(part.source_ids).slice(0, 2).map((x) => <a class="small" href={x.url}>Source</a>)}
+              </dd>
+            ) : (
+              <dd class="muted todo">Not added yet.</dd>
+            )}
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <section id="supports">
+    <h2>What they support</h2>
+    <p class="muted small">From their own campaign materials, public statements and official record. Every line links to where it came from.</p>
+    {
+      supports.length === 0 ? (
+        <p class="muted empty">
+          Not added yet. Know where to find this? <a href={FEEDBACK} data-feedback>Tell us</a>.
+        </p>
+      ) : (
+        <ul class="supports">
+          {supports.map((x) => (
+            <li class="card">
+              <span class="chip">{topicLabel(x.topic)}</span>
+              <p>
+                {x.summary} {src(x.source_ids).slice(0, 2).map((y) => <a class="small" href={y.url}>Source</a>)}
+              </p>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </section>
+
   {
     ran.length > 0 && (
-      <section>
+      <section id="ballot">
         <h2>On the ballot</h2>
         <div class="table-scroll">
           <table>
@@ -92,10 +152,10 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     )
   }
 
-  <section>
-    <h2>What they said</h2>
-    <p class="muted small">Word-for-word quotes from public sources. We do not summarize or interpret them.</p>
-    {said.length === 0 && <p class="muted">No statements recorded yet.</p>}
+  {said.length > 0 && (
+  <section id="words">
+    <h2>In their own words</h2>
+    <p class="muted small">Word-for-word quotes from public sources.</p>
     {
       said.map((s) => (
         <figure class="card statement">
@@ -109,11 +169,12 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
       ))
     }
   </section>
+  )}
 
-  <section>
-    <h2>How they voted</h2>
-    <p class="muted small">From official meeting minutes. Split votes are listed first because they show the most.</p>
-    {did.length === 0 && <p class="muted">No votes recorded yet.</p>}
+  {did.length > 0 && (
+  <section id="votes">
+    <h2>Voting record</h2>
+    <p class="muted small">From official meeting minutes, where they are published. Split votes are listed first because they show the most.</p>
     {
       did.length > 0 && (
         <div class="table-scroll">
@@ -151,6 +212,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
       )
     }
   </section>
+  )}
 
   {
     past.length > 0 && (
@@ -201,6 +263,75 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
   }
   .office .chip {
     margin-left: 6px;
+  }
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin: 24px 0 0;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    font-weight: 700;
+  }
+  .jump a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .jump a:hover {
+    text-decoration: underline;
+  }
+  section {
+    scroll-margin-top: 80px;
+  }
+  .about {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+    margin: 0;
+  }
+  .about dt {
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .about dd {
+    margin: 0;
+  }
+  .todo {
+    font-style: italic;
+  }
+  .supports {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 10px;
+  }
+  .supports li {
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+  }
+  .supports .chip {
+    flex: none;
+    min-width: 9.5em;
+    text-align: center;
+  }
+  .supports p {
+    margin: 0;
+  }
+  @media (max-width: 560px) {
+    .supports li {
+      flex-direction: column;
+      gap: 8px;
+    }
+    .supports .chip {
+      min-width: 0;
+    }
   }
   .statement {
     margin: 0 0 12px;

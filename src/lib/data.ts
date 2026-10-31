@@ -23,7 +23,12 @@ export interface Seat {
 export interface Person {
   id: Id; name: string; official_contact?: { page?: string; email?: string; phone?: string };
   photo?: { file: string; credit: string; license: string; license_url?: string; source_id: Id };
+  bio?: {
+    hometown?: SourcedText; background?: SourcedText; path_to_office?: SourcedText;
+    supports?: { topic: string; summary: string; source_ids: Id[] }[];
+  };
 }
+export interface SourcedText { text: string; source_ids: Id[] }
 export interface Term {
   id: Id; person_id: Id; seat_id: Id; start_date: string; end_date: string | null;
   how: "elected" | "appointed"; party: string | null; source_ids: Id[];
