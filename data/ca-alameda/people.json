@@ -2,39 +2,391 @@
   {
     "id": "david-haubert",
     "name": "David Haubert",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born on a U.S. military base in Germany and raised in Southern California.",
+        "source_ids": [
+          "src-bio-alameda-haubert"
+        ]
+      },
+      "background": {
+        "text": "He studied finance at Cal State Northridge and earned an MBA from UCLA. He worked in sales at Nestle, PepsiCo and Safeway, then started a consulting firm that helps new small businesses.",
+        "source_ids": [
+          "src-bio-alameda-haubert"
+        ]
+      },
+      "path_to_office": {
+        "text": "He started as a school site council volunteer, then served 10 years on the Dublin school board. He joined the Dublin City Council in 2012 and was mayor for six years. He was elected supervisor in 2020.",
+        "source_ids": [
+          "src-bio-alameda-haubert"
+        ]
+      },
+      "notable_actions": [
+        {
+          "summary": "As Dublin mayor, balanced the city budget six years in a row and preserved more than 1,750 acres of open space.",
+          "source_ids": [
+            "src-bio-alameda-haubert"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "elisa-marquez",
     "name": "Elisa Márquez",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "A lifelong resident of South Hayward.",
+        "source_ids": [
+          "src-bio-eastbayecho-marquez-2023"
+        ]
+      },
+      "background": {
+        "text": "She went to Cal State East Bay and has been involved in local government since she was a teenager. She served on the Hayward City Council.",
+        "source_ids": [
+          "src-bio-eastbayecho-marquez-2023"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was appointed supervisor in 2023 after Supervisor Richard Valle died. She said she wanted to bring her city experience to the county and help residents understand what the county does.",
+        "source_ids": [
+          "src-bio-eastbayecho-marquez-2023",
+          "src-bio-alameda-marquez"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Fair access to health care, and more behavioral health help for people living outside.",
+          "source_ids": [
+            "src-bio-alameda-marquez",
+            "src-bio-eastbayecho-marquez-2023"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Keeping housing affordable, with tenant cost protections and fair chance housing.",
+          "source_ids": [
+            "src-bio-eastbayecho-marquez-2023"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Investing in young people.",
+          "source_ids": [
+            "src-bio-alameda-marquez"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety, and protecting the county's safety net.",
+          "source_ids": [
+            "src-bio-alameda-marquez"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Public transit, electric vehicles and climate goals.",
+          "source_ids": [
+            "src-bio-eastbayecho-marquez-2023"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Public Protection Committee",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-alameda-marquez"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Helped keep St. Rose Hospital in Hayward open by bringing it into the Alameda Health System.",
+          "source_ids": [
+            "src-bio-alameda-marquez"
+          ]
+        },
+        {
+          "summary": "Helped approve $7 million for immigrant and refugee services.",
+          "source_ids": [
+            "src-bio-alameda-marquez"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "lena-tam",
     "name": "Lena Tam",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "The daughter of immigrants from China.",
+        "source_ids": [
+          "src-bio-alameda-tam"
+        ]
+      },
+      "background": {
+        "text": "She studied environmental engineering at UC Berkeley and earned a master's in public administration. She worked 30 years at the East Bay Municipal Utility District, retiring as its water planning manager.",
+        "source_ids": [
+          "src-bio-alameda-tam"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served on the Alameda City Council, including as vice mayor, and as president of the county Planning Commission. She was elected supervisor in 2022.",
+        "source_ids": [
+          "src-bio-alameda-tam"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Rebuilding county mental health services, with care in people's own language and culture.",
+          "source_ids": [
+            "src-bio-alameda-tam"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Open, accountable government.",
+          "source_ids": [
+            "src-bio-alameda-tam"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Association of Bay Area Governments",
+          "role": "Executive Committee, and chair of its General Assembly",
+          "source_ids": [
+            "src-bio-alameda-tam"
+          ]
+        },
+        {
+          "name": "Alameda County Transportation Commission",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-alameda-tam"
+          ]
+        },
+        {
+          "name": "Bay Area Air District",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-alameda-tam"
+          ]
+        },
+        {
+          "name": "League of Women Voters Alameda County",
+          "role": "Former chair",
+          "source_ids": [
+            "src-bio-alameda-tam"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "As Alameda's vice mayor, led passage of the city's Sunshine Ordinance for open government.",
+          "source_ids": [
+            "src-bio-alameda-tam"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "nate-miley",
     "name": "Nate Miley",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/nate-miley.jpg",
       "credit": "Kendallh2021",
       "license": "CC BY-SA 4.0",
       "source_id": "src-commons-photo-nate-miley",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Oakland for more than 30 years.",
+        "source_ids": [
+          "src-bio-alameda-miley"
+        ]
+      },
+      "background": {
+        "text": "He graduated from Franklin & Marshall College and the University of Maryland law school. He worked as a community organizer with Oakland Community Organizations and founded United Seniors of Oakland and Alameda County in 1986.",
+        "source_ids": [
+          "src-bio-alameda-miley"
+        ]
+      },
+      "path_to_office": {
+        "text": "He served on the Oakland City Council, then was elected supervisor in 2000. He is in his sixth term and has served twice as board president.",
+        "source_ids": [
+          "src-bio-alameda-miley"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Protecting open space, cleaner air and urban farming.",
+          "source_ids": [
+            "src-bio-alameda-miley"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Stronger health care.",
+          "source_ids": [
+            "src-bio-alameda-miley"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Safe, livable neighborhoods.",
+          "source_ids": [
+            "src-bio-alameda-miley"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Better transportation.",
+          "source_ids": [
+            "src-bio-alameda-miley"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Oakland-Alameda County Coliseum Authority",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-alameda-miley"
+          ]
+        },
+        {
+          "name": "Metropolitan Transportation Commission",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-alameda-miley"
+          ]
+        },
+        {
+          "name": "United Seniors of Oakland and Alameda County",
+          "role": "Founder",
+          "source_ids": [
+            "src-bio-alameda-miley"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Wrote what the county calls the nation's first ordinance requiring free disposal of unused medicines.",
+          "source_ids": [
+            "src-bio-alameda-miley"
+          ]
+        },
+        {
+          "summary": "Championed Measure A, which raises about $100 million a year for county health care.",
+          "source_ids": [
+            "src-bio-alameda-miley"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "nikki-fortunato-bas",
     "name": "Nikki Fortunato Bas",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/nikki-fortunato-bas.png",
       "credit": "Alameda County",
       "license": "Public domain",
       "source_id": "src-commons-photo-nikki-fortunato-bas"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in New York to parents who immigrated from the Philippines.",
+        "source_ids": [
+          "src-bio-wikipedia-nikki-fortunato-bas"
+        ]
+      },
+      "background": {
+        "text": "She studied economics at the University of Virginia and spent about 20 years as a community organizer for workers' rights and environmental and racial justice.",
+        "source_ids": [
+          "src-bio-wikipedia-nikki-fortunato-bas",
+          "src-bio-alameda-bas"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected to the Oakland City Council in 2018, the first Filipino American elected in Oakland, and became council president in 2021. She was elected supervisor in 2024 and briefly served as Oakland's interim mayor before taking her county seat in January 2025.",
+        "source_ids": [
+          "src-bio-wikipedia-nikki-fortunato-bas"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Rights and services for immigrants and refugees.",
+          "source_ids": [
+            "src-bio-alameda-bas"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Solutions to the housing and homelessness crisis.",
+          "source_ids": [
+            "src-bio-alameda-bas"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Early childhood education.",
+          "source_ids": [
+            "src-bio-alameda-bas"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Fair access to health care.",
+          "source_ids": [
+            "src-bio-alameda-bas"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Alameda County Together for All Committee",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-alameda-bas"
+          ]
+        },
+        {
+          "name": "First 5 Alameda County",
+          "role": "Commissioner",
+          "source_ids": [
+            "src-bio-alameda-bas"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Led efforts to secure more than $7.5 million for immigrant and refugee services.",
+          "source_ids": [
+            "src-bio-alameda-bas"
+          ]
+        },
+        {
+          "summary": "Championed $10 million for food programs to make up for federal cuts.",
+          "source_ids": [
+            "src-bio-alameda-bas"
+          ]
+        }
+      ]
     }
   },
   {
@@ -71,7 +423,51 @@
   {
     "id": "sukhdeep-kaur",
     "name": "Sukhdeep Kaur",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Emeryville for about 16 years.",
+        "source_ids": [
+          "src-bio-evilleeye-kaur-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was appointed to the City Council in 2023 and ran for her first full term in 2024.",
+        "source_ids": [
+          "src-bio-evilleeye-kaur-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety, which she ranks first. She would look at other budget options before cutting police.",
+          "source_ids": [
+            "src-bio-evilleeye-kaur-2024"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Climate action and sustainability.",
+          "source_ids": [
+            "src-bio-evilleeye-kaur-2024"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "More housing, with affordable homes first, and keeping the rule that new buildings include family-sized units.",
+          "source_ids": [
+            "src-bio-evilleeye-kaur-2024"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Smart growth and better infrastructure.",
+          "source_ids": [
+            "src-bio-evilleeye-kaur-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "raj-salwan",
@@ -102,18 +498,115 @@
   {
     "id": "barbara-lee",
     "name": "Barbara Lee",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/barbara-lee.jpg",
       "credit": "United States Congress",
       "license": "Public domain",
       "source_id": "src-commons-photo-barbara-lee"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in El Paso, Texas, and grew up there and in Los Angeles. She later moved to the Bay Area for college.",
+        "source_ids": [
+          "src-bio-wikipedia-barbara-lee"
+        ]
+      },
+      "background": {
+        "text": "She studied psychology at Mills College and social work at UC Berkeley, and worked as a clinical social worker. As a student she founded a community mental health center. She served in the state Assembly and state Senate.",
+        "source_ids": [
+          "src-bio-oakland-lee"
+        ]
+      },
+      "path_to_office": {
+        "text": "She represented Oakland in Congress from 1998 to 2025 and ran for U.S. Senate in 2024. After Oakland's mayor was recalled, she ran in the April 2025 special election and won. She is the first Black woman elected mayor of Oakland.",
+        "source_ids": [
+          "src-bio-wikipedia-barbara-lee",
+          "src-bio-oakland-lee"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Ethics reform and accountability in the city budget.",
+          "source_ids": [
+            "src-bio-oakland-lee"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Good-paying union jobs.",
+          "source_ids": [
+            "src-bio-oakland-lee"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Gun reform.",
+          "source_ids": [
+            "src-bio-oakland-lee"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "More homeownership and solutions to homelessness, including more apartments near transit.",
+          "source_ids": [
+            "src-bio-oakland-lee",
+            "src-bio-wikipedia-barbara-lee"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2001,
+          "summary": "Was the only member of Congress to vote against the open-ended war powers granted after the September 11 attacks.",
+          "source_ids": [
+            "src-bio-wikipedia-barbara-lee"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "betsy-smegal-andersen",
     "name": "Betsy Smegal Andersen",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Piedmont and went to Piedmont High School.",
+        "source_ids": [
+          "src-bio-piedmont-andersen"
+        ]
+      },
+      "background": {
+        "text": "She went to Duke and UCLA law school. Before joining the council she served on Piedmont's Public Safety Committee and Recreation Commission.",
+        "source_ids": [
+          "src-bio-piedmont-andersen"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was appointed to the City Council in 2017, elected in 2018 and re-elected in 2022.",
+        "source_ids": [
+          "src-bio-piedmont-andersen"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Ava Community Energy",
+          "role": "City representative",
+          "source_ids": [
+            "src-bio-piedmont-andersen"
+          ]
+        },
+        {
+          "name": "Alameda County Mayors' Conference",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-piedmont-andersen"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "jack-balch",

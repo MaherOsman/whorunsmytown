@@ -2,27 +2,241 @@
   {
     "id": "joelle-gallagher",
     "name": "Joelle Gallagher",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Sonoma and has lived in Napa since 1992.",
+        "source_ids": [
+          "src-bio-napa-gallagher"
+        ]
+      },
+      "background": {
+        "text": "She studied psychology at Santa Clara University. She led the Napa County Farm Bureau, then the Cope Family Center for 16 years, then First 5 Napa County. She also served on the county Planning Commission.",
+        "source_ids": [
+          "src-bio-napa-gallagher"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected in 2022, the first woman to represent District 1.",
+        "source_ids": [
+          "src-bio-napa-gallagher"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "schools",
+          "summary": "Support for young children and families, and preventing child abuse.",
+          "source_ids": [
+            "src-bio-napa-gallagher"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Protecting farmland and agricultural resources.",
+          "source_ids": [
+            "src-bio-napa-gallagher"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Napa Housing Coalition",
+          "role": "Co-founder and co-chair",
+          "source_ids": [
+            "src-bio-napa-gallagher"
+          ]
+        },
+        {
+          "name": "Live Healthy Napa County",
+          "role": "Co-chair",
+          "source_ids": [
+            "src-bio-napa-gallagher"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "liz-alessio",
     "name": "Liz Alessio",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "A fourth-generation Napa native whose family has lived in the county for more than 140 years.",
+        "source_ids": [
+          "src-bio-napa-alessio"
+        ]
+      },
+      "background": {
+        "text": "She studied communications at Napa Valley College. She spent 20 years in health care, including public health, led a nonprofit, and owned a tourism business.",
+        "source_ids": [
+          "src-bio-napa-alessio"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected to the Napa City Council in 2018 and re-elected in 2022, then elected supervisor in 2024.",
+        "source_ids": [
+          "src-bio-napa-alessio"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Napa Valley Transportation Authority",
+          "role": "Member and former chair",
+          "source_ids": [
+            "src-bio-napa-alessio"
+          ]
+        },
+        {
+          "name": "Napa County Climate Action Committee",
+          "role": "Former chair",
+          "source_ids": [
+            "src-bio-napa-alessio"
+          ]
+        },
+        {
+          "name": "Napa County Suicide Prevention Council",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-napa-alessio"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "anne-cottrell",
     "name": "Anne Cottrell",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in St. Helena.",
+        "source_ids": [
+          "src-bio-napa-cottrell"
+        ]
+      },
+      "background": {
+        "text": "She went to Yale and UC Berkeley law school. She worked at the Oregon Attorney General's office, then practiced land use and natural resources law in California. She served on the county Planning Commission from 2014 to 2022.",
+        "source_ids": [
+          "src-bio-napa-cottrell"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected supervisor in 2022.",
+        "source_ids": [
+          "src-bio-napa-cottrell"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Caring for the county's farmland and natural resources for future generations.",
+          "source_ids": [
+            "src-bio-napa-cottrell"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Napa Valley Vine Trail",
+          "role": "Director",
+          "source_ids": [
+            "src-bio-napa-cottrell"
+          ]
+        },
+        {
+          "name": "Napa County Land Trust",
+          "role": "Director",
+          "source_ids": [
+            "src-bio-napa-cottrell"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "amber-manfree",
     "name": "Amber Manfree",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "A fifth-generation Napan who lives in a rural part of the county.",
+        "source_ids": [
+          "src-bio-napa-manfree"
+        ]
+      },
+      "background": {
+        "text": "She earned a doctorate in geography from UC Davis, studying land use and plant ecology. She worked as a scientist on natural resources, floodplains and drought.",
+        "source_ids": [
+          "src-bio-napa-manfree"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected supervisor in 2024.",
+        "source_ids": [
+          "src-bio-napa-manfree"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Sustainable management of the county's natural resources, which she has pushed for since the 2010s.",
+          "source_ids": [
+            "src-bio-napa-manfree"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Protect Rural Napa",
+          "role": "Board secretary",
+          "source_ids": [
+            "src-bio-napa-manfree"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "belia-ramos",
     "name": "Belia Ramos",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born in Napa and raised in St. Helena and Pope Valley. She lives in American Canyon.",
+        "source_ids": [
+          "src-bio-napa-ramos"
+        ]
+      },
+      "background": {
+        "text": "She graduated from Saint Mary's College and UC Hastings law school. She has worked as a law professor, an employment lawyer and a business owner.",
+        "source_ids": [
+          "src-bio-napa-ramos"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served on the American Canyon City Council and has been a supervisor since 2017.",
+        "source_ids": [
+          "src-bio-napa-ramos"
+        ]
+      },
+      "groups": [
+        {
+          "name": "American Canyon Community and Parks Foundation",
+          "role": "Founder",
+          "source_ids": [
+            "src-bio-napa-ramos"
+          ]
+        },
+        {
+          "name": "Napa County 4-H",
+          "role": "Executive board member",
+          "source_ids": [
+            "src-bio-napa-ramos"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ryan-alsop",

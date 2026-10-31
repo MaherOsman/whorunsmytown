@@ -54,5 +54,85 @@
     "publisher": "County of Marin",
     "url": "https://gis.marincounty.gov/server/rest/services/PARCEL_BASED/SUPERVISOR_DIST/FeatureServer/0",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-bio-marin-sackett",
+    "kind": "official-website",
+    "title": "Mary Sackett",
+    "publisher": "County of Marin",
+    "url": "https://www.marincounty.gov/departments/board/district-1/mary-sackett",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-uchicago-colbert-2025",
+    "kind": "news",
+    "title": "Brian Colbert, '94, sworn in as first Black supervisor in Marin County history",
+    "publisher": "University of Chicago Law School",
+    "url": "https://www.law.uchicago.edu/node/112396",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-marin-moulton-peters",
+    "kind": "official-website",
+    "title": "Stephanie Moulton-Peters",
+    "publisher": "County of Marin",
+    "url": "https://www.marincounty.gov/departments/board/district-3/stephanie-moulton-peters",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-marin-rodoni",
+    "kind": "official-website",
+    "title": "Dennis Rodoni",
+    "publisher": "County of Marin",
+    "url": "https://www.marincounty.gov/departments/board/district-4/dennis-rodoni",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-marin-lucan",
+    "kind": "official-website",
+    "title": "Eric Lucan",
+    "publisher": "County of Marin",
+    "url": "https://www.marincounty.gov/departments/board/district-5/eric-lucan",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-ark-wilkinson-2025",
+    "kind": "news",
+    "title": "Wilkinson returns as Belvedere mayor with Beach Road, fire service priorities",
+    "publisher": "The Ark",
+    "url": "https://www.thearknewspaper.com/live/wilkinson-returns-as-belvedere-mayor-with-beach-road-fire-service-priorities",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-fairfax-blash",
+    "kind": "official-website",
+    "title": "Lisel Blash",
+    "publisher": "Town of Fairfax",
+    "url": "https://townoffairfax.org/contacts/lisel-blash",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-marin-fairfax-recall-2025",
+    "kind": "voter-guide",
+    "title": "Recall questions, Town of Fairfax, November 4, 2025",
+    "publisher": "County of Marin Elections",
+    "url": "https://www.marincounty.gov/departments/elections/november-4-2025-special-election/recall-questions-town-fairfax-110425",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-ross-mcmillan",
+    "kind": "official-website",
+    "title": "Julie McMillan, Mayor",
+    "publisher": "Town of Ross",
+    "url": "https://www.townofrossca.gov/towncouncil/page/julie-mcmillan-mayor-2017-2026",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-ark-welner-2025",
+    "kind": "news",
+    "title": "Welner returns as Tiburon's mayor with traffic focus",
+    "publisher": "The Ark",
+    "url": "https://www.thearknewspaper.com/live/welner-returns-as-tiburon-s-mayor-with-traffic-focus",
+    "retrieved": "2026-10-30"
   }
 ]

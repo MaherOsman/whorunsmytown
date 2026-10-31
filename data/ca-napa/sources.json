@@ -30,5 +30,45 @@
     "publisher": "County of Napa",
     "url": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Supervisor_Districts_2022/FeatureServer/0",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-bio-napa-gallagher",
+    "kind": "official-website",
+    "title": "About Joelle Gallagher",
+    "publisher": "County of Napa",
+    "url": "https://www.napacounty.gov/1352/About-Joelle-Gallagher",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-napa-alessio",
+    "kind": "official-website",
+    "title": "About Liz Alessio",
+    "publisher": "County of Napa",
+    "url": "https://www.napacounty.gov/2115/About-Liz-Alessio",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-napa-cottrell",
+    "kind": "official-website",
+    "title": "About Anne Cottrell",
+    "publisher": "County of Napa",
+    "url": "https://www.napacounty.gov/1368/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-napa-manfree",
+    "kind": "official-website",
+    "title": "About Amber Manfree",
+    "publisher": "County of Napa",
+    "url": "https://www.napacounty.gov/2039/About-Amber-Manfree",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-napa-ramos",
+    "kind": "official-website",
+    "title": "About Belia Ramos",
+    "publisher": "County of Napa",
+    "url": "https://www.napacounty.gov/1384/About-Belia-Ramos",
+    "retrieved": "2026-10-30"
   }
 ]

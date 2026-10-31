@@ -150,5 +150,157 @@
     "publisher": "Contra Costa County Department of Conservation and Development",
     "url": "https://services3.arcgis.com/42Dx6OWonqK9LoEE/arcgis/rest/services/BND_DCD_SupervisorDistrictsShoreline_AppCopy/FeatureServer/0",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-bio-cc-gioia",
+    "kind": "official-website",
+    "title": "John Gioia's Biography",
+    "publisher": "Contra Costa County",
+    "url": "https://www.contracosta.ca.gov/604/John-Gioia-Biography",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-cc-andersen",
+    "kind": "official-website",
+    "title": "About Candace",
+    "publisher": "Contra Costa County",
+    "url": "https://www.contracosta.ca.gov/4222/About-Candace",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-cc-burgis",
+    "kind": "official-website",
+    "title": "About Diane Burgis",
+    "publisher": "Contra Costa County",
+    "url": "https://www.contracosta.ca.gov/6449/About-Diane-Burgis",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-cc-carlson",
+    "kind": "official-website",
+    "title": "Meet Ken",
+    "publisher": "Contra Costa County",
+    "url": "https://www.contracosta.ca.gov/9760/Meet-Ken",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-cc-scales-preston",
+    "kind": "official-website",
+    "title": "Supervisor Shanelle Scales-Preston, District 5",
+    "publisher": "Contra Costa County",
+    "url": "https://www.contracosta.ca.gov/Supervisor-Scales-Preston",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-ccpulse-scales-preston-2024",
+    "kind": "news",
+    "title": "Contra Costa elects first Black woman supervisor",
+    "publisher": "Contra Costa Pulse",
+    "url": "https://ccpulse.org/2024/12/04/contra-costa-elects-first-black-woman-supervisor",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-pioneer-wan-2023",
+    "kind": "news",
+    "title": "New council member, new chief, new ideas for Clayton",
+    "publisher": "Pioneer Publishers",
+    "url": "https://pioneerpublishers.com/new-council-member-new-chief-new-ideas-for-clayton/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-lnm-nakamura-2022",
+    "kind": "news",
+    "title": "Incumbents Aliano, Hoffmeister joined by newcomer Nakamura on Concord council",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2022/11/09/incumbents-aliano-hoffmeister-joined-by-newcomer-nakamura-on-concord-council/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-danville-arnerich",
+    "kind": "official-website",
+    "title": "Newell Arnerich",
+    "publisher": "Town of Danville",
+    "url": "https://danville.ca.gov/directory.aspx?EID=63",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-ebar-quinto",
+    "kind": "news",
+    "title": "El Cerrito makes history with new mayor, council",
+    "publisher": "Bay Area Reporter",
+    "url": "https://www.ebar.com/story/152086",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-hercules-kelley",
+    "kind": "official-website",
+    "title": "Mayor Chris Kelley",
+    "publisher": "City of Hercules",
+    "url": "https://www.herculesca.gov/government/city-council/council-members/mayor-chris-kelley",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-lamorinda-anduri-2023",
+    "kind": "news",
+    "title": "A moment of reflection with new Lafayette mayor Carl Anduri about city priorities",
+    "publisher": "Lamorinda Weekly",
+    "url": "https://lamorindaweekly.com/archive/issue1623/A-moment-of-reflection-with-new-Lafayette-mayor-Carl-Anduri-about-city-priorities.html",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-ccnews-henderson-2026",
+    "kind": "news",
+    "title": "Oakley Mayor Hugh Henderson lays out 2026 goals",
+    "publisher": "Contra Costa News",
+    "url": "https://contracosta.news/2026/01/16/oakley-mayor-hugh-henderson-lays-out-2026-goals/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-orindanews-iverson-2025",
+    "kind": "news",
+    "title": "Brandyn Iverson to take over Orinda's mayor's role in 2026",
+    "publisher": "The Orinda News",
+    "url": "https://theorindanews.com/2025/12/26/brandyn-iverson-to-take-over-orindas-mayors-role-in-2026",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-pinole-tave-2024",
+    "kind": "official-website",
+    "title": "Pinole swears in new mayor and council members",
+    "publisher": "City of Pinole",
+    "url": "https://www.pinole.gov/?p=48013",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-ccpulse-adams-2026",
+    "kind": "news",
+    "title": "New mayor Dionne Adams brings hometown roots to Pittsburg's top job",
+    "publisher": "Contra Costa Pulse",
+    "url": "https://ccpulse.org/2026/03/03/new-mayor-dionne-adams-brings-hometown-roots-to-pittsburgs-top-job/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-ccnews-shess-2026",
+    "kind": "news",
+    "title": "Pleasant Hill Mayor Zac Shess, Councilmember Sue Noack running for re-election",
+    "publisher": "Contra Costa News",
+    "url": "https://contracosta.news/2026/06/27/pleasant-hill-mayor-zac-shess-councilmember-sue-noack-running-for-re-election/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-sanpablo-pabon-alvarado",
+    "kind": "official-website",
+    "title": "Elizabeth Pabon-Alvarado, Mayor",
+    "publisher": "City of San Pablo",
+    "url": "https://sanpabloca.gov/889/Elizabeth-Pabon-Alvarado-Mayor",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-walnutcreek-wilk",
+    "kind": "official-website",
+    "title": "Kevin Wilk",
+    "publisher": "City of Walnut Creek",
+    "url": "https://www.walnutcreekca.gov/government/meet-your-government/city-council/kevin-wilk",
+    "retrieved": "2026-10-30"
   }
 ]

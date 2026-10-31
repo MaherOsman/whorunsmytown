@@ -2,32 +2,224 @@
   {
     "id": "mary-sackett",
     "name": "Mary Sackett",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She is a lawyer. In 2017 she became an aide to Supervisor Damon Connolly. She has volunteered with Safe Routes to Schools and school site councils.",
+        "source_ids": [
+          "src-bio-marin-sackett"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected supervisor in June 2022 and took office that December.",
+        "source_ids": [
+          "src-bio-marin-sackett"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Caring for the environment and fighting climate change.",
+          "source_ids": [
+            "src-bio-marin-sackett"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Affordable housing and help for homelessness.",
+          "source_ids": [
+            "src-bio-marin-sackett"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Filling gaps in transportation.",
+          "source_ids": [
+            "src-bio-marin-sackett"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Disaster preparedness.",
+          "source_ids": [
+            "src-bio-marin-sackett"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "brian-colbert",
     "name": "Brian Colbert",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "He graduated from the University of Chicago Law School in 1994.",
+        "source_ids": [
+          "src-bio-uchicago-colbert-2025"
+        ]
+      },
+      "path_to_office": {
+        "text": "He joined the San Anselmo Town Council in 2017 and served as mayor during the COVID-19 pandemic. He took office as supervisor in January 2025, the first Black member in the board's 175-year history.",
+        "source_ids": [
+          "src-bio-uchicago-colbert-2025"
+        ]
+      }
+    }
   },
   {
     "id": "stephanie-moulton-peters",
     "name": "Stephanie Moulton-Peters",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Lives in Mill Valley with her family.",
+        "source_ids": [
+          "src-bio-marin-moulton-peters"
+        ]
+      },
+      "background": {
+        "text": "She studied human biology at Stanford, focusing on environmental policy. She worked at PG&E managing environmental compliance programs.",
+        "source_ids": [
+          "src-bio-marin-moulton-peters"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served three terms on the Mill Valley City Council and was mayor three times before being elected supervisor.",
+        "source_ids": [
+          "src-bio-marin-moulton-peters"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Open, responsive government that includes everyone.",
+          "source_ids": [
+            "src-bio-marin-moulton-peters"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Metropolitan Transportation Commission",
+          "role": "Vice chair",
+          "source_ids": [
+            "src-bio-marin-moulton-peters"
+          ]
+        },
+        {
+          "name": "Golden Gate Bridge, Highway and Transportation District",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-marin-moulton-peters"
+          ]
+        },
+        {
+          "name": "BayWAVE sea level rise collaborative",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-marin-moulton-peters"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "dennis-rodoni",
     "name": "Dennis Rodoni",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born in San Rafael and raised in Point Reyes Station, a fourth-generation Marin resident. He has lived in Olema for more than 25 years.",
+        "source_ids": [
+          "src-bio-marin-rodoni"
+        ]
+      },
+      "background": {
+        "text": "He studied economics at Chico State. He taught high school in Australia and Marin, then ran a home building and remodeling business for more than 38 years. He served 21 years on the North Marin Water District board.",
+        "source_ids": [
+          "src-bio-marin-rodoni"
+        ]
+      },
+      "path_to_office": {
+        "text": "He took office as supervisor in January 2017.",
+        "source_ids": [
+          "src-bio-marin-rodoni"
+        ]
+      }
+    }
   },
   {
     "id": "eric-lucan",
     "name": "Eric Lucan",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/eric-lucan.jpg",
       "credit": "Marin County LAFCo",
       "license": "Public domain",
       "source_id": "src-commons-photo-eric-lucan"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Novato his whole life and grew up in its Black Point neighborhood.",
+        "source_ids": [
+          "src-bio-marin-lucan"
+        ]
+      },
+      "background": {
+        "text": "He has an MBA from Georgia State and spent about 20 years in marketing, including at Kimpton Hotels and as chief marketing officer of Mike's Bikes.",
+        "source_ids": [
+          "src-bio-marin-lucan"
+        ]
+      },
+      "path_to_office": {
+        "text": "He served on Novato's parks commission, then joined the Novato City Council in 2011 and was mayor three times. He was elected supervisor in 2022.",
+        "source_ids": [
+          "src-bio-marin-lucan"
+        ]
+      },
+      "groups": [
+        {
+          "name": "SMART (Sonoma-Marin Area Rail Transit)",
+          "role": "Board director",
+          "source_ids": [
+            "src-bio-marin-lucan"
+          ]
+        },
+        {
+          "name": "Transportation Authority of Marin",
+          "role": "Commissioner",
+          "source_ids": [
+            "src-bio-marin-lucan"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Helped shrink Marin's largest RV encampment by about two-thirds by moving people into housing.",
+          "source_ids": [
+            "src-bio-marin-lucan"
+          ]
+        },
+        {
+          "summary": "Raised pay for in-home care workers from $16.95 to $20.40 an hour.",
+          "source_ids": [
+            "src-bio-marin-lucan"
+          ]
+        },
+        {
+          "summary": "Secured free SMART train rides for youth and seniors.",
+          "source_ids": [
+            "src-bio-marin-lucan"
+          ]
+        },
+        {
+          "summary": "Secured funding to raise Highway 37 over Novato Creek to protect it from flooding.",
+          "source_ids": [
+            "src-bio-marin-lucan"
+          ]
+        }
+      ]
     }
   },
   {
@@ -38,7 +230,38 @@
   {
     "id": "sally-wilkinson",
     "name": "Sally Wilkinson",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "path_to_office": {
+        "text": "She served as Belvedere's mayor in 2022 and vice mayor in 2024, and became mayor again for 2026.",
+        "source_ids": [
+          "src-bio-ark-wilkinson-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Stabilizing Beach Road.",
+          "source_ids": [
+            "src-bio-ark-wilkinson-2025"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Getting fire services in place at a cost the city can manage.",
+          "source_ids": [
+            "src-bio-ark-wilkinson-2025"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "The city's 20-year vision plan.",
+          "source_ids": [
+            "src-bio-ark-wilkinson-2025"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "rosa-thomas",
@@ -48,7 +271,44 @@
   {
     "id": "lisel-blash",
     "name": "Lisel Blash",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Bought her first home in Fairfax in 2012.",
+        "source_ids": [
+          "src-bio-fairfax-blash"
+        ]
+      },
+      "background": {
+        "text": "She is a senior research analyst at UCSF studying the health care workforce. Before running, she worked on housing affordability with the Marin Environmental Housing Collaborative and served on Sustainable Fairfax's board and several town committees.",
+        "source_ids": [
+          "src-bio-fairfax-blash"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Civility, open government, and making sure people who can't come to meetings are still heard.",
+          "source_ids": [
+            "src-bio-marin-fairfax-recall-2025"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Tackling the lack of affordable housing.",
+          "source_ids": [
+            "src-bio-marin-fairfax-recall-2025"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Preparing for wildfire.",
+          "source_ids": [
+            "src-bio-marin-fairfax-recall-2025"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "stephanie-andre",
@@ -68,7 +328,43 @@
   {
     "id": "julie-mcmillan",
     "name": "Julie McMillan",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Moved to Ross in 1992.",
+        "source_ids": [
+          "src-bio-ross-mcmillan"
+        ]
+      },
+      "background": {
+        "text": "She went to UCLA and Stanford Law School and worked as a litigator until 1999. She has led several Marin schools and nonprofits.",
+        "source_ids": [
+          "src-bio-ross-mcmillan"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was appointed to the Town Council in December 2017 and elected in 2018 and 2022. She was mayor from 2020 to 2021.",
+        "source_ids": [
+          "src-bio-ross-mcmillan"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Marin Wildfire Prevention Authority",
+          "role": "Board president, 2023 to 2024",
+          "source_ids": [
+            "src-bio-ross-mcmillan"
+          ]
+        },
+        {
+          "name": "Barber-Winship Firewise Neighborhood Group",
+          "role": "Co-founder and board member",
+          "source_ids": [
+            "src-bio-ross-mcmillan"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "steve-burdo",
@@ -88,6 +384,37 @@
   {
     "id": "jon-welner",
     "name": "Jon Welner",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "path_to_office": {
+        "text": "He joined the Tiburon Town Council in 2018, was mayor in 2022, and became mayor again for 2026.",
+        "source_ids": [
+          "src-bio-ark-welner-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "transportation",
+          "summary": "Fixing traffic congestion, which he says should be solved this year.",
+          "source_ids": [
+            "src-bio-ark-welner-2025"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Better parks.",
+          "source_ids": [
+            "src-bio-ark-welner-2025"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Climate action.",
+          "source_ids": [
+            "src-bio-ark-welner-2025"
+          ]
+        }
+      ]
+    }
   }
 ]

@@ -2,34 +2,302 @@
   {
     "id": "rebecca-hermosillo",
     "name": "Rebecca Hermosillo",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Sonoma Valley. Her parents immigrated from Jalostotitlán, Jalisco, Mexico.",
+        "source_ids": [
+          "src-bio-sonoma-hermosillo"
+        ]
+      },
+      "background": {
+        "text": "She has a degree in public administration. She started out working with teens at nonprofits, then spent almost 12 years on Congressman Mike Thompson's staff, helping people after disasters and with federal agencies.",
+        "source_ids": [
+          "src-bio-sonoma-hermosillo"
+        ]
+      },
+      "path_to_office": {
+        "text": "She took office in January 2025, the first Latina elected to the Board of Supervisors.",
+        "source_ids": [
+          "src-bio-sonoma-hermosillo"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Fair access to county services for everyone.",
+          "source_ids": [
+            "src-bio-sonoma-hermosillo"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Acting on climate change and protecting farmland and the environment.",
+          "source_ids": [
+            "src-bio-sonoma-hermosillo"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Housing and help for homelessness.",
+          "source_ids": [
+            "src-bio-sonoma-hermosillo"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Mental health care.",
+          "source_ids": [
+            "src-bio-sonoma-hermosillo"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Fixing aging infrastructure.",
+          "source_ids": [
+            "src-bio-sonoma-hermosillo"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Valley of the Moon Teen Center",
+          "source_ids": [
+            "src-bio-sonoma-hermosillo"
+          ]
+        },
+        {
+          "name": "Sonoma County Sheriff's Latino Advisory Council",
+          "source_ids": [
+            "src-bio-sonoma-hermosillo"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "david-rabbitt",
     "name": "David Rabbitt",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Lives in Petaluma with his family.",
+        "source_ids": [
+          "src-bio-sonoma-rabbitt"
+        ]
+      },
+      "background": {
+        "text": "He is an architect with a degree from the University of Oregon. He served four years on the Petaluma City Council.",
+        "source_ids": [
+          "src-bio-sonoma-rabbitt"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was first elected supervisor in 2010 and won a fourth term in 2022. He has chaired the board four times.",
+        "source_ids": [
+          "src-bio-sonoma-rabbitt"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Golden Gate Bridge, Highway and Transportation District",
+          "role": "President",
+          "source_ids": [
+            "src-bio-sonoma-rabbitt"
+          ]
+        },
+        {
+          "name": "California Seismic Safety Commission",
+          "role": "Vice chair",
+          "source_ids": [
+            "src-bio-sonoma-rabbitt"
+          ]
+        },
+        {
+          "name": "Association of Bay Area Governments",
+          "role": "Past president",
+          "source_ids": [
+            "src-bio-sonoma-rabbitt"
+          ]
+        },
+        {
+          "name": "SMART (Sonoma-Marin Area Rail Transit)",
+          "role": "Board director",
+          "source_ids": [
+            "src-bio-sonoma-rabbitt"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "chris-coursey",
     "name": "Chris Coursey",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/chris-coursey.jpg",
       "credit": "City of Santa Rosa",
       "license": "CC BY 3.0",
       "source_id": "src-commons-photo-chris-coursey",
       "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Graduated from high school in Aurora, Colorado, and lived in many cities before settling in Santa Rosa.",
+        "source_ids": [
+          "src-bio-wikipedia-chris-coursey"
+        ]
+      },
+      "background": {
+        "text": "He studied journalism and sociology at the University of Northern Colorado. He was a reporter in Colorado Springs and then at The Press Democrat in Santa Rosa, covering crime, government and politics. In 2007 he left to work on the SMART train project.",
+        "source_ids": [
+          "src-bio-wikipedia-chris-coursey"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected to the Santa Rosa City Council in 2014 and was mayor from 2016 to 2018. In 2020 he beat the sitting supervisor, the first time that had happened in the county since 1984.",
+        "source_ids": [
+          "src-bio-wikipedia-chris-coursey"
+        ]
+      }
     }
   },
   {
     "id": "james-gore",
     "name": "James Gore",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Cloverdale and Santa Rosa and graduated from Montgomery High School.",
+        "source_ids": [
+          "src-bio-pd-gore-2014"
+        ]
+      },
+      "background": {
+        "text": "He studied agriculture at Cal Poly San Luis Obispo and earned a master's from George Washington University. He served in the Peace Corps in Bolivia and later worked in the Obama administration at the USDA's Natural Resources Conservation Service.",
+        "source_ids": [
+          "src-bio-pd-gore-2014"
+        ]
+      },
+      "path_to_office": {
+        "text": "He came home to run for supervisor, citing conservation and his farming roots. After the 2017 Tubbs Fire hit his district, he became a statewide and national voice on disaster recovery.",
+        "source_ids": [
+          "src-bio-pd-gore-2014",
+          "src-bio-fema-gore"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Preparing communities for wildfires, floods and other disasters.",
+          "source_ids": [
+            "src-bio-fema-gore"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Land and water conservation and renewable energy.",
+          "source_ids": [
+            "src-bio-fema-gore",
+            "src-bio-pd-gore-2014"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "National Association of Counties",
+          "role": "Chair of its Resilient Counties Initiative",
+          "source_ids": [
+            "src-bio-fema-gore"
+          ]
+        },
+        {
+          "name": "California State Association of Counties",
+          "role": "Executive Committee",
+          "source_ids": [
+            "src-bio-fema-gore"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "lynda-hopkins",
     "name": "Lynda Hopkins",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Lives in West County with her family.",
+        "source_ids": [
+          "src-bio-carb-hopkins"
+        ]
+      },
+      "background": {
+        "text": "She studied environmental science at Stanford. She ran a vegetable farm with her husband for more than 10 years and led Sonoma County Farm Trails.",
+        "source_ids": [
+          "src-bio-carb-hopkins"
+        ]
+      },
+      "path_to_office": {
+        "text": "She is in her third term as Fifth District supervisor. In 2025 Governor Newsom appointed her to the California Air Resources Board.",
+        "source_ids": [
+          "src-bio-carb-hopkins"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Climate policy based on data, farming that restores soil, and clean air.",
+          "source_ids": [
+            "src-bio-carb-hopkins"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Wildfire resilience and preparing the coast for climate change.",
+          "source_ids": [
+            "src-bio-carb-hopkins"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Affordable housing.",
+          "source_ids": [
+            "src-bio-carb-hopkins"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Early childhood education.",
+          "source_ids": [
+            "src-bio-carb-hopkins"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Bay Area Air Quality Management District",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-carb-hopkins"
+          ]
+        },
+        {
+          "name": "Sonoma Clean Power",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-carb-hopkins"
+          ]
+        },
+        {
+          "name": "Sonoma County Transportation Authority",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-carb-hopkins"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "david-guhin",
@@ -44,12 +312,91 @@
   {
     "id": "sylvia-lemus",
     "name": "Sylvia Lemus",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Sonoma County resident who has lived in Cotati since 2008.",
+        "source_ids": [
+          "src-bio-cotati-council"
+        ]
+      },
+      "background": {
+        "text": "Lemus worked more than 33 years in county government, in human resources and communications, including on racial equity. Lemus helped found Los Cien Sonoma County and served on and chaired Cotati's Planning Commission.",
+        "source_ids": [
+          "src-bio-cotati-council"
+        ]
+      },
+      "path_to_office": {
+        "text": "Lemus joined the City Council in 2022 as the first Latina council member in Cotati's history.",
+        "source_ids": [
+          "src-bio-cotati-council"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Reaching every part of the community and anti-racist policies.",
+          "source_ids": [
+            "src-bio-cotati-council"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Climate action.",
+          "source_ids": [
+            "src-bio-cotati-council"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Housing people can afford.",
+          "source_ids": [
+            "src-bio-cotati-council"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Support for small businesses.",
+          "source_ids": [
+            "src-bio-cotati-council"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "chris-herrod",
     "name": "Chris Herrod",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Healdsburg. He moved back in 1996 after living in Oregon and Colorado.",
+        "source_ids": [
+          "src-bio-healdsburg-herrod"
+        ]
+      },
+      "background": {
+        "text": "He has worked in the stringed instrument business since 1997 and ran the Healdsburg Guitar Festival for 14 years. He served seven years on the Parks and Recreation Commission and chaired it twice.",
+        "source_ids": [
+          "src-bio-healdsburg-herrod"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected to the City Council after his time on the parks commission.",
+        "source_ids": [
+          "src-bio-healdsburg-herrod"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Giving residents a stronger voice, especially people who are often left out.",
+          "source_ids": [
+            "src-bio-healdsburg-herrod"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "kevin-mcdonnell",
@@ -59,22 +406,128 @@
   {
     "id": "gerard-giudice",
     "name": "Gerard Giudice",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "He went to Novato High School and City College of San Francisco. He owns the Rohnert Park restaurant Sally Tomatoes.",
+        "source_ids": [
+          "src-bio-rohnertpark-giudice"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Golden Gate Bridge, Highway and Transportation District",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-rohnertpark-giudice"
+          ]
+        },
+        {
+          "name": "Social Advocates for Youth",
+          "role": "Director",
+          "source_ids": [
+            "src-bio-rohnertpark-giudice"
+          ]
+        },
+        {
+          "name": "Rotary Club of Rohnert Park-Cotati",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-rohnertpark-giudice"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "mark-stapp",
     "name": "Mark Stapp",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "path_to_office": {
+        "text": "He was elected to the Santa Rosa City Council in 2022, and the council chose him as mayor in December 2024.",
+        "source_ids": [
+          "src-bio-wikipedia-mark-stapp"
+        ]
+      }
+    }
   },
   {
     "id": "jill-mclewis",
     "name": "Jill McLewis",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "path_to_office": {
+        "text": "She served as vice mayor, and the council unanimously chose her as mayor for 2026.",
+        "source_ids": [
+          "src-bio-sebtimes-mclewis-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Putting the city on steadier financial footing.",
+          "source_ids": [
+            "src-bio-sebtimes-mclewis-2025"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "A lively downtown, built with community partners.",
+          "source_ids": [
+            "src-bio-sebtimes-mclewis-2025"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ron-wellander",
     "name": "Ron Wellander",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Sonoma since 1985.",
+        "source_ids": [
+          "src-bio-sonomanews-wellander-2022"
+        ]
+      },
+      "background": {
+        "text": "He has worked about 40 years as a landscape architect. He served about 10 years on city commissions, including chairing the Planning Commission.",
+        "source_ids": [
+          "src-bio-sonomanews-wellander-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "He ran for City Council in 2022, saying he knew how City Hall works and could bring stability to a council with a lot of turnover.",
+        "source_ids": [
+          "src-bio-sonomanews-wellander-2022"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Affordable and middle-income housing, while pushing back on state limits on local planning.",
+          "source_ids": [
+            "src-bio-sonomanews-wellander-2022"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Support for local businesses and downtown, and faster permits.",
+          "source_ids": [
+            "src-bio-sonomanews-wellander-2022"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "A long-term plan to care for Sonoma Plaza.",
+          "source_ids": [
+            "src-bio-sonomanews-wellander-2022"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "rosa-reynoza",

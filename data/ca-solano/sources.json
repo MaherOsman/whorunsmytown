@@ -22,5 +22,45 @@
     "publisher": "County of Solano",
     "url": "https://services2.arcgis.com/SCn6czzcqKAFwdGU/arcgis/rest/services/BOS_District_Boundaries_2021/FeatureServer/0",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-bio-solano-james",
+    "kind": "official-website",
+    "title": "Cassandra James, District 1",
+    "publisher": "County of Solano",
+    "url": "https://admin.solanocounty.com/depts/bos/members/cassandra_james___district_1.asp",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-vallejosun-brown-2024",
+    "kind": "news",
+    "title": "Incumbent faces two challengers to represent Vallejo, Benicia on Solano Board of Supervisors",
+    "publisher": "The Vallejo Sun",
+    "url": "https://vallejosun.com/incumbent-faces-two-challengers-to-represent-vallejo-benicia-on-solano-board-of-supervisors",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-solano-williams",
+    "kind": "official-website",
+    "title": "Wanda Williams, Supervisor District 3",
+    "publisher": "County of Solano",
+    "url": "https://admin.solanocounty.com/depts/bos/members/williams",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-solano-vasquez",
+    "kind": "official-website",
+    "title": "Supervisor John M. Vasquez",
+    "publisher": "County of Solano",
+    "url": "https://admin.solanocounty.com/depts/bos/members/vasquez.asp",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-solano-mashburn",
+    "kind": "official-website",
+    "title": "Mitch Mashburn, District 5 Supervisor",
+    "publisher": "County of Solano",
+    "url": "https://admin.solanocounty.com/depts/bos/members/mitch_mashburn___district_5.asp",
+    "retrieved": "2026-10-30"
   }
 ]

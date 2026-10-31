@@ -94,5 +94,93 @@
     "publisher": "County of Alameda",
     "url": "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Political_Boundaries/FeatureServer/0",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-bio-alameda-haubert",
+    "kind": "official-website",
+    "title": "About David Haubert",
+    "publisher": "Alameda County, District 1",
+    "url": "https://district1.alamedacountyca.gov/about/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-alameda-marquez",
+    "kind": "official-website",
+    "title": "About Elisa Márquez",
+    "publisher": "Alameda County, District 2",
+    "url": "https://district2.alamedacountyca.gov/about/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-eastbayecho-marquez-2023",
+    "kind": "news",
+    "title": "Q-and-A: Meet 2nd District Alameda County Supervisor Elisa Márquez",
+    "publisher": "East Bay Echo",
+    "url": "https://eastbayecho.com/2023/08/08/q-and-a-meet-2nd-district-county-supervisor-elisa-marquez/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-alameda-tam",
+    "kind": "official-website",
+    "title": "About Lena Tam",
+    "publisher": "Alameda County, District 3",
+    "url": "https://district3.alamedacountyca.gov/?p=956",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-alameda-miley",
+    "kind": "official-website",
+    "title": "About Nate Miley",
+    "publisher": "Alameda County, District 4",
+    "url": "https://district4.alamedacountyca.gov/about/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-alameda-bas",
+    "kind": "official-website",
+    "title": "About Supervisor Fortunato Bas",
+    "publisher": "Alameda County, District 5",
+    "url": "https://district5.alamedacountyca.gov/about/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-nikki-fortunato-bas",
+    "kind": "other",
+    "title": "Nikki Fortunato Bas",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nikki_Fortunato_Bas",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-evilleeye-kaur-2024",
+    "kind": "questionnaire",
+    "title": "2024 Emeryville City Council Candidate Questionnaire: Sukhdeep Kaur",
+    "publisher": "E'ville Eye",
+    "url": "https://evilleeye.com/news-commentary/local-government/election-coverage/2024-emeryville-city-council-candidate-questionnaire-sukhdeep-kaur/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-oakland-lee",
+    "kind": "official-website",
+    "title": "Mayor Barbara Lee's Biography",
+    "publisher": "City of Oakland",
+    "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Leadership/Office-of-the-Mayor/Biography",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-barbara-lee",
+    "kind": "other",
+    "title": "Barbara Lee",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Barbara_Lee",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-piedmont-andersen",
+    "kind": "official-website",
+    "title": "Mayor Betsy Smegal Andersen",
+    "publisher": "City of Piedmont",
+    "url": "https://piedmont.ca.gov/government/city_council/meet_your_councilmembers/betsy-smegal-andersen",
+    "retrieved": "2026-10-30"
   }
 ]

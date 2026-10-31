@@ -2,50 +2,355 @@
   {
     "id": "jackie-speier",
     "name": "Jackie Speier",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/jackie-speier.jpg",
       "credit": "United States Congress",
       "license": "Public domain",
       "source_id": "src-commons-photo-jackie-speier"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in San Francisco.",
+        "source_ids": [
+          "src-bio-wikipedia-jackie-speier"
+        ]
+      },
+      "background": {
+        "text": "She studied at UC Davis and earned a law degree from UC Hastings. As an aide to Congressman Leo Ryan, she was shot five times in the 1978 attack in Jonestown, Guyana, where Ryan was killed.",
+        "source_ids": [
+          "src-bio-wikipedia-jackie-speier"
+        ]
+      },
+      "path_to_office": {
+        "text": "She first served on this board from 1981 to 1986, then in the state Assembly, the state Senate and Congress from 2008 to 2023. She ran for supervisor again in 2024, more than 40 years after she was first elected to the board, and took office in 2025.",
+        "source_ids": [
+          "src-bio-wikipedia-jackie-speier"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Abortion rights.",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-speier"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Stronger gun laws.",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-speier"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Protecting the environment and acting on climate change.",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-speier"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "noelia-corzo",
     "name": "Noelia Corzo",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in San Mateo. Her parents are immigrants from Guatemala.",
+        "source_ids": [
+          "src-bio-smc-corzo-2026"
+        ]
+      },
+      "background": {
+        "text": "She worked as a social worker, which she says shaped her views on housing, public safety and the safety net.",
+        "source_ids": [
+          "src-bio-smc-corzo-2026"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected supervisor in 2022 and took office in 2023. In January 2026 she became board president, the first Latina and first Indigenous person in that role.",
+        "source_ids": [
+          "src-bio-smc-corzo-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Affordable housing, since many families spend more than 30% of their income on rent.",
+          "source_ids": [
+            "src-bio-smc-corzo-2026"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Shared prosperity for working families, renters and small businesses.",
+          "source_ids": [
+            "src-bio-smc-corzo-2026"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "A county human rights commission, and pushing the state to repay about $38 million owed to local agencies.",
+          "source_ids": [
+            "src-bio-smc-corzo-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ray-mueller",
     "name": "Ray Mueller",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/ray-mueller.jpg",
       "credit": "City of Menlo Park",
       "license": "Public domain",
       "source_id": "src-commons-photo-ray-mueller"
+    },
+    "bio": {
+      "background": {
+        "text": "He studied at UC Berkeley and earned a law degree from UC Law San Francisco. He and his wife raised two children in San Mateo County.",
+        "source_ids": [
+          "src-bio-smc-mueller"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected supervisor for the Third District in 2022.",
+        "source_ids": [
+          "src-bio-smc-mueller"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Public health, including urgent care on the coast.",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Stronger infrastructure and disaster preparedness.",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Housing.",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Workers' rights, including protections as AI changes jobs.",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Bay Area Air Quality Management District",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        },
+        {
+          "name": "Peninsula Clean Energy",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        },
+        {
+          "name": "OneShoreline",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        },
+        {
+          "name": "San Mateo County Transportation Authority",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Led the creation of a pilot urgent care clinic after the coast's only emergency room closed.",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        },
+        {
+          "summary": "Launched a plan listing more than 100 infrastructure projects to make the coast more resilient.",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        },
+        {
+          "summary": "Introduced what the county calls the state's first policy to protect workers as AI changes jobs.",
+          "source_ids": [
+            "src-bio-smc-mueller"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "lisa-gauthier",
     "name": "Lisa Gauthier",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/lisa-gauthier.jpg",
       "credit": "City of East Palo Alto",
       "license": "Public domain",
       "source_id": "src-commons-photo-lisa-gauthier"
+    },
+    "bio": {
+      "background": {
+        "text": "She was a senior vice president at the Silicon Valley Leadership Group, working on workforce, education, equity and health care policy.",
+        "source_ids": [
+          "src-bio-smc-gauthier"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected to the East Palo Alto City Council in 2012 and served as mayor three times. She was elected supervisor in 2024.",
+        "source_ids": [
+          "src-bio-smc-gauthier"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Support for first responders.",
+          "source_ids": [
+            "src-bio-smc-gauthier"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Smart housing growth, and more shelter beds with support services.",
+          "source_ids": [
+            "src-bio-smc-gauthier"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Fair access to health care and education.",
+          "source_ids": [
+            "src-bio-smc-gauthier"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "City/County Association of Governments",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-smc-gauthier"
+          ]
+        },
+        {
+          "name": "OneShoreline",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-smc-gauthier"
+          ]
+        },
+        {
+          "name": "Black Women Organized for Political Action",
+          "role": "Regional director",
+          "source_ids": [
+            "src-bio-smc-gauthier"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "As mayor, led East Palo Alto through the COVID-19 pandemic and major storms.",
+          "source_ids": [
+            "src-bio-smc-gauthier"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "david-canepa",
     "name": "David Canepa",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/david-canepa.png",
       "credit": "County of San Mateo",
       "license": "Public domain",
       "source_id": "src-commons-photo-david-canepa"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A fourth-generation San Mateo County resident.",
+        "source_ids": [
+          "src-bio-canepa-site"
+        ]
+      },
+      "background": {
+        "text": "He studied political science at the University of San Francisco and served as mayor of Daly City.",
+        "source_ids": [
+          "src-bio-canepa-site"
+        ]
+      },
+      "path_to_office": {
+        "text": "After serving in Daly City, he was elected supervisor and served as board president in 2025. In 2026 he ran for County Assessor, Clerk and Recorder.",
+        "source_ids": [
+          "src-bio-canepa-site"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Housing people can afford.",
+          "source_ids": [
+            "src-bio-canepa-site"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Modern, transparent government and easy, secure voting.",
+          "source_ids": [
+            "src-bio-canepa-site"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Transportation, including Caltrain electrification.",
+          "source_ids": [
+            "src-bio-canepa-site"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Created Let San Mateo County Vote Day, an optional county holiday on Election Day.",
+          "source_ids": [
+            "src-bio-canepa-site"
+          ]
+        },
+        {
+          "summary": "Championed a $55 million Navigation Center with room for 240 people who are homeless.",
+          "source_ids": [
+            "src-bio-canepa-site"
+          ]
+        }
+      ]
     }
   },
   {
@@ -56,12 +361,63 @@
   {
     "id": "stacy-holland",
     "name": "Stacy Holland",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She works in communications and chaired Atherton's Environmental Programs Committee before joining the council.",
+        "source_ids": [
+          "src-bio-atherton-holland-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "She ran for Town Council in 2022, saying she was running for her toddler and wanted Atherton to plan for what its children will need.",
+        "source_ids": [
+          "src-bio-atherton-holland-2022"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Doing more to meet the town's 2030 climate goals.",
+          "source_ids": [
+            "src-bio-atherton-holland-2022"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Bike lanes, crosswalks and walkways, especially for kids and people with disabilities.",
+          "source_ids": [
+            "src-bio-atherton-holland-2022"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Clearer, more modern communication from the town.",
+          "source_ids": [
+            "src-bio-atherton-holland-2022"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "julia-mates",
     "name": "Julia Mates",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She served on Belmont's Planning Commission from 2015 and chaired it.",
+        "source_ids": [
+          "src-bio-patch-mates-2018"
+        ]
+      },
+      "path_to_office": {
+        "text": "The City Council appointed her to an open seat in January 2018.",
+        "source_ids": [
+          "src-bio-patch-mates-2018"
+        ]
+      }
+    }
   },
   {
     "id": "coleen-mackin",
@@ -71,12 +427,68 @@
   {
     "id": "michael-brownrigg",
     "name": "Michael Brownrigg",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Burlingame since 1997.",
+        "source_ids": [
+          "src-bio-burlingame-brownrigg"
+        ]
+      },
+      "background": {
+        "text": "He spent more than a decade as a U.S. diplomat, including in Syria and Hong Kong, then 12 years in venture capital. In 2010 he co-founded a firm that helps mission-driven companies raise money.",
+        "source_ids": [
+          "src-bio-burlingame-brownrigg"
+        ]
+      },
+      "path_to_office": {
+        "text": "He served eight years on the Planning Commission, then was elected to the City Council in 2009. He has been mayor several times.",
+        "source_ids": [
+          "src-bio-burlingame-brownrigg"
+        ]
+      }
+    }
   },
   {
     "id": "carrie-slaughter",
     "name": "Carrie Slaughter",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in San Francisco. She moved to Colma in 2016.",
+        "source_ids": [
+          "src-bio-colma-slaughter"
+        ]
+      },
+      "background": {
+        "text": "She studied Spanish and public administration at San Francisco State. She spent more than 35 years in public service, including as a teacher and a labor negotiator.",
+        "source_ids": [
+          "src-bio-colma-slaughter"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was appointed to the Town Council in 2022 and elected to a full term in 2024.",
+        "source_ids": [
+          "src-bio-colma-slaughter"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Commute.org",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-colma-slaughter"
+          ]
+        },
+        {
+          "name": "SFO Community Roundtable",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-colma-slaughter"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "glenn-r-sylvester",
@@ -86,17 +498,133 @@
   {
     "id": "webster-lincoln",
     "name": "Webster Lincoln",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born in Oakland and grew up mostly in East Palo Alto.",
+        "source_ids": [
+          "src-bio-sfbayview-lincoln-2026"
+        ]
+      },
+      "background": {
+        "text": "He works in biotech and struggled for years to buy a home.",
+        "source_ids": [
+          "src-bio-sfbayview-lincoln-2026"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected to the City Council in 2024. In December 2025 the council chose him as mayor.",
+        "source_ids": [
+          "src-bio-sfbayview-lincoln-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "More affordable housing, and community land trusts to keep people from being pushed out.",
+          "source_ids": [
+            "src-bio-sfbayview-lincoln-2026"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "More local jobs, including buildings that mix homes and workplaces.",
+          "source_ids": [
+            "src-bio-sfbayview-lincoln-2026"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Youth programs and education.",
+          "source_ids": [
+            "src-bio-sfbayview-lincoln-2026"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Fixing parking and traffic.",
+          "source_ids": [
+            "src-bio-sfbayview-lincoln-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "art-kiesel",
     "name": "Art Kiesel",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "A third-generation San Franciscan. He has lived in Foster City for more than 30 years.",
+        "source_ids": [
+          "src-bio-fostercity-kiesel"
+        ]
+      },
+      "background": {
+        "text": "He was drafted into the U.S. Army. He worked as a software developer and consultant for more than 50 years and retired as a company finance chief.",
+        "source_ids": [
+          "src-bio-fostercity-kiesel"
+        ]
+      },
+      "path_to_office": {
+        "text": "He joined a city tech committee in 2000 and served on the Planning Commission before winning a City Council seat. He is in his third term and has been mayor more than once.",
+        "source_ids": [
+          "src-bio-fostercity-kiesel"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Foster City Lions Club",
+          "role": "Member and past president",
+          "source_ids": [
+            "src-bio-fostercity-kiesel"
+          ]
+        },
+        {
+          "name": "Association of Bay Area Governments",
+          "role": "City representative",
+          "source_ids": [
+            "src-bio-fostercity-kiesel"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "debbie-ruddock",
     "name": "Debbie Ruddock",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She studied history at the University of Rochester and journalism at the University of Missouri. She worked as a legislative analyst for the State Coastal Conservancy.",
+        "source_ids": [
+          "src-bio-hmb-ruddock"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served on the City Council from 1991 to 2003, then returned in 2014. She has been mayor several times.",
+        "source_ids": [
+          "src-bio-hmb-ruddock"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Sewer Authority Mid-Coastside",
+          "role": "Vice chair",
+          "source_ids": [
+            "src-bio-hmb-ruddock"
+          ]
+        },
+        {
+          "name": "Association of Bay Area Governments",
+          "role": "City representative",
+          "source_ids": [
+            "src-bio-hmb-ruddock"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "sophie-cole",
@@ -106,18 +634,108 @@
   {
     "id": "betsy-nash",
     "name": "Betsy Nash",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/betsy-nash.jpg",
       "credit": "City of Menlo Park",
       "license": "Public domain",
       "source_id": "src-commons-photo-betsy-nash"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Lives a few blocks from downtown Menlo Park.",
+        "source_ids": [
+          "src-bio-inmenlo-nash-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected to the City Council in 2018 and re-elected in 2022.",
+        "source_ids": [
+          "src-bio-menlopark-nash"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Making the city more affordable, which she calls its biggest issue.",
+          "source_ids": [
+            "src-bio-inmenlo-nash-2022"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "A lively downtown.",
+          "source_ids": [
+            "src-bio-inmenlo-nash-2022"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Traffic safety, especially at crosswalks.",
+          "source_ids": [
+            "src-bio-inmenlo-nash-2022"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Association of Bay Area Governments",
+          "role": "City representative",
+          "source_ids": [
+            "src-bio-menlopark-nash"
+          ]
+        },
+        {
+          "name": "Bay Area Water Supply and Conservation Agency",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-menlopark-nash"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "stephen-rainaldi",
     "name": "Stephen Rainaldi",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Millbrae and has lived there a long time.",
+        "source_ids": [
+          "src-bio-smdj-millbrae-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "He got involved by organizing against the planned La Quinta project and was encouraged by local leaders to run for City Council in 2024.",
+        "source_ids": [
+          "src-bio-smdj-millbrae-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Moving ahead with the plan for mixed homes and shops along El Camino Real.",
+          "source_ids": [
+            "src-bio-smdj-millbrae-2024"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "A homelessness program like the city's LifeMoves partnership.",
+          "source_ids": [
+            "src-bio-smdj-millbrae-2024"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "The OneShoreline seawall plan.",
+          "source_ids": [
+            "src-bio-smdj-millbrae-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "christine-boles",
@@ -127,12 +745,99 @@
   {
     "id": "craig-taylor",
     "name": "Craig Taylor",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "He served on Portola Valley's Planning Commission.",
+        "source_ids": [
+          "src-bio-almanac-taylor-2025"
+        ]
+      },
+      "path_to_office": {
+        "text": "He ran for Town Council around 2022 and became mayor for 2026 through the town's yearly rotation.",
+        "source_ids": [
+          "src-bio-almanac-taylor-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Careful spending of town money.",
+          "source_ids": [
+            "src-bio-almanac-taylor-2025"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio-almanac-taylor-2025"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Civility in town government.",
+          "source_ids": [
+            "src-bio-almanac-taylor-2025"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "elmer-martinez-saballos",
     "name": "Elmer Martínez Saballos",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Redwood City resident. His parents are Central American immigrants who met at Sequoia High School.",
+        "source_ids": [
+          "src-bio-rwcpulse-martinez-2022"
+        ]
+      },
+      "background": {
+        "text": "He was the first in his family to graduate from college, at UC Santa Barbara. He worked for Assemblymember Kevin Mullin and state Senator Jerry Hill, then on early childhood policy. He served on the Planning Commission from 2020.",
+        "source_ids": [
+          "src-bio-rwcpulse-martinez-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "The City Council appointed him to an open seat in 2022.",
+        "source_ids": [
+          "src-bio-rwcpulse-martinez-2022"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Affordable housing.",
+          "source_ids": [
+            "src-bio-rwcpulse-martinez-2022"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Better transit and greener ways to get around.",
+          "source_ids": [
+            "src-bio-rwcpulse-martinez-2022"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Green space and recreation.",
+          "source_ids": [
+            "src-bio-rwcpulse-martinez-2022"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Community safety.",
+          "source_ids": [
+            "src-bio-rwcpulse-martinez-2022"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "rico-e-medina",
@@ -142,21 +847,107 @@
   {
     "id": "pranita-venkatesh",
     "name": "Pranita Venkatesh",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born in Fiji to Indian parents. Her family moved to the U.S. when she was four, and she grew up mostly in California.",
+        "source_ids": [
+          "src-bio-americanbazaar-venkatesh-2025"
+        ]
+      },
+      "background": {
+        "text": "She has a master's in early childhood and clinical psychology. She worked as a child psychologist in East Palo Alto and now runs a Montessori preschool in San Carlos.",
+        "source_ids": [
+          "src-bio-americanbazaar-venkatesh-2025"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served three years on the city's Economic Development Advisory Commission, then was elected to the City Council in 2022. The council made her mayor in December 2025.",
+        "source_ids": [
+          "src-bio-americanbazaar-venkatesh-2025"
+        ]
+      }
+    }
   },
   {
     "id": "adam-loraine",
     "name": "Adam Loraine",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Moved to San Mateo with his family in 1995, when he was 10, and went to Aragon High School.",
+        "source_ids": [
+          "src-bio-sanmateo-loraine"
+        ]
+      },
+      "background": {
+        "text": "He studied journalism at San Francisco State and has worked at the consulting firm ZS since 2010, focusing on sustainability and social impact. He served on the city's Sustainability and Infrastructure Commission.",
+        "source_ids": [
+          "src-bio-sanmateo-loraine"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected to the City Council in 2022, served as deputy mayor in 2025, and is now mayor. He is the only renter on the council.",
+        "source_ids": [
+          "src-bio-sanmateo-loraine"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Peninsula Clean Energy",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-sanmateo-loraine"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "mark-addiego",
     "name": "Mark Addiego",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "path_to_office": {
+        "text": "He was first elected to the City Council in 1980, the youngest person ever elected to it, and served two terms as mayor. He left, then returned to the council in 2005.",
+        "source_ids": [
+          "src-bio-ssf-addiego"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Open and accessible city meetings.",
+          "source_ids": [
+            "src-bio-ssf-addiego"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "brian-dombkowski",
     "name": "Brian Dombkowski",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born in rural Illinois and raised in rural Wisconsin. He has lived in Woodside since 2005.",
+        "source_ids": [
+          "src-bio-woodside-dombkowski"
+        ]
+      },
+      "background": {
+        "text": "He has two degrees from the University of Wisconsin-Madison and is CEO of an investment advisory firm.",
+        "source_ids": [
+          "src-bio-woodside-dombkowski"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected to the Town Council in 2018 and first served as mayor in 2021.",
+        "source_ids": [
+          "src-bio-woodside-dombkowski"
+        ]
+      }
+    }
   }
 ]

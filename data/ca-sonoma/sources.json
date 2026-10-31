@@ -70,5 +70,101 @@
     "publisher": "County of Sonoma",
     "url": "https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Supervisorial_Districts/FeatureServer/0",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-bio-sonoma-hermosillo",
+    "kind": "official-website",
+    "title": "Biography of Rebecca Hermosillo",
+    "publisher": "County of Sonoma",
+    "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-1/biography-of-rebecca-hermosillo",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-sonoma-rabbitt",
+    "kind": "official-website",
+    "title": "Biography of David Rabbitt",
+    "publisher": "County of Sonoma",
+    "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-2/biography-of-david-rabbitt",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-chris-coursey",
+    "kind": "other",
+    "title": "Chris Coursey",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chris_Coursey",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-pd-gore-2014",
+    "kind": "news",
+    "title": "Former Obama appointee enters Sonoma County supervisors race",
+    "publisher": "The Press Democrat",
+    "url": "https://www.pressdemocrat.com/article/news/former-obama-appointee-enters-sonoma-county-supervisors-race/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-fema-gore",
+    "kind": "official-website",
+    "title": "PrepTalks: James Gore biography",
+    "publisher": "FEMA",
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_preptalks_gore_biography.pdf",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-carb-hopkins",
+    "kind": "official-website",
+    "title": "Lynda Hopkins",
+    "publisher": "California Air Resources Board",
+    "url": "https://ww2.arb.ca.gov/node/42271",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-cotati-council",
+    "kind": "official-website",
+    "title": "Meet the City Council",
+    "publisher": "City of Cotati",
+    "url": "https://cotaticity.gov/1559/Meet-the-City-Council",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-healdsburg-herrod",
+    "kind": "official-website",
+    "title": "Chris Herrod, Mayor",
+    "publisher": "City of Healdsburg",
+    "url": "https://healdsburg.gov/1070/Chris-Herrod-Mayor",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-rohnertpark-giudice",
+    "kind": "official-website",
+    "title": "Gerard Giudice, Mayor",
+    "publisher": "City of Rohnert Park",
+    "url": "https://www.rpcity.org/city_hall/city_council/meet_my_city_council/gerard_giudice__mayor",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-mark-stapp",
+    "kind": "other",
+    "title": "Mark Stapp",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mark_Stapp",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-sebtimes-mclewis-2025",
+    "kind": "news",
+    "title": "Jill McLewis is the new mayor of Sebastopol, and the city moves forward with the EIFD",
+    "publisher": "Sebastopol Times",
+    "url": "https://www.sebastopoltimes.com/p/jill-mclewis-is-the-new-mayor-of",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-sonomanews-wellander-2022",
+    "kind": "news",
+    "title": "Council candidate Ron Wellander wants good change for Sonoma",
+    "publisher": "Sonoma Index-Tribune",
+    "url": "https://www.sonomanews.com/2022/09/29/council-candidate-ron-wellander-wants-good-change-for-sonoma",
+    "retrieved": "2026-10-30"
   }
 ]

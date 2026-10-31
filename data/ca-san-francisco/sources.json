@@ -134,5 +134,125 @@
     "publisher": "City and County of San Francisco",
     "url": "https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/Current_Supervisor_Districts/FeatureServer/0",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-bio-wikipedia-connie-chan",
+    "kind": "other",
+    "title": "Connie Chan (politician)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Connie_Chan_(politician)",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-axios-sherrill-2025",
+    "kind": "news",
+    "title": "Meet Stephen Sherrill, SF District 2's supervisor",
+    "publisher": "Axios San Francisco",
+    "url": "https://www.axios.com/local/san-francisco/2025/01/02/stephen-sherrill-district-2-supervisor",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-kalw-sherrill-2024",
+    "kind": "news",
+    "title": "Breed appoints supervisor for vacant District 2 seat",
+    "publisher": "KALW",
+    "url": "https://www.kalw.org/bay-area-news/2024-12-19/breed-appoints-supervisor-for-vacant-district-2-seat",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-axios-sauter-2024",
+    "kind": "news",
+    "title": "Meet Danny Sauter, SF's District 3 supervisor",
+    "publisher": "Axios San Francisco",
+    "url": "https://www.axios.com/local/san-francisco/2024/12/23/danny-sauter-district-3-supervisor",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-missionlocal-d3-2024",
+    "kind": "news",
+    "title": "Meet the candidates: Why should voters care about the District 3 race?",
+    "publisher": "Mission Local",
+    "url": "https://missionlocal.org/2024/06/meet-the-candidates-why-should-voters-care-about-the-district-3-race/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-kqed-wong-2025",
+    "kind": "news",
+    "title": "SF Mayor Lurie appoints City College trustee Alan Wong as Sunset District supervisor",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/news/12065576/sf-mayor-lurie-appoints-city-college-trustee-alan-wong-as-sunset-district-supervisor",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-bilal-mahmood",
+    "kind": "other",
+    "title": "Bilal Mahmood",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bilal_Mahmood",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-matt-dorsey",
+    "kind": "other",
+    "title": "Matt Dorsey",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Matt_Dorsey",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-myrna-melgar",
+    "kind": "other",
+    "title": "Myrna Melgar",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Myrna_Melgar",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-rafael-mandelman",
+    "kind": "other",
+    "title": "Rafael Mandelman",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rafael_Mandelman",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-jackie-fielder",
+    "kind": "other",
+    "title": "Jackie Fielder",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jackie_Fielder",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-shamann-walton",
+    "kind": "other",
+    "title": "Shamann Walton",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shamann_Walton",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-chyanne-chen",
+    "kind": "other",
+    "title": "Chyanne Chen",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chyanne_Chen",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-daniel-lurie",
+    "kind": "other",
+    "title": "Daniel Lurie",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Daniel_Lurie",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-wikipedia-carmen-chu",
+    "kind": "other",
+    "title": "Carmen Chu",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Carmen_Chu",
+    "retrieved": "2026-10-30"
   }
 ]

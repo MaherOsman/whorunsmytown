@@ -2,44 +2,359 @@
   {
     "id": "john-gioia",
     "name": "John Gioia",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/john-gioia.jpg",
       "credit": "California Air Resources Board",
       "license": "Public domain",
       "source_id": "src-commons-photo-john-gioia"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Richmond and graduated from El Cerrito High School.",
+        "source_ids": [
+          "src-bio-cc-gioia"
+        ]
+      },
+      "background": {
+        "text": "He studied political science and law at UC Berkeley and practiced law. He served about 10 years on the East Bay Municipal Utility District board.",
+        "source_ids": [
+          "src-bio-cc-gioia"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was first elected supervisor in 1998 and has been re-elected six times. He also served on the California Air Resources Board from 2013 to 2020.",
+        "source_ids": [
+          "src-bio-cc-gioia"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Cleaner air, action on climate change, and a healthier Bay that people can reach.",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Affordable housing and help for people who are homeless.",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Access to health care and clean water.",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Immigrant rights and more opportunities for young people.",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Bay Area Air Quality Management District",
+          "role": "Board member since 2006",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        },
+        {
+          "name": "San Francisco Bay Conservation and Development Commission",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        },
+        {
+          "name": "East Bay Wildfire Coalition of Governments",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        },
+        {
+          "name": "California State Association of Counties",
+          "role": "Former president",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Helped lead the campaign for a regional measure that raises $500 million for a cleaner, healthier Bay.",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        },
+        {
+          "summary": "Helped found the RYSE Youth Center in Richmond.",
+          "source_ids": [
+            "src-bio-cc-gioia"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "candace-andersen",
     "name": "Candace Andersen",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/candace-andersen.jpg",
       "credit": "Contra Costa Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-candace-andersen"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Honolulu, Hawaii.",
+        "source_ids": [
+          "src-bio-cc-andersen"
+        ]
+      },
+      "background": {
+        "text": "She studied public policy and law at Brigham Young University and started her career as a prosecutor in Honolulu.",
+        "source_ids": [
+          "src-bio-cc-andersen"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served on the Morgan Hill City Council in the early 1990s, then on the Danville Town Council from 2003 to 2012, including two terms as mayor. She was elected supervisor in 2012 and has been re-elected without opposition since.",
+        "source_ids": [
+          "src-bio-cc-andersen"
+        ]
+      }
     }
   },
   {
     "id": "diane-burgis",
     "name": "Diane Burgis",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Contra Costa County most of her life and raised three sons in Oakley.",
+        "source_ids": [
+          "src-bio-cc-burgis"
+        ]
+      },
+      "background": {
+        "text": "She led Friends of Marsh Creek Watershed, served on the Oakley City Council, and was a trustee of the East Bay Regional Park District.",
+        "source_ids": [
+          "src-bio-cc-burgis"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected supervisor in 2016 and re-elected in 2020 and 2024.",
+        "source_ids": [
+          "src-bio-cc-burgis"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Protecting the Delta and its water quality.",
+          "source_ids": [
+            "src-bio-cc-burgis"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Fire protection and law enforcement coverage, and better mental health response.",
+          "source_ids": [
+            "src-bio-cc-burgis"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Help for homelessness and housing people can afford.",
+          "source_ids": [
+            "src-bio-cc-burgis"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "More services and jobs closer to home in East County.",
+          "source_ids": [
+            "src-bio-cc-burgis"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Delta Protection Commission",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-cc-burgis"
+          ]
+        },
+        {
+          "name": "Delta Stewardship Council",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-cc-burgis"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ken-carlson",
     "name": "Ken Carlson",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Pleasant Hill and Concord.",
+        "source_ids": [
+          "src-bio-cc-carlson"
+        ]
+      },
+      "background": {
+        "text": "He studied communications at Brigham Young University and served as a missionary in South Korea. He then spent 29 years as a Concord police officer.",
+        "source_ids": [
+          "src-bio-cc-carlson"
+        ]
+      },
+      "path_to_office": {
+        "text": "He served on the Pleasant Hill City Council from 2012 to 2022, including two terms as mayor. He was elected supervisor in 2022, the board's first LGBTQ member.",
+        "source_ids": [
+          "src-bio-cc-carlson"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Access to health care, including for undocumented residents.",
+          "source_ids": [
+            "src-bio-cc-carlson"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Immigrant rights, equity and inclusion.",
+          "source_ids": [
+            "src-bio-cc-carlson"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Animal welfare.",
+          "source_ids": [
+            "src-bio-cc-carlson"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Rainbow Community Center",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-cc-carlson"
+          ]
+        },
+        {
+          "name": "Contra Costa Family Justice Center",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-cc-carlson"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2023,
+          "summary": "Expanded legal help for immigrants and secured $750,000 for low-cost pet spay and neuter clinics.",
+          "source_ids": [
+            "src-bio-cc-carlson"
+          ]
+        },
+        {
+          "year": 2024,
+          "summary": "Led the expansion of the county's Basic Health Care program to cover undocumented residents.",
+          "source_ids": [
+            "src-bio-cc-carlson"
+          ]
+        },
+        {
+          "year": 2024,
+          "summary": "Directed $5 million to a new youth center in Concord.",
+          "source_ids": [
+            "src-bio-cc-carlson"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "shanelle-scales-preston",
     "name": "Shanelle Scales-Preston",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/shanelle-scales-preston.png",
       "credit": "Contra Costa Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-shanelle-scales-preston"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Pittsburg resident. She grew up in a union family.",
+        "source_ids": [
+          "src-bio-cc-scales-preston"
+        ]
+      },
+      "background": {
+        "text": "She went to Cal State East Bay and spent decades working for federal agencies, helping people solve problems with government.",
+        "source_ids": [
+          "src-bio-cc-scales-preston"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected to the Pittsburg City Council in 2018 and was mayor in 2023. She was elected supervisor in 2024, the first Black woman on the board.",
+        "source_ids": [
+          "src-bio-cc-scales-preston",
+          "src-bio-ccpulse-scales-preston-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Programs for young people.",
+          "source_ids": [
+            "src-bio-cc-scales-preston"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Better city and county services.",
+          "source_ids": [
+            "src-bio-cc-scales-preston"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "MCE (Marin Clean Energy)",
+          "role": "Board chair",
+          "source_ids": [
+            "src-bio-cc-scales-preston"
+          ]
+        },
+        {
+          "name": "Pittsburg Gateway Rotary Club",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-cc-scales-preston"
+          ]
+        }
+      ]
     }
   },
   {
@@ -66,32 +381,278 @@
   {
     "id": "jeff-wan",
     "name": "Jeff Wan",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "path_to_office": {
+        "text": "He was re-elected to the Clayton City Council in 2022 and has served as mayor more than once.",
+        "source_ids": [
+          "src-bio-pioneer-wan-2023"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Open, clear communication with residents.",
+          "source_ids": [
+            "src-bio-pioneer-wan-2023"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Meeting the state's goal of about 570 new homes.",
+          "source_ids": [
+            "src-bio-pioneer-wan-2023"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Getting the city budget on solid ground.",
+          "source_ids": [
+            "src-bio-pioneer-wan-2023"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "laura-nakamura",
     "name": "Laura Nakamura",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Concord since 1988.",
+        "source_ids": [
+          "src-bio-lnm-nakamura-2022"
+        ]
+      },
+      "background": {
+        "text": "She works as a cardiac sonographer.",
+        "source_ids": [
+          "src-bio-lnm-nakamura-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "She ran for City Council in 2022, saying the needs of current and future residents should come first in how the city grows, and beat the incumbent.",
+        "source_ids": [
+          "src-bio-lnm-nakamura-2022"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Mostly affordable new homes, including at the former Concord Naval Weapons Station, with the benefits staying local.",
+          "source_ids": [
+            "src-bio-lnm-nakamura-2022"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "More compassionate solutions to homelessness.",
+          "source_ids": [
+            "src-bio-lnm-nakamura-2022"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Transparency and oversight for the police.",
+          "source_ids": [
+            "src-bio-lnm-nakamura-2022"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Safer streets for people walking and biking.",
+          "source_ids": [
+            "src-bio-lnm-nakamura-2022"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "newell-arnerich",
     "name": "Newell Arnerich",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "He studied architecture and urban design at UC Berkeley and has run his own architecture firm for decades. He started on Danville's Design Review Board and Planning Commission.",
+        "source_ids": [
+          "src-bio-danville-arnerich"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was first elected to the Town Council in 1995 and has served as mayor eight times.",
+        "source_ids": [
+          "src-bio-danville-arnerich"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "A pay-as-you-go approach to town spending.",
+          "source_ids": [
+            "src-bio-danville-arnerich"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Public schools and youth safety.",
+          "source_ids": [
+            "src-bio-danville-arnerich"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Regional transportation.",
+          "source_ids": [
+            "src-bio-danville-arnerich"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Contra Costa Transportation Authority",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-danville-arnerich"
+          ]
+        },
+        {
+          "name": "Operation Welcome Home",
+          "role": "Co-founder",
+          "source_ids": [
+            "src-bio-danville-arnerich"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "gabe-quinto",
     "name": "Gabe Quinto",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "path_to_office": {
+        "text": "He was first elected to the El Cerrito City Council in 2014, the first person known to be living with HIV elected to public office in the Bay Area. He served as mayor pro tem in 2018 and 2022 and became mayor in 2026.",
+        "source_ids": [
+          "src-bio-ebar-quinto"
+        ]
+      }
+    }
   },
   {
     "id": "chris-kelley",
     "name": "Chris Kelley",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "Kelley studied political science at UC Berkeley and spent more than 25 years in HR and office management for small businesses.",
+        "source_ids": [
+          "src-bio-hercules-kelley"
+        ]
+      },
+      "path_to_office": {
+        "text": "Kelley served on the city's Finance Committee and completed the police department's Citizens Academy, then joined the Hercules City Council in 2014.",
+        "source_ids": [
+          "src-bio-hercules-kelley"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "transportation",
+          "summary": "The Hercules Hub, bringing train, ferry and bus service together at the waterfront.",
+          "source_ids": [
+            "src-bio-hercules-kelley"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio-hercules-kelley"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Economic development.",
+          "source_ids": [
+            "src-bio-hercules-kelley"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Parks and city facilities.",
+          "source_ids": [
+            "src-bio-hercules-kelley"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Contra Costa Transportation Authority",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-hercules-kelley"
+          ]
+        },
+        {
+          "name": "Hercules Historical Society",
+          "role": "Treasurer",
+          "source_ids": [
+            "src-bio-hercules-kelley"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "carl-anduri",
     "name": "Carl Anduri",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "He led Lex Mundi, an international association of law firms, until he retired in 2019. He joined Lafayette's Planning Commission in 1996.",
+        "source_ids": [
+          "src-bio-lamorinda-anduri-2023"
+        ]
+      },
+      "path_to_office": {
+        "text": "He served on the City Council from 2002 to 2012, including two years as mayor, and returned in 2020. He says he has a basic desire to serve, which he credits to his father's example.",
+        "source_ids": [
+          "src-bio-lamorinda-anduri-2023"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "transportation",
+          "summary": "Vision Zero traffic safety changes downtown.",
+          "source_ids": [
+            "src-bio-lamorinda-anduri-2023"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Sustainability, including EV charging in new apartment buildings.",
+          "source_ids": [
+            "src-bio-lamorinda-anduri-2023"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Helping small businesses recover from the pandemic.",
+          "source_ids": [
+            "src-bio-lamorinda-anduri-2023"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Supporting the Park Theatre Trust and local nonprofits.",
+          "source_ids": [
+            "src-bio-lamorinda-anduri-2023"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "brianne-zorn",
@@ -106,27 +667,240 @@
   {
     "id": "hugh-henderson",
     "name": "Hugh Henderson",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "supports": [
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Moving forward on a planned 55-acre park.",
+          "source_ids": [
+            "src-bio-ccnews-henderson-2026"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Extending Laurel Road to ease traffic.",
+          "source_ids": [
+            "src-bio-ccnews-henderson-2026"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Breaking ground on a new library.",
+          "source_ids": [
+            "src-bio-ccnews-henderson-2026"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Police staffing, resources and technology.",
+          "source_ids": [
+            "src-bio-ccnews-henderson-2026"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Respectful, civil government.",
+          "source_ids": [
+            "src-bio-ccnews-henderson-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "brandyn-iverson",
     "name": "Brandyn Iverson",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She studied economics at Stanford and earned law and business degrees from Northwestern. She has worked as a lawyer, chief operating officer and chief financial officer in real estate.",
+        "source_ids": [
+          "src-bio-orindanews-iverson-2025"
+        ]
+      },
+      "path_to_office": {
+        "text": "She ran for City Council because of her interest in economic development and city planning. She became mayor in December 2025 through the council's rotation.",
+        "source_ids": [
+          "src-bio-orindanews-iverson-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Filling empty storefronts and making Orinda friendlier to business.",
+          "source_ids": [
+            "src-bio-orindanews-iverson-2025"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "A mix of apartments, condos and townhouses, with care for size and quality.",
+          "source_ids": [
+            "src-bio-orindanews-iverson-2025"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Using sales tax money for park and infrastructure upgrades, and a data-driven look at private roads.",
+          "source_ids": [
+            "src-bio-orindanews-iverson-2025"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "anthony-tave",
     "name": "Anthony Tave",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "He has a background in civil engineering and managing public infrastructure. He moved to Pinole for its character and neighborly feel.",
+        "source_ids": [
+          "src-bio-pinole-tave-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "He joined the Pinole City Council in 2018.",
+        "source_ids": [
+          "src-bio-pinole-tave-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio-pinole-tave-2024"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Housing.",
+          "source_ids": [
+            "src-bio-pinole-tave-2024"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Better public services.",
+          "source_ids": [
+            "src-bio-pinole-tave-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "dionne-adams",
     "name": "Dionne Adams",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "A fourth-generation Pittsburg resident who went to Pittsburg High School.",
+        "source_ids": [
+          "src-bio-ccpulse-adams-2026"
+        ]
+      },
+      "background": {
+        "text": "She studied business at San Francisco State and earned a master's in public administration. She spent about 20 years at PG&E, leading diversity and belonging programs.",
+        "source_ids": [
+          "src-bio-ccpulse-adams-2026"
+        ]
+      },
+      "path_to_office": {
+        "text": "After moving home she joined city commissions, and residents encouraged her to run. She joined the City Council in 2022, served as vice mayor, and became mayor in December 2025.",
+        "source_ids": [
+          "src-bio-ccpulse-adams-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "transportation",
+          "summary": "Better roads, affordable clean transit and shorter commutes.",
+          "source_ids": [
+            "src-bio-ccpulse-adams-2026"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "More local jobs and new development.",
+          "source_ids": [
+            "src-bio-ccpulse-adams-2026"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Working with the police department on public safety.",
+          "source_ids": [
+            "src-bio-ccpulse-adams-2026"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Keeping the city financially sound.",
+          "source_ids": [
+            "src-bio-ccpulse-adams-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "zac-shess",
     "name": "Zac Shess",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "A San Diego native who lived in Pleasant Hill briefly as a child and moved back in 2003.",
+        "source_ids": [
+          "src-bio-ccnews-shess-2026"
+        ]
+      },
+      "background": {
+        "text": "He studied journalism at San José State. He spent nearly 10 years on the Pleasant Hill Recreation and Park District board, three as chair, and has coached youth sports.",
+        "source_ids": [
+          "src-bio-ccnews-shess-2026"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected to the City Council in 2022, served as vice mayor in 2025, and became mayor for 2026.",
+        "source_ids": [
+          "src-bio-ccnews-shess-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio-ccnews-shess-2026"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Careful spending.",
+          "source_ids": [
+            "src-bio-ccnews-shess-2026"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Practical investment in infrastructure.",
+          "source_ids": [
+            "src-bio-ccnews-shess-2026"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Updating zoning to match the city's general plan and housing plan.",
+          "source_ids": [
+            "src-bio-ccnews-shess-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "eduardo-martinez",
@@ -142,7 +916,43 @@
   {
     "id": "elizabeth-pabon-alvarado",
     "name": "Elizabeth Pabon-Alvarado",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in San Pablo for 29 years. She speaks English and Spanish.",
+        "source_ids": [
+          "src-bio-sanpablo-pabon-alvarado"
+        ]
+      },
+      "background": {
+        "text": "She has more than 20 years of experience in accounting, payroll and HR, and an MBA from Golden Gate University. She served as San Pablo's City Clerk.",
+        "source_ids": [
+          "src-bio-sanpablo-pabon-alvarado"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected to the City Council in 2018.",
+        "source_ids": [
+          "src-bio-sanpablo-pabon-alvarado"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Association of Bay Area Governments",
+          "role": "City representative",
+          "source_ids": [
+            "src-bio-sanpablo-pabon-alvarado"
+          ]
+        },
+        {
+          "name": "MCE (Marin Clean Energy)",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-sanpablo-pabon-alvarado"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "mark-armstrong",
@@ -152,6 +962,65 @@
   {
     "id": "kevin-wilk",
     "name": "Kevin Wilk",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born in Los Angeles. He lived in Kenya for two years as a child, then went to Del Valle High School in Walnut Creek. He is raising his family in the Northgate area.",
+        "source_ids": [
+          "src-bio-walnutcreek-wilk"
+        ]
+      },
+      "background": {
+        "text": "He studied political science at UCLA. He acted in film and TV, started a restaurant delivery business, then worked at Microsoft, Yahoo and tech startups. He chaired the city's Transportation Commission three times.",
+        "source_ids": [
+          "src-bio-walnutcreek-wilk"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was first elected to the City Council in 2016, was mayor in 2021, and became mayor again in December 2025.",
+        "source_ids": [
+          "src-bio-walnutcreek-wilk"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Running city buildings on 100% clean energy.",
+          "source_ids": [
+            "src-bio-walnutcreek-wilk"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Banning flavored tobacco and promoting safe gun storage.",
+          "source_ids": [
+            "src-bio-walnutcreek-wilk"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Free WiFi downtown.",
+          "source_ids": [
+            "src-bio-walnutcreek-wilk"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "County Connection transit board",
+          "role": "Board member since 2017",
+          "source_ids": [
+            "src-bio-walnutcreek-wilk"
+          ]
+        },
+        {
+          "name": "MCE (Marin Clean Energy)",
+          "role": "Board director",
+          "source_ids": [
+            "src-bio-walnutcreek-wilk"
+          ]
+        }
+      ]
+    }
   }
 ]

@@ -70,5 +70,173 @@
     "publisher": "County of San Mateo",
     "url": "https://services.arcgis.com/yq3FgOI44hYHAFVZ/arcgis/rest/services/Supervisor_Districts_Land_Boundaries/FeatureServer/0",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-bio-wikipedia-jackie-speier",
+    "kind": "other",
+    "title": "Jackie Speier",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jackie_Speier",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-smc-corzo-2026",
+    "kind": "official-website",
+    "title": "From social worker to board president, Noelia Corzo takes the helm in San Mateo County",
+    "publisher": "County of San Mateo",
+    "url": "https://www.smcgov.org/ceo/news/social-worker-board-president-noelia-corzo-takes-helm-san-mateo-county",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-smc-mueller",
+    "kind": "official-website",
+    "title": "District 3 Supervisor Ray Mueller",
+    "publisher": "County of San Mateo",
+    "url": "https://www.smcgov.org/district-3/about-supervisor",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-smc-gauthier",
+    "kind": "official-website",
+    "title": "Lisa Gauthier biography",
+    "publisher": "County of San Mateo",
+    "url": "https://www.smcgov.org/district-4/lisa-gauthier-biography",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-canepa-site",
+    "kind": "campaign-site",
+    "title": "About David",
+    "publisher": "David Canepa campaign",
+    "url": "https://www.davidcanepa.com/about-david",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-atherton-holland-2022",
+    "kind": "voter-guide",
+    "title": "Stacy Miles Holland candidate statement",
+    "publisher": "Town of Atherton",
+    "url": "https://athertonca.gov/DocumentCenter/View/10666/Stacy-Miles-Holland_Candidate-Statement_1182022---ONLINE",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-patch-mates-2018",
+    "kind": "news",
+    "title": "Belmont City Council appoints Julia Mates to vacant seat",
+    "publisher": "Patch",
+    "url": "https://patch.com/california/belmont-ca/belmont-city-council-appoints-julia-mates-vacant-seat",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-burlingame-brownrigg",
+    "kind": "official-website",
+    "title": "Michael Brownrigg",
+    "publisher": "City of Burlingame",
+    "url": "https://burlingame.org/government/city_council/michael_brownrigg.php",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-colma-slaughter",
+    "kind": "official-website",
+    "title": "Carrie Slaughter",
+    "publisher": "Town of Colma",
+    "url": "https://www.colma.ca.gov/contacts/carrie-slaughter/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-sfbayview-lincoln-2026",
+    "kind": "news",
+    "title": "From murder capital to Silicon Valley crossroads: Mayor Webster Lincoln and the remaking of East Palo Alto",
+    "publisher": "San Francisco Bay View",
+    "url": "https://sfbayview.com/?p=107469",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-fostercity-kiesel",
+    "kind": "official-website",
+    "title": "Art Kiesel",
+    "publisher": "City of Foster City",
+    "url": "https://www.fostercity.org/1228/Art-Kiesel",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-hmb-ruddock",
+    "kind": "official-website",
+    "title": "Debbie Ruddock",
+    "publisher": "City of Half Moon Bay",
+    "url": "https://www.halfmoonbay.gov/236/Debbie-Ruddock",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-menlopark-nash",
+    "kind": "official-website",
+    "title": "Betsy Nash",
+    "publisher": "City of Menlo Park",
+    "url": "https://menlopark.gov/City-Council/Betsy-Nash",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-inmenlo-nash-2022",
+    "kind": "news",
+    "title": "Mayor Betsy Nash talks about the changing Menlo Park",
+    "publisher": "InMenlo",
+    "url": "https://inmenlo.com/2022/03/02/mayor-betsy-nash-talks-about-the-changing-menlo-park/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-smdj-millbrae-2024",
+    "kind": "news",
+    "title": "4 Millbrae contenders vie for 2 district seats",
+    "publisher": "San Mateo Daily Journal",
+    "url": "https://www.smdailyjournal.com/news/local/4-millbrae-contenders-vie-for-2-district-seats/article_af58b860-86b2-11ef-8f2a-6fef3fd4209a.html",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-almanac-taylor-2025",
+    "kind": "news",
+    "title": "Craig Taylor to serve as Portola Valley mayor",
+    "publisher": "The Almanac",
+    "url": "https://www.almanacnews.com/portola-valley/2025/12/18/craig-taylor-to-serve-as-portola-valley-mayor/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-rwcpulse-martinez-2022",
+    "kind": "news",
+    "title": "Elmer Martínez Saballos appointed to City Council District 4",
+    "publisher": "Redwood City Pulse",
+    "url": "https://www.rwcpulse.com/top-story/2022/08/29/elmer-martinez-saballos-appointed-to-city-council-district-4/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-americanbazaar-venkatesh-2025",
+    "kind": "news",
+    "title": "Indian American Pranita Venkatesh becomes San Carlos mayor",
+    "publisher": "American Bazaar",
+    "url": "https://americanbazaaronline.com/2025/12/18/indian-american-pranita-venkatesh-becomes-san-carlos-mayor-471818/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-sanmateo-loraine",
+    "kind": "official-website",
+    "title": "Mayor Adam Loraine",
+    "publisher": "City of San Mateo",
+    "url": "https://cityofsanmateo.org/3121/Mayor-Adam-Loraine",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-ssf-addiego",
+    "kind": "official-website",
+    "title": "Mark Addiego",
+    "publisher": "City of South San Francisco",
+    "url": "https://www.ssfca.gov/Departments/City-Council/Meet-the-City-Council/Mark-Addiego",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-woodside-dombkowski",
+    "kind": "official-website",
+    "title": "Brian Dombkowski",
+    "publisher": "Town of Woodside",
+    "url": "https://woodsideca.gov/directory.aspx?EID=28",
+    "retrieved": "2026-10-30"
   }
 ]

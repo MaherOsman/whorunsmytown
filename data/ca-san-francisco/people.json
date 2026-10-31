@@ -2,146 +2,893 @@
   {
     "id": "connie-chan",
     "name": "Connie Chan",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/connie-chan.jpg",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-connie-chan"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in Hong Kong. She lived in Taiwan as a child and moved to San Francisco's Chinatown at 13.",
+        "source_ids": [
+          "src-bio-wikipedia-connie-chan"
+        ]
+      },
+      "background": {
+        "text": "She went to Galileo High School and UC Davis. She worked as a spokesperson for the city's Recreation and Parks Department and City College, and as an aide to Supervisor Sophie Maxwell, District Attorney Kamala Harris and Supervisor Aaron Peskin.",
+        "source_ids": [
+          "src-bio-wikipedia-connie-chan"
+        ]
+      },
+      "path_to_office": {
+        "text": "She ran for the District 1 seat in 2020 when the supervisor at the time chose not to run again, and won by 125 votes. She won again in 2024. In 2026 she ran for Congress in California's 11th District.",
+        "source_ids": [
+          "src-bio-wikipedia-connie-chan"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Denser housing along major streets like Geary Boulevard, as long as it is affordable and fits what the neighborhood needs.",
+          "source_ids": [
+            "src-bio-wikipedia-connie-chan"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Letting tenants in larger buildings bargain together with their landlords.",
+          "source_ids": [
+            "src-bio-wikipedia-connie-chan"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "A city-run public bank.",
+          "source_ids": [
+            "src-bio-wikipedia-connie-chan"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Board of Supervisors Budget Committee",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-wikipedia-connie-chan"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2023,
+          "summary": "As Budget Committee chair, helped negotiate the city's $14.6 billion budget.",
+          "source_ids": [
+            "src-bio-wikipedia-connie-chan"
+          ]
+        },
+        {
+          "year": 2025,
+          "summary": "Sponsored legislation to turn the old Alexandria Theater into about 75 homes.",
+          "source_ids": [
+            "src-bio-wikipedia-connie-chan"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "stephen-sherrill",
     "name": "Stephen Sherrill",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/stephen-sherrill.jpg",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-stephen-sherrill"
+    },
+    "bio": {
+      "background": {
+        "text": "He worked as a policy advisor to New York City Mayor Michael Bloomberg, then in private equity and at a San Francisco tech company. He later led the city's Mayor's Office of Innovation, where he worked on homelessness strategy.",
+        "source_ids": [
+          "src-bio-kalw-sherrill-2024",
+          "src-bio-axios-sherrill-2025"
+        ]
+      },
+      "path_to_office": {
+        "text": "Mayor London Breed appointed him in December 2024 to fill the seat left open when Catherine Stefani was elected to the state Assembly.",
+        "source_ids": [
+          "src-bio-kalw-sherrill-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Safe and clean streets, which he calls his top priority.",
+          "source_ids": [
+            "src-bio-axios-sherrill-2025"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "More community input before adding parking meters in the Marina and Cow Hollow.",
+          "source_ids": [
+            "src-bio-axios-sherrill-2025"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Open government and city agencies that answer to residents.",
+          "source_ids": [
+            "src-bio-axios-sherrill-2025"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "danny-sauter",
     "name": "Danny Sauter",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/danny-sauter.jpg",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-danny-sauter"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has rented in District 3 since 2014. He speaks Cantonese.",
+        "source_ids": [
+          "src-bio-missionlocal-d3-2024"
+        ]
+      },
+      "background": {
+        "text": "He went to Miami University. He was a community organizer and led Neighborhood Centers Together, a nonprofit.",
+        "source_ids": [
+          "src-bio-missionlocal-d3-2024",
+          "src-bio-axios-sauter-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "He ran in 2024 for an open seat, the first District 3 race without an incumbent since 2008. He said parts of the district, like the Financial District and Union Square, needed new ideas.",
+        "source_ids": [
+          "src-bio-missionlocal-d3-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Bringing downtown back, more tourism, and lower costs for small businesses.",
+          "source_ids": [
+            "src-bio-axios-sauter-2024"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Turning empty offices into homes.",
+          "source_ids": [
+            "src-bio-axios-sauter-2024"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Pedestrian plazas and entertainment zones.",
+          "source_ids": [
+            "src-bio-axios-sauter-2024"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Cleaner and safer streets.",
+          "source_ids": [
+            "src-bio-axios-sauter-2024"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "alan-wong",
     "name": "Alan Wong",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/alan-wong.png",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-alan-wong"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in the Sunset District and went to Abraham Lincoln High School.",
+        "source_ids": [
+          "src-bio-kqed-wong-2025"
+        ]
+      },
+      "background": {
+        "text": "He was an aide to Sunset Supervisor Gordon Mar and policy director at the Children's Council of San Francisco. He is a first lieutenant in the California National Guard.",
+        "source_ids": [
+          "src-bio-kqed-wong-2025"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected as a City College trustee. Mayor Daniel Lurie appointed him supervisor in December 2025, after a recall and a resignation left the seat empty.",
+        "source_ids": [
+          "src-bio-kqed-wong-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "The city's Family Zoning Plan to allow more homes, with room for later changes.",
+          "source_ids": [
+            "src-bio-kqed-wong-2025"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Keeping the Great Highway closed to cars on weekends only.",
+          "source_ids": [
+            "src-bio-kqed-wong-2025"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Keeping City College's Cantonese language program.",
+          "source_ids": [
+            "src-bio-kqed-wong-2025"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio-kqed-wong-2025"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "bilal-mahmood",
     "name": "Bilal Mahmood",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/bilal-mahmood.jpg",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-bilal-mahmood"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in Palo Alto to a family with roots in Pakistan. He finished high school in Lahore, Pakistan.",
+        "source_ids": [
+          "src-bio-wikipedia-bilal-mahmood"
+        ]
+      },
+      "background": {
+        "text": "He studied biology at Stanford and went to Cambridge as a Gates Scholar. He worked at the U.S. Commerce Department, then co-founded a software company. He also co-founded a fund that gives to San Francisco nonprofits.",
+        "source_ids": [
+          "src-bio-wikipedia-bilal-mahmood"
+        ]
+      },
+      "path_to_office": {
+        "text": "He ran for state Assembly in 2021 and finished third. In 2024 he ran for District 5 supervisor against the incumbent and won.",
+        "source_ids": [
+          "src-bio-wikipedia-bilal-mahmood"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Cutting red tape for new construction, which he links to homelessness and high costs.",
+          "source_ids": [
+            "src-bio-wikipedia-bilal-mahmood"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "A state plan to cut emissions from buildings.",
+          "source_ids": [
+            "src-bio-wikipedia-bilal-mahmood"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2026,
+          "summary": "Introduced a bill to stop environmental lawsuits against housing that are based only on shadows from new buildings.",
+          "source_ids": [
+            "src-bio-wikipedia-bilal-mahmood"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "matt-dorsey",
     "name": "Matt Dorsey",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/matt-dorsey.jpg",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-matt-dorsey"
+    },
+    "bio": {
+      "background": {
+        "text": "He went to Emerson College. He spent 14 years in communications for City Attorney Dennis Herrera, then led communications for the San Francisco Police Department.",
+        "source_ids": [
+          "src-bio-wikipedia-matt-dorsey"
+        ]
+      },
+      "path_to_office": {
+        "text": "Mayor London Breed appointed him to the District 6 seat in May 2022. He won a full term that November.",
+        "source_ids": [
+          "src-bio-wikipedia-matt-dorsey"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Moving away from harm reduction toward required detox and treatment for people using drugs in public.",
+          "source_ids": [
+            "src-bio-wikipedia-matt-dorsey"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Support for the police department.",
+          "source_ids": [
+            "src-bio-wikipedia-matt-dorsey"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "myrna-melgar",
     "name": "Myrna Melgar",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/myrna-melgar.jpg",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-myrna-melgar"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in El Salvador. Her family fled to San Francisco's Mission District when she was 12.",
+        "source_ids": [
+          "src-bio-wikipedia-myrna-melgar"
+        ]
+      },
+      "background": {
+        "text": "She has a master's in urban planning from Columbia. She led the Jamestown Community Center, ran homeownership programs in the Mayor's Office of Housing, and served as president of the city's Planning Commission.",
+        "source_ids": [
+          "src-bio-wikipedia-myrna-melgar"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected District 7 supervisor in 2020 and took office in January 2021.",
+        "source_ids": [
+          "src-bio-wikipedia-myrna-melgar"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "transportation",
+          "summary": "Expanding Free Muni for Youth.",
+          "source_ids": [
+            "src-bio-wikipedia-myrna-melgar"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Land Use and Transportation Committee",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-wikipedia-myrna-melgar"
+          ]
+        },
+        {
+          "name": "San Francisco County Transportation Authority",
+          "role": "Commissioner",
+          "source_ids": [
+            "src-bio-wikipedia-myrna-melgar"
+          ]
+        },
+        {
+          "name": "Bay Area Air Quality Management District",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-wikipedia-myrna-melgar"
+          ]
+        },
+        {
+          "name": "First 5 San Francisco",
+          "role": "Commissioner",
+          "source_ids": [
+            "src-bio-wikipedia-myrna-melgar"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2025,
+          "summary": "Sponsored a two-hour parking limit for oversized vehicles, along with two programs to help people living in RVs.",
+          "source_ids": [
+            "src-bio-wikipedia-myrna-melgar"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "rafael-mandelman",
     "name": "Rafael Mandelman",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/rafael-mandelman.jpg",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-rafael-mandelman"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in San Francisco. He grew up partly in Laguna Beach and moved back to San Francisco at 11.",
+        "source_ids": [
+          "src-bio-wikipedia-rafael-mandelman"
+        ]
+      },
+      "background": {
+        "text": "He studied history at Yale, then earned a public policy degree from Harvard and a law degree from UC Berkeley. He worked as an attorney and served on the City College Board of Trustees.",
+        "source_ids": [
+          "src-bio-wikipedia-rafael-mandelman"
+        ]
+      },
+      "path_to_office": {
+        "text": "He ran for District 8 in 2010 and lost. He won the seat in 2018. In January 2025 the board chose him as its president.",
+        "source_ids": [
+          "src-bio-wikipedia-rafael-mandelman"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Allowing more homes on residential lots, such as fourplexes.",
+          "source_ids": [
+            "src-bio-wikipedia-rafael-mandelman"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "More use of conservatorship for people with severe mental illness and addiction.",
+          "source_ids": [
+            "src-bio-wikipedia-rafael-mandelman"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Climate action, including all-electric new buildings.",
+          "source_ids": [
+            "src-bio-wikipedia-rafael-mandelman"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2019,
+          "summary": "Wrote the law creating the Castro LGBTQ Cultural District.",
+          "source_ids": [
+            "src-bio-wikipedia-rafael-mandelman"
+          ]
+        },
+        {
+          "year": 2019,
+          "summary": "Wrote the law putting the state's housing conservatorship program into effect in San Francisco.",
+          "source_ids": [
+            "src-bio-wikipedia-rafael-mandelman"
+          ]
+        },
+        {
+          "year": 2020,
+          "summary": "Wrote the law requiring new buildings to be all-electric.",
+          "source_ids": [
+            "src-bio-wikipedia-rafael-mandelman"
+          ]
+        },
+        {
+          "year": 2022,
+          "summary": "Passed a law allowing fourplexes on residential lots.",
+          "source_ids": [
+            "src-bio-wikipedia-rafael-mandelman"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "jackie-fielder",
     "name": "Jackie Fielder",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/jackie-fielder.jpg",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-jackie-fielder"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Raised in Long Beach by a single mother. She is of Indigenous and Mexican descent.",
+        "source_ids": [
+          "src-bio-wikipedia-jackie-fielder"
+        ]
+      },
+      "background": {
+        "text": "She has a bachelor's and a master's from Stanford. She taught ethnic studies at San Francisco State and co-founded the San Francisco Public Bank Coalition.",
+        "source_ids": [
+          "src-bio-wikipedia-jackie-fielder"
+        ]
+      },
+      "path_to_office": {
+        "text": "She ran for state Senate in 2020 and lost. In 2024 she won the open District 9 seat.",
+        "source_ids": [
+          "src-bio-wikipedia-jackie-fielder"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Public banks owned by cities and the state.",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-fielder"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Keeping San Francisco a sanctuary city.",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-fielder"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Ending the 90-day limit on family shelter stays, and more funding for families without homes.",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-fielder"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Government Audit and Oversight Committee",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-fielder"
+          ]
+        },
+        {
+          "name": "San Francisco Public Bank Coalition",
+          "role": "Co-founder",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-fielder"
+          ]
+        },
+        {
+          "name": "Democratic Socialists of America",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-fielder"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2025,
+          "summary": "Introduced a resolution reaffirming San Francisco as a sanctuary city. It passed unanimously.",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-fielder"
+          ]
+        },
+        {
+          "year": 2025,
+          "summary": "Pushed for audits of the San Francisco Parks Alliance and its ties to the city.",
+          "source_ids": [
+            "src-bio-wikipedia-jackie-fielder"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "shamann-walton",
     "name": "Shamann Walton",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/shamann-walton.jpg",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-shamann-walton"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in San Francisco and raised by his mother in San Francisco and Vallejo.",
+        "source_ids": [
+          "src-bio-wikipedia-shamann-walton"
+        ]
+      },
+      "background": {
+        "text": "He went to Morris Brown College and earned a master's in public administration from San Francisco State. He served on the San Francisco Board of Education and was its president. He wrote a memoir about going from juvenile hall as a teen to City Hall.",
+        "source_ids": [
+          "src-bio-wikipedia-shamann-walton"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected District 10 supervisor in 2018. He served as board president from 2021 to 2023, the first Black man in that role.",
+        "source_ids": [
+          "src-bio-wikipedia-shamann-walton"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Closing the city's youth detention center.",
+          "source_ids": [
+            "src-bio-wikipedia-shamann-walton"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Reparations for San Francisco's Black residents.",
+          "source_ids": [
+            "src-bio-wikipedia-shamann-walton"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2020,
+          "summary": "Introduced the CAREN Act against racially biased emergency calls.",
+          "source_ids": [
+            "src-bio-wikipedia-shamann-walton"
+          ]
+        },
+        {
+          "year": 2024,
+          "summary": "Passed a law making Vietnamese an official language of San Francisco.",
+          "source_ids": [
+            "src-bio-wikipedia-shamann-walton"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "chyanne-chen",
     "name": "Chyanne Chen",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/chyanne-chen.png",
       "credit": "San Francisco Board of Supervisors",
       "license": "Public domain",
       "source_id": "src-commons-photo-chyanne-chen"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in Guangdong, China, and moved to the U.S. at 15. She has lived in District 11 since 2000.",
+        "source_ids": [
+          "src-bio-wikipedia-chyanne-chen"
+        ]
+      },
+      "background": {
+        "text": "She went to Galileo High School, UC Davis and Cornell, where she studied labor relations. She worked as a labor organizer with SEIU 1021 and the Chinese Progressive Association.",
+        "source_ids": [
+          "src-bio-wikipedia-chyanne-chen"
+        ]
+      },
+      "path_to_office": {
+        "text": "She ran in 2024 for the open District 11 seat and won by a narrow margin.",
+        "source_ids": [
+          "src-bio-wikipedia-chyanne-chen"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Affordable housing for seniors.",
+          "source_ids": [
+            "src-bio-wikipedia-chyanne-chen"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Help paying for child care, and a new library for the district.",
+          "source_ids": [
+            "src-bio-wikipedia-chyanne-chen"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "More translation services, and finding wasted or unused city money.",
+          "source_ids": [
+            "src-bio-wikipedia-chyanne-chen"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety, and better parks and streets.",
+          "source_ids": [
+            "src-bio-wikipedia-chyanne-chen"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "daniel-lurie",
     "name": "Daniel Lurie",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/daniel-lurie.jpg",
       "credit": "Hayden Blaz",
       "license": "CC BY-SA 4.0",
       "source_id": "src-commons-photo-daniel-lurie",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in San Francisco.",
+        "source_ids": [
+          "src-bio-wikipedia-daniel-lurie"
+        ]
+      },
+      "background": {
+        "text": "He studied political science at Duke and public policy at UC Berkeley. He founded Tipping Point Community, an anti-poverty nonprofit, and led it for about 15 years. He also led the Bay Area's 2016 Super Bowl host committee.",
+        "source_ids": [
+          "src-bio-wikipedia-daniel-lurie"
+        ]
+      },
+      "path_to_office": {
+        "text": "He had never held office when he launched his run for mayor in 2023, campaigning as an outsider on crime, housing and police staffing. He beat Mayor London Breed in 2024 and took office in January 2025.",
+        "source_ids": [
+          "src-bio-wikipedia-daniel-lurie"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Building more housing, including turning empty downtown offices into homes.",
+          "source_ids": [
+            "src-bio-wikipedia-daniel-lurie"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Rebuilding police and sheriff staffing.",
+          "source_ids": [
+            "src-bio-wikipedia-daniel-lurie"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Ending homelessness.",
+          "source_ids": [
+            "src-bio-wikipedia-daniel-lurie"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Open government, including reviewing city contracts with nonprofits.",
+          "source_ids": [
+            "src-bio-wikipedia-daniel-lurie"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2025,
+          "summary": "Launched an online tracker so people can follow their building permits.",
+          "source_ids": [
+            "src-bio-wikipedia-daniel-lurie"
+          ]
+        },
+        {
+          "year": 2025,
+          "summary": "Released the Family Zoning Plan to allow more homes across the city.",
+          "source_ids": [
+            "src-bio-wikipedia-daniel-lurie"
+          ]
+        },
+        {
+          "year": 2025,
+          "summary": "Started Rebuilding the Ranks, aiming to hire 425 police and sheriff's deputies over three years.",
+          "source_ids": [
+            "src-bio-wikipedia-daniel-lurie"
+          ]
+        },
+        {
+          "year": 2026,
+          "summary": "Announced free child care for lower-income families and help paying for it for others.",
+          "source_ids": [
+            "src-bio-wikipedia-daniel-lurie"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "carmen-chu",
     "name": "Carmen Chu",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/carmen-chu.jpg",
       "credit": "CarmenChu1 (Wikimedia Commons)",
       "license": "CC BY-SA 4.0",
       "source_id": "src-commons-photo-carmen-chu",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in Los Angeles to immigrants from Hong Kong. Her family worked as seamstresses and restaurant workers before opening their own restaurant.",
+        "source_ids": [
+          "src-bio-wikipedia-carmen-chu"
+        ]
+      },
+      "background": {
+        "text": "She studied public policy at Occidental College and UC Berkeley, then worked in the Mayor's Office of Public Policy and Finance.",
+        "source_ids": [
+          "src-bio-wikipedia-carmen-chu"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was appointed District 4 supervisor in 2007 and won elections in 2008 and 2010. She then served as the city's Assessor-Recorder from 2013 to 2021. Mayor London Breed named her City Administrator in 2021.",
+        "source_ids": [
+          "src-bio-wikipedia-carmen-chu"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Helping small businesses, including making city contracting simpler.",
+          "source_ids": [
+            "src-bio-wikipedia-carmen-chu"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Tenant protections for survivors of domestic violence.",
+          "source_ids": [
+            "src-bio-wikipedia-carmen-chu"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "University of California Board of Regents",
+          "role": "Regent",
+          "source_ids": [
+            "src-bio-wikipedia-carmen-chu"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Led the work on the city's first two-year budget.",
+          "source_ids": [
+            "src-bio-wikipedia-carmen-chu"
+          ]
+        },
+        {
+          "year": 2013,
+          "summary": "As Assessor-Recorder, kept her office open the first weekend same-sex couples could marry again in California.",
+          "source_ids": [
+            "src-bio-wikipedia-carmen-chu"
+          ]
+        }
+      ]
     }
   }
 ]

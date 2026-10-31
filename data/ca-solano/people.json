@@ -2,27 +2,269 @@
   {
     "id": "cassandra-james",
     "name": "Cassandra James",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She earned three associate degrees at City College of San Francisco and a bachelor's from Mills College. She spent more than 10 years working for San Francisco, helping low-income residents and people without homes. She was vice chair of Vallejo's housing commission.",
+        "source_ids": [
+          "src-bio-solano-james"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected supervisor, the first millennial to represent the First District.",
+        "source_ids": [
+          "src-bio-solano-james"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Fair access to housing and community development.",
+          "source_ids": [
+            "src-bio-solano-james"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Economic justice and services that fit residents' needs.",
+          "source_ids": [
+            "src-bio-solano-james"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "monica-brown",
     "name": "Monica Brown",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She taught middle school for 39 years, 30 of them at Green Valley Middle School. She served on the Solano Community College board from 2012 to 2016.",
+        "source_ids": [
+          "src-bio-vallejosun-brown-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was first elected supervisor in 2016 and re-elected in 2020.",
+        "source_ids": [
+          "src-bio-vallejosun-brown-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Mental health care.",
+          "source_ids": [
+            "src-bio-vallejosun-brown-2024"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Services for seniors.",
+          "source_ids": [
+            "src-bio-vallejosun-brown-2024"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Local food businesses, including ones run from home.",
+          "source_ids": [
+            "src-bio-vallejosun-brown-2024"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Served on the advisory board that guided a 32-bed mental health treatment center in Fairfield, which opened in 2023.",
+          "source_ids": [
+            "src-bio-vallejosun-brown-2024"
+          ]
+        },
+        {
+          "summary": "Helped create a permit process for food businesses run from home.",
+          "source_ids": [
+            "src-bio-vallejosun-brown-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "wanda-williams",
     "name": "Wanda Williams",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She earned three associate degrees from Solano Community College and a political science degree from UC Davis.",
+        "source_ids": [
+          "src-bio-solano-williams"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected to the Suisun City Council in 2018 and served as vice mayor. She was elected supervisor in 2022, the first African American woman on the board.",
+        "source_ids": [
+          "src-bio-solano-williams"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Black Women Organized for Political Action, Solano-Napa",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-solano-williams"
+          ]
+        },
+        {
+          "name": "Fairfield-Suisun Rotary",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-solano-williams"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Started community events in Suisun City including a children's art fair, a Veterans Day celebration and Adopt-A-Neighborhood.",
+          "source_ids": [
+            "src-bio-solano-williams"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "john-vasquez",
     "name": "John Vasquez",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Graduated from Vacaville High School.",
+        "source_ids": [
+          "src-bio-solano-vasquez"
+        ]
+      },
+      "background": {
+        "text": "He worked as a retail clerk, on the Trans-Alaska Pipeline, and as a business owner, and served in the Army National Guard. He was the youngest person elected to the Vacaville City Council.",
+        "source_ids": [
+          "src-bio-solano-vasquez"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected supervisor in 2002 and has chaired the board eight times.",
+        "source_ids": [
+          "src-bio-solano-vasquez"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Farming and water.",
+          "source_ids": [
+            "src-bio-solano-vasquez"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Veterans, seniors, and fighting poverty and homelessness.",
+          "source_ids": [
+            "src-bio-solano-vasquez"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio-solano-vasquez"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Transportation.",
+          "source_ids": [
+            "src-bio-solano-vasquez"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Delta Counties Coalition",
+          "role": "Founding member",
+          "source_ids": [
+            "src-bio-solano-vasquez"
+          ]
+        },
+        {
+          "name": "Bay Conservation and Development Commission",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-solano-vasquez"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "mitch-mashburn",
     "name": "Mitch Mashburn",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Solano County, the grandson of farmworkers and sharecroppers. He lives in Vacaville.",
+        "source_ids": [
+          "src-bio-solano-mashburn"
+        ]
+      },
+      "background": {
+        "text": "He went to Armijo High School and Solano College. He worked at the Solano County Sheriff's Office for his career and retired in 2020 as the lieutenant running the county jails.",
+        "source_ids": [
+          "src-bio-solano-mashburn"
+        ]
+      },
+      "path_to_office": {
+        "text": "He served on Vacaville's Planning Commission, then about 10 years on the City Council starting in 2010, before becoming supervisor.",
+        "source_ids": [
+          "src-bio-solano-mashburn"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Tackling homelessness.",
+          "source_ids": [
+            "src-bio-solano-mashburn"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Supporting veterans.",
+          "source_ids": [
+            "src-bio-solano-mashburn"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Protecting the Delta.",
+          "source_ids": [
+            "src-bio-solano-mashburn"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio-solano-mashburn"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Balanced budgets.",
+          "source_ids": [
+            "src-bio-solano-mashburn"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ian-goldberg",
