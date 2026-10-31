@@ -117,3 +117,24 @@ export function labelPoint(ring: Pt[]): Pt {
 
 export const toPath = (rings: Pt[][]) =>
   rings.map((r) => "M" + r.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join("L") + "Z").join("");
+
+/** Drops small islands far from the main shape, like the Farallon Islands off San Francisco, so small
+ *  locator maps are drawn at a useful size. The main shape is the most detailed ring, or `ref` when
+ *  given; rings near it stay. */
+export interface Box { x0: number; x1: number; y0: number; y1: number }
+export const ringsBox = (rs: number[][][]): Box => {
+  const pts = rs.flat();
+  return {
+    x0: Math.min(...pts.map((p) => p[0])), x1: Math.max(...pts.map((p) => p[0])),
+    y0: Math.min(...pts.map((p) => p[1])), y1: Math.max(...pts.map((p) => p[1])),
+  };
+};
+export function mainland(rs: number[][][], ref?: Box): number[][][] {
+  if (rs.length < 2 && !ref) return rs;
+  const main = ref ?? ringsBox([rs.reduce((a, b) => (b.length > a.length ? b : a))]);
+  const padX = (main.x1 - main.x0) * 0.25, padY = (main.y1 - main.y0) * 0.25;
+  return rs.filter((r) => {
+    const b = ringsBox([r]);
+    return b.x1 >= main.x0 - padX && b.x0 <= main.x1 + padX && b.y1 >= main.y0 - padY && b.y0 <= main.y1 + padY;
+  });
+}

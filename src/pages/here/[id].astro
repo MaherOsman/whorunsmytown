@@ -10,7 +10,7 @@ import {
   places, placeUrl, personUrl, colorOf, shortName, formatDay, formatMonthDay, today, getSource, getBody, getPlace,
   type Place,
 } from "../../lib/data";
-import { hereData, howChosen, recentFor, measuresHere, racesHere, upcomingElections, seatsUp } from "../../lib/here";
+import { hereData, howChosen, workByPerson, measuresHere, racesHere, upcomingElections, seatsUp } from "../../lib/here";
 import { REGISTRARS } from "../../lib/site";
 
 export function getStaticPaths() {
@@ -30,10 +30,9 @@ const color = colorOf(place);
 
 const sups = supervisors.filter((m) => !m.seat.district_id || candidates.includes(m.seat.district_id));
 const people = [...(leader ? [leader.person] : []), ...sups.map((m) => m.person)].filter((p, i, a) => a.findIndex((x) => x.id === p.id) === i);
-const recent = recentFor(people, 8);
+const work = workByPerson(people).filter((w) => w.items.length > 0);
 const districtOf = new Map(sups.map((m) => [m.person.id, m.seat.district_id ?? ""]));
 
-const last = d.last;
 // The next few elections. The page hides any that have passed by the time someone visits, so the
 // following election steps up even before the site is rebuilt.
 const coming = upcomingElections(place, 3).map((e) => ({
@@ -43,10 +42,7 @@ const coming = upcomingElections(place, 3).map((e) => ({
   measures: measuresHere(place, e),
   up: seatsUp(place, e).filter((m) => inArea(m.seat)),
 }));
-const lastMeasures = last ? measuresHere(place, last) : [];
-const lastRaces = last ? racesHere(place, last).filter((r) => inArea(r.seat)) : [];
 const registrar = REGISTRARS[county.geoid ?? ""];
-const resultLabel: Record<string, string> = { won: "Won", lost: "Lost", advanced: "Advanced to November", pending: "On the ballot", withdrawn: "Withdrew" };
 const src = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined).slice(0, 1);
 const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `Unincorporated ${county.name}`;
 ---
@@ -103,24 +99,37 @@ const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `
   <section class="here-sec">
     <h2>Current work and recent actions</h2>
     {
-      recent.length === 0 ? (
-        <p class="muted">Nothing recorded yet for {where}. We add recent work as we find it in public sources.</p>
+      work.length === 0 ? (
+        <p class="muted">Nothing recorded yet for {where}. We add current work as we find it in public sources.</p>
       ) : (
         <>
-        <ul class="recent">
-          {recent.map((r) => (
-            <li data-district={districtOf.get(r.person.id) || undefined}>
-              <span class="recent-when">{r.when}</span>
-              <span>
-                <a class="recent-who" href={personUrl(r.person)}>{r.person.name}</a>
-                {r.title && <strong class="recent-title">{r.title}</strong>}
-                <span class="recent-text">{r.text}</span>
-                {src(r.source_ids).map((s) => <a class="small recent-src" href={s!.url}>Source: {s!.publisher}</a>)}
-              </span>
-            </li>
-          ))}
-        </ul>
-        <p class="muted" data-empty-for=".recent" hidden>Nothing recorded yet for your officials. We add recent work as we find it in public sources.</p>
+          <div class="work-people">
+            {work.map(({ person, items }) => {
+              const isLeader = leader?.person.id === person.id;
+              const role = isLeader ? (leader!.role?.title === "Mayor" || leader!.seat.title === "Mayor" ? "Mayor" : leader!.role?.title ?? leader!.seat.title) : isSF ? "Supervisor" : "County supervisor";
+              return (
+                <article class="work-person" data-district={districtOf.get(person.id) || undefined}>
+                  <header class="work-who">
+                    <a href={personUrl(person)}>{person.name}</a>
+                    <span class="muted">{role}</span>
+                  </header>
+                  <ul class="work-items">
+                    {items.map((r) => (
+                      <li>
+                        {r.title && <strong class="work-title">{r.title}</strong>}
+                        <span class="work-text">{r.text}</span>
+                        <span class="work-meta">
+                          {r.when !== "Working on it now" && <>Done in {r.when} · </>}
+                          {src(r.source_ids).map((s) => <a href={s!.url}>Source: {s!.publisher}</a>)}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              );
+            })}
+          </div>
+          <p class="muted" data-work-empty hidden>Nothing recorded yet for your officials. We add current work as we find it in public sources.</p>
         </>
       )
     }
@@ -174,29 +183,7 @@ const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `
         </div>
       ))
     }
-    {
-      last && (lastRaces.length > 0 || lastMeasures.length > 0) && (
-        <div class="elec last">
-          <p class="elec-when"><span class="up">Recently</span> <strong>{formatDay(last.date)}</strong></p>
-          <ul class="elec-list">
-            {lastRaces.map((r) => (
-              <li data-district={supDistrict(r.seat)}>
-                <strong>{r.seat.title}</strong>
-                <span class="muted"> {r.entries.map((e) => `${e.person.name}: ${resultLabel[e.result] ?? e.result}${e.pct !== undefined ? ` (${e.pct}%)` : ""}`).join("; ")}</span>
-              </li>
-            ))}
-            {lastMeasures.map((m) => (
-              <li><strong>Measure {m.number}: {m.title}</strong> <span class="muted">{m.result === "passed" ? "Passed" : m.result === "failed" ? "Failed" : "Result pending"}</span></li>
-            ))}
-          </ul>
-        </div>
-      )
-    }
-    {
-      last && lastRaces.length === 0 && lastMeasures.length === 0 && (
-        <p class="muted small">None of the local races we track from the {formatMonthDay(last.date)} election were on the ballot in {where}. See the <a href={`/elections/${last.id}/`}>election page</a>.</p>
-      )
-    }
+    <p class="elec-past"><a href="/elections/">See past elections and results</a></p>
   </section>
 
   <ConcernGuide place={place} supervisors={sups} />

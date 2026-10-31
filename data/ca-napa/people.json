@@ -256,7 +256,18 @@
   {
     "id": "scott-sedgley",
     "name": "Scott Sedgley",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "bio": {
+      "notable_actions": [
+        {
+          "year": 2026,
+          "summary": "Led Napa's entry in the national Mayor's Challenge for Water Conservation. Residents pledged 1,462 water-saving actions and Napa was named a winning city.",
+          "source_ids": [
+            "src-napa-water-challenge-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "paul-dohring",

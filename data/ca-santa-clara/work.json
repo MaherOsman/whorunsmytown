@@ -41,5 +41,19 @@
     "source_ids": [
       "src-agenda-scc-bos-2026-08-25"
     ]
+  },
+  {
+    "id": "sj-work-unsheltered-homelessness",
+    "title": "Getting people off the streets and tracking the results",
+    "summary": "Mahan's office reports that unsheltered homelessness fell 32% in 18 months, with more than 1,000 shelter beds added in 2025. The city is now using a new tool to track the numbers more often and is updating its plan for this year.",
+    "topic": "housing",
+    "body_id": "ca-san-jose-city-council",
+    "person_ids": [
+      "matt-mahan"
+    ],
+    "as_of": "2026-09-14",
+    "source_ids": [
+      "src-sjmayor-homelessness-32-2026"
+    ]
   }
 ]

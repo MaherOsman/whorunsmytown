@@ -30,6 +30,19 @@ export function howChosen(m: Member, place: Place): string {
 }
 
 export interface Recent { person: Person; text: string; title?: string; when: string; sort: string; source_ids: Id[] }
+/** Each official's current work and recent notable actions together, current work first, then newest. */
+export function workByPerson(people: Person[], perPerson = 4): { person: Person; items: Recent[] }[] {
+  const thisYear = Number(today.slice(0, 4));
+  return people.map((person) => {
+    const items: Recent[] = [
+      ...workOf(person).map((w) => ({ person, title: w.title, text: w.summary, when: "Working on it now", sort: `9-${w.as_of}`, source_ids: w.source_ids })),
+      ...(person.bio?.notable_actions ?? [])
+        .filter((a) => a.year && a.year >= thisYear - 2)
+        .map((a) => ({ person, text: a.summary, when: String(a.year), sort: `0-${a.year}`, source_ids: a.source_ids })),
+    ];
+    return { person, items: items.sort((a, b) => b.sort.localeCompare(a.sort)).slice(0, perPerson) };
+  });
+}
 /** Current work and recent notable actions for a list of people, newest first. */
 export function recentFor(people: Person[], max = 6): Recent[] {
   const out: Recent[] = [];

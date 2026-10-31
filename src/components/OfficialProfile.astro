@@ -3,10 +3,10 @@
 // term ends, what is changing for the seat, and the committees they lead or sit on.
 // Every line is computed from records; nothing is typed in by hand here.
 import {
-  personUrl, seatStatus, assignmentsOf, termEnd, terms, districts, getSource, getBody, formatDate, formatStart, rings,
+  personUrl, seatStatus, assignmentsOf, termEnd, terms, districts, getSource, getBody, formatDate, formatStart, rings, districtsOfBody,
   type Member, type Place,
 } from "../lib/data";
-import { project, simplify, toPath, type Pt } from "../lib/geo";
+import { project, simplify, toPath, mainland, ringsBox, type Pt } from "../lib/geo";
 import Face from "./Face.astro";
 
 interface Props {
@@ -50,15 +50,20 @@ const leads = asg.filter((a) => a.role === "Chair" || a.role === "Vice Chair");
 const others = asg.filter((a) => !leads.includes(a));
 
 // A small locator: the place outline with this member's district filled in.
-let thumb: { w: number; h: number; place: string; district: string } | undefined;
+let thumb: { w: number; h: number; place: string; district: string; joined: boolean } | undefined;
 if (district?.boundary_file && place.boundary_file) {
-  const outer = rings(place.boundary_file);
-  const inner = rings(district.boundary_file);
+  // When the place outline is coarser than its district lines (San Francisco's is), draw the place from
+  // all of its districts together so the map is as detailed as the others.
+  const siblings = body ? mainland(districtsOfBody(body).flatMap((d) => rings(d.boundary_file))) : [];
+  const own = mainland(rings(place.boundary_file));
+  const count = (rs: number[][][]) => rs.reduce((n, r) => n + r.length, 0);
+  const outer = siblings.length && count(siblings) > count(own) * 2 ? siblings : own;
+  const inner = outer.length ? mainland(rings(district.boundary_file), ringsBox(outer)) : [];
   if (outer.length && inner.length) {
     const p = project([outer, inner], 132, 4);
     const draw = (rs: number[][][]) =>
-      toPath(rs.map((r) => simplify(r.map(([lon, lat]) => p.point(lon, lat) as Pt), 0.6)).filter((r) => r.length > 2));
-    thumb = { w: p.width, h: p.height, place: draw(outer), district: draw(inner) };
+      toPath(rs.map((r) => simplify(r.map(([lon, lat]) => p.point(lon, lat) as Pt), 0.35)).filter((r) => r.length > 2));
+    thumb = { w: p.width, h: p.height, place: draw(outer), district: draw(inner), joined: outer === siblings };
   }
 }
 const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
@@ -79,7 +84,7 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
     {
       thumb && (
         <svg class="locator" viewBox={`0 0 ${thumb.w} ${thumb.h}`} role="img" aria-label={`${district!.name} within ${place.name}`}>
-          <path d={thumb.place} class="loc-place" />
+          <path d={thumb.place} class:list={["loc-place", { joined: thumb.joined }]} />
           <path d={thumb.district} class="loc-district" />
         </svg>
       )
@@ -253,6 +258,11 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
     fill: var(--line);
     stroke: var(--plat-edge);
     stroke-width: 1;
+  }
+  .loc-place.joined {
+    stroke: var(--line);
+    stroke-width: 0.8;
+    stroke-linejoin: round;
   }
   .loc-district {
     fill: var(--accent);

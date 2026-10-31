@@ -910,5 +910,13 @@
     "publisher": "California Local",
     "url": "https://californialocal.com/localnews/alameda/ca/government/show/46-county-of-santa-clara/department/46-planning-and-development",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-sjmayor-homelessness-32-2026",
+    "kind": "official-website",
+    "title": "San José Reduces Homelessness by 32% in 18 Months",
+    "publisher": "Office of Mayor Matt Mahan",
+    "url": "https://www.sjmayormatt.com/news-room/sanjose-reduces-homelessness-32",
+    "retrieved": "2026-10-31"
   }
 ]

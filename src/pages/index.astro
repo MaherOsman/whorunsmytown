@@ -14,7 +14,7 @@ const election = state && nextElection(state);
   <main>
     <section class="find wrap">
       <h1>Who represents you?</h1>
-      <p class="lede"> "See who really runs your town".</p>
+      <p class="lede">See who runs your town, and how to reach them.</p>
       <form class="locate" data-locate role="search" autocomplete="off">
         <div class="locate-row">
           <label class="search-field" for="where">
@@ -110,13 +110,14 @@ const election = state && nextElection(state);
       const known = district && results.querySelector(`[data-district="${district}"]`);
       results.querySelectorAll("[data-district]").forEach((el) => (el.hidden = !!known && el.dataset.district !== district));
       results.querySelectorAll("[data-if-unknown]").forEach((el) => (el.hidden = !!known));
-      // Lists that end up empty after narrowing say so, or step aside.
-      results.querySelectorAll("[data-empty-for]").forEach((msg) => {
-        const listEl = results.querySelector(msg.dataset.emptyFor);
-        msg.hidden = !listEl || [...listEl.children].some((li) => !li.hidden);
-        if (listEl) listEl.hidden = !msg.hidden;
-      });
-      results.querySelectorAll(".elec.last").forEach((box) => (box.hidden = ![...box.querySelectorAll("li")].some((li) => !li.hidden)));
+      // If narrowing hides everyone with recorded work, say so instead of leaving a blank space.
+      const work = results.querySelector(".work-people");
+      const empty = results.querySelector("[data-work-empty]");
+      if (work && empty) {
+        const any = [...work.children].some((el) => !el.hidden);
+        work.hidden = !any;
+        empty.hidden = any;
+      }
     }
 
     // Elections are written at build time. Hide any that have passed, so the next one steps up.

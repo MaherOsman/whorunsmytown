@@ -1,0 +1,30 @@
+[
+  {
+    "id": "oak-work-keep-the-town-clean",
+    "title": "Keep the Town Clean volunteer cleanups",
+    "summary": "Lee's citywide cleanup effort has brought out more than 10,000 volunteers to clean up Oakland neighborhoods.",
+    "topic": "infrastructure",
+    "body_id": "ca-oakland-city-council",
+    "person_ids": [
+      "barbara-lee"
+    ],
+    "as_of": "2026-06-07",
+    "source_ids": [
+      "src-abc7-lee-reelection-2026"
+    ]
+  },
+  {
+    "id": "oak-work-public-safety",
+    "title": "Bringing down violent crime",
+    "summary": "Lee says homicides in Oakland have fallen to a 58-year low and violent crime has dropped during her term. She has made public safety a top priority for a full term.",
+    "topic": "public-safety",
+    "body_id": "ca-oakland-city-council",
+    "person_ids": [
+      "barbara-lee"
+    ],
+    "as_of": "2026-06-07",
+    "source_ids": [
+      "src-abc7-lee-reelection-2026"
+    ]
+  }
+]
