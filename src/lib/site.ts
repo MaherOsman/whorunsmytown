@@ -4,10 +4,10 @@
 export const PREVIEW = true;
 
 /**
- * Where feedback goes. An email address on the site's own domain keeps a personal inbox private;
- * Cloudflare Email Routing (free) forwards it. A Google Form link works here too.
+ * Where feedback links go: the site's own form, which the Worker (worker/index.js) emails to the inbox
+ * set as FEEDBACK_TO in Cloudflare. Links add ?from=<page> so the message says which page it's about.
  */
-export const FEEDBACK = "mailto:feedback@whorunsmytown.org";
+export const FEEDBACK = "/feedback/";
 
 /**
  * One wayfinding colour per Bay Area county, used for its tag, its page band and its map fill.

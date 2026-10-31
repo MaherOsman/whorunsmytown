@@ -1,8 +1,17 @@
 {
-  // Cloudflare settings: serve the built site in dist/ as static files.
+  // Cloudflare settings: serve the built site in dist/ as static files. The small Worker in
+  // worker/index.js only handles the feedback form (POST /api/feedback) and emails it to the inbox.
   "name": "whorunsmytown",
   "compatibility_date": "2026-10-01",
+  "main": "./worker/index.js",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  // Sends email through Cloudflare Email Routing to a verified destination address. The inbox itself is
+  // the FEEDBACK_TO secret, set in the Cloudflare dashboard so it never appears in this repository.
+  "send_email": [{ "name": "MAILER" }],
+  "vars": {
+    "FEEDBACK_FROM": "feedback-form@whorunsmytown.org"
   }
 }

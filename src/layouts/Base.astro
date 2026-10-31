@@ -149,11 +149,10 @@ const showElection = election && daysAway <= 75;
             try { localStorage.setItem("preview-closed-2", "1"); } catch (e) {}
           });
         }
-        // ---- Feedback emails start with the page they were sent from.
+        // ---- Feedback links carry the page they were sent from, so the message says what to check.
         document.querySelectorAll("[data-feedback]").forEach((a) => {
-          if (!a.href.startsWith("mailto:")) return;
-          const body = `Page: ${location.href}\n\nWhat's wrong or missing:\n`;
-          a.href = `${a.href.split("?")[0]}?subject=${encodeURIComponent("Who Runs My Town feedback")}&body=${encodeURIComponent(body)}`;
+          if (location.pathname.startsWith("/feedback")) return;
+          a.href = `/feedback/?from=${encodeURIComponent(location.pathname + location.search)}`;
         });
         // ---- The countdown is written at build time; correct it to today's date in the browser.
         document.querySelectorAll("[data-countdown]").forEach((el) => {

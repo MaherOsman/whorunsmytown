@@ -1,0 +1,242 @@
+---
+// Feedback form. Every "Report a mistake", "Tell us" and "Send feedback" link comes here, with the page
+// it came from filled in. Messages go to the site's inbox through the Worker in worker/index.js.
+// Name and email are optional, so people can stay anonymous or ask for a reply.
+import Base from "../../layouts/Base.astro";
+---
+
+<Base title="Send feedback" description="Report a mistake or tell us what's missing. You can stay anonymous.">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> / Send feedback
+  </nav>
+  <h1>Send feedback</h1>
+  <p class="intro">
+    Spotted a mistake, or something missing? Tell us and we'll look into it. You can stay anonymous. If you'd like a
+    reply, add your email.
+  </p>
+
+  <div class="fb-done" data-fb-done hidden tabindex="-1">
+    <h2>Thank you. Your message was sent.</h2>
+    <p>We read every message. If you added your email, we'll reply when we've looked into it.</p>
+    <p><a href="/" data-fb-back>Go back to the site</a></p>
+  </div>
+
+  <form class="fb" method="post" action="/api/feedback" data-fb>
+    <fieldset class="fb-topic">
+      <legend>What's this about?</legend>
+      <label><input type="radio" name="topic" value="mistake" checked /> Report a mistake</label>
+      <label><input type="radio" name="topic" value="missing" /> Something is missing</label>
+      <label><input type="radio" name="topic" value="idea" /> Idea or suggestion</label>
+      <label><input type="radio" name="topic" value="other" /> Something else</label>
+    </fieldset>
+
+    <p class="fb-page" data-fb-page hidden>About this page: <a href="/" data-fb-page-link></a></p>
+    <input type="hidden" name="page" value="" data-fb-page-input />
+
+    <label class="fb-label" for="fb-message">Your message</label>
+    <p class="fb-hint" id="fb-message-hint">Tell us what's wrong and, if you know, what it should say. A link to a source helps.</p>
+    <textarea id="fb-message" name="message" rows="8" required minlength="5" maxlength="5000" aria-describedby="fb-message-hint"></textarea>
+
+    <div class="fb-optional">
+      <p class="fb-opt-h">Optional. Leave these blank to stay anonymous.</p>
+      <label class="fb-label" for="fb-name">Your name</label>
+      <input id="fb-name" name="name" type="text" maxlength="100" autocomplete="name" />
+      <label class="fb-label" for="fb-email">Your email, if you'd like a reply</label>
+      <input id="fb-email" name="email" type="email" maxlength="200" autocomplete="email" />
+    </div>
+
+    <!-- Spam traps: hidden from people, filled in by bots. -->
+    <div class="fb-trap" aria-hidden="true">
+      <label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+    </div>
+    <input type="hidden" name="t" value="" data-fb-t />
+
+    <p class="fb-status" role="status" aria-live="polite" data-fb-status></p>
+    <button type="submit" class="btn fb-send">Send message</button>
+    <p class="fb-privacy small muted">
+      We only receive what you type here. We don't collect your IP address or put you on any mailing list.
+    </p>
+  </form>
+</Base>
+
+<script is:inline>
+  (() => {
+    const form = document.querySelector("[data-fb]");
+    const status = form.querySelector("[data-fb-status]");
+    const done = document.querySelector("[data-fb-done]");
+    const params = new URLSearchParams(location.search);
+    form.querySelector("[data-fb-t]").value = String(Date.now());
+
+    // The page they came from, so we know what to check.
+    const from = params.get("from");
+    if (from && from.startsWith("/") && !from.startsWith("//") && !from.startsWith("/feedback")) {
+      form.querySelector("[data-fb-page-input]").value = from;
+      const link = form.querySelector("[data-fb-page-link]");
+      link.href = from;
+      link.textContent = decodeURIComponent(from);
+      form.querySelector("[data-fb-page]").hidden = false;
+      document.querySelector("[data-fb-back]").href = from;
+    }
+
+    const showDone = () => {
+      form.hidden = true;
+      done.hidden = false;
+      done.focus();
+    };
+    // Without JavaScript the form posts normally and comes back here with ?sent=1 or ?error=1.
+    if (params.get("sent")) showDone();
+    if (params.get("error")) { status.textContent = "Your message didn't go through. Please try again."; status.classList.add("bad"); }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const button = form.querySelector(".fb-send");
+      if (form.message.value.trim().length < 5) {
+        status.textContent = "Please write a short message before sending.";
+        status.classList.add("bad");
+        form.message.focus();
+        return;
+      }
+      button.disabled = true;
+      status.classList.remove("bad");
+      status.textContent = "Sending…";
+      try {
+        const r = await fetch(form.action, { method: "POST", body: new FormData(form), headers: { accept: "application/json" } });
+        const data = await r.json().catch(() => ({}));
+        if (!r.ok || !data.ok) throw new Error(data.error || "");
+        status.textContent = "";
+        showDone();
+      } catch (err) {
+        status.textContent = (err && err.message) || "Your message didn't go through. Please try again, or email feedback@whorunsmytown.org.";
+        status.classList.add("bad");
+        button.disabled = false;
+      }
+    });
+  })();
+</script>
+
+<style>
+  .intro {
+    font-size: 1.1rem;
+    max-width: 62ch;
+  }
+  .fb,
+  .fb-done {
+    max-width: 640px;
+    margin-top: 24px;
+  }
+  .fb-done {
+    padding: 18px 20px 6px;
+    border: 2px solid var(--text);
+    border-left: 8px solid var(--signal);
+    border-radius: var(--radius);
+  }
+  .fb-done:focus {
+    outline: none;
+  }
+  .fb-done h2 {
+    margin: 0 0 6px;
+    font-size: 1.3rem;
+  }
+  .fb-topic {
+    border: 0;
+    padding: 0;
+    margin: 0 0 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .fb-topic legend {
+    font-weight: 750;
+    margin-bottom: 8px;
+  }
+  .fb-topic label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 14px 7px;
+    border: 2px solid var(--line-strong);
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  .fb-topic label:has(input:checked) {
+    border-color: var(--text);
+    background: var(--signal-soft);
+  }
+  .fb-topic input {
+    accent-color: var(--text);
+    width: 18px;
+    height: 18px;
+    margin: 0;
+  }
+  .fb-page {
+    margin: 0 0 16px;
+    overflow-wrap: anywhere;
+  }
+  .fb-label {
+    display: block;
+    font-weight: 750;
+    margin: 14px 0 4px;
+  }
+  .fb-hint {
+    margin: 0 0 6px;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .fb textarea,
+  .fb input[type="text"],
+  .fb input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid var(--line-strong);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    line-height: 1.5;
+  }
+  .fb textarea:focus,
+  .fb input:focus {
+    border-color: var(--text);
+    outline: none;
+  }
+  .fb-optional {
+    margin-top: 20px;
+    padding: 4px 16px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .fb-opt-h {
+    margin: 10px 0 0;
+    font-weight: 700;
+  }
+  .fb-trap {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .fb-status {
+    min-height: 1.4em;
+    margin: 16px 0 8px;
+    font-weight: 650;
+  }
+  .fb-status.bad {
+    color: #a1260d;
+  }
+  :global(:root[data-theme="dark"]) .fb-status.bad {
+    color: #ff9b80;
+  }
+  .fb-send {
+    min-height: 48px;
+    padding: 0 22px;
+    font-size: 1rem;
+  }
+  .fb-send:disabled {
+    opacity: 0.6;
+    cursor: wait;
+  }
+  .fb-privacy {
+    margin-top: 10px;
+  }
+</style>
