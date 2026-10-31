@@ -70,5 +70,29 @@
     "publisher": "County of Napa",
     "url": "https://www.napacounty.gov/1384/About-Belia-Ramos",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-help-ca-napa-county-water-san-francisco-bay-regional-water-quality-control",
+    "kind": "official-website",
+    "title": "Report a Problem",
+    "publisher": "State Water Resources Control Board",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-napa-county-renting-fair-housing-napa-valley",
+    "kind": "other",
+    "title": "Fair Housing Napa Valley",
+    "publisher": "Tenants Together",
+    "url": "https://www.tenantstogether.org/node/9484",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-napa-county-zoning-napa-county-planning-building-and-environmental",
+    "kind": "official-website",
+    "title": "Planning, Building & Environmental Services",
+    "publisher": "County of Napa",
+    "url": "https://www.napacounty.gov/Directory.aspx?DID=82",
+    "retrieved": "2026-10-31"
   }
 ]

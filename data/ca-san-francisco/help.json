@@ -1,0 +1,73 @@
+[
+  {
+    "id": "help-ca-san-francisco-water-san-francisco-bay-regional-water-quality-contro",
+    "place_id": "ca-san-francisco",
+    "concern": "water",
+    "scope": "place",
+    "name": "San Francisco Bay Regional Water Quality Control Board",
+    "handles": "Pollution in creeks, storm drains or the Bay, like dumping, strange colors or smells, or dead fish.",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "phone": "510-622-2369",
+    "source_ids": [
+      "src-help-ca-san-francisco-water-san-francisco-bay-regional-water-quality-contro"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-san-francisco-renting-san-francisco-rent-board",
+    "place_id": "ca-san-francisco",
+    "concern": "renting",
+    "scope": "place",
+    "name": "San Francisco Rent Board",
+    "handles": "Counselors explain San Francisco's rent rules, like allowed rent increases and eviction protections. They don't give legal advice.",
+    "url": "https://sf.gov/speak-rent-board-counselor",
+    "phone": "415-252-4600",
+    "source_ids": [
+      "src-help-ca-san-francisco-renting-san-francisco-rent-board"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-san-francisco-water-sfpuc-customer-service",
+    "place_id": "ca-san-francisco",
+    "concern": "water",
+    "scope": "place",
+    "name": "SFPUC Customer Service",
+    "handles": "Water bills and service questions. For a water emergency like a broken main, call 311 any time.",
+    "url": "https://www.sfpuc.gov/about-us/contact-us",
+    "phone": "415-551-3000",
+    "email": "CustomerService@sfwater.org",
+    "source_ids": [
+      "src-help-ca-san-francisco-water-sfpuc-customer-service"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-san-francisco-zoning-san-francisco-planning",
+    "place_id": "ca-san-francisco",
+    "concern": "zoning",
+    "scope": "place",
+    "name": "San Francisco Planning",
+    "handles": "Zoning, what can be built where, and permits. The Permit Center at 49 South Van Ness takes general questions.",
+    "url": "https://www.sfplanning.org/contact-us",
+    "phone": "628-652-7600",
+    "source_ids": [
+      "src-help-ca-san-francisco-zoning-san-francisco-planning"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-san-francisco-general-sf311",
+    "place_id": "ca-san-francisco",
+    "concern": "general",
+    "scope": "place",
+    "name": "SF311",
+    "handles": "Report street problems, trash, graffiti, noise and most other city issues, or ask any city question. Call 311, or 415-701-2311 from outside San Francisco.",
+    "url": "https://www.sf.gov/departments/311-customer-service-center",
+    "phone": "311",
+    "source_ids": [
+      "src-help-ca-san-francisco-general-sf311"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

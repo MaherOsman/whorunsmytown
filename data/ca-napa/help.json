@@ -1,0 +1,43 @@
+[
+  {
+    "id": "help-ca-napa-county-water-san-francisco-bay-regional-water-quality-control",
+    "place_id": "ca-napa-county",
+    "concern": "water",
+    "scope": "county-wide",
+    "name": "San Francisco Bay Regional Water Quality Control Board",
+    "handles": "Pollution in creeks, storm drains or the Bay, like dumping, strange colors or smells, or dead fish.",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "phone": "510-622-2369",
+    "source_ids": [
+      "src-help-ca-napa-county-water-san-francisco-bay-regional-water-quality-control"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-napa-county-renting-fair-housing-napa-valley",
+    "place_id": "ca-napa-county",
+    "concern": "renting",
+    "scope": "county-wide",
+    "name": "Fair Housing Napa Valley",
+    "handles": "Tenant and landlord counseling and mediation, and fair housing complaints, for anyone in Napa County.",
+    "url": "https://tenantstogether.org/resources/greater-napa-valley-fair-housing-center",
+    "phone": "707-224-9720",
+    "source_ids": [
+      "src-help-ca-napa-county-renting-fair-housing-napa-valley"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-napa-county-zoning-napa-county-planning-building-and-environmental",
+    "place_id": "ca-napa-county",
+    "concern": "zoning",
+    "scope": "place",
+    "name": "Napa County Planning, Building and Environmental Services",
+    "handles": "Zoning, permits and code questions for unincorporated Napa County.",
+    "url": "https://www.napacounty.gov/Directory.aspx?DID=82",
+    "source_ids": [
+      "src-help-ca-napa-county-zoning-napa-county-planning-building-and-environmental"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

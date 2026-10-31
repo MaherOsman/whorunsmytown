@@ -134,5 +134,29 @@
     "publisher": "The Ark",
     "url": "https://www.thearknewspaper.com/live/welner-returns-as-tiburon-s-mayor-with-traffic-focus",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-help-ca-marin-county-water-san-francisco-bay-regional-water-quality-control",
+    "kind": "official-website",
+    "title": "Report a Problem",
+    "publisher": "State Water Resources Control Board",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-marin-county-renting-fair-housing-advocates-of-northern-california",
+    "kind": "other",
+    "title": "Fair Housing Advocates of Northern California",
+    "publisher": "Tenants Together",
+    "url": "https://www.tenantstogether.org/node/9475",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-marin-county-zoning-marin-county-planning-division",
+    "kind": "official-website",
+    "title": "What We Do",
+    "publisher": "County of Marin",
+    "url": "https://marincounty.gov/departments/cda/planning",
+    "retrieved": "2026-10-31"
   }
 ]

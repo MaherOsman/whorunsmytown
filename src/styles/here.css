@@ -1,0 +1,521 @@
+/* The home page lookup ("who represents you?") and the results it loads, plus the concern guide,
+   which also appears on city and county pages. Kept in one global file because results are
+   loaded into the page after it opens. */
+
+/* ---------- Home: the lookup ---------- */
+.find {
+  max-width: 760px;
+  padding-top: 56px;
+  padding-bottom: 28px;
+  text-align: center;
+}
+.find h1 {
+  font-size: clamp(2.4rem, 6.5vw, 4.2rem);
+  line-height: 1;
+  margin-bottom: 14px;
+}
+.find .lede {
+  font-size: 1.15rem;
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto 26px;
+}
+.locate {
+  position: relative;
+  text-align: left;
+}
+.locate-row {
+  display: flex;
+  gap: 8px;
+}
+.locate .search-field {
+  flex: 1;
+  border: 3px solid var(--text);
+  padding: 0 16px;
+}
+.locate .search-field svg {
+  width: 24px;
+  height: 24px;
+}
+.locate input {
+  font-size: 1.25rem;
+  padding: 16px 0 13px;
+}
+.locate-go {
+  flex: none;
+  border: 0;
+  border-radius: var(--radius);
+  padding: 0 22px;
+  background: var(--signal);
+  color: var(--on-signal);
+  font-weight: 800;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+.locate-go:hover {
+  filter: brightness(0.95);
+}
+.locate-extra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+.locate-extra .muted b {
+  color: var(--text);
+}
+.linklike {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.locate-me {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.locate-me svg {
+  width: 16px;
+  height: 16px;
+}
+.locate-status {
+  min-height: 1.4em;
+  margin: 10px 0 0;
+  font-weight: 650;
+}
+.locate-status:empty {
+  display: none;
+}
+.locate-status.bad {
+  color: #a1260d;
+}
+:root[data-theme="dark"] .locate-status.bad {
+  color: #ff9b80;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .locate-status.bad {
+    color: #ff9b80;
+  }
+}
+.results {
+  max-width: 1040px;
+  padding-bottom: 56px;
+  scroll-margin-top: 76px;
+}
+.results:empty {
+  display: none;
+}
+.results-loading {
+  padding: 32px 0;
+  text-align: center;
+  color: var(--muted);
+}
+.home-more {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  padding-bottom: 56px;
+  font-weight: 700;
+}
+
+/* ---------- Results for one place ---------- */
+.here {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  animation: here-in 0.3s ease-out both;
+}
+@keyframes here-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .here {
+    animation: none;
+  }
+}
+.here-band {
+  background: var(--county);
+  color: #fff;
+  padding: 20px 24px 16px;
+}
+.here-band .up {
+  margin: 0 0 2px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+.here-band h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+  color: #fff;
+}
+.here-where {
+  margin: 6px 0 0;
+  font-size: 0.95rem;
+}
+.here-where:empty {
+  display: none;
+}
+.here-where button {
+  margin-left: 6px;
+  border: 1px solid rgb(255 255 255 / 0.6);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.12);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 3px 10px 1px;
+  cursor: pointer;
+}
+.here-sec {
+  padding: 24px 24px 8px;
+  border-bottom: 1px solid var(--line);
+}
+.here-sec > h2,
+.here .concerns > h2 {
+  font-size: 1.35rem;
+  margin: 0 0 14px;
+}
+.reps {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 12px;
+}
+.rep {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--county);
+  border-radius: var(--radius);
+  color: var(--text);
+  text-decoration: none;
+}
+.rep:hover {
+  border-color: var(--line-strong);
+  border-left-color: var(--county);
+  background: var(--surface-2);
+}
+.rep-ph {
+  flex: none;
+  width: 84px;
+  height: 104px;
+  border-radius: var(--radius-sm);
+  display: grid;
+  place-items: center;
+  background: var(--surface-2);
+  font-weight: 800;
+  font-size: 1.6rem;
+  overflow: hidden;
+}
+.rep-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.rep-role {
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.rep-name {
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+.rep-how {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.here-note {
+  margin: 14px 0 0;
+  padding: 10px 14px 8px;
+  border-left: 4px solid var(--signal);
+  background: var(--surface-2);
+}
+.here-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 14px 0 12px;
+  font-weight: 700;
+}
+.recent {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+}
+.recent li {
+  display: grid;
+  grid-template-columns: 8.5em 1fr;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.recent li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.recent-when {
+  font-weight: 800;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.recent-who {
+  display: block;
+  font-weight: 800;
+  color: var(--text);
+}
+.recent-title {
+  display: block;
+}
+.recent-text {
+  display: block;
+}
+.recent-src {
+  color: var(--muted);
+}
+.elec {
+  margin-bottom: 18px;
+}
+.elec-when {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin: 0 0 8px;
+}
+.elec-when .up {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--signal);
+  color: var(--on-signal);
+  padding: 3px 8px 1px;
+  border-radius: 3px;
+}
+.elec.last .elec-when .up {
+  background: var(--surface-2);
+  color: var(--muted);
+}
+.elec-count {
+  font-weight: 700;
+}
+.elec-list {
+  margin: 0 0 8px;
+  padding-left: 1.2em;
+}
+.elec-list li {
+  margin: 4px 0;
+}
+
+/* ---------- Concern guide ---------- */
+.concerns {
+  padding: 24px 24px 20px;
+}
+.concern-tabs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  gap: 8px;
+  margin: 14px 0 6px;
+}
+.concern-tabs button {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  padding: 12px 14px 10px;
+  border: 2px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.concern-tabs button span {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.concern-tabs button:hover {
+  border-color: var(--text);
+}
+.concern-tabs button[aria-selected="true"] {
+  border-color: var(--text);
+  background: var(--signal-soft);
+  box-shadow: inset 0 -4px 0 var(--signal);
+}
+.concern-panel {
+  margin-top: 14px;
+}
+.concern-panel h3 {
+  font-size: 1.05rem;
+  margin: 18px 0 8px;
+}
+.help-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.help-card {
+  padding: 14px 16px 12px;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--signal);
+  border-radius: var(--radius);
+}
+.help-card.generic {
+  border-left-color: var(--line-strong);
+}
+.help-name {
+  display: block;
+  font-size: 1.08rem;
+}
+.help-card p {
+  margin: 4px 0 8px;
+}
+.help-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 2px solid var(--text);
+  border-radius: var(--radius-sm);
+  background: var(--text);
+  color: var(--bg);
+  font: inherit;
+  font-weight: 750;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn.quiet {
+  background: transparent;
+  color: var(--text);
+}
+.btn:hover {
+  filter: brightness(1.15);
+}
+.official-contacts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.official-contacts li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+.oc-name {
+  font-weight: 800;
+  color: var(--text);
+}
+.oc-actions {
+  display: inline-flex;
+  gap: 12px;
+  margin-left: auto;
+  font-weight: 700;
+}
+.write {
+  margin-top: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0 16px;
+}
+.write > summary {
+  padding: 12px 0 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.write[open] {
+  padding-bottom: 14px;
+}
+.write label {
+  display: block;
+}
+.write textarea {
+  width: 100%;
+  margin: 4px 0 10px;
+  padding: 10px 12px;
+  border: 2px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.write textarea:focus {
+  border-color: var(--text);
+  outline: none;
+}
+.write-to {
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+/* Place pages show the guide in a plain card. */
+.page > .concerns {
+  margin-top: 32px;
+  padding: 0;
+}
+
+@media (max-width: 640px) {
+  .find {
+    padding-top: 32px;
+  }
+  .locate-row {
+    flex-direction: column;
+  }
+  .locate-go {
+    min-height: 52px;
+  }
+  .here-band,
+  .here-sec,
+  .concerns {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .recent li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .rep-ph {
+    width: 72px;
+    height: 90px;
+  }
+  .oc-actions {
+    margin-left: 0;
+    width: 100%;
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "help-ca-santa-clara-county-water-san-francisco-bay-regional-water-quality-c",
+    "place_id": "ca-santa-clara-county",
+    "concern": "water",
+    "scope": "county-wide",
+    "name": "San Francisco Bay Regional Water Quality Control Board",
+    "handles": "Pollution in creeks, storm drains or the Bay, like dumping, strange colors or smells, or dead fish.",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "phone": "510-622-2369",
+    "source_ids": [
+      "src-help-ca-santa-clara-county-water-san-francisco-bay-regional-water-quality-c"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-san-jose-renting-san-jos-rent-stabilization-program",
+    "place_id": "ca-san-jose",
+    "concern": "renting",
+    "scope": "place",
+    "name": "San José Rent Stabilization Program",
+    "handles": "Evictions, allowed rent increases, tenant and landlord disputes, and the city's rent registry.",
+    "url": "https://sanjoseca.gov/your-government/departments-offices/housing/tenants",
+    "phone": "408-975-4480",
+    "source_ids": [
+      "src-help-ca-san-jose-renting-san-jos-rent-stabilization-program"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-san-jose-general-san-jos-311",
+    "place_id": "ca-san-jose",
+    "concern": "general",
+    "scope": "place",
+    "name": "San José 311",
+    "handles": "Potholes, streetlights, graffiti, illegal dumping and abandoned cars. Report online or in the app.",
+    "url": "https://www.sanjoseca.gov/your-government/departments-offices/customer-service/san-jos-311",
+    "source_ids": [
+      "src-help-ca-san-jose-general-san-jos-311"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-mountain-view-renting-mountain-view-rent-stabilization-division",
+    "place_id": "ca-mountain-view",
+    "concern": "renting",
+    "scope": "place",
+    "name": "Mountain View Rent Stabilization Division",
+    "handles": "Allowed rent increases, eviction protections and petitions under the city's rent law.",
+    "url": "https://www.mountainview.gov/our-city/departments/housing/rent-stabilization/tenants-1477",
+    "phone": "650-903-6136",
+    "email": "mvrent@mountainview.gov",
+    "source_ids": [
+      "src-help-ca-mountain-view-renting-mountain-view-rent-stabilization-division"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-santa-clara-county-renting-project-sentinel",
+    "place_id": "ca-santa-clara-county",
+    "concern": "renting",
+    "scope": "county-wide",
+    "name": "Project Sentinel",
+    "handles": "A nonprofit that helps tenants and landlords with deposits, rent increases, repairs and other rental problems.",
+    "url": "https://www.housing.org/",
+    "phone": "408-720-9888",
+    "source_ids": [
+      "src-help-ca-santa-clara-county-renting-project-sentinel"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-santa-clara-county-water-valley-water",
+    "place_id": "ca-santa-clara-county",
+    "concern": "water",
+    "scope": "county-wide",
+    "name": "Valley Water",
+    "handles": "Blocked or overflowing creeks and creek debris. Flooding in the street is your city's public works department.",
+    "url": "https://www.valleywater.org/floodready/report-creek-blockages-and-local-street-flooding",
+    "phone": "408-630-2378",
+    "source_ids": [
+      "src-help-ca-santa-clara-county-water-valley-water"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

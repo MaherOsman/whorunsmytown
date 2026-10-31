@@ -8,6 +8,7 @@ import OfficialProfile from "../components/OfficialProfile.astro";
 import Face from "../components/Face.astro";
 import MeasureCard from "../components/MeasureCard.astro";
 import Outline from "../components/Outline.astro";
+import ConcernGuide from "../components/ConcernGuide.astro";
 import {
   places, placeSlug, placeUrl, ancestry, childPlaces, bodiesOfPlace, getBody, getSource, governance,
   placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, seatStatus, termEnd, measuresForPlace, localMeasuresFor, getElection, type Place,
@@ -262,6 +263,16 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
         </section>
       );
     })
+  }
+
+  {
+    place.governing_body_id && place.type !== "state" && (
+      <ConcernGuide
+        place={place}
+        supervisors={place.type === "county" && mainGov ? mainGov.members : []}
+        heading={`Need help in ${place.name}?`}
+      />
+    )
   }
 
   {

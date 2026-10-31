@@ -34,6 +34,7 @@ const RECORD_TYPES = {
   "assignments.json": "assignment",
   "measures.json": "measure",
   "work.json": "work-item",
+  "help.json": "help",
 };
 
 const errors = [];
@@ -226,6 +227,14 @@ for (const { record: p, where } of records.person) {
   if (!p.photo) continue;
   checkSources(where, [p.photo.source_id]);
   if (!existsSync(join(root, "public", p.photo.file))) warn(where, `photo public/${p.photo.file} not added yet; initials will show`);
+}
+
+// Help contacts: county-wide entries only make sense on a county
+for (const { record: h, where } of records["help"]) {
+  mustRef(where, "place_id", h.place_id, "place");
+  const place = get(h.place_id, "place");
+  if (h.scope === "county-wide" && place && place.type !== "county") error(where, "only a county can have county-wide help contacts");
+  checkSources(where, h.source_ids);
 }
 
 // Current work: shared by everyone on it

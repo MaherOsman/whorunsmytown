@@ -1,0 +1,116 @@
+[
+  {
+    "id": "help-ca-alameda-county-water-san-francisco-bay-regional-water-quality-contr",
+    "place_id": "ca-alameda-county",
+    "concern": "water",
+    "scope": "county-wide",
+    "name": "San Francisco Bay Regional Water Quality Control Board",
+    "handles": "Pollution in creeks, storm drains or the Bay, like dumping, strange colors or smells, or dead fish.",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "phone": "510-622-2369",
+    "source_ids": [
+      "src-help-ca-alameda-county-water-san-francisco-bay-regional-water-quality-contr"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-oakland-renting-oakland-rent-adjustment-program",
+    "place_id": "ca-oakland",
+    "concern": "renting",
+    "scope": "place",
+    "name": "Oakland Rent Adjustment Program",
+    "handles": "Disputes over rent increases and decreases, plus housing counseling and mediation.",
+    "url": "https://oaklandca.gov/rap",
+    "phone": "510-238-3721",
+    "email": "rap@oaklandca.gov",
+    "source_ids": [
+      "src-help-ca-oakland-renting-oakland-rent-adjustment-program"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-oakland-general-oak-311",
+    "place_id": "ca-oakland",
+    "concern": "general",
+    "scope": "place",
+    "name": "OAK 311",
+    "handles": "Potholes, illegal dumping, graffiti, broken signals, flooding and other street problems. Report online, in the app, or call 311 for urgent issues.",
+    "url": "https://www.oaklandca.gov/My-Household/Report-an-Issue-OAK-311",
+    "phone": "510-615-5566",
+    "source_ids": [
+      "src-help-ca-oakland-general-oak-311"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-berkeley-renting-berkeley-rent-stabilization-board",
+    "place_id": "ca-berkeley",
+    "concern": "renting",
+    "scope": "place",
+    "name": "Berkeley Rent Stabilization Board",
+    "handles": "Counseling for tenants and landlords, rent ceilings, petitions and mediation of disputes.",
+    "url": "https://rentboard.berkeleyca.gov/",
+    "phone": "510-981-7368",
+    "email": "rent@berkeleyca.gov",
+    "source_ids": [
+      "src-help-ca-berkeley-renting-berkeley-rent-stabilization-board"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-berkeley-general-berkeley-311",
+    "place_id": "ca-berkeley",
+    "concern": "general",
+    "scope": "place",
+    "name": "Berkeley 311",
+    "handles": "Potholes, sidewalks, streetlights, graffiti, illegal dumping and missed trash pickup. Report online.",
+    "url": "https://berkeleyca.gov/311",
+    "source_ids": [
+      "src-help-ca-berkeley-general-berkeley-311"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-alameda-renting-alameda-rent-program",
+    "place_id": "ca-alameda",
+    "concern": "renting",
+    "scope": "place",
+    "name": "Alameda Rent Program",
+    "handles": "Questions about rent increases, evictions and the city's rent rules, for tenants and landlords.",
+    "url": "https://alamedarentprogram.org/Contact-Us",
+    "phone": "510-747-7520",
+    "email": "rentprogram@alamedaca.gov",
+    "source_ids": [
+      "src-help-ca-alameda-renting-alameda-rent-program"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-alameda-county-renting-echo-housing",
+    "place_id": "ca-alameda-county",
+    "concern": "renting",
+    "scope": "county-wide",
+    "name": "ECHO Housing",
+    "handles": "Free counseling on tenant and landlord rights, and mediation of housing disputes.",
+    "url": "https://www.echofairhousing.org/tenantlandlord-services.html",
+    "phone": "855-275-3246",
+    "source_ids": [
+      "src-help-ca-alameda-county-renting-echo-housing"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-alameda-county-zoning-alameda-county-planning-department",
+    "place_id": "ca-alameda-county",
+    "concern": "zoning",
+    "scope": "place",
+    "name": "Alameda County Planning Department",
+    "handles": "Zoning and planning permits for unincorporated areas like Castro Valley, San Lorenzo and Ashland.",
+    "url": "https://www.acgov.org/cda/planning/",
+    "phone": "510-670-5400",
+    "source_ids": [
+      "src-help-ca-alameda-county-zoning-alameda-county-planning-department"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

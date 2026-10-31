@@ -742,5 +742,53 @@
     "publisher": "County of Santa Clara",
     "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=17602",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-help-ca-santa-clara-county-water-san-francisco-bay-regional-water-quality-c",
+    "kind": "official-website",
+    "title": "Report a Problem",
+    "publisher": "State Water Resources Control Board",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-san-jose-renting-san-jos-rent-stabilization-program",
+    "kind": "official-website",
+    "title": "Resources for Tenants",
+    "publisher": "City of San José",
+    "url": "https://sanjoseca.gov/your-government/departments-offices/housing/tenants",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-san-jose-general-san-jos-311",
+    "kind": "official-website",
+    "title": "San José 311",
+    "publisher": "City of San José",
+    "url": "https://www.sanjoseca.gov/your-government/departments-offices/customer-service/san-jos-311",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-mountain-view-renting-mountain-view-rent-stabilization-division",
+    "kind": "official-website",
+    "title": "Information for Tenants",
+    "publisher": "City of Mountain View",
+    "url": "https://www.mountainview.gov/our-city/departments/housing/rent-stabilization/tenants-1477",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-santa-clara-county-renting-project-sentinel",
+    "kind": "official-website",
+    "title": "Project Sentinel",
+    "publisher": "City of Santa Clara",
+    "url": "https://santaclaraca.gov/our-city/departments-a-f/community-development/housing-community-services-division/renters/project-sentinel",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-santa-clara-county-water-valley-water",
+    "kind": "other",
+    "title": "Report creek blockages and local street flooding",
+    "publisher": "Valley Water",
+    "url": "https://www.valleywater.org/floodready/report-creek-blockages-and-local-street-flooding",
+    "retrieved": "2026-10-31"
   }
 ]

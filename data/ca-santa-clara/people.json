@@ -141,7 +141,8 @@
     "id": "otto-lee",
     "name": "Otto Lee",
     "official_contact": {
-      "page": "https://d3.santaclaracounty.gov/"
+      "page": "https://d3.santaclaracounty.gov/",
+      "phone": "(408) 299-5030"
     },
     "last_verified": "2026-10-30",
     "photo": {
@@ -238,7 +239,8 @@
     "id": "susan-ellenberg",
     "name": "Susan Ellenberg",
     "official_contact": {
-      "page": "https://d4.santaclaracounty.gov/susan-ellenberg"
+      "page": "https://d4.santaclaracounty.gov/susan-ellenberg",
+      "phone": "(408) 299-5040"
     },
     "photo": {
       "file": "photos/susan-ellenberg.jpg",

@@ -166,5 +166,21 @@
     "publisher": "Sonoma Index-Tribune",
     "url": "https://www.sonomanews.com/2022/09/29/council-candidate-ron-wellander-wants-good-change-for-sonoma",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-help-ca-sonoma-county-water-san-francisco-bay-regional-water-quality-contro",
+    "kind": "official-website",
+    "title": "Report a Problem",
+    "publisher": "State Water Resources Control Board",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-sonoma-county-zoning-permit-sonoma-planning",
+    "kind": "official-website",
+    "title": "Planning Division",
+    "publisher": "County of Sonoma",
+    "url": "https://permitsonoma.org/divisions/planning",
+    "retrieved": "2026-10-31"
   }
 ]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "help-ca-marin-county-water-san-francisco-bay-regional-water-quality-control",
+    "place_id": "ca-marin-county",
+    "concern": "water",
+    "scope": "county-wide",
+    "name": "San Francisco Bay Regional Water Quality Control Board",
+    "handles": "Pollution in creeks, storm drains or the Bay, like dumping, strange colors or smells, or dead fish.",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "phone": "510-622-2369",
+    "source_ids": [
+      "src-help-ca-marin-county-water-san-francisco-bay-regional-water-quality-control"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-marin-county-renting-fair-housing-advocates-of-northern-california",
+    "place_id": "ca-marin-county",
+    "concern": "renting",
+    "scope": "county-wide",
+    "name": "Fair Housing Advocates of Northern California",
+    "handles": "Free fair housing counseling, help with discrimination complaints, and tenant rights workshops.",
+    "url": "https://www.fairhousingnorcal.org/",
+    "phone": "415-457-5025",
+    "source_ids": [
+      "src-help-ca-marin-county-renting-fair-housing-advocates-of-northern-california"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-marin-county-zoning-marin-county-planning-division",
+    "place_id": "ca-marin-county",
+    "concern": "zoning",
+    "scope": "place",
+    "name": "Marin County Planning Division",
+    "handles": "Planning permits, zoning and code complaints for unincorporated Marin.",
+    "url": "https://marincounty.gov/departments/cda/planning",
+    "source_ids": [
+      "src-help-ca-marin-county-zoning-marin-county-planning-division"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

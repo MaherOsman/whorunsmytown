@@ -1,0 +1,58 @@
+[
+  {
+    "id": "help-ca-contra-costa-county-water-san-francisco-bay-regional-water-quality",
+    "place_id": "ca-contra-costa-county",
+    "concern": "water",
+    "scope": "county-wide",
+    "name": "San Francisco Bay Regional Water Quality Control Board",
+    "handles": "Pollution in creeks, storm drains or the Bay, like dumping, strange colors or smells, or dead fish.",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "phone": "510-622-2369",
+    "source_ids": [
+      "src-help-ca-contra-costa-county-water-san-francisco-bay-regional-water-quality"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-richmond-renting-richmond-rent-program",
+    "place_id": "ca-richmond",
+    "concern": "renting",
+    "scope": "place",
+    "name": "Richmond Rent Program",
+    "handles": "Runs the city's rent control and just-cause eviction rules.",
+    "url": "https://richmondca.gov/3434/Richmond-Rent-Board",
+    "phone": "510-620-5552",
+    "source_ids": [
+      "src-help-ca-richmond-renting-richmond-rent-program"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-contra-costa-county-renting-echo-housing",
+    "place_id": "ca-contra-costa-county",
+    "concern": "renting",
+    "scope": "county-wide",
+    "name": "ECHO Housing",
+    "handles": "Free counseling on tenant and landlord rights, and mediation of housing disputes.",
+    "url": "https://www.echofairhousing.org/tenantlandlord-services.html",
+    "phone": "855-275-3246",
+    "source_ids": [
+      "src-help-ca-contra-costa-county-renting-echo-housing"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-contra-costa-county-zoning-contra-costa-county-conservation-and-dev",
+    "place_id": "ca-contra-costa-county",
+    "concern": "zoning",
+    "scope": "place",
+    "name": "Contra Costa County Conservation and Development",
+    "handles": "Zoning and building permits for unincorporated areas, through the Application and Permit Center.",
+    "url": "https://www.contracosta.ca.gov/4712/Contact-Location-Hours",
+    "phone": "925-655-2700",
+    "source_ids": [
+      "src-help-ca-contra-costa-county-zoning-contra-costa-county-conservation-and-dev"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

@@ -302,5 +302,37 @@
     "publisher": "City of Walnut Creek",
     "url": "https://www.walnutcreekca.gov/government/meet-your-government/city-council/kevin-wilk",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-help-ca-contra-costa-county-water-san-francisco-bay-regional-water-quality",
+    "kind": "official-website",
+    "title": "Report a Problem",
+    "publisher": "State Water Resources Control Board",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-richmond-renting-richmond-rent-program",
+    "kind": "official-website",
+    "title": "Richmond Rent Board",
+    "publisher": "City of Richmond",
+    "url": "https://richmondca.gov/3434/Richmond-Rent-Board",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-contra-costa-county-renting-echo-housing",
+    "kind": "other",
+    "title": "Get tenant/landlord counseling and mediation",
+    "publisher": "One Degree",
+    "url": "https://www.1degree.org/opp/get-tenant-landlord-counseling-echo-housing-hayward-ca",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-contra-costa-county-zoning-contra-costa-county-conservation-and-dev",
+    "kind": "official-website",
+    "title": "Contact, Location, and Hours",
+    "publisher": "County of Contra Costa",
+    "url": "https://www.contracosta.ca.gov/4712/Contact-Location-Hours",
+    "retrieved": "2026-10-31"
   }
 ]

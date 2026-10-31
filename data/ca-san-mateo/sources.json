@@ -238,5 +238,37 @@
     "publisher": "Town of Woodside",
     "url": "https://woodsideca.gov/directory.aspx?EID=28",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-help-ca-san-mateo-county-water-san-francisco-bay-regional-water-quality-con",
+    "kind": "official-website",
+    "title": "Report a Problem",
+    "publisher": "State Water Resources Control Board",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-east-palo-alto-renting-east-palo-alto-rent-stabilization-program",
+    "kind": "official-website",
+    "title": "Rent Stabilization Contact Information",
+    "publisher": "City of East Palo Alto",
+    "url": "https://www.cityofepa.org/node/8261",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-san-mateo-county-renting-project-sentinel",
+    "kind": "official-website",
+    "title": "Project Sentinel: landlord/tenant questions",
+    "publisher": "County of San Mateo",
+    "url": "https://smcgov.org/housing/project-sentinel-landlordtenant-questions-county-san-mateo",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-san-mateo-county-zoning-san-mateo-county-planning-and-building",
+    "kind": "official-website",
+    "title": "Planning and Building Department main office",
+    "publisher": "County of San Mateo",
+    "url": "https://www.smcgov.org/planning/location/planning-and-building-department-main-office",
+    "retrieved": "2026-10-31"
   }
 ]

@@ -62,5 +62,29 @@
     "publisher": "County of Solano",
     "url": "https://admin.solanocounty.com/depts/bos/members/mitch_mashburn___district_5.asp",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-help-ca-solano-county-water-san-francisco-bay-regional-water-quality-contro",
+    "kind": "official-website",
+    "title": "Report a Problem",
+    "publisher": "State Water Resources Control Board",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-vallejo-renting-fair-housing-napa-valley",
+    "kind": "other",
+    "title": "Fair Housing Napa Valley",
+    "publisher": "Tenants Together",
+    "url": "https://www.tenantstogether.org/node/9484",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-solano-county-zoning-solano-county-resource-management",
+    "kind": "official-website",
+    "title": "County Department Contact Information",
+    "publisher": "County of Solano",
+    "url": "https://admin.solanocounty.com/contact/departments.asp",
+    "retrieved": "2026-10-31"
   }
 ]

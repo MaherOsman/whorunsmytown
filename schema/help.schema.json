@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/help.schema.json",
+  "title": "Help contact",
+  "description": "Who is most likely to hear and act on a common problem in one place: a renting problem, a water problem, a zoning or building question, or a general complaint. Listed in the order a resident should try them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "place_id", "concern", "scope", "name", "handles", "url", "source_ids", "last_verified"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "place_id": { "$ref": "common.schema.json#/$defs/id" },
+    "concern": { "enum": ["renting", "water", "zoning", "general"] },
+    "scope": {
+      "description": "place: only this place (for a county, its unincorporated areas). county-wide: every city in the county as well, used when nothing more local is on record.",
+      "enum": ["place", "county-wide"]
+    },
+    "name": { "description": "The office or group, e.g. \"Oakland Rent Adjustment Program\".", "type": "string", "minLength": 1 },
+    "handles": { "description": "One plain sentence: what they can help with.", "type": "string", "minLength": 1 },
+    "url": { "$ref": "common.schema.json#/$defs/url" },
+    "phone": { "type": "string" },
+    "email": { "type": "string", "format": "email" },
+    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" },
+    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+  }
+}

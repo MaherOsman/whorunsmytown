@@ -1,0 +1,183 @@
+---
+// The results shown under the home page search for one place (a city, or a county for people who
+// live outside any city). Built as a small HTML fragment per place that the home page loads after
+// someone enters a ZIP code, picks a city or shares their location. Supervisors and anything tied to
+// one are tagged with their district, so the page can show only the right one when it knows.
+export const partial = true;
+import Face from "../../components/Face.astro";
+import ConcernGuide from "../../components/ConcernGuide.astro";
+import {
+  places, placeUrl, personUrl, colorOf, shortName, formatDay, formatMonthDay, today, getSource, getBody, getPlace,
+  type Place,
+} from "../../lib/data";
+import { hereData, howChosen, recentFor, measuresHere, racesHere } from "../../lib/here";
+import { REGISTRARS } from "../../lib/site";
+
+export function getStaticPaths() {
+  return places
+    .filter((p) => (p.type === "city" || p.type === "town" || p.type === "county") && p.governing_body_id)
+    .map((place) => ({ params: { id: place.id }, props: { place } }));
+}
+const { place } = Astro.props as { place: Place };
+const d = hereData(place);
+const { county, city, leader, supervisors, candidates } = d;
+const isSF = county.name === "San Francisco";
+const color = colorOf(place);
+
+const sups = supervisors.filter((m) => !m.seat.district_id || candidates.includes(m.seat.district_id));
+const people = [...(leader ? [leader.person] : []), ...sups.map((m) => m.person)].filter((p, i, a) => a.findIndex((x) => x.id === p.id) === i);
+const recent = recentFor(people, 8);
+const districtOf = new Map(sups.map((m) => [m.person.id, m.seat.district_id ?? ""]));
+
+const next = d.next;
+const last = d.last;
+const daysAway = next ? Math.round((Date.parse(next.date) - Date.parse(today)) / 864e5) : undefined;
+const nextMeasures = next ? measuresHere(place, next) : [];
+const nextRaces = next ? racesHere(place, next) : [];
+const lastMeasures = last ? measuresHere(place, last) : [];
+const lastRaces = last ? racesHere(place, last) : [];
+const registrar = REGISTRARS[county.geoid ?? ""];
+const resultLabel: Record<string, string> = { won: "Won", lost: "Lost", advanced: "Advanced to November", pending: "On the ballot", withdrawn: "Withdrew" };
+const boardId = county.governing_body_id;
+const supDistrict = (seat: { body_id: string; district_id: string | null }) => (seat.body_id === boardId ? seat.district_id ?? undefined : undefined);
+const src = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined).slice(0, 1);
+const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `Unincorporated ${county.name}`;
+---
+
+<article class="here" style={`--county:${color}`} data-here={place.id} data-candidates={candidates.join(" ")}>
+  <header class="here-band">
+    <p class="up">{city ? "Your city and county" : isSF ? "Your city and county" : "You live outside any city"}</p>
+    <h2>{where}</h2>
+    <p class="here-where" data-here-where></p>
+  </header>
+
+  <section class="here-sec">
+    <h2>Who represents you</h2>
+    <div class="reps">
+      {
+        leader && (
+          <a class="rep" href={personUrl(leader.person)}>
+            <Face person={leader.person} class="rep-ph" eager />
+            <span class="rep-txt">
+              <span class="rep-role">{leader.role?.title === "Mayor" || leader.seat.title === "Mayor" ? "Mayor" : leader.role?.title ?? leader.seat.title}{!city && !isSF ? `, ${county.name}` : city ? `, ${city.name}` : ""}</span>
+              <span class="rep-name">{leader.person.name}</span>
+              <span class="rep-how">{howChosen(leader, place)}</span>
+            </span>
+          </a>
+        )
+      }
+      {
+        sups.map((m) => (
+          <a class="rep" href={personUrl(m.person)} data-district={m.seat.district_id ?? undefined}>
+            <Face person={m.person} class="rep-ph" eager />
+            <span class="rep-txt">
+              <span class="rep-role">{isSF ? "Supervisor" : "County supervisor"}, {m.seat.title.replace(/^Supervisor, /, "")}</span>
+              <span class="rep-name">{m.person.name}</span>
+              <span class="rep-how">{isSF ? "Represents your neighborhood on the Board of Supervisors" : `Represents your area on the ${county.name} board`}</span>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+    {
+      sups.length > 1 && (
+        <p class="here-note" data-if-unknown>
+          {city ? `${city.name} is split between ${sups.length} supervisor districts, so your supervisor depends on your street.` : `Your supervisor depends on where in ${shortName(county)} you live.`}{" "}
+          <button type="button" class="linklike" data-use-location>Use my location</button> to narrow it to one.
+        </p>
+      )
+    }
+    <p class="here-more">
+      <a href={placeUrl(place)}>Everyone on the {getBody(place.governing_body_id!)?.name ?? "council"}</a>
+      {city && <a href={placeUrl(county)}>The {county.name} board</a>}
+    </p>
+  </section>
+
+  <section class="here-sec">
+    <h2>What they've done recently</h2>
+    {
+      recent.length === 0 ? (
+        <p class="muted">Nothing recorded yet for {where}. We add recent work as we find it in public sources.</p>
+      ) : (
+        <>
+        <ul class="recent">
+          {recent.map((r) => (
+            <li data-district={districtOf.get(r.person.id) || undefined}>
+              <span class="recent-when">{r.when}</span>
+              <span>
+                <a class="recent-who" href={personUrl(r.person)}>{r.person.name}</a>
+                {r.title && <strong class="recent-title">{r.title}</strong>}
+                <span class="recent-text">{r.text}</span>
+                {src(r.source_ids).map((s) => <a class="small recent-src" href={s!.url}>Source: {s!.publisher}</a>)}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <p class="muted" data-empty-for=".recent" hidden>Nothing recorded yet for your officials. We add recent work as we find it in public sources.</p>
+        </>
+      )
+    }
+  </section>
+
+  <section class="here-sec">
+    <h2>Elections that affect you</h2>
+    {
+      next && (
+        <div class="elec next">
+          <p class="elec-when">
+            <span class="up">Next</span>
+            <strong>{formatDay(next.date)}</strong>
+            {daysAway !== undefined && daysAway >= 0 && <span class="elec-count" data-countdown data-date={next.date}>{daysAway === 0 ? "today" : daysAway === 1 ? "tomorrow" : `in ${daysAway} days`}</span>}
+          </p>
+          <ul class="elec-list">
+            {nextRaces.map((r) => (
+              <li data-district={supDistrict(r.seat)}>
+                <strong>{getPlace(getBody(r.seat.body_id)!.place_id)!.name}, {r.seat.title}</strong>
+                <span class="muted"> {r.entries.map((e) => e.person.name).join(" vs. ")}</span>
+              </li>
+            ))}
+            {nextMeasures.map((m) => (
+              <li>
+                <strong>Measure {m.number}: {m.title}</strong>
+                <span class="muted"> {m.jurisdiction}</span>
+              </li>
+            ))}
+            <li>
+              <a href={`/elections/${next.id}/`}>Statewide propositions and every race we track</a>
+            </li>
+          </ul>
+          {registrar && (
+            <p class="small">
+              Your exact ballot, including school and special districts, is on your sample ballot from the <a href={registrar.url}>{registrar.name}</a>.
+            </p>
+          )}
+        </div>
+      )
+    }
+    {
+      last && (lastRaces.length > 0 || lastMeasures.length > 0) && (
+        <div class="elec last">
+          <p class="elec-when"><span class="up">Recently</span> <strong>{formatDay(last.date)}</strong></p>
+          <ul class="elec-list">
+            {lastRaces.map((r) => (
+              <li data-district={supDistrict(r.seat)}>
+                <strong>{r.seat.title}</strong>
+                <span class="muted"> {r.entries.map((e) => `${e.person.name}: ${resultLabel[e.result] ?? e.result}${e.pct !== undefined ? ` (${e.pct}%)` : ""}`).join("; ")}</span>
+              </li>
+            ))}
+            {lastMeasures.map((m) => (
+              <li><strong>Measure {m.number}: {m.title}</strong> <span class="muted">{m.result === "passed" ? "Passed" : m.result === "failed" ? "Failed" : "Result pending"}</span></li>
+            ))}
+          </ul>
+        </div>
+      )
+    }
+    {
+      last && lastRaces.length === 0 && lastMeasures.length === 0 && (
+        <p class="muted small">Local results from the {formatMonthDay(last.date)} election aren't on record yet for {where}. See the <a href={`/elections/${last.id}/`}>election page</a>.</p>
+      )
+    }
+  </section>
+
+  <ConcernGuide place={place} supervisors={sups} />
+</article>

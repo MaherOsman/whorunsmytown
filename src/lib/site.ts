@@ -26,3 +26,16 @@ export const COUNTY_COLORS: Record<string, string> = {
   "06097": "#6E4B3A", // Sonoma
 };
 export const NEUTRAL_COLOR = "#4A4F56";
+
+/** Each county's elections office, where residents find their exact sample ballot. Keyed by county GEOID. */
+export const REGISTRARS: Record<string, { name: string; url: string }> = {
+  "06001": { name: "Alameda County Registrar of Voters", url: "https://acvote.alamedacountyca.gov/" },
+  "06013": { name: "Contra Costa County Elections", url: "https://www.contracostavote.gov/" },
+  "06041": { name: "Marin County Elections Department", url: "https://www.marincounty.gov/departments/elections" },
+  "06055": { name: "Napa County Election Division", url: "https://www.napacounty.gov/396" },
+  "06075": { name: "San Francisco Department of Elections", url: "https://www.sf.gov/departments--department-elections" },
+  "06081": { name: "San Mateo County Elections", url: "https://smcacre.gov/elections" },
+  "06085": { name: "Santa Clara County Registrar of Voters", url: "https://vote.santaclaracounty.gov/" },
+  "06095": { name: "Solano County Registrar of Voters", url: "https://www.solanocounty.com/elections" },
+  "06097": { name: "Sonoma County Registrar of Voters", url: "https://sonomacounty.gov/administrative-support-and-fiscal-services/registrar-of-voters" },
+};

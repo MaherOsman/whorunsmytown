@@ -254,5 +254,45 @@
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Carmen_Chu",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-help-ca-san-francisco-water-san-francisco-bay-regional-water-quality-contro",
+    "kind": "official-website",
+    "title": "Report a Problem",
+    "publisher": "State Water Resources Control Board",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-san-francisco-renting-san-francisco-rent-board",
+    "kind": "official-website",
+    "title": "Speak with a Rent Board counselor",
+    "publisher": "San Francisco Rent Board",
+    "url": "https://sf.gov/speak-rent-board-counselor",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-san-francisco-water-sfpuc-customer-service",
+    "kind": "official-website",
+    "title": "Contact us",
+    "publisher": "San Francisco Public Utilities Commission",
+    "url": "https://www.sfpuc.gov/about-us/contact-us",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-san-francisco-zoning-san-francisco-planning",
+    "kind": "official-website",
+    "title": "Contact us",
+    "publisher": "San Francisco Planning",
+    "url": "https://www.sfplanning.org/contact-us",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-san-francisco-general-sf311",
+    "kind": "official-website",
+    "title": "311 Customer Service Center",
+    "publisher": "San Francisco 311",
+    "url": "https://www.sf.gov/departments/311-customer-service-center",
+    "retrieved": "2026-10-31"
   }
 ]

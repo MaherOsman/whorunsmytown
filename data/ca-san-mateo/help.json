@@ -1,0 +1,61 @@
+[
+  {
+    "id": "help-ca-san-mateo-county-water-san-francisco-bay-regional-water-quality-con",
+    "place_id": "ca-san-mateo-county",
+    "concern": "water",
+    "scope": "county-wide",
+    "name": "San Francisco Bay Regional Water Quality Control Board",
+    "handles": "Pollution in creeks, storm drains or the Bay, like dumping, strange colors or smells, or dead fish.",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "phone": "510-622-2369",
+    "source_ids": [
+      "src-help-ca-san-mateo-county-water-san-francisco-bay-regional-water-quality-con"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-east-palo-alto-renting-east-palo-alto-rent-stabilization-program",
+    "place_id": "ca-east-palo-alto",
+    "concern": "renting",
+    "scope": "place",
+    "name": "East Palo Alto Rent Stabilization Program",
+    "handles": "Runs the city's rent stabilization and just-cause eviction rules.",
+    "url": "https://www.cityofepa.org/node/8261",
+    "phone": "650-853-3157",
+    "email": "rentprogram@cityofepa.org",
+    "source_ids": [
+      "src-help-ca-east-palo-alto-renting-east-palo-alto-rent-stabilization-program"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-san-mateo-county-renting-project-sentinel",
+    "place_id": "ca-san-mateo-county",
+    "concern": "renting",
+    "scope": "county-wide",
+    "name": "Project Sentinel",
+    "handles": "Free help for tenants and landlords with repairs, deposits, privacy and disputes, funded by the county.",
+    "url": "https://www.housing.org/",
+    "phone": "650-321-6291",
+    "email": "info@housing.org",
+    "source_ids": [
+      "src-help-ca-san-mateo-county-renting-project-sentinel"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-san-mateo-county-zoning-san-mateo-county-planning-and-building",
+    "place_id": "ca-san-mateo-county",
+    "concern": "zoning",
+    "scope": "place",
+    "name": "San Mateo County Planning and Building",
+    "handles": "Zoning, building permits and code complaints in unincorporated areas like North Fair Oaks and the Coastside.",
+    "url": "https://www.smcgov.org/planning",
+    "phone": "650-363-1827",
+    "email": "plngbldg@smcgov.org",
+    "source_ids": [
+      "src-help-ca-san-mateo-county-zoning-san-mateo-county-planning-and-building"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

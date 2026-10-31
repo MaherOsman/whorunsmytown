@@ -1,0 +1,44 @@
+[
+  {
+    "id": "help-ca-solano-county-water-san-francisco-bay-regional-water-quality-contro",
+    "place_id": "ca-solano-county",
+    "concern": "water",
+    "scope": "county-wide",
+    "name": "San Francisco Bay Regional Water Quality Control Board",
+    "handles": "Pollution in creeks, storm drains or the Bay, like dumping, strange colors or smells, or dead fish.",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "phone": "510-622-2369",
+    "source_ids": [
+      "src-help-ca-solano-county-water-san-francisco-bay-regional-water-quality-contro"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-vallejo-renting-fair-housing-napa-valley",
+    "place_id": "ca-vallejo",
+    "concern": "renting",
+    "scope": "place",
+    "name": "Fair Housing Napa Valley",
+    "handles": "Tenant and landlord counseling and mediation, and fair housing complaints. Serves Vallejo as well as Napa County.",
+    "url": "https://tenantstogether.org/resources/greater-napa-valley-fair-housing-center",
+    "phone": "707-224-9720",
+    "source_ids": [
+      "src-help-ca-vallejo-renting-fair-housing-napa-valley"
+    ],
+    "last_verified": "2026-10-31"
+  },
+  {
+    "id": "help-ca-solano-county-zoning-solano-county-resource-management",
+    "place_id": "ca-solano-county",
+    "concern": "zoning",
+    "scope": "place",
+    "name": "Solano County Resource Management",
+    "handles": "Planning, zoning and building in unincorporated Solano County.",
+    "url": "https://admin.solanocounty.com/contact/departments.asp",
+    "phone": "707-784-6765",
+    "source_ids": [
+      "src-help-ca-solano-county-zoning-solano-county-resource-management"
+    ],
+    "last_verified": "2026-10-31"
+  }
+]

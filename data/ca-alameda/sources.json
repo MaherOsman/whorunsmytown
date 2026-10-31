@@ -182,5 +182,69 @@
     "publisher": "City of Piedmont",
     "url": "https://piedmont.ca.gov/government/city_council/meet_your_councilmembers/betsy-smegal-andersen",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-help-ca-alameda-county-water-san-francisco-bay-regional-water-quality-contr",
+    "kind": "official-website",
+    "title": "Report a Problem",
+    "publisher": "State Water Resources Control Board",
+    "url": "https://www.waterboards.ca.gov/rwqcb2/report_problem.html",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-oakland-renting-oakland-rent-adjustment-program",
+    "kind": "official-website",
+    "title": "Rent Adjustment Program",
+    "publisher": "City of Oakland",
+    "url": "https://oaklandca.gov/rap",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-oakland-general-oak-311",
+    "kind": "official-website",
+    "title": "Report an Issue (OAK 311)",
+    "publisher": "City of Oakland",
+    "url": "https://www.oaklandca.gov/My-Household/Report-an-Issue-OAK-311",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-berkeley-renting-berkeley-rent-stabilization-board",
+    "kind": "other",
+    "title": "Rent Stabilization Board",
+    "publisher": "211 Alameda County",
+    "url": "https://211alamedacounty.org/resources/rent-stabilization-board-38906617/",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-berkeley-general-berkeley-311",
+    "kind": "official-website",
+    "title": "Berkeley 311",
+    "publisher": "City of Berkeley",
+    "url": "https://berkeleyca.gov/311",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-alameda-renting-alameda-rent-program",
+    "kind": "official-website",
+    "title": "Contact us",
+    "publisher": "City of Alameda",
+    "url": "https://alamedarentprogram.org/Contact-Us",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-alameda-county-renting-echo-housing",
+    "kind": "other",
+    "title": "Get tenant/landlord counseling and mediation",
+    "publisher": "One Degree",
+    "url": "https://www.1degree.org/opp/get-tenant-landlord-counseling-echo-housing-hayward-ca",
+    "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-help-ca-alameda-county-zoning-alameda-county-planning-department",
+    "kind": "official-website",
+    "title": "Contact us",
+    "publisher": "County of Alameda",
+    "url": "https://alamedacountyca.gov/cda/aboutus.htm",
+    "retrieved": "2026-10-31"
   }
 ]

@@ -1,10 +1,11 @@
 ---
 // The frame around every page: the charcoal bar (menu, name, search, election countdown),
-// the menu drawer that reaches every county and city in two taps, and the footer.
+// a short menu of the site's main sections, and the footer.
 import "../styles/global.css";
+import "../styles/here.css";
 import Search from "../components/Search.astro";
 import { PREVIEW, FEEDBACK } from "../lib/site";
-import { coveredCounties, childPlaces, placeUrl, colorOf, shortName, getPlace, nextElection, today, formatMonthDay } from "../lib/data";
+import { getPlace, nextElection, today, formatMonthDay } from "../lib/data";
 
 interface Props {
   title: string;
@@ -17,7 +18,6 @@ interface Props {
 const { title, description = "Get to know the people who run your town.", bare = false, color } = Astro.props;
 const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My Town`;
 
-const counties = coveredCounties();
 const state = getPlace("ca");
 const election = state && nextElection(state);
 const daysAway = election ? Math.round((Date.parse(election.date) - Date.parse(today)) / 864e5) : Infinity;
@@ -96,30 +96,14 @@ const showElection = election && daysAway <= 75;
       </div>
       <div class="menu-search"><Search id="menu-search" /></div>
       <div class="menu-body">
-        <p class="menu-label">Counties</p>
-        {
-          counties.map((c) => {
-            const towns = childPlaces(c);
-            return (
-              <details class="menu-county" style={`--c:${colorOf(c)}`}>
-                <summary>
-                  <span class="tag" aria-hidden="true" />
-                  {shortName(c)}
-                  <span class="count">{towns.length ? `${towns.length} ${towns.length === 1 ? "city" : "cities"}` : "City and county"}</span>
-                  <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
-                </summary>
-                <div class="menu-cities">
-                  <a class="overview" href={placeUrl(c)}>{c.name === "San Francisco" ? "San Francisco" : `${c.name} overview`}</a>
-                  {towns.map((t) => <a href={placeUrl(t)}>{t.name}</a>)}
-                </div>
-              </details>
-            );
-          })
-        }
+        <ul class="menu-main">
+          <li><a href="/"><strong>Find your officials</strong><span>Enter your ZIP code or city</span></a></li>
+          <li><a href="/map/"><strong>Map</strong><span>Explore every county and city</span></a></li>
+          {election && <li><a href={`/elections/${election.id}/`}><strong>The {formatMonthDay(election.date)} election</strong><span>Races and what's on the ballot</span></a></li>}
+          <li><a href="/propositions/"><strong>Ballot measures</strong><span>State and local measures, explained</span></a></li>
+          <li><a href="/elections/"><strong>Past elections</strong><span>Results from earlier elections</span></a></li>
+        </ul>
         <div class="menu-links">
-          {election && <a href={`/elections/${election.id}/`}>The {formatMonthDay(election.date)} election</a>}
-          <a href="/propositions/">Ballot measures</a>
-          <a href="/elections/">Past elections</a>
           <a href={FEEDBACK} data-feedback>Report a mistake</a>
         </div>
       </div>
@@ -142,6 +126,8 @@ const showElection = election && daysAway <= 75;
     <footer class="site-footer">
       <div class="wrap">
         <nav class="footer-links" aria-label="More">
+          <a href="/">Find your officials</a>
+          <a href="/map/">Map</a>
           <a href="/propositions/">Ballot measures</a>
           <a href="/elections/">Election archive</a>
           <a href={FEEDBACK} data-feedback>Send feedback</a>
@@ -191,18 +177,73 @@ const showElection = election && daysAway <= 75;
           scrim.hidden = !open;
           document.body.classList.toggle("menu-open", open);
           opener.setAttribute("aria-expanded", String(open));
-          if (open) {
-            // Open the current county so its cities are one tap away.
-            const here = location.pathname;
-            panel.querySelectorAll(".menu-county").forEach((d) => {
-              if ([...d.querySelectorAll("a")].some((a) => here.startsWith(new URL(a.href).pathname))) d.open = true;
-            });
-            setTimeout(() => panel.querySelector("input")?.focus(), 60);
-          } else opener.focus();
+          if (open) setTimeout(() => panel.querySelector("input")?.focus(), 60);
+          else opener.focus();
         };
         opener.addEventListener("click", () => setMenu(true));
         document.querySelectorAll("[data-menu-close]").forEach((b) => b.addEventListener("click", () => setMenu(false)));
         document.addEventListener("keydown", (e) => { if (e.key === "Escape" && panel.classList.contains("open")) setMenu(false); });
+
+        // ---- Concern guide ("What's your concern?"): works for guides already on the page and for
+        //      ones loaded later into the home page results, so it listens at the document level.
+        const templateFor = (guide, panel, name) => {
+          const where = guide.dataset.placeName || "my area";
+          const zip = document.body.dataset.zip;
+          return `Hello${name ? ` ${name}` : ""},\n\nI live in ${where}${zip ? ` (ZIP ${zip})` : ""} and I'm writing about ${panel.dataset.subject}.\n\nWhat happened:\n[Describe the problem, where it is, and when it started.]\n\nWhat I'm asking for:\n[What you would like them to do.]\n\nThank you,\n[Your name]\n[Your street or cross streets, if you want to share it]`;
+        };
+        const openWriter = (panel, to, name) => {
+          const guide = panel.closest("[data-concerns]");
+          const box = panel.querySelector("details.write");
+          const area = box.querySelector("[data-write-body]");
+          box.open = true;
+          box.dataset.to = to || "";
+          box.dataset.name = name || "";
+          if (!area.value || area.dataset.auto === "1") { area.value = templateFor(guide, panel, name); area.dataset.auto = "1"; }
+          const hint = box.querySelector("[data-write-hint]");
+          hint.textContent = to ? `To: ${name} (${to})` : "Tip: use an Email button above to choose who it goes to.";
+          hint.classList.toggle("write-to", !!to);
+          return box;
+        };
+        document.addEventListener("click", (e) => {
+          const tab = e.target.closest("[data-concern]");
+          if (tab) {
+            const guide = tab.closest("[data-concerns]");
+            guide.querySelectorAll("[data-concern]").forEach((b) => b.setAttribute("aria-selected", String(b === tab)));
+            guide.querySelectorAll("[data-panel-concern]").forEach((p) => (p.hidden = p.dataset.panelConcern !== tab.dataset.concern));
+            return;
+          }
+          const to = e.target.closest("[data-write-to]");
+          if (to) {
+            e.preventDefault();
+            const box = openWriter(to.closest("[data-panel-concern]"), to.dataset.writeTo, to.dataset.writeName);
+            box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            return;
+          }
+          const send = e.target.closest("[data-write-send]");
+          if (send) {
+            const box = send.closest("details.write");
+            const panel = send.closest("[data-panel-concern]");
+            const guide = send.closest("[data-concerns]");
+            const subject = `About ${panel.dataset.subject} in ${guide.dataset.placeName}`;
+            send.href = `mailto:${box.dataset.to || ""}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(box.querySelector("[data-write-body]").value)}`;
+            return;
+          }
+          const copy = e.target.closest("[data-write-copy]");
+          if (copy) {
+            const text = copy.closest("details.write").querySelector("[data-write-body]").value;
+            navigator.clipboard?.writeText(text).then(() => { copy.textContent = "Copied"; setTimeout(() => (copy.textContent = "Copy message"), 1800); });
+            return;
+          }
+          // "Use my location" outside the home page goes to the home page lookup.
+          if (e.target.closest("[data-use-location]") && !document.querySelector("[data-locate]")) location.href = "/?locate=1";
+        });
+        document.addEventListener("toggle", (e) => {
+          const box = e.target;
+          if (!(box instanceof HTMLDetailsElement) || !box.classList.contains("write") || !box.open) return;
+          const area = box.querySelector("[data-write-body]");
+          if (!area.value) { area.value = templateFor(box.closest("[data-concerns]"), box.closest("[data-panel-concern]"), box.dataset.name); area.dataset.auto = "1"; }
+        }, true);
+        document.addEventListener("input", (e) => { if (e.target.matches?.("[data-write-body]")) e.target.dataset.auto = "0"; });
 
         // ---- Search: every box shares one index, fetched the first time someone types.
         let index = null, loading = null;

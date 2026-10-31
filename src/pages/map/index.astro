@@ -1,0 +1,775 @@
+---
+// The map page, for exploring: the Bay Area map. (The home page answers "who represents me?";
+// this page is for browsing.) Select a county and it zooms in: its supervisors appear beside the map with their
+//    photos, and hovering one lights up the district they represent (where we have district maps).
+//    Its cities appear too; hovering one shows its mayor.
+// Phones skip the map: the search and the county tags do the same job in less space.
+import Base from "../../layouts/Base.astro";
+import Face from "../../components/Face.astro";
+import { project, simplify, boxOf, frame, labelPoint, toPath, type Pt } from "../../lib/geo";
+import {
+  coveredCounties, childPlaces, placeUrl, personUrl, colorOf, shortName, getBody, governance, leadTitle,
+  districtsOfBody, shapes, rings, getPlace, nextElection, today, formatDay, formatStart, type Place, type Member,
+} from "../../lib/data";
+
+const counties = coveredCounties();
+const contextFile = counties.find((c) => c.map_context_file)?.map_context_file;
+const context = shapes(contextFile);
+const coveredGeo = new Set(counties.map((c) => c.geoid));
+
+// ---------- Who governs each county, and each city's leader ----------
+const leaderOf = (p: Place): Member | undefined => {
+  if (!p.governing_body_id) return undefined;
+  const g = governance(getBody(p.governing_body_id)!);
+  return g.members.find((m) => m.presiding) ?? g.executives.find((m) => m.seat.title === "Mayor") ?? g.members[0];
+};
+const info = counties.map((c) => {
+  const body = getBody(c.governing_body_id!)!;
+  const g = governance(body);
+  const towns = childPlaces(c).map((t) => ({ place: t, leader: leaderOf(t) }));
+  const mayor = g.executives.find((m) => m.seat.title === "Mayor");
+  return { county: c, body, members: g.members, execs: g.executives.filter((m) => m !== mayor), mayor, towns };
+});
+
+// ---------- One projection for every layer ----------
+const W = 1000;
+const countyShapes = context.map((s) => ({ ...s, covered: !!s.geoid && coveredGeo.has(s.geoid) }));
+const cityShapes = info.flatMap((i) => i.towns.filter((t) => t.place.boundary_file).map((t) => ({ county: i.county, town: t, rings: rings(t.place.boundary_file) })));
+const districtShapes = info.flatMap((i) =>
+  districtsOfBody(i.body).filter((d) => d.boundary_file).map((d) => ({ county: i.county, district: d, rings: rings(d.boundary_file) })),
+);
+const proj = project([...countyShapes, ...cityShapes, ...districtShapes].map((s) => s.rings), W);
+const shape = (rs: number[][][], tol = 0.3) => {
+  const xy = rs.map((r) => r.map(([lon, lat]) => proj.point(lon, lat) as Pt)).map((r) => simplify(r, tol)).filter((r) => r.length > 3);
+  return { d: toPath(xy), xy };
+};
+const largest = (xy: Pt[][]) => xy.reduce((a, r) => (boxOf(r).w * boxOf(r).h > boxOf(a).w * boxOf(a).h ? r : a), xy[0]);
+
+const countyPaths = countyShapes.map((c) => {
+  const s = shape(c.rings, 0.15);
+  const place = counties.find((p) => p.geoid === c.geoid);
+  return { ...c, ...s, place, label: labelPoint(largest(s.xy)), color: place ? colorOf(place) : undefined };
+});
+const cityPaths = cityShapes.map((c) => ({ ...c, ...shape(c.rings, 0.25) }));
+const districtPaths = districtShapes.map((c) => ({ ...c, ...shape(c.rings, 0.25) }));
+
+const ASPECT = 1.05;
+const vb = (b: { x: number; y: number; w: number; h: number }) => [b.x, b.y, b.w, b.h].map((v) => v.toFixed(1)).join(" ");
+const bayXY = countyPaths.filter((c) => c.covered).flatMap((c) => c.xy.flat());
+const regionBox = frame(boxOf(bayXY), ASPECT, 0.04);
+// Frame each county on its main land: tiny far-off islands (the Farallones) would shrink the zoom.
+const area = (r: Pt[]) => boxOf(r).w * boxOf(r).h;
+const mainland = (xy: Pt[][]) => {
+  const big = Math.max(...xy.map(area));
+  return xy.filter((r) => area(r) > big * 0.02).flat();
+};
+const countyBox = Object.fromEntries(countyPaths.filter((c) => c.place).map((c) => [c.place!.id, vb(frame(boxOf(mainland(c.xy)), ASPECT, 0.06))]));
+// Small counties get a bigger label offset so names don't sit on top of each other.
+const labelNudge: Record<string, [number, number]> = { "06075": [-14, 4], "06041": [-10, -6] };
+
+const state = getPlace("ca");
+const election = state && nextElection(state);
+const daysAway = election ? Math.round((Date.parse(election.date) - Date.parse(today)) / 864e5) : undefined;
+const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
+---
+
+<Base title="Map" description="Explore the Bay Area's counties and cities on a map and see who governs each one." bare>
+  <main class="home">
+    <section class="map-intro wrap">
+      <h1>Map of the Bay Area</h1>
+      <p class="muted">Select a county to zoom in and see its supervisors and cities. Select a city to open its page.</p>
+    </section>
+
+    <section class="atlas" aria-labelledby="atlas-title">
+      <div class="wrap atlas-grid">
+        <div class="map-col">
+          <h2 id="atlas-title" class="sr-only">Map of the Bay Area</h2>
+          <div class="map-box">
+            <svg
+              class="bay-map"
+              viewBox={vb(regionBox)}
+              data-region={vb(regionBox)}
+              role="img"
+              aria-label={`Map of the ${counties.length} Bay Area counties. Select a county to see who governs it.`}
+            >
+              <g class="ground">
+                {countyPaths.filter((c) => !c.covered).map((c) => <path d={c.d} />)}
+              </g>
+              <g class="counties">
+                {countyPaths.filter((c) => c.covered && c.place).map((c) => (
+                  <path d={c.d} class="county" data-county={c.place!.id} style={`--c:${c.color}`} tabindex="-1">
+                    <title>{c.place!.name}</title>
+                  </path>
+                ))}
+              </g>
+              <g class="cities">
+                {cityPaths.map((c) => (
+                  <path
+                    d={c.d}
+                    class="city"
+                    data-in={c.county.id}
+                    data-place={c.town.place.id}
+                    data-tip={c.town.place.name}
+                    data-sub={c.town.leader ? `${leadTitle(c.town.leader)} ${c.town.leader.person.name}` : ""}
+                    data-href={placeUrl(c.town.place)}
+                  />
+                ))}
+              </g>
+              <g class="districts">
+                {districtPaths.map((d) => <path d={d.d} class="district" data-in={d.county.id} data-district={d.district.id} />)}
+              </g>
+              <g class="labels" aria-hidden="true">
+                {countyPaths.filter((c) => c.covered && c.place).map((c) => {
+                  const [dx, dy] = labelNudge[c.geoid ?? ""] ?? [0, 0];
+                  return (
+                    <text x={(c.label[0] + dx).toFixed(1)} y={(c.label[1] + dy).toFixed(1)} data-label={c.place!.id} text-anchor={c.geoid === "06075" ? "end" : "middle"} class:list={{ out: c.geoid === "06075" }}>
+                      {shortName(c.place!)}
+                    </text>
+                  );
+                })}
+              </g>
+            </svg>
+            <div class="map-tip" role="status" hidden></div>
+            <button type="button" class="map-back" data-back hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 6-6 6 6 6"></path></svg>
+              All of the Bay Area
+            </button>
+          </div>
+          <p class="map-note muted small">County and city outlines from the U.S. Census Bureau. Select a county to zoom in.</p>
+        </div>
+
+        <aside class="panel-col">
+          <section class="cpanel" data-panel="region">
+            <h2 class="panel-h">The Bay Area</h2>
+            <dl class="panel-facts">
+              <div><dt>Counties</dt><dd>{counties.length}</dd></div>
+              <div><dt>Cities and towns</dt><dd>{totalTowns}</dd></div>
+              {election && daysAway !== undefined && daysAway >= 0 && (
+                <div><dt>Next election</dt><dd>{formatDay(election.date).replace(/^\w+, /, "")} <span class="soon" data-countdown data-date={election.date}>in {daysAway} days</span></dd></div>
+              )}
+            </dl>
+            <p class="muted">Each county is run by an elected board of supervisors. Choose one to see who sits on it.</p>
+            <ul class="region-list">
+              {info.map((i) => (
+                <li>
+                  <a href={placeUrl(i.county)} data-pick={i.county.id} style={`--c:${colorOf(i.county)}`}>
+                    <span class="tag" aria-hidden="true" />
+                    <span class="nm">{shortName(i.county)}</span>
+                    <span class="muted">{i.members.length} supervisors{i.towns.length ? `, ${i.towns.length} cities` : ""}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          {info.map((i) => (
+            <section class="cpanel" data-panel={i.county.id} style={`--county:${colorOf(i.county)}`} hidden>
+              <div class="band">
+                <span class="up">{i.county.name === "San Francisco" ? "City and county" : "County"}</span>
+                <h2 class="panel-h"><a href={placeUrl(i.county)}>{i.county.name}</a></h2>
+              </div>
+              <dl class="panel-facts">
+                <div><dt>Who decides</dt><dd>{i.mayor ? `Mayor and ${i.members.length} supervisors` : `${i.members.length} supervisors`}</dd></div>
+                {i.towns.length > 0 && <div><dt>Cities</dt><dd>{i.towns.length}</dd></div>}
+                {i.execs[0] && <div><dt>{i.execs[0].seat.title}</dt><dd><a href={personUrl(i.execs[0].person)}>{i.execs[0].person.name}</a></dd></div>}
+              </dl>
+
+              {i.mayor && (
+                <a class="lead-row" href={personUrl(i.mayor.person)}>
+                  <Face person={i.mayor.person} class="lead-ph" />
+                  <span><span class="nm">{i.mayor.person.name}</span><span class="muted">Mayor, elected citywide</span></span>
+                </a>
+              )}
+
+              <h3 class="panel-sub">{i.body.name.replace(`${i.county.name} `, "")}</h3>
+              <ul class="sups">
+                {i.members.map((m) => (
+                  <li>
+                    <a href={personUrl(m.person)} data-district={m.seat.district_id ?? ""} data-in={i.county.id}>
+                      <Face person={m.person} class="sup-ph" />
+                      <span class="nm">{m.person.name}</span>
+                      <span class="seat">{m.seat.title.replace("Supervisor, ", "")}</span>
+                      {m.role && <span class="chip lead">{m.role.title}</span>}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              {districtPaths.some((d) => d.county.id === i.county.id) ? (
+                <p class="muted small hint">Hover a supervisor to see the district they represent.</p>
+              ) : (
+                <p class="muted small hint">District maps for {shortName(i.county)} are coming.{i.towns.length > 0 ? " Hover a city on the map to see its mayor." : ""}</p>
+              )}
+
+              <a class="open-page" href={placeUrl(i.county)}>Open the {i.county.name === "San Francisco" ? "San Francisco" : i.county.name} page</a>
+              <p class="muted small">As of {formatStart({ start_date: today, start_date_estimated: true })}. Every name links to its sources.</p>
+            </section>
+          ))}
+        </aside>
+
+        <aside class="towns-col" aria-label="Cities in the selected county">
+          {info.filter((i) => i.towns.length > 0).map((i) => (
+            <section class="tpanel" data-towns={i.county.id} style={`--county:${colorOf(i.county)}`} hidden>
+              <h3 class="tpanel-h">Cities and their mayors</h3>
+              <p class="muted small">{i.towns.length} in {i.county.name}. Hover one to find it on the map.</p>
+              <ul class="towns">
+                {i.towns.map((t) => (
+                  <li>
+                    <a href={placeUrl(t.place)} data-place={t.place.id}>
+                      <span class="nm">{t.place.name}</span>
+                      <span class="muted">{t.leader?.person.name ?? "Not yet added"}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </aside>
+      </div>
+    </section>
+  </main>
+</Base>
+
+<script is:inline define:vars={{ boxes: countyBox }}>
+  (() => {
+    const svg = document.querySelector(".bay-map");
+    if (!svg) return;
+    const region = svg.dataset.region.split(" ").map(Number);
+    const tip = document.querySelector(".map-tip");
+    const back = document.querySelector("[data-back]");
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let current = region.slice(), anim = 0, selected = null;
+
+    // Glide the view between the region and a county.
+    const glide = (to) => {
+      cancelAnimationFrame(anim);
+      const from = current.slice(), t0 = performance.now(), dur = reduce ? 0 : 520;
+      const step = (now) => {
+        const k = dur ? Math.min(1, (now - t0) / dur) : 1;
+        const e = 1 - Math.pow(1 - k, 3);
+        current = from.map((v, i) => v + (to[i] - v) * e);
+        svg.setAttribute("viewBox", current.join(" "));
+        if (k < 1) anim = requestAnimationFrame(step);
+      };
+      anim = requestAnimationFrame(step);
+    };
+    const panels = document.querySelectorAll("[data-panel]");
+    const select = (id, push = true) => {
+      selected = id;
+      panels.forEach((p) => (p.hidden = p.dataset.panel !== (id ?? "region")));
+      document.querySelectorAll("[data-towns]").forEach((t) => (t.hidden = t.dataset.towns !== id));
+      document.querySelector(".atlas").classList.toggle("picked", !!id && !!document.querySelector(`[data-towns="${id}"]`));
+      svg.classList.toggle("zoomed", !!id);
+      svg.querySelectorAll(".county").forEach((c) => c.classList.toggle("on", c.dataset.county === id));
+      svg.querySelectorAll("[data-in]").forEach((el) => el.classList.toggle("show", el.dataset.in === id));
+      back.hidden = !id;
+      glide(id ? boxes[id].split(" ").map(Number) : region);
+      if (push) try { history.replaceState(null, "", id ? `#${id.replace(/^ca-/, "")}` : location.pathname); } catch (e) {}
+    };
+
+    // Counties: click to zoom in (or open the page when already zoomed into it).
+    svg.querySelectorAll(".county").forEach((c) => {
+      c.addEventListener("click", () => (selected === c.dataset.county ? null : select(c.dataset.county)));
+    });
+    // The list beside the map and the county tags above it pick a county too. On phones the tags
+    // simply open the county page, since there is no map.
+    document.querySelectorAll("[data-pick]").forEach((b) => {
+      b.addEventListener("click", (e) => {
+        if (matchMedia("(max-width: 860px)").matches) return;
+        e.preventDefault();
+        select(b.dataset.pick);
+        document.querySelector(".atlas")?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      });
+    });
+    back.addEventListener("click", () => select(null));
+
+    // Tooltip for cities and counties.
+    const box = svg.parentElement;
+    const showTip = (e, title, sub) => {
+      tip.innerHTML = `<strong>${title}</strong>${sub ? `<span>${sub}</span>` : ""}`;
+      tip.hidden = false;
+      const r = box.getBoundingClientRect();
+      tip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`;
+      tip.style.top = `${e.clientY - r.top + 14}px`;
+    };
+    svg.addEventListener("mousemove", (e) => {
+      const city = e.target.closest(".city.show");
+      const county = e.target.closest(".county");
+      if (city) showTip(e, city.dataset.tip, city.dataset.sub);
+      else if (county && !selected) showTip(e, county.querySelector("title").textContent, "Select to zoom in");
+      else tip.hidden = true;
+    });
+    svg.addEventListener("mouseleave", () => (tip.hidden = true));
+    svg.addEventListener("click", (e) => {
+      const city = e.target.closest(".city.show");
+      if (city) location.href = city.dataset.href;
+    });
+
+    // Supervisors and districts light each other up; cities in the list light up on the map.
+    const light = (sel, on) => svg.querySelectorAll(sel).forEach((p) => p.classList.toggle("lit", on));
+    document.querySelectorAll(".sups a[data-district]").forEach((a) => {
+      const id = a.dataset.district;
+      if (!id) return;
+      a.addEventListener("mouseenter", () => light(`[data-district="${id}"]`, true));
+      a.addEventListener("mouseleave", () => light(`[data-district="${id}"]`, false));
+      a.addEventListener("focus", () => light(`[data-district="${id}"]`, true));
+      a.addEventListener("blur", () => light(`[data-district="${id}"]`, false));
+    });
+    svg.querySelectorAll(".district").forEach((d) => {
+      const tile = () => document.querySelector(`.sups a[data-district="${d.dataset.district}"]`);
+      d.addEventListener("mouseenter", () => { d.classList.add("lit"); tile()?.classList.add("lit"); });
+      d.addEventListener("mouseleave", () => { d.classList.remove("lit"); tile()?.classList.remove("lit"); });
+    });
+    document.querySelectorAll(".towns a[data-place]").forEach((a) => {
+      const sel = `.city[data-place="${a.dataset.place}"]`;
+      a.addEventListener("mouseenter", () => light(sel, true));
+      a.addEventListener("mouseleave", () => light(sel, false));
+    });
+
+    // Open straight into a county when the address names one (#santa-clara-county).
+    const fromHash = location.hash.slice(1);
+    const start = fromHash && boxes[`ca-${fromHash}`] ? `ca-${fromHash}` : null;
+    if (start) select(start, false);
+  })();
+</script>
+
+<style>
+  .home {
+    padding-bottom: 8px;
+  }
+  .map-intro {
+    max-width: 1720px;
+    padding-top: 28px;
+    padding-bottom: 18px;
+  }
+  .map-intro h1 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    margin-bottom: 4px;
+  }
+  .map-intro p {
+    margin: 0;
+  }
+  /* ---------- Map and panel ---------- */
+  .atlas {
+    background: var(--surface-2);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 36px 0 44px;
+    scroll-margin-top: 64px;
+  }
+  /* The map section uses the full width of large screens. Running text elsewhere stays narrow
+     for easy reading; a map and lists you scan side by side gain from more room. */
+  .atlas .wrap {
+    max-width: 1720px;
+  }
+  .atlas-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr) 0fr;
+    column-gap: 28px;
+    align-items: start;
+    transition: grid-template-columns 0.38s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .atlas.picked .atlas-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(380px, 0.78fr) minmax(280px, 0.5fr);
+  }
+  .map-col {
+    position: sticky;
+    top: 80px;
+  }
+  .towns-col {
+    min-width: 0;
+    overflow: hidden;
+  }
+  .tpanel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 6px solid var(--county);
+    border-radius: var(--radius);
+    padding: 18px 20px 14px;
+    animation: slide-in 0.38s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  @keyframes slide-in {
+    from {
+      opacity: 0;
+      transform: translateX(-28px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .tpanel-h {
+    margin: 0 0 4px;
+    font-size: 1.15rem;
+  }
+  /* Between tablet and wide desktop there is no room for a third column: the cities sit under the board. */
+  @media (max-width: 1399px) {
+    .atlas-grid,
+    .atlas.picked .atlas-grid {
+      grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
+      transition: none;
+    }
+    .towns-col {
+      grid-column: 2;
+      margin-top: 16px;
+      overflow: visible;
+    }
+  }
+  .map-box {
+    position: relative;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .bay-map {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.05;
+  }
+  .bay-map path {
+    vector-effect: non-scaling-stroke;
+  }
+  .bay-map .ground path {
+    fill: var(--ground);
+    stroke: var(--ground-line);
+    stroke-width: 1.2;
+  }
+  .bay-map .county {
+    fill: var(--c);
+    fill-opacity: 0.82;
+    stroke: var(--bg);
+    stroke-width: 2;
+    stroke-linejoin: round;
+    cursor: pointer;
+    transition: fill-opacity 0.15s;
+  }
+  .bay-map .county:hover {
+    fill-opacity: 1;
+  }
+  .bay-map.zoomed .county {
+    fill-opacity: 0.12;
+    stroke: var(--line-strong);
+    stroke-width: 1;
+  }
+  .bay-map.zoomed .county.on {
+    fill-opacity: 0.16;
+    stroke: var(--c);
+    stroke-width: 2.5;
+  }
+  .bay-map .city,
+  .bay-map .district {
+    display: none;
+  }
+  .bay-map .city.show {
+    display: inline;
+    fill: var(--surface);
+    stroke: var(--text);
+    stroke-width: 1;
+    stroke-linejoin: round;
+    cursor: pointer;
+  }
+  .bay-map .city.show:hover,
+  .bay-map .city.show.lit {
+    fill: var(--signal);
+  }
+  .bay-map .district.show {
+    display: inline;
+    fill: transparent;
+    stroke: transparent;
+    stroke-width: 2.5;
+    pointer-events: visibleFill;
+  }
+  .bay-map .district.show.lit {
+    fill: color-mix(in srgb, var(--signal) 45%, transparent);
+    stroke: var(--text);
+  }
+  .bay-map .labels text {
+    font-family: var(--font);
+    font-weight: 800;
+    font-size: 15px;
+    fill: #fff;
+    pointer-events: none;
+    paint-order: stroke;
+    stroke: rgb(0 0 0 / 0.25);
+    stroke-width: 3px;
+  }
+  .bay-map .labels text.out {
+    fill: var(--text);
+    stroke: var(--bg);
+    stroke-width: 4px;
+  }
+  .bay-map.zoomed .labels {
+    display: none;
+  }
+  .map-tip {
+    position: absolute;
+    z-index: 3;
+    max-width: 220px;
+    padding: 8px 10px 6px;
+    background: var(--ink);
+    color: var(--on-ink);
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    line-height: 1.3;
+    pointer-events: none;
+  }
+  .map-tip :global(strong) {
+    display: block;
+  }
+  .map-tip :global(span) {
+    color: #c9ccd1;
+  }
+  .map-back {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 9px 14px 7px 10px;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: var(--ink);
+    color: var(--on-ink);
+    font-weight: 750;
+    cursor: pointer;
+  }
+  .map-back svg {
+    width: 18px;
+    height: 18px;
+    margin-top: -2px;
+  }
+  .map-note {
+    margin: 10px 2px 0;
+  }
+
+  .cpanel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px 22px 18px;
+  }
+  .panel-h {
+    margin: 0;
+    font-size: 1.9rem;
+  }
+  .panel-h a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .panel-h a:hover {
+    text-decoration: underline;
+  }
+  .band {
+    margin: -22px -22px 0;
+    padding: 18px 22px 16px;
+    background: var(--county);
+    color: #fff;
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
+  .band .up {
+    font-weight: 700;
+    font-size: 0.9rem;
+    opacity: 0.9;
+  }
+  .panel-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    margin: 16px 0;
+  }
+  .panel-facts dt {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .panel-facts dd {
+    margin: 0;
+    font-weight: 800;
+    font-size: 1.1rem;
+  }
+  .panel-facts dd a {
+    color: inherit;
+  }
+  .soon {
+    display: inline-block;
+    background: var(--signal);
+    color: var(--on-signal);
+    font-size: 0.8rem;
+    padding: 3px 7px 1px;
+    border-radius: 3px;
+    margin-left: 4px;
+  }
+  .region-list,
+  .sups,
+  .towns {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .region-list a {
+    color: var(--text);
+    text-decoration: none;
+    width: 100%;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 12px 6px 10px;
+    border: 0;
+    border-top: 1px solid var(--line);
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+  }
+  .region-list a:hover {
+    background: var(--surface-2);
+  }
+  .region-list .tag {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+    background: var(--c);
+    align-self: center;
+    margin-top: -2px;
+  }
+  .region-list .nm {
+    font-weight: 800;
+    font-size: 1.05rem;
+  }
+  .region-list .muted {
+    margin-left: auto;
+    font-size: 0.9rem;
+  }
+  .panel-sub {
+    margin: 20px 0 10px;
+    font-size: 1.05rem;
+  }
+  .lead-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    color: var(--text);
+    text-decoration: none;
+  }
+  .lead-row .nm {
+    display: block;
+    font-weight: 800;
+    font-size: 1.15rem;
+  }
+  .lead-row :global(.lead-ph) {
+    width: 56px;
+    height: 70px;
+    border-radius: var(--radius-sm);
+    display: grid;
+    place-items: center;
+    background: var(--accent-soft);
+    font-weight: 800;
+  }
+  .sups {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+    gap: 10px;
+  }
+  .sups a {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 6px;
+    border-radius: var(--radius);
+    color: var(--text);
+    text-decoration: none;
+    border: 2px solid transparent;
+  }
+  .sups a:hover,
+  .sups a:focus-visible,
+  .sups a.lit {
+    border-color: var(--signal);
+    background: var(--signal-soft);
+  }
+  .sups :global(.sup-ph) {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius-sm);
+    display: grid;
+    place-items: center;
+    background: var(--accent-soft);
+    font-weight: 800;
+    font-size: 1.4rem;
+    margin-bottom: 6px;
+  }
+  .sups .nm {
+    font-weight: 800;
+    font-size: 0.95rem;
+    line-height: 1.2;
+  }
+  .sups .seat {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .sups .chip {
+    align-self: flex-start;
+    margin-top: 4px;
+    font-size: 0.72rem;
+  }
+  .hint {
+    margin: 10px 0 0;
+  }
+  .towns {
+    border-top: 1px solid var(--line);
+    margin-top: 10px;
+  }
+  .towns a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 9px 4px 7px;
+    border-bottom: 1px solid var(--line);
+    color: var(--text);
+    text-decoration: none;
+  }
+  .towns a:hover {
+    background: var(--signal-soft);
+  }
+  .towns .nm {
+    font-weight: 750;
+  }
+  .towns .muted {
+    font-size: 0.88rem;
+    text-align: right;
+  }
+  .open-page {
+    display: inline-flex;
+    margin: 18px 0 10px;
+    padding: 12px 16px 10px;
+    background: var(--ink);
+    color: var(--on-ink);
+    border-radius: var(--radius-sm);
+    font-weight: 800;
+    text-decoration: none;
+  }
+  .open-page:hover {
+    background: #000;
+  }
+  @media (max-width: 860px) {
+    .map-intro {
+      padding-top: 20px;
+    }
+    .atlas {
+      padding: 24px 0 28px;
+    }
+    .atlas-grid,
+    .atlas.picked .atlas-grid {
+      display: block;
+    }
+    .map-col,
+    .towns-col,
+    .cpanel:not([data-panel="region"]) {
+      display: none;
+    }
+  }
+</style>
