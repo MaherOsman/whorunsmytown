@@ -1,0 +1,38 @@
+---
+// Small superscript numbers that point to the numbered Sources list at the bottom of the page.
+interface Props {
+  n: number[];
+}
+const { n } = Astro.props;
+---
+
+{
+  n.length > 0 && (
+    <sup class="cite">
+      {n.map((x, i) => (
+        <>
+          {i > 0 && ","}
+          <a href={`#source-${x}`} aria-label={`Source ${x}`}>{x}</a>
+        </>
+      ))}
+    </sup>
+  )
+}
+
+<style>
+  .cite {
+    font-size: 0.7em;
+    font-weight: 700;
+    margin-left: 2px;
+    line-height: 0;
+  }
+  .cite a {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 0 1px;
+  }
+  .cite a:hover {
+    color: var(--text);
+    text-decoration: underline;
+  }
+</style>

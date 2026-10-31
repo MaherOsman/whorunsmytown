@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whorunsmytown.org/schema/work-item.schema.json",
+  "title": "Work item",
+  "description": "Something officials are working on right now, such as a proposal, program or plan before their board. One record is shared by everyone working on it, so each of their pages shows the same item in the same words.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "summary", "topic", "body_id", "person_ids", "as_of", "source_ids"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "title": { "description": "A few plain words, e.g. \"More child care centers in South County\".", "type": "string", "minLength": 1, "maxLength": 90 },
+    "summary": { "description": "One or two plain sentences: what it is and where it stands.", "type": "string", "minLength": 1 },
+    "topic": { "$ref": "common.schema.json#/$defs/topic" },
+    "body_id": { "description": "The council or board where this work is happening.", "$ref": "common.schema.json#/$defs/id" },
+    "person_ids": {
+      "description": "Everyone leading or co-sponsoring it. Each of their pages shows this item.",
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/id" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "as_of": { "description": "The date the sources last showed this as current. Items older than six months stop showing.", "$ref": "common.schema.json#/$defs/date" },
+    "source_ids": { "$ref": "common.schema.json#/$defs/sourceIds" }
+  }
+}

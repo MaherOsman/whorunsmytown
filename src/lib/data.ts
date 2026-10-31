@@ -31,6 +31,9 @@ export interface Person {
   };
 }
 export interface SourcedText { text: string; source_ids: Id[] }
+export interface WorkItem {
+  id: Id; title: string; summary: string; topic: string; body_id: Id; person_ids: Id[]; as_of: string; source_ids: Id[];
+}
 export interface Term {
   id: Id; person_id: Id; seat_id: Id; start_date: string; end_date: string | null;
   how: "elected" | "appointed"; party: string | null; source_ids: Id[];
@@ -110,6 +113,7 @@ export const elections = load<Election>("elections.json");
 export const candidacies = load<Candidacy>("candidacies.json");
 export const assignments = load<Assignment>("assignments.json");
 export const measures = load<Measure>("measures.json");
+export const workItems = load<WorkItem>("work.json");
 
 const index = <T extends { id: Id }>(list: T[]) => new Map(list.map((r) => [r.id, r]));
 const placeById = index(places);
@@ -131,6 +135,13 @@ export const getElection = (id: Id) => electionById.get(id);
 // ---------- Dates ----------
 // "Today" is the day the site was built. Rebuild the site to move it forward.
 export const today = new Date().toISOString().slice(0, 10);
+/** What a person is working on now: shared work items they are on, seen in sources within the last six months. */
+export function workOf(person: Person) {
+  const cutoff = new Date(Date.parse(today) - 183 * 864e5).toISOString().slice(0, 10);
+  return workItems
+    .filter((w) => w.person_ids.includes(person.id) && w.as_of >= cutoff)
+    .sort((a, b) => b.as_of.localeCompare(a.as_of));
+}
 const covers = (span: { start_date: string; end_date: string | null }, date: string) =>
   span.start_date <= date && (span.end_date === null || date < span.end_date);
 

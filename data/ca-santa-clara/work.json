@@ -1,0 +1,45 @@
+[
+  {
+    "id": "scc-work-south-county-child-care",
+    "title": "New child care centers in South County",
+    "summary": "A county program to open more child care centers, with planned partners Morgan Hill Unified School District and Gavilan College. The new centers have not opened yet.",
+    "topic": "schools",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "person_ids": [
+      "sylvia-arenas",
+      "susan-ellenberg"
+    ],
+    "as_of": "2026-05-04",
+    "source_ids": [
+      "src-bio-mht-arenas-2026"
+    ]
+  },
+  {
+    "id": "scc-work-holsclaw-detention-center",
+    "title": "Fighting a planned federal detention center in South County",
+    "summary": "Federal records point to plans for a detention center on Holsclaw Road near Gilroy. The land is not zoned for it, and county lawyers have said they will fight it with help from the state Attorney General.",
+    "topic": "governance",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "person_ids": [
+      "sylvia-arenas"
+    ],
+    "as_of": "2026-05-14",
+    "source_ids": [
+      "src-spotlight-holsclaw-detention-2026"
+    ]
+  },
+  {
+    "id": "scc-work-voting-rights-2026",
+    "title": "Protecting local voting rights",
+    "summary": "Asked county lawyers and staff for a resolution responding to the Supreme Court's Voting Rights Act ruling, a plan to get more residents involved in civic life, and options to support two state voting bills, SB 1164 and SB 1360.",
+    "topic": "governance",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "person_ids": [
+      "sylvia-arenas"
+    ],
+    "as_of": "2026-08-25",
+    "source_ids": [
+      "src-agenda-scc-bos-2026-08-25"
+    ]
+  }
+]

@@ -33,6 +33,7 @@ const RECORD_TYPES = {
   "candidacies.json": "candidacy",
   "assignments.json": "assignment",
   "measures.json": "measure",
+  "work.json": "work-item",
 };
 
 const errors = [];
@@ -225,6 +226,13 @@ for (const { record: p, where } of records.person) {
   if (!p.photo) continue;
   checkSources(where, [p.photo.source_id]);
   if (!existsSync(join(root, "public", p.photo.file))) warn(where, `photo public/${p.photo.file} not added yet; initials will show`);
+}
+
+// Current work: shared by everyone on it
+for (const { record: w, where } of records["work-item"]) {
+  mustRef(where, "body_id", w.body_id, "body");
+  for (const id of w.person_ids) mustRef(where, "person_ids", id, "person");
+  checkSources(where, w.source_ids);
 }
 
 // Terms

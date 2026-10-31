@@ -4,9 +4,10 @@
 import Base from "../../layouts/Base.astro";
 import Face from "../../components/Face.astro";
 import PhotoCredit from "../../components/PhotoCredit.astro";
+import Cite from "../../components/Cite.astro";
 import {
   people, officesOf, statementsOf, votesOf, getSource, placeUrl, initials, formatDate, formatYear, colorOf,
-  topicLabel, contextLabel, candidaciesOf, seatStatus, type Person,
+  topicLabel, contextLabel, candidaciesOf, seatStatus, workOf, getPerson, personUrl, getBody, type Person,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -21,7 +22,6 @@ const said = statementsOf(person);
 const ran = candidaciesOf(person.id);
 const statusOf = (o: (typeof offices)[number]) => seatStatus(o.seat, person);
 const did = votesOf(person);
-const src = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined);
 const resultLabel: Record<string, string> = {
   won: "Won",
   lost: "Did not advance",
@@ -38,6 +38,27 @@ const about = [
 const supports = bio.supports ?? [];
 const groups = bio.groups ?? [];
 const actions = [...(bio.notable_actions ?? [])].sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
+const work = workOf(person).map((w) => ({
+  ...w,
+  others: w.person_ids.filter((id) => id !== person.id).map((id) => getPerson(id)).filter((x) => x !== undefined),
+  body: getBody(w.body_id),
+}));
+const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const monthYear = (d: string) => `${months[Number(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}`;
+
+// Every source on the page is numbered once, in the order it first appears, and listed at the bottom.
+const order: string[] = [];
+const note = (ids: string[]) => ids.forEach((id) => !order.includes(id) && getSource(id) && order.push(id));
+about.forEach((a) => a.part && note(a.part.source_ids));
+work.forEach((w) => note(w.source_ids));
+supports.forEach((x) => note(x.source_ids));
+groups.forEach((x) => note(x.source_ids));
+actions.forEach((x) => note(x.source_ids));
+ran.forEach((r) => note(r.candidacy.source_ids));
+said.forEach((x) => note(x.source_ids));
+did.forEach((r) => note(r.item.source_ids));
+const cite = (ids: string[]) => [...new Set(ids.map((id) => order.indexOf(id) + 1).filter((n) => n > 0))].sort((a, b) => a - b);
+const pageSources = order.map((id) => getSource(id)!);
 const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abstained", absent: "Absent", recused: "Recused" };
 ---
 
@@ -75,7 +96,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
             <dt>{label}</dt>
             {part ? (
               <dd>
-                {part.text} {src(part.source_ids).slice(0, 2).map((x) => <a class="small" href={x.url}>Source</a>)}
+                {part.text}<Cite n={cite(part.source_ids)} />
               </dd>
             ) : (
               <dd class="muted todo">Not added yet.</dd>
@@ -86,19 +107,55 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     </dl>
   </section>
 
+  {
+    work.length > 0 && (
+      <section id="work">
+        <h2>Currently working on</h2>
+        <ul class="topic-list">
+          {work.map((w) => (
+            <li class="card">
+              <span class="chip topic">{topicLabel(w.topic)}</span>
+              <div>
+                <p class="work-title">{w.title}</p>
+                <p>
+                  {w.summary}<Cite n={cite(w.source_ids)} />
+                </p>
+                <p class="muted small">
+                  {w.others.length > 0 && (
+                    <>
+                      Also on this:{" "}
+                      {w.others.map((o, i) => (
+                        <>
+                          {i > 0 && ", "}
+                          <a href={personUrl(o!)}>{o!.name}</a>
+                        </>
+                      ))}
+                      .{" "}
+                    </>
+                  )}
+                  {w.body && <>{w.body.name}, </>}as of {monthYear(w.as_of)}.
+                </p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
   <section id="supports">
     <h2>What they support</h2>
-    <p class="muted small">From their own campaign materials, public statements and official record. Every line links to where it came from.</p>
+    <p class="muted small">From their own campaign materials, public statements and official record.</p>
     {
       supports.length === 0 ? (
         <p class="card muted todo">Not added yet.</p>
       ) : (
-        <ul class="supports">
+        <ul class="topic-list">
           {supports.map((x) => (
             <li class="card">
-              <span class="chip">{topicLabel(x.topic)}</span>
+              <span class="chip topic">{topicLabel(x.topic)}</span>
               <p>
-                {x.summary} {src(x.source_ids).slice(0, 2).map((y) => <a class="small" href={y.url}>Source</a>)}
+                {x.summary}<Cite n={cite(x.source_ids)} />
               </p>
             </li>
           ))}
@@ -113,7 +170,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
             {groups.map((g) => (
               <li>
                 <strong>{g.name}</strong>
-                {g.role && <span class="muted">, {g.role}</span>} {src(g.source_ids).slice(0, 1).map((x) => <a class="small" href={x.url}>Source</a>)}
+                {g.role && <span class="muted">, {g.role}</span>}<Cite n={cite(g.source_ids)} />
               </li>
             ))}
           </ul>
@@ -129,7 +186,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
               <li>
                 {a.year && <span class="year">{a.year}</span>}
                 <span>
-                  {a.summary} {src(a.source_ids).slice(0, 2).map((x) => <a class="small" href={x.url}>Source</a>)}
+                  {a.summary}<Cite n={cite(a.source_ids)} />
                 </span>
               </li>
             ))}
@@ -163,8 +220,8 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
                       ? ", unopposed"
                       : r.candidacy.vote_percent !== undefined
                         ? ` with ${r.candidacy.vote_percent}% (${r.candidacy.votes?.toLocaleString("en-US")} votes)`
-                        : ""}{" "}
-                    {r.candidacy.source_ids.map((id) => getSource(id)).filter(Boolean).slice(0, 1).map((x) => <a href={x!.url}>Source</a>)}
+                        : ""}
+                    <Cite n={cite(r.candidacy.source_ids)} />
                   </td>
                 </tr>
               ))}
@@ -185,8 +242,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
           <span class="chip">{topicLabel(s.topic)}</span>
           <blockquote>“{s.quote}”</blockquote>
           <figcaption class="muted small">
-            {contextLabel[s.context] ?? s.context}, {formatDate(s.date)}.{" "}
-            {src(s.source_ids).map((x) => <a href={x.url}>Source</a>)}
+            {contextLabel[s.context] ?? s.context}, {formatDate(s.date)}.<Cite n={cite(s.source_ids)} />
           </figcaption>
         </figure>
       ))
@@ -217,7 +273,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
                   <td>
                     {r.item.official_title}
                     <div class="muted small">
-                      {r.item.summary} {src(r.item.source_ids).map((x) => <a href={x.url}>Minutes</a>)}
+                      {r.item.summary}<Cite n={cite(r.item.source_ids)} />
                     </div>
                   </td>
                   <td data-label="Their vote">
@@ -249,6 +305,20 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
             </li>
           ))}
         </ul>
+      </section>
+    )
+  }
+  {
+    pageSources.length > 0 && (
+      <section id="sources" class="sources">
+        <h2>Sources</h2>
+        <ol>
+          {pageSources.map((x, i) => (
+            <li id={`source-${i + 1}`}>
+              <a href={x.url}>{x.title}</a>. <span class="muted">{x.publisher}</span>
+            </li>
+          ))}
+        </ol>
       </section>
     )
   }
@@ -319,34 +389,69 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
   .todo {
     font-style: italic;
   }
-  .supports {
+  /* Topic rows (current work and what they support): every tag is the same width and sits at the top. */
+  /* The tag column is only as wide as the longest tag in the list, so every tag matches without extra length. */
+  .topic-list {
     list-style: none;
     padding: 0;
     margin: 0;
     display: grid;
-    gap: 10px;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 0;
   }
-  .supports li {
-    display: flex;
-    gap: 14px;
-    align-items: baseline;
+  .topic-list li {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: subgrid;
+    column-gap: 16px;
+    align-items: start;
   }
-  .supports .chip {
-    flex: none;
-    min-width: 9.5em;
+  .topic-list .topic {
+    display: block;
     text-align: center;
+    white-space: nowrap;
+    margin-top: 2px;
   }
-  .supports p {
+  .topic-list p {
     margin: 0;
   }
+  .topic-list p + p {
+    margin-top: 6px;
+  }
+  .work-title {
+    font-weight: 800;
+  }
   @media (max-width: 560px) {
-    .supports li {
-      flex-direction: column;
-      gap: 8px;
+    .topic-list {
+      grid-template-columns: 1fr;
     }
-    .supports .chip {
-      min-width: 0;
+    .topic-list li {
+      grid-template-columns: 1fr;
+      gap: 10px;
     }
+    .topic-list .topic {
+      justify-self: start;
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+  }
+  .sources {
+    margin-top: 3rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .sources h2 {
+    font-size: 1.1rem;
+  }
+  .sources ol {
+    margin: 0;
+    padding-left: 1.6em;
+    font-size: 0.9rem;
+    display: grid;
+    gap: 6px;
+  }
+  .sources li:target {
+    background: var(--signal-soft);
   }
   #supports h3 {
     margin-top: 1.8rem;

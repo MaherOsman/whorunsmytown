@@ -726,5 +726,21 @@
     "publisher": "The Stanford Daily",
     "url": "https://stanforddaily.com/2026/01/06/vicki-veenker-and-greer-stone-named-palo-alto-mayor-vice-mayor/",
     "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-spotlight-holsclaw-detention-2026",
+    "kind": "news",
+    "title": "Santa Clara County officials denounce proposed detention center",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/santa-clara-county-officials-denounce-proposed-detention-center/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-agenda-scc-bos-2026-08-25",
+    "kind": "agenda",
+    "title": "Board of Supervisors Regular Meeting, August 25, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=17602",
+    "retrieved": "2026-10-30"
   }
 ]
