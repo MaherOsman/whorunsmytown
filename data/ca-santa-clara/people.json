@@ -12,7 +12,81 @@
       "license": "Public domain",
       "source_id": "src-commons-photo-sylvia-arenas"
     },
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up on San José's East Side. Her father was a farmworker who came to the U.S. through the bracero program.",
+        "source_ids": [
+          "src-bio-spotlight-arenas-2020"
+        ]
+      },
+      "background": {
+        "text": "She studied human development at Cal State East Bay and later earned a master's in public administration. She worked in early childhood development, including at FIRST 5 Santa Clara County, and served on the Evergreen Elementary School District board.",
+        "source_ids": [
+          "src-bio-spotlight-arenas-2020"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served on the San José City Council, where she led the city's Family Friendly Initiative. After redistricting moved her council area into District 1, she ran for supervisor in 2022, saying South County and San José families needed an advocate on the board.",
+        "source_ids": [
+          "src-bio-spotlight-arenas-2022",
+          "src-bio-spotlight-arenas-2020"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "More health care in South County, including a reopened clinic and urgent care in Morgan Hill, and protecting those services from federal cuts.",
+          "source_ids": [
+            "src-bio-mht-arenas-2026"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "More child care, after-school programs and early education for families.",
+          "source_ids": [
+            "src-bio-spotlight-arenas-2020",
+            "src-bio-mht-arenas-2026"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "A county economic development office focused on rural businesses and farmers.",
+          "source_ids": [
+            "src-bio-mht-arenas-2026"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Sexual assault prevention, and wildfire detection technology.",
+          "source_ids": [
+            "src-bio-spotlight-arenas-2020",
+            "src-bio-mht-arenas-2026"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "On homelessness, closer work between the county and cities, and more mental health and addiction treatment.",
+          "source_ids": [
+            "src-bio-mht-arenas-2026"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Raised county grants to South County nonprofits from almost nothing to about $1 million a year.",
+          "source_ids": [
+            "src-bio-mht-arenas-2026"
+          ]
+        },
+        {
+          "summary": "Created a child care center expansion program with Supervisor Susan Ellenberg.",
+          "source_ids": [
+            "src-bio-mht-arenas-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "betty-duong",
@@ -21,7 +95,53 @@
       "page": "https://d2.santaclaracounty.gov/",
       "phone": "(408) 299-5020"
     },
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in San José, in the district she now represents. Her parents came to the U.S. as refugees from Vietnam in 1979 through the county's refugee resettlement program.",
+        "source_ids": [
+          "src-bio-berkeley-duong",
+          "src-bio-pivot-duong"
+        ]
+      },
+      "background": {
+        "text": "She went to De Anza College, then UC Berkeley, and later law school at UC Davis. She worked as a workers' rights lawyer before joining the County of Santa Clara in 2013. At the county she worked in Supervisor Cindy Chavez's office, helped start the Office of Labor Standards Enforcement and a language access program, and managed the Vietnamese American Service Center.",
+        "source_ids": [
+          "src-bio-berkeley-duong",
+          "src-bio-pivot-duong"
+        ]
+      },
+      "path_to_office": {
+        "text": "She decided to run in 2023 and won in 2024. It was her first run for any office. She is the first Vietnamese American to serve on the Board of Supervisors.",
+        "source_ids": [
+          "src-bio-berkeley-duong"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "More affordable housing and more help for people who are homeless.",
+          "source_ids": [
+            "src-bio-pivot-duong"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety alongside restorative justice.",
+          "source_ids": [
+            "src-bio-pivot-duong"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Better county services, and asking the people affected by a program how they would measure success.",
+          "source_ids": [
+            "src-bio-pivot-duong",
+            "src-bio-berkeley-duong"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "otto-lee",
@@ -29,13 +149,95 @@
     "official_contact": {
       "page": "https://d3.santaclaracounty.gov/"
     },
-    "last_verified": "2026-10-23",
+    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/otto-lee.jpg",
       "credit": "Consultlawrencesu",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source_id": "src-commons-photo-otto-lee"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in Hong Kong. He moved to California when he was 15.",
+        "source_ids": [
+          "src-bio-wikipedia-otto-lee"
+        ]
+      },
+      "background": {
+        "text": "He studied chemical and nuclear engineering at UC Berkeley, then earned a law degree. He served in the U.S. Navy, including on a ship during the 1991 Gulf War, and stayed in the Navy Reserve until he retired as a commander in 2018. He worked as a patent attorney and co-founded a law firm.",
+        "source_ids": [
+          "src-bio-wikipedia-otto-lee"
+        ]
+      },
+      "path_to_office": {
+        "text": "He started on Sunnyvale's Planning Commission, then served on the Sunnyvale City Council from 2003 to 2011, including a year as mayor. He ran for this seat in 2008 and lost. He ran again in 2020, when the seat opened up, and won.",
+        "source_ids": [
+          "src-bio-wikipedia-otto-lee"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Made mental health and addiction treatment his top priority in 2022, and backed the county's goal of adding 500 behavioral health beds.",
+          "source_ids": [
+            "src-bio-wikipedia-otto-lee"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Gun buyback events, and county action against anti-Asian hate crimes.",
+          "source_ids": [
+            "src-bio-wikipedia-otto-lee"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "A county sustainability commission and planning for sea level rise.",
+          "source_ids": [
+            "src-bio-wikipedia-otto-lee"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Democratic National Committee",
+          "role": "Member and vice chair of its AAPI Caucus",
+          "source_ids": [
+            "src-bio-wikipedia-otto-lee"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2021,
+          "summary": "Proposed county steps against anti-Asian hate crimes. The board passed them unanimously.",
+          "source_ids": [
+            "src-bio-wikipedia-otto-lee"
+          ]
+        },
+        {
+          "year": 2022,
+          "summary": "With Supervisor Susan Ellenberg, declared mental health and substance use a public health crisis in the county.",
+          "source_ids": [
+            "src-bio-wikipedia-otto-lee"
+          ]
+        },
+        {
+          "year": 2022,
+          "summary": "Expanded the county's gun buyback program. Events in Milpitas and Morgan Hill collected about 700 guns.",
+          "source_ids": [
+            "src-bio-wikipedia-otto-lee"
+          ]
+        },
+        {
+          "year": 2023,
+          "summary": "Proposed making Narcan, the overdose reversal drug, available at county libraries.",
+          "source_ids": [
+            "src-bio-wikipedia-otto-lee"
+          ]
+        }
+      ]
     }
   },
   {
@@ -50,7 +252,90 @@
       "license": "Public domain",
       "source_id": "src-commons-photo-susan-ellenberg"
     },
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Born in Pittsburgh, Pennsylvania. She moved to San José in 1991.",
+        "source_ids": [
+          "src-bio-county-ellenberg"
+        ]
+      },
+      "background": {
+        "text": "She went to Barnard College and Columbia Law School. She worked as a real estate and land use lawyer, then taught social justice at a local school.",
+        "source_ids": [
+          "src-bio-county-ellenberg",
+          "src-bio-sji-ellenberg-2018"
+        ]
+      },
+      "path_to_office": {
+        "text": "She got involved with San José Unified while her kids were in elementary school and won a seat on its school board in 2014. She ran for supervisor in 2018 after seeing that many problems students faced, like unstable housing, hunger and health care, are things the county handles.",
+        "source_ids": [
+          "src-bio-sji-ellenberg-2018"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Tackling the causes of homelessness by building supportive housing quickly and helping people leaving jail or aging out of foster care.",
+          "source_ids": [
+            "src-bio-sji-ellenberg-2018"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "More mental and behavioral health services.",
+          "source_ids": [
+            "src-bio-sji-ellenberg-2018"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Stronger oversight of county jails.",
+          "source_ids": [
+            "src-bio-sji-ellenberg-2018"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "California State Association of Counties",
+          "role": "Executive Committee",
+          "source_ids": [
+            "src-bio-county-ellenberg"
+          ]
+        },
+        {
+          "name": "FIRST 5 Santa Clara County",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-county-ellenberg"
+          ]
+        },
+        {
+          "name": "Joint Venture Silicon Valley",
+          "role": "Co-chair",
+          "source_ids": [
+            "src-bio-county-ellenberg"
+          ]
+        },
+        {
+          "name": "National Association of Counties",
+          "role": "Justice and Public Safety Steering Committee",
+          "source_ids": [
+            "src-bio-county-ellenberg"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2022,
+          "summary": "With Supervisor Otto Lee, declared mental health and substance use a public health crisis in the county.",
+          "source_ids": [
+            "src-bio-wikipedia-otto-lee"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "margaret-abe-koga",
@@ -65,7 +350,81 @@
       "license": "Public domain",
       "source_id": "src-commons-photo-margaret-abe-koga"
     },
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in San Mateo. Her parents were immigrants from Japan, and she translated English for them as a child.",
+        "source_ids": [
+          "src-bio-spotlight-abekoga-2024"
+        ]
+      },
+      "background": {
+        "text": "She studied government at Harvard. She worked for Congresswoman Anna Eshoo from 1993 to 1999, served on the Santa Clara County Board of Education, and later worked as a district director for Assemblymember Evan Low.",
+        "source_ids": [
+          "src-bio-spotlight-abekoga-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "She lost her first race for Mountain View City Council in 2003, then won in 2006 and became the city's first Asian American woman on the council. She served as mayor twice. She ran for supervisor in 2024, saying her family got help when they struggled and she wants to pay that forward.",
+        "source_ids": [
+          "src-bio-spotlight-abekoga-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Going through the county budget line by line and finding new money, such as leasing county land.",
+          "source_ids": [
+            "src-bio-spotlight-abekoga-2024"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Affordable housing and help for homelessness, including a possible housing bond.",
+          "source_ids": [
+            "src-bio-spotlight-abekoga-2024"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Support for small businesses.",
+          "source_ids": [
+            "src-bio-spotlight-abekoga-2024"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Clean energy. She was an early supporter of Silicon Valley Clean Energy.",
+          "source_ids": [
+            "src-bio-spotlight-abekoga-2024"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety, including riding along with police.",
+          "source_ids": [
+            "src-bio-spotlight-abekoga-2024"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Bay Area Housing Finance Authority",
+          "role": "Oversight committee",
+          "source_ids": [
+            "src-bio-spotlight-abekoga-2024"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "As Mountain View mayor during COVID-19, helped start rental assistance and the city's first guaranteed basic income program, which served 166 families.",
+          "source_ids": [
+            "src-bio-spotlight-abekoga-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "james-r-williams",
@@ -298,12 +657,114 @@
   {
     "id": "dan-furtado",
     "name": "Dan Furtado",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "A Campbell native.",
+        "source_ids": [
+          "src-bio-campbell-furtado"
+        ]
+      },
+      "background": {
+        "text": "He has a doctorate in pharmacy from UCSF. He taught at Stanford's School of Medicine for more than 23 years. He served in the U.S. Army and retired from the Army Reserve as a colonel after 40 years. He has volunteered with the American Heart Association for about 30 years.",
+        "source_ids": [
+          "src-bio-campbell-furtado"
+        ]
+      },
+      "path_to_office": {
+        "text": "He served more than 10 years on Campbell's Civic Improvement Commission before joining the City Council in 1996. He served until 2010 and was mayor three times. He was elected again in 2022 and became mayor in December 2025.",
+        "source_ids": [
+          "src-bio-campbell-furtado"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Association of Bay Area Governments",
+          "role": "Executive Board",
+          "source_ids": [
+            "src-bio-campbell-furtado"
+          ]
+        },
+        {
+          "name": "West Valley Sanitation District",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-campbell-furtado"
+          ]
+        },
+        {
+          "name": "VTA Policy Advisory Committee",
+          "source_ids": [
+            "src-bio-campbell-furtado"
+          ]
+        },
+        {
+          "name": "American Heart Association, Santa Clara County",
+          "role": "Former president",
+          "source_ids": [
+            "src-bio-campbell-furtado"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "kitty-moore",
     "name": "Kitty Moore",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She is a civil engineer and certified paralegal, with an engineering degree from the University of Vermont. She was an Air Force ROTC scholarship student, and has volunteered teaching art to kids and managing youth sports teams.",
+        "source_ids": [
+          "src-bio-cupertino-kmoore"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served on Cupertino's Planning Commission before joining the City Council. She became mayor in December 2025.",
+        "source_ids": [
+          "src-bio-cupertino-kmoore"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Protecting the environment.",
+          "source_ids": [
+            "src-bio-cupertino-kmoore"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Careful, accountable spending of city money.",
+          "source_ids": [
+            "src-bio-cupertino-kmoore"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio-cupertino-kmoore"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Association of Bay Area Governments",
+          "role": "City representative",
+          "source_ids": [
+            "src-bio-cupertino-kmoore"
+          ]
+        },
+        {
+          "name": "VTA Policy Advisory Committee",
+          "role": "City representative",
+          "source_ids": [
+            "src-bio-cupertino-kmoore"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "greg-bozzo",
@@ -313,17 +774,201 @@
   {
     "id": "sally-meadows",
     "name": "Sally Meadows",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She is a retired biotech marketing executive and spent about 15 years volunteering in Los Altos before joining the council.",
+        "source_ids": [
+          "src-bio-midpenpost-losaltos-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served a first term on the Los Altos City Council, including a year as mayor, and ran again in 2024.",
+        "source_ids": [
+          "src-bio-midpenpost-losaltos-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "transportation",
+          "summary": "Safe routes to school and better traffic flow.",
+          "source_ids": [
+            "src-bio-midpenpost-losaltos-2024"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Carrying out the city's Downtown Vision Plan.",
+          "source_ids": [
+            "src-bio-midpenpost-losaltos-2024"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Making Los Altos carbon neutral by 2035 and helping residents switch to electric appliances.",
+          "source_ids": [
+            "src-bio-midpenpost-losaltos-2024"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Raising money to renovate the city's police and fire stations.",
+          "source_ids": [
+            "src-bio-midpenpost-losaltos-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "rajiv-bhateja",
     "name": "Rajiv Bhateja",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Los Altos Hills since 2005.",
+        "source_ids": [
+          "src-bio-towncrier-bhateja-2024"
+        ]
+      },
+      "background": {
+        "text": "He is a retired tech executive who worked at eight startups. Before running, he chaired the town's technology committee.",
+        "source_ids": [
+          "src-bio-towncrier-bhateja-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "After volunteering on town committees, he ran for Town Council in 2024. He said getting involved and giving back comes naturally to him.",
+        "source_ids": [
+          "src-bio-towncrier-bhateja-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "License plate reader cameras, and private patrols on top of Sheriff's Office coverage.",
+          "source_ids": [
+            "src-bio-towncrier-bhateja-2024"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Responsible spending of town money.",
+          "source_ids": [
+            "src-bio-towncrier-bhateja-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "rob-moore",
     "name": "Rob Moore",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Los Gatos and went to Noddin Elementary, Union Middle School and Leigh High School.",
+        "source_ids": [
+          "src-bio-losgatos-rmoore"
+        ]
+      },
+      "background": {
+        "text": "He studied political science at Cal Poly San Luis Obispo. He has worked for Congresswoman Anna Eshoo, Assemblymember Gail Pellerin and the San José Conservation Corps, and ran a homeless shelter at the county fairgrounds during the pandemic. He now works as a policy aide to Supervisor Margaret Abe-Koga.",
+        "source_ids": [
+          "src-bio-losgatos-rmoore",
+          "src-bio-spotlight-rmoore-2025"
+        ]
+      },
+      "path_to_office": {
+        "text": "He got into politics in college but felt the further he got from local issues, the less impact he had. After moving home he served on town commissions and ran for Town Council in 2022. In December 2025, at 27, he became the town's youngest mayor. He is the only renter on the council.",
+        "source_ids": [
+          "src-bio-spotlight-rmoore-2025",
+          "src-bio-losgatan-rmoore-2022"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "More housing that people can afford.",
+          "source_ids": [
+            "src-bio-spotlight-rmoore-2025"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Safer streets and less traffic.",
+          "source_ids": [
+            "src-bio-spotlight-rmoore-2025"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Emergency preparedness.",
+          "source_ids": [
+            "src-bio-spotlight-rmoore-2025"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Youth and family programs.",
+          "source_ids": [
+            "src-bio-spotlight-rmoore-2025"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Support for small businesses.",
+          "source_ids": [
+            "src-bio-spotlight-rmoore-2025"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Protecting the town's natural setting.",
+          "source_ids": [
+            "src-bio-spotlight-rmoore-2025",
+            "src-bio-losgatos-rmoore"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "West Valley Sanitation District",
+          "role": "Chair",
+          "source_ids": [
+            "src-bio-losgatos-rmoore"
+          ]
+        },
+        {
+          "name": "Cities Association of Santa Clara County",
+          "role": "Board member",
+          "source_ids": [
+            "src-bio-losgatos-rmoore"
+          ]
+        },
+        {
+          "name": "ABAG Regional Planning Committee",
+          "role": "Member",
+          "source_ids": [
+            "src-bio-losgatos-rmoore"
+          ]
+        },
+        {
+          "name": "California Democratic Party",
+          "role": "Delegate",
+          "source_ids": [
+            "src-bio-losgatos-rmoore"
+          ]
+        },
+        {
+          "name": "Leigh High School wrestling",
+          "role": "Coach",
+          "source_ids": [
+            "src-bio-losgatos-rmoore"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "carmen-montano",
@@ -339,7 +984,38 @@
   {
     "id": "lon-allan",
     "name": "Lon Allan",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Monte Sereno with his wife for 47 years.",
+        "source_ids": [
+          "src-bio-losgatan-allan"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Wildfire evacuation planning with Los Gatos and Saratoga, since the city has only two main ways out.",
+          "source_ids": [
+            "src-bio-losgatan-allan"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "A new parcel tax to pay for police, since the current one from 1983 covers only a small share of the cost.",
+          "source_ids": [
+            "src-bio-losgatan-allan"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Getting Caltrans to remove eucalyptus trees along Highway 9.",
+          "source_ids": [
+            "src-bio-losgatan-allan"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "mark-turner",
@@ -349,12 +1025,137 @@
   {
     "id": "emily-ann-ramos",
     "name": "Emily Ann Ramos",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Fremont. Her parents are immigrants from the Philippines.",
+        "source_ids": [
+          "src-bio-mvvoice-ramos-2023"
+        ]
+      },
+      "background": {
+        "text": "She earned a mechanical engineering degree from the California Maritime Academy in 2008 and worked at The Tech museum in San José. She works for SV@Home, a group that pushes for affordable housing.",
+        "source_ids": [
+          "src-bio-mvvoice-ramos-2023"
+        ]
+      },
+      "path_to_office": {
+        "text": "She got into politics volunteering for Barack Obama's 2012 campaign, then managed local campaigns. She helped organize renters for Mountain View's rent control measure and served on the committee that carries it out. The council appointed her to an open seat in 2023, and voters elected her to a full term in 2024. She became mayor in January 2026.",
+        "source_ids": [
+          "src-bio-mvvoice-ramos-2023",
+          "src-bio-spotlight-ramos-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Protecting renters from being pushed out, and allowing more homes in apartment zones while keeping local control.",
+          "source_ids": [
+            "src-bio-mvvoice-ramos-2023",
+            "src-bio-spotlight-ramos-2026"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Updating the city's race, equity and inclusion plan.",
+          "source_ids": [
+            "src-bio-spotlight-ramos-2026"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "SV@Home",
+          "role": "Staff",
+          "source_ids": [
+            "src-bio-mvvoice-ramos-2023"
+          ]
+        },
+        {
+          "name": "Young Democrats of America",
+          "source_ids": [
+            "src-bio-mvvoice-ramos-2023"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "year": 2026,
+          "summary": "Led the city as it ended its Flock license plate camera contract after outside agencies were found using the data without permission.",
+          "source_ids": [
+            "src-bio-spotlight-ramos-2026"
+          ]
+        },
+        {
+          "year": 2026,
+          "summary": "Led the city's emergency response after a water main break in Cuesta Park.",
+          "source_ids": [
+            "src-bio-spotlight-ramos-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "vicki-veenker",
     "name": "Vicki Veenker",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-10-30",
+    "bio": {
+      "background": {
+        "text": "She worked as a patent attorney for about 30 years and now works as a mediator. In 2013 she started two Palo Alto law practices.",
+        "source_ids": [
+          "src-bio-pdp-veenker-2022",
+          "src-bio-stanforddaily-veenker-2026"
+        ]
+      },
+      "path_to_office": {
+        "text": "She ran for state Assembly in 2016 and lost. She won a Palo Alto City Council seat in 2022, became vice mayor in 2025 and mayor in January 2026.",
+        "source_ids": [
+          "src-bio-pdp-veenker-2022",
+          "src-bio-stanforddaily-veenker-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Climate action, including phasing out natural gas in the city with voters weighing in on the timeline.",
+          "source_ids": [
+            "src-bio-pdp-veenker-2022",
+            "src-bio-stanforddaily-veenker-2026"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "More housing, including allowing taller buildings downtown and along El Camino Real.",
+          "source_ids": [
+            "src-bio-pdp-veenker-2022",
+            "src-bio-stanforddaily-veenker-2026"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Letting people living in cars park overnight at churches while they look for housing, and a homeless shelter near the Baylands.",
+          "source_ids": [
+            "src-bio-pdp-veenker-2022"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "A city-owned fiber internet network, if it works out.",
+          "source_ids": [
+            "src-bio-pdp-veenker-2022"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Finished the final negotiations for the city to buy the Cubberley land from the school district, opening the way to redesign the Cubberley Community Center.",
+          "source_ids": [
+            "src-bio-stanforddaily-veenker-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "lisa-gillmor",

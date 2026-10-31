@@ -117,6 +117,57 @@
               }
             }
           }
+        },
+        "groups": {
+          "description": "Groups they lead or belong to outside their own council or board: regional agencies, nonprofits, caucuses, associations.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "source_ids"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "role": {
+                "description": "e.g. Chair, Board member",
+                "type": "string"
+              },
+              "source_ids": {
+                "$ref": "common.schema.json#/$defs/sourceIds"
+              }
+            }
+          }
+        },
+        "notable_actions": {
+          "description": "Things they did in office that are on the public record, in plain words.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "summary",
+              "source_ids"
+            ],
+            "properties": {
+              "year": {
+                "type": "integer",
+                "minimum": 1900,
+                "maximum": 2100
+              },
+              "summary": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ids": {
+                "$ref": "common.schema.json#/$defs/sourceIds"
+              }
+            }
+          }
         }
       }
     },

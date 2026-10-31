@@ -558,5 +558,173 @@
     "publisher": "Wikimedia Commons",
     "url": "https://commons.wikimedia.org/wiki/File:Carmen_Montano,_mayor_of_Milpitas.jpg",
     "retrieved": "2026-10-28"
+  },
+  {
+    "id": "src-bio-wikipedia-otto-lee",
+    "kind": "other",
+    "title": "Otto Lee",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Otto_Lee",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-spotlight-arenas-2020",
+    "kind": "news",
+    "title": "San Jose Councilmember Sylvia Arenas has dedicated her life to public service",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/san-jose-councilmember-sylvia-arenas-has-dedicated-her-life-to-public-service/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-spotlight-arenas-2022",
+    "kind": "news",
+    "title": "San Jose lawmaker running for county supervisor",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/san-jose-councilmember-sylvia-arenas-running-for-district-1-santa-clara-county-supervisor/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-mht-arenas-2026",
+    "kind": "news",
+    "title": "Arenas, Munson vie for District 1 supervisor's seat",
+    "publisher": "Morgan Hill Times",
+    "url": "https://morganhilltimes.com/arenas-munson-vie-for-district-1-supervisors-seat/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-berkeley-duong",
+    "kind": "news",
+    "title": "Asian American Studies alumna shares her journey from UC Berkeley student government to Santa Clara County supervisor",
+    "publisher": "UC Berkeley College of Letters & Science",
+    "url": "https://ls.berkeley.edu/node/1729",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-pivot-duong",
+    "kind": "other",
+    "title": "Betty Duong, Santa Clara County Supervisor, District 2",
+    "publisher": "PIVOT",
+    "url": "https://pivotnetwork.org/candidate-2024/betty-duong-endorsement",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-county-ellenberg",
+    "kind": "official-website",
+    "title": "Susan Ellenberg",
+    "publisher": "County of Santa Clara, District 4",
+    "url": "https://d4.santaclaracounty.gov/susan-ellenberg",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-sji-ellenberg-2018",
+    "kind": "news",
+    "title": "Election 2018: San Jose Councilman Battles SJUSD Trustee for County's D4 Seat",
+    "publisher": "San Jose Inside",
+    "url": "https://www.sanjoseinside.com/news/election-2018-san-jose-councilman-battles-sjusd-trustee-for-countys-d4-seat/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-spotlight-abekoga-2024",
+    "kind": "news",
+    "title": "Election 2024: Mountain View official runs for D5 Santa Clara County seat",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/election-2024-mountain-view-official-runs-for-d5-santa-clara-county-seat/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-campbell-furtado",
+    "kind": "official-website",
+    "title": "Daniel E. Furtado",
+    "publisher": "City of Campbell",
+    "url": "https://www.campbellca.gov/1306/Daniel-E-Furtado",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-cupertino-kmoore",
+    "kind": "official-website",
+    "title": "Mayor Kitty Moore",
+    "publisher": "City of Cupertino",
+    "url": "https://www.cupertino.gov/Your-City/City-Council/Mayor-Kitty-Moore",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-midpenpost-losaltos-2024",
+    "kind": "news",
+    "title": "Meet the 2024 Los Altos City Council candidates",
+    "publisher": "Mid-Pen Post",
+    "url": "https://midpenpost.org/2024/11/02/meet-the-2024-los-altos-city-council-candidates/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-towncrier-bhateja-2024",
+    "kind": "news",
+    "title": "LAH council candidates announce run",
+    "publisher": "Los Altos Town Crier",
+    "url": "https://www.losaltosonline.com/news/lah-council-candidates-announce-run/article_860dcaca-ba2c-11ee-9069-2712856d17ec.html",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-losgatos-rmoore",
+    "kind": "official-website",
+    "title": "Mayor Rob Moore biography",
+    "publisher": "Town of Los Gatos",
+    "url": "https://www.losgatosca.gov/DocumentCenter/View/44172/Mayor-Rob-Moore-Biodocx",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-spotlight-rmoore-2025",
+    "kind": "news",
+    "title": "Los Gatos' youngest mayor brings new perspective",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/los-gatos-youngest-mayor-brings-new-perspective/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-losgatan-rmoore-2022",
+    "kind": "news",
+    "title": "Civic contributor Rob Moore announces bid for council",
+    "publisher": "Los Gatan",
+    "url": "https://losgatan.com/civic-contributor-rob-moore-announces-bid-for-council/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-losgatan-allan",
+    "kind": "news",
+    "title": "Lon Allan's Hawaiian reflections on Silicon Valley municipal affairs",
+    "publisher": "Los Gatan",
+    "url": "https://losgatan.com/lon-allans-hawaiian-reflections-on-silicon-valley-municipal-affairs/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-mvvoice-ramos-2023",
+    "kind": "news",
+    "title": "Emily Ann Ramos is used to being behind the scenes of winning political campaigns. She's ready to be in the spotlight",
+    "publisher": "Mountain View Voice",
+    "url": "https://www.mv-voice.com/news/2023/02/15/emily-ann-ramos-is-used-to-being-behind-the-scenes-of-winning-political-campaigns-shes-ready-to-be-in-the-spotlight/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-spotlight-ramos-2026",
+    "kind": "news",
+    "title": "Mountain View mayor reflects on busy first half of 2026",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/mountain-view-mayor-reflects-on-busy-first-half-of-2026/",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-pdp-veenker-2022",
+    "kind": "news",
+    "title": "Palo Alto Council candidate profile: Vicki Veenker",
+    "publisher": "Palo Alto Daily Post",
+    "url": "https://padailypost.com/?p=24685",
+    "retrieved": "2026-10-30"
+  },
+  {
+    "id": "src-bio-stanforddaily-veenker-2026",
+    "kind": "news",
+    "title": "Vicki Veenker and Greer Stone voted Palo Alto mayor, vice mayor",
+    "publisher": "The Stanford Daily",
+    "url": "https://stanforddaily.com/2026/01/06/vicki-veenker-and-greer-stone-named-palo-alto-mayor-vice-mayor/",
+    "retrieved": "2026-10-30"
   }
 ]

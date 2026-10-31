@@ -36,6 +36,8 @@ const about = [
   { key: "path", label: "How they came to run", part: bio.path_to_office },
 ] as const;
 const supports = bio.supports ?? [];
+const groups = bio.groups ?? [];
+const actions = [...(bio.notable_actions ?? [])].sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
 const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abstained", absent: "Absent", recused: "Recused" };
 ---
 
@@ -101,6 +103,38 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
             </li>
           ))}
         </ul>
+      )
+    }
+    {
+      groups.length > 0 && (
+        <>
+          <h3>Groups they're part of</h3>
+          <ul class="groups">
+            {groups.map((g) => (
+              <li>
+                <strong>{g.name}</strong>
+                {g.role && <span class="muted">, {g.role}</span>} {src(g.source_ids).slice(0, 1).map((x) => <a class="small" href={x.url}>Source</a>)}
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
+    {
+      actions.length > 0 && (
+        <>
+          <h3>Notable actions</h3>
+          <ul class="actions">
+            {actions.map((a) => (
+              <li>
+                {a.year && <span class="year">{a.year}</span>}
+                <span>
+                  {a.summary} {src(a.source_ids).slice(0, 2).map((x) => <a class="small" href={x.url}>Source</a>)}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </>
       )
     }
   </section>
@@ -313,6 +347,33 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     .supports .chip {
       min-width: 0;
     }
+  }
+  #supports h3 {
+    margin-top: 1.8rem;
+  }
+  .groups,
+  .actions {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 8px;
+  }
+  .groups li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .actions li {
+    display: flex;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .actions .year {
+    flex: none;
+    width: 3.2em;
+    font-weight: 800;
+    color: var(--muted);
   }
   .statement {
     margin: 0 0 12px;

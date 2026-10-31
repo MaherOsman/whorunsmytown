@@ -26,6 +26,8 @@ export interface Person {
   bio?: {
     hometown?: SourcedText; background?: SourcedText; path_to_office?: SourcedText;
     supports?: { topic: string; summary: string; source_ids: Id[] }[];
+    groups?: { name: string; role?: string; source_ids: Id[] }[];
+    notable_actions?: { year?: number; summary: string; source_ids: Id[] }[];
   };
 }
 export interface SourcedText { text: string; source_ids: Id[] }
