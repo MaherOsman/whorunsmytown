@@ -34,7 +34,7 @@ const about = [
   { key: "hometown", label: "Where they're from", part: bio.hometown },
   { key: "background", label: "Background", part: bio.background },
   { key: "path", label: "How they came to run", part: bio.path_to_office },
-] as const;
+].filter((a) => a.part);
 const supports = bio.supports ?? [];
 const groups = bio.groups ?? [];
 const actions = [...(bio.notable_actions ?? [])].sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
@@ -87,25 +87,23 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     </div>
   </header>
 
-  <section id="about">
-    <h2>About</h2>
-    <dl class="about">
-      {
-        about.map(({ label, part }) => (
-          <div class="card">
-            <dt>{label}</dt>
-            {part ? (
+  {
+    about.length > 0 && (
+      <section id="about">
+        <h2>About</h2>
+        <dl class="about">
+          {about.map(({ label, part }) => (
+            <div class="card">
+              <dt>{label}</dt>
               <dd>
-                {part.text}<Cite n={cite(part.source_ids)} />
+                {part!.text}<Cite n={cite(part!.source_ids)} />
               </dd>
-            ) : (
-              <dd class="muted todo">Not added yet.</dd>
-            )}
-          </div>
-        ))
-      }
-    </dl>
-  </section>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )
+  }
 
   {
     work.length > 0 && (
@@ -143,58 +141,60 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
     )
   }
 
-  <section id="supports">
-    <h2>What they support</h2>
-    <p class="muted small">From their own campaign materials, public statements and official record.</p>
-    {
-      supports.length === 0 ? (
-        <p class="card muted todo">Not added yet.</p>
-      ) : (
-        <ul class="topic-list">
-          {supports.map((x) => (
-            <li class="card">
-              <span class="chip topic">{topicLabel(x.topic)}</span>
-              <p>
-                {x.summary}<Cite n={cite(x.source_ids)} />
-              </p>
-            </li>
-          ))}
-        </ul>
-      )
-    }
-    {
-      groups.length > 0 && (
-        <>
-          <h3>Groups they're part of</h3>
-          <ul class="groups">
-            {groups.map((g) => (
-              <li>
-                <strong>{g.name}</strong>
-                {g.role && <span class="muted">, {g.role}</span>}<Cite n={cite(g.source_ids)} />
-              </li>
-            ))}
-          </ul>
-        </>
-      )
-    }
-    {
-      actions.length > 0 && (
-        <>
-          <h3>Notable actions</h3>
-          <ul class="actions">
-            {actions.map((a) => (
-              <li>
-                {a.year && <span class="year">{a.year}</span>}
-                <span>
-                  {a.summary}<Cite n={cite(a.source_ids)} />
-                </span>
-              </li>
-            ))}
-          </ul>
-        </>
-      )
-    }
-  </section>
+  {
+    (supports.length > 0 || groups.length > 0 || actions.length > 0) && (
+      <section id="supports">
+        <h2>What they support</h2>
+        <p class="muted small">From their own campaign materials, public statements and official record.</p>
+        {
+          supports.length > 0 && (
+            <ul class="topic-list">
+              {supports.map((x) => (
+                <li class="card">
+                  <span class="chip topic">{topicLabel(x.topic)}</span>
+                  <p>
+                    {x.summary}<Cite n={cite(x.source_ids)} />
+                  </p>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+        {
+          groups.length > 0 && (
+            <>
+              <h3>Groups they're part of</h3>
+              <ul class="groups">
+                {groups.map((g) => (
+                  <li>
+                    <strong>{g.name}</strong>
+                    {g.role && <span class="muted">, {g.role}</span>}<Cite n={cite(g.source_ids)} />
+                  </li>
+                ))}
+              </ul>
+            </>
+          )
+        }
+        {
+          actions.length > 0 && (
+            <>
+              <h3>Notable actions</h3>
+              <ul class="actions">
+                {actions.map((a) => (
+                  <li>
+                    {a.year && <span class="year">{a.year}</span>}
+                    <span>
+                      {a.summary}<Cite n={cite(a.source_ids)} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )
+        }
+      </section>
+    )
+  }
 
   {
     ran.length > 0 && (
@@ -385,9 +385,6 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
   }
   .about dd {
     margin: 0;
-  }
-  .todo {
-    font-style: italic;
   }
   /* Topic rows (current work and what they support): every tag is the same width and sits at the top. */
   /* The tag column is only as wide as the longest tag in the list, so every tag matches without extra length. */

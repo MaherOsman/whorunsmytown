@@ -2,27 +2,268 @@
   {
     "id": "dom-zanger",
     "name": "Dom Zanger",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in San Benito County.",
+        "source_ids": [
+          "src-bio-cal-local-zanger"
+        ]
+      },
+      "path_to_office": {
+        "text": "He had never held office when he ran for the District 1 seat in 2022. At 26 he beat appointed Supervisor Betsy Dirks by 158 votes, making him one of the youngest supervisors in California. He was reelected in 2024 and chosen board chair for 2026.",
+        "source_ids": [
+          "src-bio-cal-local-zanger",
+          "src-bio-sbc-zanger-chair",
+          "src-bio-sbc-bos-page"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Rebuilding county roads, starting with Shore Road.",
+          "source_ids": [
+            "src-bio-freelance-zanger-letter",
+            "src-bio-freelance-d1-2024"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Opposes large housing growth that would turn the county into suburban sprawl.",
+          "source_ids": [
+            "src-bio-freelance-d1-2024",
+            "src-bio-sbc-zanger-chair"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Agritourism and responsible development.",
+          "source_ids": [
+            "src-bio-sbc-zanger-chair"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "kollin-kosmicki",
     "name": "Kollin Kosmicki",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Lives in the San Juan Bautista area with his wife and two sons.",
+        "source_ids": [
+          "src-bio-mbard-kosmicki"
+        ]
+      },
+      "background": {
+        "text": "A career journalist. He was a reporter and later editor of the Hollister Free Lance, then founded San Benito Live, a local news and culture website. With no sports background, he also took over as head football coach at Anzar High School when the program was close to being canceled.",
+        "source_ids": [
+          "src-bio-mbard-kosmicki",
+          "src-bio-cal-local-kosmicki"
+        ]
+      },
+      "path_to_office": {
+        "text": "First elected to the District 2 seat in 2020 and reelected in 2024. He was board chair in 2025. A 2025 recall effort was filed against him.",
+        "source_ids": [
+          "src-bio-cal-local-kosmicki",
+          "src-bio-kion-kosmicki-chair",
+          "src-bio-ballotpedia-recall-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Slowing the pace of housing growth.",
+          "source_ids": [
+            "src-bio-cal-local-kosmicki",
+            "src-bio-freelance-kosmicki-growth"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Tourism built around Pinnacles National Park, in a way that fits the county's rural character.",
+          "source_ids": [
+            "src-bio-freelance-kosmicki-2020"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Widening highways 156 and 25 and safety fixes on Highway 25.",
+          "source_ids": [
+            "src-bio-cal-local-kosmicki"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Monterey Bay Air Resources District",
+          "source_ids": [
+            "src-bio-mbard-kosmicki"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
   },
   {
     "id": "mindy-sotelo",
     "name": "Mindy Sotelo",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in San Juan Bautista. Her family has lived in San Benito County for five generations.",
+        "source_ids": [
+          "src-bio-kion-d3-2022",
+          "src-bio-benitolink-d3-2022"
+        ]
+      },
+      "background": {
+        "text": "She graduated from San Benito High School and earned a communications degree at CSU Monterey Bay. She led the San Benito County Farm Bureau as executive director for about 15 years. She has also been president of Hollister Little League and the Baler Backers athletic boosters.",
+        "source_ids": [
+          "src-bio-benitolink-d3-2022",
+          "src-bio-benitolink-d3-2026",
+          "src-bio-cal-local-sotelo"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was the District 3 parks and recreation commissioner in 2018 and 2019. She won the supervisor seat outright in 2022 and was reelected in June 2026 with 73% over former Supervisor Peter Hernandez.",
+        "source_ids": [
+          "src-bio-benitolink-d3-2026",
+          "src-bio-sbc-final-jun-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Preserving farmland and the county's rural heritage.",
+          "source_ids": [
+            "src-bio-benitolink-d3-2022"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Honest, accessible and transparent county government that plans ahead.",
+          "source_ids": [
+            "src-bio-benitolink-d3-2022"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "San Benito County Farm Bureau",
+          "source_ids": [
+            "src-bio-benitolink-d3-2026"
+          ],
+          "role": "Former executive director"
+        }
+      ]
+    }
   },
   {
     "id": "angela-curro",
     "name": "Angela Curro",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Clackamas County, Oregon. Her family moved to San Jose when she was 14, and she attended Santa Teresa High School and De Anza College.",
+        "source_ids": [
+          "src-bio-benitolink-d4-2022"
+        ]
+      },
+      "background": {
+        "text": "She worked as a project engineer and project executive in construction. From 2011 to 2020 she was San Benito County's assistant clerk-recorder-registrar of voters. She also sits on the Ashford Highlands Mutual Water Company board.",
+        "source_ids": [
+          "src-bio-ballotready-curro",
+          "src-bio-benitolink-d4-2026"
+        ]
+      },
+      "path_to_office": {
+        "text": "She won the open District 4 seat outright in 2022. In June 2026 she was reelected with 66% over Hollister Mayor Roxanne Stephens.",
+        "source_ids": [
+          "src-bio-benitolink-d4-2026",
+          "src-bio-sbc-final-jun-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Making sure county decisions match what roads, water, wastewater and public safety systems can handle.",
+          "source_ids": [
+            "src-bio-goodparty-curro"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "More law enforcement in south San Benito County.",
+          "source_ids": [
+            "src-bio-freelance-d4-2022"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Clear, factual communication with residents, and serving rural areas as well as town.",
+          "source_ids": [
+            "src-bio-freelance-d4-2022",
+            "src-bio-benitolink-d4-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ignacio-velazquez",
     "name": "Ignacio Velazquez",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Hollister since the early 1990s.",
+        "source_ids": [
+          "src-bio-benitolink-velazquez-2020"
+        ]
+      },
+      "background": {
+        "text": "A business owner for over 30 years. He runs American Electrical Services and opened The Vault banquet hall in downtown Hollister in 1998. He was president of the Hollister Downtown Association and the Hispanic Chamber of Commerce and served on the county planning commission.",
+        "source_ids": [
+          "src-bio-benitolink-velazquez-2020",
+          "src-bio-freelance-velazquez-2020"
+        ]
+      },
+      "path_to_office": {
+        "text": "In 2012 he became Hollister's first mayor elected by the whole city and served 10 years. He was later elected District 5 county supervisor. Voters recalled him in June 2026 with 51% after a campaign over his support for a fire services contract with Hollister. He is running again for the seat in the November 2026 special election.",
+        "source_ids": [
+          "src-bio-freelance-velazquez-2012",
+          "src-bio-ballotpedia-recall-report",
+          "src-bio-freelance-recall-lead"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "A business-like approach to government, including combining services across agencies.",
+          "source_ids": [
+            "src-bio-freelance-velazquez-2012",
+            "src-bio-freelance-velazquez-yr1"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Pushed to move the Highway 25 widening project forward.",
+          "source_ids": [
+            "src-bio-freelance-velazquez-2020"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "As mayor, backed a deal for the Hollister Fire Department to take over county fire services.",
+          "source_ids": [
+            "src-bio-freelance-velazquez-yr1"
+          ],
+          "year": 2013
+        }
+      ]
+    }
   },
   {
     "id": "rodney-bianchi",
@@ -37,17 +278,132 @@
   {
     "id": "esperanza-colio-warren",
     "name": "Esperanza Colio Warren",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Mexicali.",
+        "source_ids": [
+          "src-bio-kxo-colio"
+        ]
+      },
+      "background": {
+        "text": "She earned bachelor's and master's degrees in public administration from San Diego State University. She worked for Imperial County from 2004, mostly as community and economic development manager and its lead grant writer, and later as deputy CEO. She then served as Calexico city manager.",
+        "source_ids": [
+          "src-bio-bbn-colio"
+        ]
+      },
+      "path_to_office": {
+        "text": "The Board of Supervisors appointed her county administrative officer in 2025. She started on June 16, 2025.",
+        "source_ids": [
+          "src-bio-groundnews-colio"
+        ]
+      }
+    }
   },
   {
     "id": "roxanne-stephens",
     "name": "Roxanne Stephens",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A social worker and independent consultant. She has lived in Hollister since about 2002 and served on the Hollister Planning Commission.",
+        "source_ids": [
+          "src-bio-benitolink-mayor-2024",
+          "src-bio-sanbenitolive-planning"
+        ]
+      },
+      "path_to_office": {
+        "text": "In her first run for office in 2024, she beat Mayor Mia Casey with about 64% of the vote. In June 2026 she challenged Supervisor Angela Curro for the District 4 county seat and lost.",
+        "source_ids": [
+          "src-bio-freelance-stephens-wins",
+          "src-bio-sbc-final-jun-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Slowing growth and stopping Hollister's expanding sphere of influence until infrastructure catches up.",
+          "source_ids": [
+            "src-bio-freelance-stephens-2024",
+            "src-bio-freelance-stephens-wins"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Repairing roads.",
+          "source_ids": [
+            "src-bio-freelance-stephens-2024"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Preserving rural landscapes.",
+          "source_ids": [
+            "src-bio-freelance-stephens-2024"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Bringing back the Hollister motorcycle rally.",
+          "source_ids": [
+            "src-bio-kion-stephens-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tim-burns",
     "name": "Tim Burns",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A retired Los Gatos police officer who has also worked in neighborhood preservation, teaching and as a licensed contractor. He graduated from San Jose State University with a degree in criminal justice administration. He served on the 2017 San Benito County Civil Grand Jury.",
+        "source_ids": [
+          "src-bio-benitolink-burns-retired",
+          "src-bio-benitolink-burns-2020"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Hollister City Council for District 4 in 2020 and lost reelection in 2024. He ran for mayor in 2026.",
+        "source_ids": [
+          "src-bio-cal-local-burns",
+          "src-bio-benitolink-mayor-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio-kion-burns-2024"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Fiscal accountability.",
+          "source_ids": [
+            "src-bio-kion-burns-2024"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "A code of conduct for elected and appointed officials, which he asked the council to adopt in 2020.",
+          "source_ids": [
+            "src-bio-benitolink-burns-2020"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Pledged to donate his council stipend to a scholarship fund for local youth.",
+          "source_ids": [
+            "src-bio-cal-local-burns"
+          ],
+          "year": 2020
+        }
+      ]
+    }
   },
   {
     "id": "tina-garza",

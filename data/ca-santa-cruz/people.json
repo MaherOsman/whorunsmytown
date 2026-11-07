@@ -2,61 +2,725 @@
   {
     "id": "manu-koenig",
     "name": "Manu Koenig",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Santa Cruz County. He lives in Live Oak with his wife and daughter.",
+        "source_ids": [
+          "src-bio-scc-d1-page"
+        ]
+      },
+      "background": {
+        "text": "He graduated from Stanford and worked at tech start-ups. In 2011 he co-founded Civinomics, a Santa Cruz civic engagement start-up, and later led Santa Cruz County Greenway, a group pushing for a bike and walking trail on the county's rail corridor. He also served on the boards of Digital NEST and the Santa Cruz Downtown Commission.",
+        "source_ids": [
+          "src-bio-scc-d1-page",
+          "src-bio-lookout-koenig-2020",
+          "src-bio-kion-d1-2020"
+        ]
+      },
+      "path_to_office": {
+        "text": "In his first run for office in 2020, he beat three-term Supervisor John Leopold by 14 points. He was reelected in 2024.",
+        "source_ids": [
+          "src-bio-lookout-koenig-2020",
+          "src-bio-scl-koenig-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "transportation",
+          "summary": "An express lane on Highway 1 for dependable travel times, and more frequent METRO bus service.",
+          "source_ids": [
+            "src-bio-pressbanner-koenig-2020"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Restriping roads for safer biking and walking whenever a street in his district is repaved.",
+          "source_ids": [
+            "src-bio-scl-koenig-2024"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Making housing for local residents and workers a priority, including making accessory dwelling units easier to build.",
+          "source_ids": [
+            "src-bio-pressbanner-koenig-2020"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Santa Cruz County Regional Transportation Commission",
+          "source_ids": [
+            "src-bio-scc-d1-page",
+            "src-bio-scl-koenig-2024"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "Santa Cruz Metropolitan Transit District",
+          "source_ids": [
+            "src-bio-scc-d1-page"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "Housing for Health Partnership",
+          "source_ids": [
+            "src-bio-scl-koenig-2024"
+          ],
+          "role": "Policy board member"
+        }
+      ]
+    }
   },
   {
     "id": "kimberly-de-serpa",
     "name": "Kimberly De Serpa",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A clinical social worker for decades. She worked for Child Protective Services, in the newborn intensive care unit at Dominican Hospital, and as a manager and director at Hospice of Santa Cruz County. Before joining the board she was social services manager at Salinas Valley Health. She also worked as an aide to Monterey County Supervisor Simon Salinas and U.S. Representative Sam Farr.",
+        "source_ids": [
+          "src-bio-lookout-deserpa-profile",
+          "src-bio-lookout-deserpa-win",
+          "src-bio-scl-d2-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served about 14 years on the Pajaro Valley Unified School District board. In 2024 she ran to replace Supervisor Zach Friend and narrowly beat Capitola Mayor Kristen Brown, 51% to 48%.",
+        "source_ids": [
+          "src-bio-scl-d2-2024",
+          "src-bio-lookout-deserpa-win"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Putting road repair ahead of other transportation spending.",
+          "source_ids": [
+            "src-bio-scl-d2-2024"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "More support for the county's seniors.",
+          "source_ids": [
+            "src-bio-pajaronian-deserpa-2024"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Passenger rail on the Santa Cruz Branch Line only if it proves workable, citing cost concerns.",
+          "source_ids": [
+            "src-bio-scl-d2-2024"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Does not support rent control in the county.",
+          "source_ids": [
+            "src-bio-scl-d2-2024"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Pajaro Valley Unified School District Board of Trustees",
+          "source_ids": [
+            "src-bio-scl-d2-2024"
+          ],
+          "role": "Former trustee"
+        }
+      ]
+    }
   },
   {
     "id": "justin-cummings",
     "name": "Justin Cummings",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up on the South Side of Chicago. He moved to Santa Cruz in 2007.",
+        "source_ids": [
+          "src-bio-scc-d3-page"
+        ]
+      },
+      "background": {
+        "text": "He studied Spanish and biology at Eastern Illinois University and earned a Ph.D. in ecology and evolutionary biology at UC Santa Cruz. He was the founding program director of UCSC's Doris Duke Conservation Scholars Program.",
+        "source_ids": [
+          "src-bio-scc-d3-page",
+          "src-bio-asm-cummings-ccc"
+        ]
+      },
+      "path_to_office": {
+        "text": "Housing costs pulled him into local politics in 2017. He was elected to the Santa Cruz City Council in 2018 with the most votes and became the city's first Black mayor in 2020. In 2022 he became the first Black person elected to the county Board of Supervisors.",
+        "source_ids": [
+          "src-bio-scc-d3-page",
+          "src-bio-lookout-cummings-ccc"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "More affordable housing, and holding UC Santa Cruz accountable for housing its students on campus.",
+          "source_ids": [
+            "src-bio-lookout-cummings-2022"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Putting environmental protection at the front of decisions.",
+          "source_ids": [
+            "src-bio-scc-d3-page"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Diversity, equity and inclusion in county decision-making.",
+          "source_ids": [
+            "src-bio-scc-d3-page"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "California Coastal Commission",
+          "source_ids": [
+            "src-bio-lookout-cummings-ccc"
+          ],
+          "role": "Chair (named December 2024)"
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Led the city as mayor through the COVID-19 pandemic, protests after George Floyd's murder and the CZU fires.",
+          "source_ids": [
+            "src-bio-scc-d3-page"
+          ],
+          "year": 2020
+        }
+      ]
+    }
   },
   {
     "id": "felipe-hernandez",
     "name": "Felipe Hernandez",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Graduated from Watsonville High School.",
+        "source_ids": [
+          "src-bio-scc-d4-page"
+        ]
+      },
+      "background": {
+        "text": "He served in the U.S. Army during Desert Storm, then earned a bachelor's degree in community studies at UC Santa Cruz. He was a Cabrillo College trustee.",
+        "source_ids": [
+          "src-bio-scc-d4-page",
+          "src-bio-scl-hernandez-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was on the Watsonville City Council from 2012 to 2020, including time as mayor. He won the District 4 supervisor seat in 2022 over Jimmy Dutra. In June 2026 he lost his reelection bid to Tony Nuñez, so his term ends in January 2027.",
+        "source_ids": [
+          "src-bio-scl-d4-2026",
+          "src-bio-goodtimes-nunez-wins"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Finishing the Pajaro River flood protection project.",
+          "source_ids": [
+            "src-bio-goodtimes-d4-2022"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Protecting farmland and farm jobs, and tax incentives to bring business to District 4.",
+          "source_ids": [
+            "src-bio-goodtimes-d4-2022",
+            "src-bio-scl-hernandez-2022"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "New playing fields, including at Ramsay Park and the county fairgrounds.",
+          "source_ids": [
+            "src-bio-scl-hernandez-2022"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Santa Cruz County Regional Transportation Commission",
+          "source_ids": [
+            "src-bio-scc-d4-page"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "Pajaro River Watershed Flood Prevention Authority",
+          "source_ids": [
+            "src-bio-scc-d4-page"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
   },
   {
     "id": "monica-martinez",
     "name": "Monica Martinez",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "She has led two of the county's best-known nonprofits. In 2010, at 28, she became executive director of the Homeless Services Center, now Housing Matters. She then became CEO of Encompass Community Services, the county's largest health and human services nonprofit, which runs behavioral health, housing and early childhood programs.",
+        "source_ids": [
+          "src-bio-lookout-martinez-win",
+          "src-bio-scl-martinez-2024",
+          "src-bio-ebar-martinez-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "She chaired the county Parks and Recreation Commission. In 2024 she ran to replace retiring Supervisor Bruce McPherson and won, becoming the first woman elected to the District 5 seat and the county's first openly LGBTQ supervisor. She was chosen board chair for 2026.",
+        "source_ids": [
+          "src-bio-ebar-martinez-2024",
+          "src-bio-scc-d5-page",
+          "src-scruz-chair-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Keeping evacuation routes in the mountains clear and open, and putting those roads first for repairs.",
+          "source_ids": [
+            "src-bio-scl-martinez-2024"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Health equity, and more behavioral health services.",
+          "source_ids": [
+            "src-bio-scc-d5-page"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Encompass Community Services",
+          "source_ids": [
+            "src-bio-scl-martinez-2024"
+          ],
+          "role": "Former CEO"
+        }
+      ]
+    }
   },
   {
     "id": "tony-nunez",
     "name": "Tony Nuñez",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born in Mexico and raised in Watsonville. He graduated from Watsonville High School in 2010.",
+        "source_ids": [
+          "src-bio-lookout-nunez-announce",
+          "src-bio-goodtimes-nunez-runs"
+        ]
+      },
+      "background": {
+        "text": "He went to Cabrillo College and San José State University, then worked as a reporter and editor at The Pajaronian and Good Times. He later became marketing and communications manager for the nonprofit Community Bridges.",
+        "source_ids": [
+          "src-bio-goodtimes-nunez-runs",
+          "src-bio-scl-d4-2026"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was an inaugural member and later chair of the Pajaro Valley Health Care District, which runs Watsonville Community Hospital after it became publicly owned. In June 2026 he unseated Supervisor Felipe Hernandez outright with 50.07% of the vote. He takes office in January 2027.",
+        "source_ids": [
+          "src-bio-goodtimes-nunez-runs",
+          "src-bio-lookout-nunez-announce",
+          "src-bio-goodtimes-nunez-wins"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "More economic development in South County, where the economy leans on farming and nonprofits.",
+          "source_ids": [
+            "src-bio-lookout-nunez-econ"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Lowering everyday costs that push young families out of the county.",
+          "source_ids": [
+            "src-bio-lookout-nunez-announce"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Finding out how many immigrant families lack legal help and supporting lawyers who represent them.",
+          "source_ids": [
+            "src-bio-lookout-nunez-econ"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Pajaro Valley Health Care District",
+          "source_ids": [
+            "src-bio-lookout-nunez-econ"
+          ],
+          "role": "Board chair (must step down to join the board of supervisors)"
+        },
+        {
+          "name": "Community Bridges",
+          "source_ids": [
+            "src-bio-scl-d4-2026"
+          ],
+          "role": "Staff"
+        }
+      ]
+    }
   },
   {
     "id": "fred-keeley",
     "name": "Fred Keeley",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born in Sacramento in 1950. He graduated from Cupertino High School and moved to Santa Cruz in 1977.",
+        "source_ids": [
+          "src-bio-wiki-keeley",
+          "src-bio-lookout-keeley-2025"
+        ]
+      },
+      "background": {
+        "text": "He graduated from San Jose State University in 1974. He has also taught as a professor at the Panetta Institute and San Jose State.",
+        "source_ids": [
+          "src-bio-wiki-keeley",
+          "src-bio-joincal-keeley"
+        ]
+      },
+      "path_to_office": {
+        "text": "He started as chief of staff to Assemblymember Sam Farr, then served eight years as a county supervisor. He spent six years in the State Assembly, three sessions as Speaker pro Tem, and ten years as county treasurer. In 2022 he became Santa Cruz's first mayor elected to a four-year term. He did not run again in 2026.",
+        "source_ids": [
+          "src-bio-joincal-keeley",
+          "src-bio-ksqd-keeley",
+          "src-bio-lookout-keeley-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Affordable housing, including the housing measure that passed in 2025.",
+          "source_ids": [
+            "src-bio-eden-keeley",
+            "src-bio-lookout-keeley-2025"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "The downtown expansion district approved in 2025.",
+          "source_ids": [
+            "src-bio-lookout-keeley-2025"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Wrote the California Marine Life Protection Act.",
+          "source_ids": [
+            "src-bio-joincal-keeley"
+          ],
+          "year": 1999
+        },
+        {
+          "summary": "Helped broker a compromise on the Santa Cruz County rail trail.",
+          "source_ids": [
+            "src-bio-lookout-keeley-2025"
+          ],
+          "year": 2025
+        }
+      ]
+    }
   },
   {
     "id": "ryan-coonerty",
     "name": "Ryan Coonerty",
-    "last_verified": "2026-11-07"
+    "photo": {
+      "file": "photos/ryan-coonerty.jpg",
+      "credit": "Richard Masoner",
+      "license": "CC BY-SA 2.0",
+      "source_id": "src-commons-photo-ryan-coonerty",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Santa Cruz, where his family has owned Bookshop Santa Cruz for about 50 years. The 1989 earthquake destroyed the store when he was a teenager.",
+        "source_ids": [
+          "src-bio-cityonahill-coonerty-2026",
+          "src-bio-wiki-coonerty"
+        ]
+      },
+      "background": {
+        "text": "He went to the University of Oregon, the London School of Economics and the University of Virginia School of Law. He has taught law and politics at UC Santa Cruz for about 20 years, co-founded the NextSpace coworking company and has written books on American monuments and the changing workplace. Recently he advised San José Mayor Matt Mahan on state and federal relations.",
+        "source_ids": [
+          "src-bio-wiki-coonerty",
+          "src-bio-cityonahill-coonerty-2026",
+          "src-bio-scl-coonerty-2026"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected to the Santa Cruz City Council in 2004 and 2008 and served as mayor in 2008 and 2011. He was county supervisor for District 3 from 2015 to 2023. He won the mayor's race in November 2026 and takes office in December.",
+        "source_ids": [
+          "src-bio-wiki-coonerty"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Filling empty storefronts and cleaning up public spaces downtown.",
+          "source_ids": [
+            "src-bio-cityonahill-coonerty-2026"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Tackling the housing crisis.",
+          "source_ids": [
+            "src-bio-cityonahill-coonerty-2026"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "A public city dashboard tracking vacancy rates, permit times, cleanup response, water use and crime.",
+          "source_ids": [
+            "src-bio-coonerty-sentinel-2026"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Santa Cruz County Firefighters",
+          "source_ids": [
+            "src-bio-coonerty-statement-nov26"
+          ],
+          "role": "Endorsed him for mayor"
+        },
+        {
+          "name": "Planned Parenthood Mar Monte",
+          "source_ids": [
+            "src-bio-coonerty-statement-nov26"
+          ],
+          "role": "Endorsed him for mayor"
+        },
+        {
+          "name": "Carpenters Union",
+          "source_ids": [
+            "src-bio-coonerty-statement-nov26"
+          ],
+          "role": "Endorsed him for mayor"
+        }
+      ]
+    }
   },
   {
     "id": "ami-chen-mills",
     "name": "Ami Chen Mills",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A writer with a background in civic engagement.",
+        "source_ids": [
+          "src-bio-lookout-mayor-endorse-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Housing affordability.",
+          "source_ids": [
+            "src-bio-lookout-mayor-endorse-2026"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "More grassroots participation in city decisions.",
+          "source_ids": [
+            "src-bio-lookout-mayor-endorse-2026"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "kristal-salcido",
     "name": "Kristal Salcido",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Watsonville since 2015.",
+        "source_ids": [
+          "src-bio-scl-salcido-2022b"
+        ]
+      },
+      "background": {
+        "text": "A prosecutor. She was a deputy district attorney in San Benito County before joining the Santa Cruz County District Attorney's Office, where she works on sex crimes cases. She has served on the boards of Encompass Community Services and the Watsonville Police Activity League.",
+        "source_ids": [
+          "src-bio-pajaronian-salcido-mayor",
+          "src-bio-scl-salcido-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served on Watsonville's Ad-Hoc Committee on Policing and Social Equity and its redistricting committee. She was elected unopposed to the District 4 council seat in 2022. Watsonville rotates the mayor's job each December, and she was sworn in as mayor in December 2025.",
+        "source_ids": [
+          "src-bio-scl-salcido-2022b",
+          "src-bio-pajaronian-salcido-mayor"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Economic growth and a revitalized downtown.",
+          "source_ids": [
+            "src-bio-pajaronian-salcido-2026"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Strong, reliable infrastructure.",
+          "source_ids": [
+            "src-bio-pajaronian-salcido-2026"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Better parks and public spaces, and more youth programs.",
+          "source_ids": [
+            "src-bio-pajaronian-salcido-2026",
+            "src-bio-scl-salcido-2022"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Safer streets, since Watsonville's traffic death rate is high for its size.",
+          "source_ids": [
+            "src-bio-scl-salcido-2022"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Encompass Community Services",
+          "source_ids": [
+            "src-bio-scl-salcido-2022"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "Watsonville Police Activity League",
+          "source_ids": [
+            "src-bio-scl-salcido-2022b"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
   },
   {
     "id": "margaux-morgan",
     "name": "Margaux Morgan",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "path_to_office": {
+        "text": "First elected to the Capitola City Council in 2020 as Margaux Keiser, part of the city's first majority-female council. She was mayor in 2023 and lost reelection in 2024. In January 2025 the council appointed her to fill Yvette Brooks's empty seat.",
+        "source_ids": [
+          "src-bio-capitola-morgan",
+          "src-bio-lookout-capitola-2020",
+          "src-bio-lookout-morgan-2025"
+        ]
+      },
+      "notable_actions": [
+        {
+          "summary": "As mayor, helped Capitola Village recover from storms that tore the Capitola Wharf in two.",
+          "source_ids": [
+            "src-bio-tpg-morgan-2024"
+          ],
+          "year": 2023
+        }
+      ]
+    }
   },
   {
     "id": "donna-lind",
     "name": "Donna Lind",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Santa Cruz and graduated from Santa Cruz High School. She has worked in Scotts Valley since 1968.",
+        "source_ids": [
+          "src-bio-lind-statement-2016",
+          "src-bio-patch-lind"
+        ]
+      },
+      "background": {
+        "text": "She took her first job as secretary to Scotts Valley's first city manager while still in high school. She became a dispatcher and, in 1978, the city's first female police officer, later its first female sergeant. She retired in 2008 after about 40 years with the city. She graduated from the Gavilan College police academy.",
+        "source_ids": [
+          "src-bio-lookout-lind-2026",
+          "src-bio-lind-statement-2016"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the City Council in 2008. Scotts Valley rotates its mayor each year, and 2026 is her fourth time as mayor.",
+        "source_ids": [
+          "src-bio-patch-lind",
+          "src-bio-lookout-lind-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Controlling spending and keeping a balanced budget while protecting city services.",
+          "source_ids": [
+            "src-bio-lind-statement-2016"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Community policing, and keeping Scotts Valley one of the safest cities in the state.",
+          "source_ids": [
+            "src-bio-pressbanner-lind-history"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Has questioned where the 1,220 homes the state requires of Scotts Valley could go.",
+          "source_ids": [
+            "src-bio-pressbanner-lind-history"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Fallen Officer Foundation",
+          "source_ids": [
+            "src-bio-lind-statement-2024"
+          ],
+          "role": "President"
+        },
+        {
+          "name": "Scotts Valley Chamber of Commerce",
+          "source_ids": [
+            "src-bio-lind-statement-2024"
+          ],
+          "role": "Ambassador"
+        }
+      ]
+    }
   }
 ]
