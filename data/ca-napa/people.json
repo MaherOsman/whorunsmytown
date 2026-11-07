@@ -241,12 +241,103 @@
   {
     "id": "ryan-alsop",
     "name": "Ryan Alsop",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A Bakersfield native.",
+        "source_ids": [
+          "src-bio2b-kget-alsop"
+        ]
+      },
+      "background": {
+        "text": "Earned a bachelor's degree from CSU Bakersfield and a master's in public policy from American University. He was Kern County's chief administrative officer, an assistant CEO for Los Angeles County, and director of external affairs for Gov. Arnold Schwarzenegger.",
+        "source_ids": [
+          "src-bio2b-csacfc-alsop",
+          "src-bio2b-kget-alsop"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed by the Board of Supervisors, he became Napa County's chief executive officer in August 2023. The board extended his contract through 2029.",
+        "source_ids": [
+          "src-bio2b-csacfc-alsop",
+          "src-bio2b-napa-alsop-ext"
+        ]
+      },
+      "notable_actions": [
+        {
+          "summary": "In Kern County, helped open a 150-bed homeless shelter.",
+          "source_ids": [
+            "src-bio2b-kget-alsop"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "pierre-washington",
     "name": "Pierre Washington",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in American Canyon since 2006.",
+        "source_ids": [
+          "src-bio2b-ac-washington"
+        ]
+      },
+      "background": {
+        "text": "A U.S. Navy veteran who worked for the Contra Costa County Sheriff's Office and as a Richmond police detective. He later worked in security management at Genentech.",
+        "source_ids": [
+          "src-bio2b-nvr-ac-mayor"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the City Council in 2020 and elected mayor in 2024 with about 52% of the vote.",
+        "source_ids": [
+          "src-bio2b-ac-washington",
+          "src-bio2b-kqed-ac-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Economic development, including the Watson Ranch town center and growth along Highway 29.",
+          "source_ids": [
+            "src-bio2b-ac-washington",
+            "src-bio2b-nvr-ac-mayor"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio2b-ac-washington"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Affordable housing.",
+          "source_ids": [
+            "src-bio2b-ac-washington"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Veterans of Foreign Wars",
+          "source_ids": [
+            "src-bio2b-nvta-washington"
+          ],
+          "role": "Volunteer"
+        },
+        {
+          "name": "Lions Club of American Canyon",
+          "source_ids": [
+            "src-bio2b-nvta-washington"
+          ],
+          "role": "Volunteer"
+        }
+      ]
+    }
   },
   {
     "id": "donald-williams",
@@ -277,7 +368,21 @@
   {
     "id": "margie-mohler",
     "name": "Margie Mohler",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "Studied microbiology at the University of Kansas and did graduate work at its medical center. She moved to Yountville in 1999 and founded Ciencia Group, a drug development consulting firm.",
+        "source_ids": [
+          "src-bio2b-yountville-bios"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Yountville Town Council in 2008 and re-elected three times. She was elected mayor in 2022.",
+        "source_ids": [
+          "src-bio2b-yountville-bios"
+        ]
+      }
+    }
   },
   {
     "id": "bonnie-schoch",

@@ -425,7 +425,30 @@
   {
     "id": "james-r-williams",
     "name": "James R. Williams",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born in Syracuse, New York, and grew up mainly in Portland, Oregon. He is the son of immigrants from India and Iran.",
+        "source_ids": [
+          "src-bio2b-pds-williams",
+          "src-bio2b-mhl-williams"
+        ]
+      },
+      "background": {
+        "text": "Studied public and international affairs at Princeton and law at Stanford. He joined the County Counsel's office in 2010, became a deputy county executive, and served as county counsel from 2016.",
+        "source_ids": [
+          "src-bio2b-pds-williams",
+          "src-bio2b-scc-williams"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed county executive by the Board of Supervisors and started in July 2023, the first person of color in the job.",
+        "source_ids": [
+          "src-bio2b-scc-williams",
+          "src-bio2b-mhl-williams"
+        ]
+      }
+    }
   },
   {
     "id": "rebecca-munson",
@@ -444,7 +467,55 @@
       "license": "Public domain",
       "source_id": "src-commons-photo-matt-mahan"
     },
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born in San Francisco and raised in Watsonville by a schoolteacher mother and a letter carrier father. He went to Bellarmine College Prep in San Jose.",
+        "source_ids": [
+          "src-bio2b-sjmayor-meet",
+          "src-bio2b-ballotpedia-mahan",
+          "src-bio2b-gt-mahan"
+        ]
+      },
+      "background": {
+        "text": "A Harvard graduate who taught middle school in East San Jose, then led the civic tech companies Causes and Brigade.",
+        "source_ids": [
+          "src-bio2b-gt-mahan",
+          "src-bio2b-mahan-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the San Jose City Council for District 10 in 2020. He beat Supervisor Cindy Chavez for mayor in 2022 and won re-election outright in the March 2024 primary. He ran for governor of California in 2026.",
+        "source_ids": [
+          "src-bio2b-sjmayor-meet",
+          "src-bio2b-ballotpedia-mahan",
+          "src-bio2b-lookout-mahan"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Ending unsheltered homelessness.",
+          "source_ids": [
+            "src-bio2b-ballotpedia-mahan"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety and cleaner streets.",
+          "source_ids": [
+            "src-bio2b-sjmayor-meet"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Public dashboards that track city goals and spending.",
+          "source_ids": [
+            "src-bio2b-sjmayor-meet"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "rosemary-kamei",
@@ -1378,7 +1449,46 @@
   {
     "id": "lisa-gillmor",
     "name": "Lisa M. Gillmor",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Santa Clara in a family with deep roots there. Her father, Gary Gillmor, was the city's first elected mayor.",
+        "source_ids": [
+          "src-bio2b-svv-gillmor"
+        ]
+      },
+      "background": {
+        "text": "A USC political science graduate and real estate broker with her family firm, Gillmor and Associates. She has served on the county civil grand jury and other county boards.",
+        "source_ids": [
+          "src-bio2b-sc-gillmor"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Parks and Recreation Commission, then on the City Council from 1992 to 2000 and again in the 2010s. The council appointed her mayor in 2016, and voters elected her after that. Her term ends in December 2026.",
+        "source_ids": [
+          "src-bio2b-sc-gillmor",
+          "src-bio2b-svv-gillmor",
+          "src-bio2b-sji-gillmor"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Santa Clara Stadium Authority",
+          "source_ids": [
+            "src-bio2b-sc-gillmor"
+          ],
+          "role": "Chair"
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Helped build the Santa Clara Soccer Park while on the Parks and Recreation Commission.",
+          "source_ids": [
+            "src-bio2b-svv-gillmor"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "chuck-page",

@@ -1166,5 +1166,93 @@
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/San_Jose_City_Council",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ballotpedia-mahan",
+    "kind": "other",
+    "title": "Matt Mahan",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Matt_Mahan",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-gt-mahan",
+    "kind": "news",
+    "title": "The Watsonville roots of San Jose mayoral candidate Matt Mahan",
+    "publisher": "Good Times",
+    "url": "https://www.goodtimes.sc/?p=80906",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lookout-mahan",
+    "kind": "news",
+    "title": "Q&A: Matt Mahan on how growing up in Watsonville shaped his run for governor",
+    "publisher": "Lookout Santa Cruz",
+    "url": "https://lookout.co/qa-matt-mahan-on-how-growing-up-in-watsonville-shaped-run-for-california-governor/story",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-mahan-2022",
+    "kind": "campaign-site",
+    "title": "Mayor Sam Liccardo endorses Matt Mahan",
+    "publisher": "Matt Mahan for Mayor",
+    "url": "https://mahanforsanjose.com/?p=875",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-mhl-williams",
+    "kind": "news",
+    "title": "First person of color to serve as county executive",
+    "publisher": "Morgan Hill Life",
+    "url": "https://morganhilllife.com/2023/07/06/new-county-ceo",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-pds-williams",
+    "kind": "other",
+    "title": "About James Williams",
+    "publisher": "Paul and Daisy Soros Fellowships",
+    "url": "https://pdsoros.org/fellows/james-williams/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-sc-gillmor",
+    "kind": "official-website",
+    "title": "Mayor Lisa M. Gillmor",
+    "publisher": "City of Santa Clara",
+    "url": "https://www.santaclaraca.gov/our-city/government/mayor-and-council/mayor-lisa-m-gillmor",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-scc-williams",
+    "kind": "official-website",
+    "title": "Board announces appointment of James R. Williams as next County Executive",
+    "publisher": "County of Santa Clara",
+    "url": "https://news.santaclaracounty.gov/node/556",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-sji-gillmor",
+    "kind": "news",
+    "title": "Lisa Gillmor appointed mayor of Santa Clara in unanimous vote",
+    "publisher": "San Jose Inside",
+    "url": "https://www.sanjoseinside.com/news/lisa-gillmor-appointed-mayor-of-santa-clara-in-unanimous-vote/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-sjmayor-meet",
+    "kind": "official-website",
+    "title": "Meet Mayor Matt Mahan",
+    "publisher": "Office of Mayor Matt Mahan",
+    "url": "https://www.sjmayormatt.com/meet-matt",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-svv-gillmor",
+    "kind": "news",
+    "title": "Gillmor appointed mayor",
+    "publisher": "Silicon Valley Voice",
+    "url": "https://www.svvoice.com/?p=26246",
+    "retrieved": "2026-11-07"
   }
 ]

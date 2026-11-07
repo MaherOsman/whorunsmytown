@@ -376,7 +376,29 @@
   {
     "id": "mike-callagy",
     "name": "Mike Callagy",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A San Mateo County native who lives in Foster City.",
+        "source_ids": [
+          "src-bio2b-smc-callagy"
+        ]
+      },
+      "background": {
+        "text": "Spent 29 years with the San Mateo Police Department and retired as deputy chief. He has a law degree from Santa Clara University.",
+        "source_ids": [
+          "src-bio2b-smc-callagy",
+          "src-bio2b-scu-callagy"
+        ]
+      },
+      "path_to_office": {
+        "text": "Joined the county in 2013 as a deputy county manager and was named county manager in 2018 by the Board of Supervisors. The title became county executive in 2022.",
+        "source_ids": [
+          "src-bio2b-smc-callagy",
+          "src-bio2b-scu-callagy"
+        ]
+      }
+    }
   },
   {
     "id": "stacy-holland",
@@ -513,7 +535,29 @@
   {
     "id": "glenn-r-sylvester",
     "name": "Glenn R. Sylvester",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born in Brooklyn. He is of Filipino heritage through his mother.",
+        "source_ids": [
+          "src-bio2b-gma-sylvester"
+        ]
+      },
+      "background": {
+        "text": "Retired from the San Francisco Police Department in 2011.",
+        "source_ids": [
+          "src-bio2b-inq-sylvester"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed to the Daly City Planning Commission in 2012 and elected to the City Council in 2016, when he topped the field. He has served as mayor and vice mayor and was re-elected in 2020 and 2024.",
+        "source_ids": [
+          "src-bio2b-inq-sylvester",
+          "src-bio2b-gma-sylvester",
+          "src-bio2b-kqed-daly-2024"
+        ]
+      }
+    }
   },
   {
     "id": "webster-lincoln",
@@ -862,7 +906,62 @@
   {
     "id": "rico-e-medina",
     "name": "Rico E. Medina",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A lifelong San Bruno resident who was student body president at Capuchino High School.",
+        "source_ids": [
+          "src-bio2b-smdj-medina-2017"
+        ]
+      },
+      "background": {
+        "text": "Started out in the city's Parks and Recreation Department working on youth programs.",
+        "source_ids": [
+          "src-bio2b-skyline-medina"
+        ]
+      },
+      "path_to_office": {
+        "text": "Joined the San Bruno City Council in 2005 and was elected mayor in 2017 with about 87% of the vote. He has been re-elected several times, most recently in 2024 over Councilmember Marty Medina.",
+        "source_ids": [
+          "src-bio2b-sanbruno-medina",
+          "src-bio2b-smdj-medina-2017",
+          "src-bio2b-skyline-medina",
+          "src-bio2b-smdj-medina-ed"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Caltrain board",
+          "source_ids": [
+            "src-bio2b-smdj-medina-ed"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "SamTrans board",
+          "source_ids": [
+            "src-bio2b-smdj-medina-ed"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "San Mateo County Transportation Authority",
+          "source_ids": [
+            "src-bio2b-smdj-medina-ed"
+          ],
+          "role": "Member"
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "The City Council censured him and removed him from his committee appointments after an outside investigation into how he treated city staff.",
+          "source_ids": [
+            "src-bio2b-smdj-medina-censure"
+          ],
+          "year": 2021
+        }
+      ]
+    }
   },
   {
     "id": "pranita-venkatesh",

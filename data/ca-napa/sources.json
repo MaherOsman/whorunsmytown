@@ -174,5 +174,69 @@
     "publisher": "Napa Valley Transportation Authority",
     "url": "https://nvta.ca.gov/?p=5917",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ac-washington",
+    "kind": "official-website",
+    "title": "Council Member Pierre Washington",
+    "publisher": "City of American Canyon",
+    "url": "https://americancanyon.gov/Work/Local-Government/Mayor-City-Council/Council-Member-Pierre-Washington",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-csacfc-alsop",
+    "kind": "other",
+    "title": "Meet our board",
+    "publisher": "CSAC Finance Corporation",
+    "url": "https://csacfc.org/?p=435",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-kget-alsop",
+    "kind": "news",
+    "title": "Kern County CAO Ryan Alsop appointed new Napa County executive officer",
+    "publisher": "KGET",
+    "url": "https://www.kget.com/news/local-news/kern-county-cao-ryan-alsop-appointed-new-napa-county-executive-officer/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-kqed-ac-2024",
+    "kind": "election-results",
+    "title": "American Canyon races",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/elections/results/napa/americancanyon",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-napa-alsop-ext",
+    "kind": "official-website",
+    "title": "Board of Supervisors extends county CEO contract",
+    "publisher": "Napa County",
+    "url": "https://www.napacounty.gov/CivicAlerts.aspx?AID=795",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-nvr-ac-mayor",
+    "kind": "news",
+    "title": "American Canyon mayor race: Oro and Washington",
+    "publisher": "Napa Valley Register",
+    "url": "https://napavalleyregister.com/eagle/news/napa-american-canyon-mayor-oro-washington-election-2024/article_2ca4c892-6a46-11ef-b999-83d346db1128.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-nvta-washington",
+    "kind": "other",
+    "title": "Biography of Pierre Washington",
+    "publisher": "Napa Valley Transportation Authority",
+    "url": "https://nvta.ca.gov/?p=6865",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-yountville-bios",
+    "kind": "official-website",
+    "title": "Mayor and council member bios",
+    "publisher": "Town of Yountville",
+    "url": "https://townofyountville.com/441/Mayor-and-Council-Members-Bios",
+    "retrieved": "2026-11-07"
   }
 ]

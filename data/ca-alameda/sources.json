@@ -822,5 +822,245 @@
     "publisher": "Wikimedia Commons",
     "url": "https://commons.wikimedia.org/wiki/File:Noel_gallo.jpg",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-acgov-muranishi",
+    "kind": "official-website",
+    "title": "County Administrator Susan S. Muranishi",
+    "publisher": "Alameda County",
+    "url": "https://cao.alamedacountyca.gov/?p=176",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-alameda-mayor",
+    "kind": "official-website",
+    "title": "Mayor Marilyn Ezzy Ashcraft",
+    "publisher": "City of Alameda",
+    "url": "https://alamedaca.gov/GOVERNMENT/Elected-Officials/Mayor-Ezzy-Ashcraft",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-albany-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Albany",
+    "url": "https://www.albanyca.gov/Government/City-Council",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ava-balch",
+    "kind": "news",
+    "title": "Faces of Ava: Jack Balch, the bottom-line mayor of Pleasanton",
+    "publisher": "Ava Community Energy",
+    "url": "https://avaenergy.org/from-the-ceos-desk/faces-of-ava-jack-balch-the-bottom-line-mayor-of-pleasanton/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ava-gonzalez",
+    "kind": "news",
+    "title": "Faces of Ava: Juan González III",
+    "publisher": "Ava Community Energy",
+    "url": "https://avaenergy.org/?p=22218",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ballotpedia-mcquaid",
+    "kind": "other",
+    "title": "Peggy McQuaid",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Peggy_McQuaid_(Albany_City_Council_At-large,_California,_candidate_2024)",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ballotpedia-salwan",
+    "kind": "other",
+    "title": "Raj Salwan",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Raj_Salwan",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ballotready-ashcraft",
+    "kind": "other",
+    "title": "Marilyn Ezzy Ashcraft",
+    "publisher": "BallotReady",
+    "url": "https://www.ballotready.org/people/marilyn-ezzy-ashcraft-ad5b5726-a61b-4ac0-9258-aa8089e1dd9c",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-eby-ashcraft",
+    "kind": "news",
+    "title": "Setting her sights higher?",
+    "publisher": "East Bay Express",
+    "url": "https://eastbayexpress.com/?p=11352",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-haas-ishii",
+    "kind": "news",
+    "title": "The can-do mayor",
+    "publisher": "Berkeley Haas",
+    "url": "https://newsroom.haas.berkeley.edu/magazine/spring-2025/the-can-do-mayor/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-haas-ishii-run",
+    "kind": "news",
+    "title": "Adena Ishii joins run for Berkeley mayor",
+    "publisher": "Berkeley Haas",
+    "url": "https://newsroom.haas.berkeley.edu/headline/adena-ishii-joins-run-for-berkeley-mayor/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-hayward-salinas",
+    "kind": "official-website",
+    "title": "Mayor Mark Salinas",
+    "publisher": "City of Hayward",
+    "url": "https://www.hayward-ca.gov/node/7451",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ic-salwan",
+    "kind": "news",
+    "title": "Desis on the ballot: Raj Salwan for mayor of Fremont",
+    "publisher": "India Currents",
+    "url": "https://indiacurrents.com/desis-on-the-ballot-raj-salwan-for-mayor-of-fremont/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lnm-hayward-2026",
+    "kind": "news",
+    "title": "Hayward election results",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/?p=198576",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lpc-salinas",
+    "kind": "news",
+    "title": "Mayor of classrooms and a city",
+    "publisher": "LPC Express",
+    "url": "https://lpcexpressnews.com/mayor-of-classrooms-and-a-city/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-naco-muranishi",
+    "kind": "other",
+    "title": "Susan Muranishi",
+    "publisher": "National Association of Counties",
+    "url": "https://www.naco.org/people/susan-muranishi-0",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-newark-hannon",
+    "kind": "official-website",
+    "title": "Mayor Michael K. Hannon",
+    "publisher": "City of Newark",
+    "url": "https://www.newarkca.gov/departments/city-council/michael-k-hannon",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-patch-hu",
+    "kind": "news",
+    "title": "Meet Sherry Hu, candidate for Dublin mayor",
+    "publisher": "Patch",
+    "url": "https://patch.com/california/dublin/meet-sherry-hu-candidate-dublin-mayor",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-patch-marchand",
+    "kind": "news",
+    "title": "Meet John Marchand, incumbent candidate for Livermore mayor",
+    "publisher": "Patch",
+    "url": "https://patch.com/california/livermore/meet-john-marchand-incumbent-candidate-livermore-mayor",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-patch-marchand-bio",
+    "kind": "news",
+    "title": "John Marchand",
+    "publisher": "Patch",
+    "url": "https://patch.com/california/livermore/john-marchand",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-pleasanton-balch",
+    "kind": "official-website",
+    "title": "Mayor Jack Balch",
+    "publisher": "City of Pleasanton",
+    "url": "https://www.cityofpleasantonca.gov/our-government/mayor-city-council/jack-balch/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-pw-balch",
+    "kind": "news",
+    "title": "Balch defeats Brown in Pleasanton mayor race",
+    "publisher": "Pleasanton Weekly",
+    "url": "https://pleasantonweekly.com/?p=120736",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-pw-hu",
+    "kind": "news",
+    "title": "Hu elected Dublin mayor",
+    "publisher": "Pleasanton Weekly",
+    "url": "https://pleasantonweekly.com/?p=519685",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-rafu-ishii",
+    "kind": "news",
+    "title": "Adena Ishii elected mayor of Berkeley",
+    "publisher": "Rafu Shimpo",
+    "url": "https://rafu.com/2024/11/adena-ishii-elected-mayor-of-berkeley/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-sanleandro-mayor",
+    "kind": "official-website",
+    "title": "Mayor Juan González III",
+    "publisher": "City of San Leandro",
+    "url": "https://www.sanleandro.org/180",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-tcv-gonzalez",
+    "kind": "news",
+    "title": "San Leandro mayor's race",
+    "publisher": "Tri-City Voice",
+    "url": "https://tricityvoice.com/?p=46876",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-tcv-hannon",
+    "kind": "news",
+    "title": "Newark mayoral candidate Michael Hannon",
+    "publisher": "Tri-City Voice",
+    "url": "https://tricityvoice.com/?p=39974",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-tcv-salwan",
+    "kind": "news",
+    "title": "Fremont mayoral candidate Raj Salwan",
+    "publisher": "Tri-City Voice",
+    "url": "https://tricityvoice.com/?p=39991",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-tcv-singh",
+    "kind": "news",
+    "title": "Union City mayoral candidate Gary Singh",
+    "publisher": "Tri-City Voice",
+    "url": "https://tricityvoice.com/?p=39988",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-tcv-singh-2",
+    "kind": "news",
+    "title": "Union City election results",
+    "publisher": "Tri-City Voice",
+    "url": "https://tricityvoice.com/?p=44695",
+    "retrieved": "2026-11-07"
   }
 ]

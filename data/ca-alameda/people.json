@@ -407,17 +407,112 @@
   {
     "id": "susan-s-muranishi",
     "name": "Susan S. Muranishi",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "An Alameda County native.",
+        "source_ids": [
+          "src-bio2b-acgov-muranishi"
+        ]
+      },
+      "background": {
+        "text": "A UC Berkeley graduate who has spent her career in Alameda County government, starting in 1974.",
+        "source_ids": [
+          "src-bio2b-naco-muranishi",
+          "src-bio2b-acgov-muranishi"
+        ]
+      },
+      "path_to_office": {
+        "text": "Became assistant county administrator in 1989 and county administrator in 1995. She was the first woman in that job and the first Asian American woman to serve as a county administrator in California. The Board of Supervisors appoints this position.",
+        "source_ids": [
+          "src-bio2b-naco-muranishi",
+          "src-bio2b-acgov-muranishi"
+        ]
+      },
+      "groups": [
+        {
+          "name": "National Academy of Public Administration",
+          "source_ids": [
+            "src-bio2b-naco-muranishi"
+          ],
+          "role": "Fellow"
+        }
+      ]
+    }
   },
   {
     "id": "marilyn-ezzy-ashcraft",
     "name": "Marilyn Ezzy Ashcraft",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Alameda after her family moved there when she was four. She went to Edison Elementary, Lincoln Middle School and Alameda High. Her grandparents were Syrian and Lebanese immigrants.",
+        "source_ids": [
+          "src-bio2b-alameda-mayor",
+          "src-bio2b-eby-ashcraft"
+        ]
+      },
+      "background": {
+        "text": "A UC Davis graduate with a law degree from Santa Clara University. She practiced employment law and later worked as an arbitrator.",
+        "source_ids": [
+          "src-bio2b-eby-ashcraft",
+          "src-bio2b-ballotready-ashcraft"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served six years on the Alameda Planning Board, then was elected to the City Council in 2012 as its first Arab American member. She was elected mayor in 2018 and re-elected in 2022, and is leaving office in 2026 because of term limits.",
+        "source_ids": [
+          "src-bio2b-alameda-mayor",
+          "src-bio2b-eby-ashcraft",
+          "src-bio2-lnm-alameda-mayor"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Housing for people at all income levels.",
+          "source_ids": [
+            "src-bio2b-eby-ashcraft"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Better transit for residents and commuters.",
+          "source_ids": [
+            "src-bio2b-eby-ashcraft"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Association of Bay Area Governments",
+          "source_ids": [
+            "src-bio2b-alameda-mayor"
+          ],
+          "role": "Alameda representative"
+        }
+      ]
+    }
   },
   {
     "id": "peggy-mcquaid",
     "name": "Peggy McQuaid",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "Graduated from Holy Names High School and Holy Names University.",
+        "source_ids": [
+          "src-bio2b-ballotpedia-mcquaid"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Albany City Council from 2014 to 2022, including two years as mayor. She was elected again in 2024.",
+        "source_ids": [
+          "src-bio2b-ballotpedia-mcquaid",
+          "src-bio2b-albany-council"
+        ]
+      }
+    }
   },
   {
     "id": "adena-ishii",
@@ -428,12 +523,112 @@
       "license": "Public domain",
       "source_id": "src-commons-photo-adena-ishii"
     },
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A nonprofit education consultant. She earned a business degree from UC Berkeley's Haas School in 2014 and later studied law at Santa Clara University.",
+        "source_ids": [
+          "src-bio2b-haas-ishii",
+          "src-bio2b-haas-ishii-run"
+        ]
+      },
+      "path_to_office": {
+        "text": "Led the League of Women Voters of Berkeley, Albany and Emeryville from 2017 to 2019, its youngest president and the first woman of color in that role. She won the mayor's race in 2024 in her first run for office and took office in December 2024 as Berkeley's first Asian American mayor.",
+        "source_ids": [
+          "src-bio2b-rafu-ishii",
+          "src-bio2b-haas-ishii"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Housing and homelessness.",
+          "source_ids": [
+            "src-bio2b-rafu-ishii"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio2b-rafu-ishii"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Education.",
+          "source_ids": [
+            "src-bio2b-rafu-ishii"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Services for older residents.",
+          "source_ids": [
+            "src-bio2b-rafu-ishii"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "League of Women Voters of Berkeley, Albany and Emeryville",
+          "source_ids": [
+            "src-bio2b-haas-ishii"
+          ],
+          "role": "Former president"
+        }
+      ]
+    }
   },
   {
     "id": "sherry-hu",
     "name": "Sherry Hu",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "An engineer and entrepreneur who has written more than 20 technical papers and holds five patents.",
+        "source_ids": [
+          "src-bio2b-patch-hu"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Dublin City Council in 2020. She won the mayor's race in 2024 and ran for re-election in 2026.",
+        "source_ids": [
+          "src-bio2b-patch-hu",
+          "src-bio2b-pw-hu"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio2b-patch-hu"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Economic growth.",
+          "source_ids": [
+            "src-bio2b-patch-hu"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Community programs.",
+          "source_ids": [
+            "src-bio2b-patch-hu"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Education.",
+          "source_ids": [
+            "src-bio2b-patch-hu"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "sukhdeep-kaur",
@@ -493,22 +688,213 @@
       "license": "Public domain",
       "source_id": "src-commons-photo-raj-salwan"
     },
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Fremont and went to Washington High School. His family faced poverty and moved often when he was young.",
+        "source_ids": [
+          "src-bio2b-ic-salwan"
+        ]
+      },
+      "background": {
+        "text": "A veterinarian who studied at UC Irvine and Tuskegee University and runs his own veterinary hospital.",
+        "source_ids": [
+          "src-bio2b-ic-salwan",
+          "src-bio2b-tcv-salwan"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on Fremont's Human Relations Commission and Planning Commission. He was on the City Council in 2013 and 2014 and again from 2016 to 2024, serving twice as vice mayor. He was elected mayor in 2024 with 47% of the vote, the city's first Indian American mayor.",
+        "source_ids": [
+          "src-bio2b-ic-salwan",
+          "src-bio2b-ballotpedia-salwan",
+          "src-bio2b-tcv-salwan"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Reducing homelessness.",
+          "source_ids": [
+            "src-bio2b-ic-salwan"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio2b-ic-salwan"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Easing traffic.",
+          "source_ids": [
+            "src-bio2b-tcv-salwan"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Infrastructure.",
+          "source_ids": [
+            "src-bio2b-tcv-salwan"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Climate action.",
+          "source_ids": [
+            "src-bio2b-tcv-salwan"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "mark-salinas",
     "name": "Mark Salinas",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Hayward.",
+        "source_ids": [
+          "src-bio2b-hayward-salinas"
+        ]
+      },
+      "background": {
+        "text": "Went to Chabot College, then earned bachelor's and master's degrees at San Francisco State. He teaches ethnic studies and history at Chabot and Las Positas colleges and has led the Kids' Breakfast Club.",
+        "source_ids": [
+          "src-bio2b-hayward-salinas",
+          "src-bio2b-lpc-salinas"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Hayward City Council in 2010 and re-elected in 2016 and 2020. He became mayor in 2022, the city's first Chicano and Latino mayor, and was re-elected in November 2026.",
+        "source_ids": [
+          "src-bio2b-hayward-salinas",
+          "src-bio2b-lnm-hayward-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "schools",
+          "summary": "An \"Education City\" vision that ties the city to its schools and colleges.",
+          "source_ids": [
+            "src-bio2b-hayward-salinas"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Affordable housing and plans to reduce homelessness.",
+          "source_ids": [
+            "src-bio2b-hayward-salinas"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Kids' Breakfast Club",
+          "source_ids": [
+            "src-bio2b-hayward-salinas"
+          ],
+          "role": "Executive director"
+        }
+      ]
+    }
   },
   {
     "id": "john-marchand",
     "name": "John Marchand",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Hayward. He has lived in Livermore since 1985.",
+        "source_ids": [
+          "src-bio2b-patch-marchand",
+          "src-bio2b-patch-marchand-bio"
+        ]
+      },
+      "background": {
+        "text": "Worked more than 30 years as a water quality chemist for the Alameda County Water District and holds a biology degree.",
+        "source_ids": [
+          "src-bio2b-patch-marchand"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served 15 years on the Zone 7 Water Agency board. He joined the Livermore City Council in 2005, was mayor from 2011 to 2020, and returned as mayor in 2022, making him the city's longest-serving mayor.",
+        "source_ids": [
+          "src-bio2b-patch-marchand",
+          "src-bio2b-patch-marchand-bio"
+        ]
+      },
+      "notable_actions": [
+        {
+          "summary": "Oversaw the addition of dozens of public art pieces around Livermore.",
+          "source_ids": [
+            "src-bio2b-patch-marchand"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "michael-k-hannon",
     "name": "Michael K. Hannon",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "Worked about 27 years for the City of San Jose, the last 10 in code enforcement and planning.",
+        "source_ids": [
+          "src-bio2b-newark-hannon"
+        ]
+      },
+      "path_to_office": {
+        "text": "Joined Newark's Planning Commission in 2013 and the City Council in 2014. He was elected mayor in 2022 and re-elected in 2024 with 63% of the vote.",
+        "source_ids": [
+          "src-bio2b-newark-hannon",
+          "src-bio2b-tcv-hannon"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Reducing crime.",
+          "source_ids": [
+            "src-bio2b-tcv-hannon"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "School funding.",
+          "source_ids": [
+            "src-bio2b-tcv-hannon"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Support for small businesses and the local economy.",
+          "source_ids": [
+            "src-bio2b-tcv-hannon"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Better transit.",
+          "source_ids": [
+            "src-bio2b-tcv-hannon"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Alameda County Housing Authority",
+          "source_ids": [
+            "src-bio2b-newark-hannon"
+          ],
+          "role": "Former chair"
+        }
+      ]
+    }
   },
   {
     "id": "barbara-lee",
@@ -626,17 +1012,145 @@
   {
     "id": "jack-balch",
     "name": "Jack Balch",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A lifelong resident of the Tri-Valley who grew up in Sunol.",
+        "source_ids": [
+          "src-bio2b-ava-balch"
+        ]
+      },
+      "background": {
+        "text": "A certified public accountant and chief financial officer of a family commercial real estate company.",
+        "source_ids": [
+          "src-bio2b-pleasanton-balch",
+          "src-bio2b-ava-balch"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on Pleasanton's Parks and Recreation Commission and Planning Commission before joining the City Council in 2020. He became vice mayor in 2023 and beat Mayor Karla Brown in 2024 with about 54% of the vote.",
+        "source_ids": [
+          "src-bio2b-pleasanton-balch",
+          "src-bio2b-pw-balch"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Careful spending and fiscal discipline. He opposed the Measure PP sales tax.",
+          "source_ids": [
+            "src-bio2b-ava-balch",
+            "src-bio2b-pw-balch"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Ava Community Energy",
+          "source_ids": [
+            "src-bio2b-ava-balch"
+          ],
+          "role": "Board chair"
+        }
+      ]
+    }
   },
   {
     "id": "juan-gonzalez-iii",
     "name": "Juan González III",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Texas, the son of two educators. He has lived in San Leandro for about 30 years and raised four children there.",
+        "source_ids": [
+          "src-bio2b-ava-gonzalez",
+          "src-bio2b-sanleandro-mayor"
+        ]
+      },
+      "background": {
+        "text": "Trained in economics and worked as a modeling and analytics leader at the firm KPMG. He served on a city budget task force.",
+        "source_ids": [
+          "src-bio2b-ava-gonzalez",
+          "src-bio2b-sanleandro-mayor"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won his first race for office, the 2022 mayor's race, by 294 votes. He ran for re-election in 2026.",
+        "source_ids": [
+          "src-bio2b-ava-gonzalez",
+          "src-bio2b-tcv-gonzalez"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Economic development as his top priority.",
+          "source_ids": [
+            "src-bio2b-ava-gonzalez"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "A local revenue measure to fix streets and other infrastructure.",
+          "source_ids": [
+            "src-bio2b-tcv-gonzalez"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "gary-singh",
     "name": "Gary Singh",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Union City for about 30 years.",
+        "source_ids": [
+          "src-bio2b-tcv-singh"
+        ]
+      },
+      "background": {
+        "text": "Owns Bay Star Auto, a business he has run since 1996.",
+        "source_ids": [
+          "src-bio2b-tcv-singh"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Union City Planning Commission from 2006 to 2014 and on the City Council from 2016 to 2024. He was elected mayor in 2024 with about 49% of the vote.",
+        "source_ids": [
+          "src-bio2b-tcv-singh",
+          "src-bio2b-tcv-singh-2"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "A balanced city budget.",
+          "source_ids": [
+            "src-bio2b-tcv-singh"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Union City Friends of Sister Cities",
+          "source_ids": [
+            "src-bio2b-tcv-singh"
+          ],
+          "role": "Board member"
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Pushed for an audit of city finances.",
+          "source_ids": [
+            "src-bio2b-tcv-singh"
+          ],
+          "year": 2018
+        }
+      ]
+    }
   },
   {
     "id": "malia-vella",
@@ -826,10 +1340,9 @@
     "name": "Carroll Fife",
     "photo": {
       "file": "photos/carroll-fife.jpg",
-      "credit": "Mx. Granger",
-      "license": "CC0",
-      "source_id": "src-commons-photo-carroll-fife",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "source_id": "src-commons-photo-carroll-fife"
     },
     "last_verified": "2026-11-07",
     "bio": {
@@ -938,8 +1451,8 @@
     "name": "Noel Gallo",
     "photo": {
       "file": "photos/noel-gallo.jpg",
-      "credit": "City of Oakland",
-      "license": "Public domain",
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
       "source_id": "src-commons-photo-noel-gallo"
     },
     "last_verified": "2026-11-07",

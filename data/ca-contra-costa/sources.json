@@ -406,5 +406,141 @@
     "publisher": "Richmond Confidential",
     "url": "https://richmondconfidential.org/2026/06/03/election-results-shakeup-in-richmonds-first-primary-as-incumbent-mayor-martinezs-chances-fade-with-jimenez-taking-a-strong-lead/",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-antioch-bernal",
+    "kind": "official-website",
+    "title": "Mayor Ron Bernal",
+    "publisher": "City of Antioch",
+    "url": "https://www.antiochca.gov/?p=79788",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-cbs-nino",
+    "kind": "news",
+    "title": "San Joaquin County administrator to become Contra Costa's new top exec",
+    "publisher": "CBS News",
+    "url": "https://www.cbsnews.com/sanfrancisco/news/san-joaquin-county-administrator-to-become-contra-costas-new-top-exec/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ccpulse-bernal",
+    "kind": "news",
+    "title": "Ron Bernal declares victory with big lead in race for Antioch mayor",
+    "publisher": "Contra Costa Pulse",
+    "url": "https://ccpulse.org/2024/11/08/ron-bernal-declares-victory-with-big-lead-in-race-for-antioch-mayor/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ccpulse-richmond-2026",
+    "kind": "news",
+    "title": "4 challengers up against incumbent Martinez in Richmond mayoral election",
+    "publisher": "Contra Costa Pulse",
+    "url": "https://ccpulse.org/2026/05/28/4-challengers-up-against-incumbent-martinez-in-richmond-mayoral-election/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-dsr-armstrong",
+    "kind": "news",
+    "title": "Armstrong elected San Ramon mayor",
+    "publisher": "Danville San Ramon",
+    "url": "https://www.danvillesanramon.com/?p=11741",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-gvi-martinez-ends",
+    "kind": "news",
+    "title": "Martinez thanks Richmond as mayoral bid ends",
+    "publisher": "Grandview Independent",
+    "url": "https://www.grandviewindependent.com/martinez-thanks-richmond-congratulates-jimenez-and-anderson-as-mayoral-bid-ends/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lnm-meyer",
+    "kind": "news",
+    "title": "Final election night update shows Susannah Meyer holding lead for mayor",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2024/11/06/final-election-night-update-shows-an-optimistic-susannah-meyer-holding-lead-for-mayor/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lnm-richmond-2022",
+    "kind": "news",
+    "title": "Richmond progressive Martinez wins mayor's office",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2022/11/09/richmond-progressive-martinez-wins-mayors-office-butt-robinson-and-bana-join-council/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lw-moraga-2022",
+    "kind": "news",
+    "title": "Three council seats on the Moraga ballot",
+    "publisher": "Lamorinda Weekly",
+    "url": "https://www.lamorindaweekly.com/archive/issue1614/pdf/Three-council-member-seats-up-for-grabs-in-Moraga.pdf",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lw-moraga-reorg",
+    "kind": "news",
+    "title": "Moraga Town Council reorganizes",
+    "publisher": "Lamorinda Weekly",
+    "url": "https://www.lamorindaweekly.com/articles/2025/moraga-town-council-reorganizes/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-martinez-zorn",
+    "kind": "official-website",
+    "title": "Mayor Brianne Zorn",
+    "publisher": "City of Martinez",
+    "url": "https://martinezcityofca.prod.govaccess.org/Home/Components/News/News/180/15",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-mnv-zorn",
+    "kind": "news",
+    "title": "Martinez news roundup: final election results",
+    "publisher": "Martinez News and Views",
+    "url": "https://martineznewsandviews.substack.com/p/martinez-news-roundup-final-election",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-patch-armstrong",
+    "kind": "news",
+    "title": "San Ramon mayor announces re-election campaign",
+    "publisher": "Patch",
+    "url": "https://patch.com/california/sanramon/san-ramon-mayor-announces-re-election-campaign",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-pioneer-nino",
+    "kind": "news",
+    "title": "Monica Nino named Contra Costa county administrator",
+    "publisher": "Pioneer Publishers",
+    "url": "https://pioneerpublishers.com/?p=48098",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-rc-martinez-2014",
+    "kind": "news",
+    "title": "Eduardo Martinez: shy person turned into powerful city councilman",
+    "publisher": "Richmond Confidential",
+    "url": "https://richmondconfidential.org/2014/11/13/eduardo-martinez-shy-person-turned-into-powerful-city-councilman/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-rc-martinez-2022",
+    "kind": "news",
+    "title": "Eduardo Martinez wins Richmond mayor's race",
+    "publisher": "Richmond Confidential",
+    "url": "https://richmondconfidential.org/?p=75163",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-richmond-mayor",
+    "kind": "official-website",
+    "title": "Mayor's Office",
+    "publisher": "City of Richmond",
+    "url": "https://www.ci.richmond.ca.us/55",
+    "retrieved": "2026-11-07"
   }
 ]

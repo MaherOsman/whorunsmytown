@@ -266,7 +266,15 @@
   {
     "id": "rosa-thomas",
     "name": "Rosa Thomas",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A senior training and development specialist at the health company MHN and a former special education aide in the Larkspur School District. She has a business degree from Golden Gate University.",
+        "source_ids": [
+          "src-bio2b-ballotready-thomas"
+        ]
+      }
+    }
   },
   {
     "id": "lisel-blash",
@@ -313,17 +321,105 @@
   {
     "id": "stephanie-andre",
     "name": "Stephanie Andre",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "path_to_office": {
+        "text": "Won a March 2024 special election with about 60% of the vote and was sworn in that April.",
+        "source_ids": [
+          "src-bio2b-mwpac-andre",
+          "src-bio2b-ballotbook-andre"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Marin Women's PAC",
+          "source_ids": [
+            "src-bio2b-mwpac-andre"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "max-perret",
     "name": "Max Perret",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A Mill Valley native.",
+        "source_ids": [
+          "src-bio2b-emv-perrey"
+        ]
+      },
+      "path_to_office": {
+        "text": "Led the city's Emergency Preparedness Commission before winning a City Council seat in 2022. He became mayor in December 2025.",
+        "source_ids": [
+          "src-bio2b-emv-perrey",
+          "src-bio2b-emv-perrey-2"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Climate action.",
+          "source_ids": [
+            "src-bio2b-emv-perrey"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Infrastructure.",
+          "source_ids": [
+            "src-bio2b-emv-perrey"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Monthly office hours with residents and more local volunteering.",
+          "source_ids": [
+            "src-bio2b-emv-perrey-2"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Sustainable Mill Valley",
+          "source_ids": [
+            "src-bio2b-emv-perrey"
+          ],
+          "role": "Former co-chair"
+        }
+      ]
+    }
   },
   {
     "id": "rachel-farac",
     "name": "Rachel Farac",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in San Rafael and moved to Novato in 2007.",
+        "source_ids": [
+          "src-bio2b-lafco-farac"
+        ]
+      },
+      "path_to_office": {
+        "text": "Chaired the Novato Planning Commission and the county Mental Health Board before winning a City Council seat in 2022. She is mayor for 2026 and was re-elected to her District 2 seat in November 2026.",
+        "source_ids": [
+          "src-bio2b-lafco-farac",
+          "src-bio2b-novato-mayor-2026",
+          "src-bio2b-lnm-novato-2026"
+        ]
+      },
+      "notable_actions": [
+        {
+          "summary": "Pushed to turn the county Mental Health Board into a broader Behavioral Health Board.",
+          "source_ids": [
+            "src-bio2b-lafco-farac"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "julie-mcmillan",
@@ -369,12 +465,106 @@
   {
     "id": "steve-burdo",
     "name": "Steve Burdo",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "Works as a public safety communications officer.",
+        "source_ids": [
+          "src-bio2b-lafco-burdo"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on San Anselmo's Parks and Recreation Commission from 2012 to 2019, then joined the Town Council in 2019 and was re-elected in 2022. He first served as mayor in 2023.",
+        "source_ids": [
+          "src-bio2b-lafco-burdo"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Climate action and wildfire prevention.",
+          "source_ids": [
+            "src-bio2b-lafco-burdo"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Ross Valley Fire Department board",
+          "source_ids": [
+            "src-bio2b-lafco-burdo"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "Marin Wildfire Prevention Authority",
+          "source_ids": [
+            "src-bio2b-lafco-burdo"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
   },
   {
     "id": "kate-colin",
     "name": "Kate Colin",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "Holds a bachelor's degree from Dartmouth and an MBA from Northwestern's Kellogg School.",
+        "source_ids": [
+          "src-bio2b-sanrafael-colin"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the San Rafael Planning Commission from 2005 to 2012 and joined the City Council in 2013. She became mayor in December 2020, the first woman elected to the job.",
+        "source_ids": [
+          "src-bio2b-sanrafael-colin",
+          "src-bio2b-nbbj-colin"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio2b-sanrafael-colin"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Housing and help for people at risk of losing it.",
+          "source_ids": [
+            "src-bio2b-sanrafael-colin",
+            "src-bio2b-nbbj-colin"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Improving the city's gateways and supporting local businesses.",
+          "source_ids": [
+            "src-bio2b-sanrafael-colin",
+            "src-bio2b-nbbj-colin"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Created a $250,000 grant program for local businesses.",
+          "source_ids": [
+            "src-bio2b-nbbj-colin"
+          ]
+        },
+        {
+          "summary": "Helped set up a supervised area with services for unhoused residents.",
+          "source_ids": [
+            "src-bio2b-nbbj-colin"
+          ],
+          "year": 2021
+        }
+      ]
+    }
   },
   {
     "id": "steven-woodside",

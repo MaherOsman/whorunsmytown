@@ -286,5 +286,85 @@
     "publisher": "County of San Mateo",
     "url": "https://www.smcgov.org/ceo/contact-us",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-bio2b-gma-sylvester",
+    "kind": "news",
+    "title": "Daly City welcomes Fil-Am majority in new City Council",
+    "publisher": "GMA News",
+    "url": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/594151/daly-city-welcomes-fil-am-majority-in-new-city-council/story",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-inq-sylvester",
+    "kind": "news",
+    "title": "Daly City Council installs new members, selects mayor, vice mayor",
+    "publisher": "Inquirer",
+    "url": "https://usa.inquirer.net/17431/daly-city-council-installs-new-members-selects-mayor-vice-mayor",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-kqed-daly-2024",
+    "kind": "election-results",
+    "title": "Daly City races",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/elections/results/sanmateo/dalycity",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-sanbruno-medina",
+    "kind": "official-website",
+    "title": "Mayor Rico E. Medina",
+    "publisher": "City of San Bruno",
+    "url": "https://www.sanbruno.ca.gov/directory.aspx?eid=40",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-scu-callagy",
+    "kind": "news",
+    "title": "Mike Callagy J.D. '91",
+    "publisher": "Santa Clara Magazine",
+    "url": "https://magazine.scu.edu/classnote/mike-callagy/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-skyline-medina",
+    "kind": "news",
+    "title": "Rico Medina wins reelection in San Bruno mayor race",
+    "publisher": "The Skyline View",
+    "url": "https://www.theskylineview.com/news/2020/11/16/rico-medina-wins-reelection-in-san-bruno-mayor-race/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-smc-callagy",
+    "kind": "official-website",
+    "title": "County Executive Mike Callagy",
+    "publisher": "County of San Mateo",
+    "url": "https://www.smcgov.org/ceo/profile/mike-callagy",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-smdj-medina-2017",
+    "kind": "news",
+    "title": "Medina's the mayor",
+    "publisher": "San Mateo Daily Journal",
+    "url": "https://www.smdailyjournal.com/news/local/medina-s-the-mayor/article_70a81d58-c45f-11e7-8da5-cfb8d6cd2b9f.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-smdj-medina-censure",
+    "kind": "news",
+    "title": "San Bruno mayor censured",
+    "publisher": "San Mateo Daily Journal",
+    "url": "https://www.smdailyjournal.com/news/local/san-bruno-mayor-censured/article_587893a0-182c-11ec-a53f-ab53bc1e31d0.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-smdj-medina-ed",
+    "kind": "news",
+    "title": "Editorial: Marty Medina for San Bruno mayor",
+    "publisher": "San Mateo Daily Journal",
+    "url": "https://www.smdailyjournal.com/opinion/editorials/editorial-marty-medina-for-san-bruno-mayor/article_753f52be-81ea-11ef-b687-6b4d82e76eb2.html",
+    "retrieved": "2026-11-07"
   }
 ]

@@ -375,23 +375,105 @@
   {
     "id": "monica-nino",
     "name": "Monica Nino",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "Spent about 20 years working for Stanislaus County, becoming its chief executive in 2012, and then served seven years as San Joaquin County administrator.",
+        "source_ids": [
+          "src-bio2b-pioneer-nino",
+          "src-bio2b-cbs-nino"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed by the Board of Supervisors, she became Contra Costa's county administrator in January 2021. She is the first woman and first Hispanic person in the job.",
+        "source_ids": [
+          "src-bio2b-pioneer-nino"
+        ]
+      }
+    }
   },
   {
     "id": "ron-bernal",
     "name": "Ron Bernal",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-11-07",
     "photo": {
       "file": "photos/ron-bernal.png",
       "credit": "City of Antioch",
       "license": "Public domain",
       "source_id": "src-commons-photo-ron-bernal"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Antioch for more than 25 years.",
+        "source_ids": [
+          "src-bio2b-antioch-bernal"
+        ]
+      },
+      "background": {
+        "text": "A former Antioch city manager and public works director.",
+        "source_ids": [
+          "src-bio2b-antioch-bernal",
+          "src-bio2b-ccpulse-bernal"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected mayor in 2024 with about 62% of the vote, unseating Mayor Lamar Hernandez-Thorpe.",
+        "source_ids": [
+          "src-bio2b-ccpulse-bernal"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Transparency and a city government residents can trust.",
+          "source_ids": [
+            "src-bio2b-ccpulse-bernal"
+          ]
+        }
+      ]
     }
   },
   {
     "id": "susannah-meyer",
     "name": "Susannah Meyer",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "Has worked in law enforcement and public service and chaired the Contra Costa County Commission for Women and Girls.",
+        "source_ids": [
+          "src-bio2b-lnm-meyer"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Brentwood City Council for District 3, including as vice mayor, and was elected mayor in 2024 with about 61% of the vote.",
+        "source_ids": [
+          "src-bio2b-lnm-meyer"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Access to housing.",
+          "source_ids": [
+            "src-bio2b-lnm-meyer"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Protecting the area's farming heritage.",
+          "source_ids": [
+            "src-bio2b-lnm-meyer"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Connecting residents with local services and resources.",
+          "source_ids": [
+            "src-bio2b-lnm-meyer"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "jeff-wan",
@@ -672,12 +754,67 @@
   {
     "id": "brianne-zorn",
     "name": "Brianne Zorn",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "An environmental scientist with a background in botany.",
+        "source_ids": [
+          "src-bio2b-martinez-zorn"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the city's Parks, Recreation, Marina and Cultural Commission, then won the District 3 council seat in 2020. She was elected mayor in 2022 by 191 votes, the first woman directly elected mayor of Martinez.",
+        "source_ids": [
+          "src-bio2b-martinez-zorn",
+          "src-bio2b-mnv-zorn"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "An independent commission to draw council district lines.",
+          "source_ids": [
+            "src-bio2b-martinez-zorn"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Revitalizing the Martinez marina and waterfront.",
+          "source_ids": [
+            "src-bio2b-martinez-zorn"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "kerry-hillis",
     "name": "Kerry Hillis",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "Works in transportation policy and government relations.",
+        "source_ids": [
+          "src-bio2b-lw-moraga-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "Chaired the Moraga Planning Commission before winning a Town Council seat in 2022. The council picked Hillis as mayor for 2026.",
+        "source_ids": [
+          "src-bio2b-lw-moraga-2022",
+          "src-bio2b-lw-moraga-reorg"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Moraga Community Foundation",
+          "source_ids": [
+            "src-bio2b-lw-moraga-2022"
+          ],
+          "role": "Vice president"
+        }
+      ]
+    }
   },
   {
     "id": "hugh-henderson",
@@ -920,12 +1057,68 @@
   {
     "id": "eduardo-martinez",
     "name": "Eduardo Martinez",
-    "last_verified": "2026-10-28",
+    "last_verified": "2026-11-07",
     "photo": {
       "file": "photos/eduardo-martinez.jpg",
       "credit": "City of Richmond",
       "license": "Public domain",
       "source_id": "src-commons-photo-eduardo-martinez"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in 1949 in Dumas, Texas. He moved to the Bay Area in the 1970s.",
+        "source_ids": [
+          "src-bio2b-richmond-mayor"
+        ]
+      },
+      "background": {
+        "text": "Earned a liberal arts degree and teaching credential at San Francisco State. He taught elementary school for about two decades, mostly in the West Contra Costa Unified School District, and retired in 2010.",
+        "source_ids": [
+          "src-bio2b-richmond-mayor",
+          "src-bio2b-rc-martinez-2014"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Richmond City Council in 2014 and 2018. He won the 2022 mayor's race as Richmond's first elected Latino mayor. He finished third in the June 2026 primary, so his term ends this year.",
+        "source_ids": [
+          "src-bio2b-rc-martinez-2014",
+          "src-bio2b-rc-martinez-2022",
+          "src-bio2b-ccpulse-richmond-2026",
+          "src-bio2b-gvi-martinez-ends"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Rent stabilization.",
+          "source_ids": [
+            "src-bio2b-richmond-mayor"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "A higher minimum wage.",
+          "source_ids": [
+            "src-bio2b-richmond-mayor"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Turning down corporate campaign donations.",
+          "source_ids": [
+            "src-bio2b-lnm-richmond-2022"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Richmond Progressive Alliance",
+          "source_ids": [
+            "src-bio2b-lnm-richmond-2022"
+          ],
+          "role": "Member"
+        }
+      ]
     }
   },
   {
@@ -972,7 +1165,52 @@
   {
     "id": "mark-armstrong",
     "name": "Mark Armstrong",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Palo Alto and has lived in San Ramon for about 22 years.",
+        "source_ids": [
+          "src-bio2b-dsr-armstrong",
+          "src-bio2b-patch-armstrong"
+        ]
+      },
+      "background": {
+        "text": "A West Point graduate and retired Army colonel who later worked on disaster response for FEMA.",
+        "source_ids": [
+          "src-bio2b-dsr-armstrong"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed to the San Ramon City Council for District 2 in 2021 and elected in 2022. He served as vice mayor and acting mayor in 2023 and was elected mayor in 2024 with about 72% of the vote.",
+        "source_ids": [
+          "src-bio2b-dsr-armstrong",
+          "src-bio2b-patch-armstrong"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio2b-patch-armstrong"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Fiscal responsibility.",
+          "source_ids": [
+            "src-bio2b-patch-armstrong"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Quality of life for residents.",
+          "source_ids": [
+            "src-bio2b-patch-armstrong"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "kevin-wilk",

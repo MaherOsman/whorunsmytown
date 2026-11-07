@@ -286,5 +286,93 @@
     "publisher": "Patch",
     "url": "https://patch.com/california/novato/meet-magali-limeta-candidate-marin-county-board-supervisors",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ballotbook-andre",
+    "kind": "election-results",
+    "title": "Local candidate contests",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/756/local_candidate_contests",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-ballotready-thomas",
+    "kind": "other",
+    "title": "Rosa M. Thomas",
+    "publisher": "BallotReady",
+    "url": "https://www.ballotready.org/people/rosa-m-thomas",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-emv-perrey",
+    "kind": "news",
+    "title": "Meet Mill Valley's new mayor",
+    "publisher": "Enjoy Mill Valley",
+    "url": "https://enjoymillvalley.com/?p=33141",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-emv-perrey-2",
+    "kind": "news",
+    "title": "Mill Valley mayor holds office hours",
+    "publisher": "Enjoy Mill Valley",
+    "url": "https://enjoymillvalley.com/?p=46191",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lafco-burdo",
+    "kind": "other",
+    "title": "Steve Burdo",
+    "publisher": "Marin LAFCo",
+    "url": "https://marinlafco.specialdistrict.org/steve-burdo",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lafco-farac",
+    "kind": "other",
+    "title": "Rachel Farac",
+    "publisher": "Marin LAFCo",
+    "url": "https://marinlafco.specialdistrict.org/rachel-farac",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-lnm-novato-2026",
+    "kind": "news",
+    "title": "Novato election results",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/?p=198648",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-mwpac-andre",
+    "kind": "other",
+    "title": "News",
+    "publisher": "Marin Women's PAC",
+    "url": "https://mwpac.wildapricot.org/news",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-nbbj-colin",
+    "kind": "news",
+    "title": "Mayor Kate is strong advocate for housing in Marin County's largest city",
+    "publisher": "North Bay Business Journal",
+    "url": "https://www.northbaybusinessjournal.com/article/article/mayor-kate-is-strong-advocate-for-housing-in-marin-countys-largest-cit/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-novato-mayor-2026",
+    "kind": "official-website",
+    "title": "Novato names 2026 mayor",
+    "publisher": "City of Novato",
+    "url": "https://www.novato.gov/Home/Components/News/News/6888/637",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2b-sanrafael-colin",
+    "kind": "official-website",
+    "title": "Mayor Kate Colin",
+    "publisher": "City of San Rafael",
+    "url": "https://www.cityofsanrafael.org/contacts/mayor-kate-colin/",
+    "retrieved": "2026-11-07"
   }
 ]
