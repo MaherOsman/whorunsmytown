@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ca-stanislaus-county-board-of-supervisors",
+    "name": "Stanislaus County Board of Supervisors",
+    "place_id": "ca-stanislaus-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.stancounty.com/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-ceres-city-council",
+    "name": "Ceres City Council",
+    "place_id": "ca-ceres",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.ci.ceres.ca.us/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-hughson-city-council",
+    "name": "Hughson City Council",
+    "place_id": "ca-hughson",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.hughson.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-modesto-city-council",
+    "name": "Modesto City Council",
+    "place_id": "ca-modesto",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://www.modestogov.com/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-newman-city-council",
+    "name": "Newman City Council",
+    "place_id": "ca-newman",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofnewman.com/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-oakdale-city-council",
+    "name": "Oakdale City Council",
+    "place_id": "ca-oakdale",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.oakdaleca.gov/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-patterson-city-council",
+    "name": "Patterson City Council",
+    "place_id": "ca-patterson",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.ci.patterson.ca.us/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-riverbank-city-council",
+    "name": "Riverbank City Council",
+    "place_id": "ca-riverbank",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.riverbank.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-turlock-city-council",
+    "name": "Turlock City Council",
+    "place_id": "ca-turlock",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofturlock.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-waterford-city-council",
+    "name": "Waterford City Council",
+    "place_id": "ca-waterford",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofwaterford.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  }
+]

@@ -69,7 +69,8 @@ export function zipTable(): Record<string, ZipHit> {
   for (const z of Object.values(codes)) {
     if (z.state !== "CA" || !/^9[3-6]\d{3}$/.test(z.zip)) continue;
     const reach = crosswalk.zips[z.zip] ?? [];
-    const po = byName.get(z.city.toLowerCase().replace(/^saint /, "st. "));
+    // The ZIP database still names Tracy as the post office for 95391, which is Mountain House (a city since 2024).
+    const po = z.zip === "95391" ? places.find((p) => p.id === "ca-mountain-house") : byName.get(z.city.toLowerCase().replace(/^saint /, "st. "));
     let at = locate(z.longitude, z.latitude);
     // The crosswalk says which counties a ZIP really reaches. When the center point lands in a
     // county the ZIP does not reach (94589 Vallejo's center sits just over the Napa line), or
@@ -88,6 +89,9 @@ export function zipTable(): Record<string, ZipHit> {
       }
     }
     if (!at) continue;
+    // A city we list without a boundary file (Greenfield, and Mountain House, which incorporated in 2024)
+    // would otherwise read as unincorporated county land, so trust the post office's town there.
+    if (po && !po.boundary_file && po.parent_id === at.county && at.place === at.county) at = { ...at, place: po.id };
     const hits = new Map<Id, number>([[at.place, 1000]]);
     const kmLat = 1 / 111, kmLon = 1 / (111 * Math.cos((z.latitude * Math.PI) / 180));
     for (const r of [0.8, 1.6, 2.6]) {
@@ -100,7 +104,7 @@ export function zipTable(): Record<string, ZipHit> {
     if (po && po.parent_id === at.county && !hits.has(po.id)) hits.set(po.id, 1);
     // Drop areas touched by only one or two far points unless they are the post office's town.
     const o = [...hits].filter(([id, n]) => n >= 3 || id === po?.id).sort((a, b) => b[1] - a[1]).map(([id]) => id);
-    out[z.zip] = { p: at.place, d: at.district, n: z.city, ...(o.length > 1 ? { o } : {}) };
+    out[z.zip] = { p: at.place, d: at.district, n: z.zip === "95391" ? "Mountain House" : z.city, ...(o.length > 1 ? { o } : {}) };
   }
   return out;
 }

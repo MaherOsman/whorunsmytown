@@ -1,0 +1,104 @@
+[
+  {
+    "id": "term-ca-merced-county-supervisor-seat-d1-2026-jim-pacheco",
+    "person_id": "jim-pacheco",
+    "seat_id": "ca-merced-county-supervisor-seat-d1",
+    "start_date": "2026-07-24",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-merced-county-supervisor-seat-d2-2026-josh-pedrozo",
+    "person_id": "josh-pedrozo",
+    "seat_id": "ca-merced-county-supervisor-seat-d2",
+    "start_date": "2026-07-24",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-merced-county-supervisor-seat-d3-2026-daron-mcdaniel",
+    "person_id": "daron-mcdaniel",
+    "seat_id": "ca-merced-county-supervisor-seat-d3",
+    "start_date": "2026-07-24",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-merced-county-supervisor-seat-d4-2026-lloyd-pareira-jr",
+    "person_id": "lloyd-pareira-jr",
+    "seat_id": "ca-merced-county-supervisor-seat-d4",
+    "start_date": "2026-07-24",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-merced-county-supervisor-seat-d5-2026-scott-silveira",
+    "person_id": "scott-silveira",
+    "seat_id": "ca-merced-county-supervisor-seat-d5",
+    "start_date": "2026-07-24",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-merced-county-executive-2025-mark-hendrickson",
+    "person_id": "mark-hendrickson",
+    "seat_id": "ca-merced-county-executive",
+    "start_date": "2025-07-08",
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-merced-hendrickson"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-livingston-mayor-2024-jose-moran",
+    "person_id": "jose-moran",
+    "seat_id": "ca-livingston-mayor",
+    "start_date": "2024-12-17",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-gvwire-moran-2024"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

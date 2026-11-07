@@ -1,0 +1,119 @@
+[
+  {
+    "id": "term-ca-yolo-county-supervisor-seat-d1-2026-oscar-villegas",
+    "person_id": "oscar-villegas",
+    "seat_id": "ca-yolo-county-supervisor-seat-d1",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-yolo-budget-2026",
+      "src-yolo-assignments-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-yolo-county-supervisor-seat-d2-2026-lucas-frerichs",
+    "person_id": "lucas-frerichs",
+    "seat_id": "ca-yolo-county-supervisor-seat-d2",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-yolo-budget-2026",
+      "src-yolo-assignments-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-yolo-county-supervisor-seat-d3-2026-mary-vixie-sandy",
+    "person_id": "mary-vixie-sandy",
+    "seat_id": "ca-yolo-county-supervisor-seat-d3",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-yolo-budget-2026",
+      "src-yolo-assignments-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-yolo-county-supervisor-seat-d4-2026-sheila-allen",
+    "person_id": "sheila-allen",
+    "seat_id": "ca-yolo-county-supervisor-seat-d4",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-yolo-budget-2026",
+      "src-yolo-assignments-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-yolo-county-supervisor-seat-d5-2026-angel-barajas",
+    "person_id": "angel-barajas",
+    "seat_id": "ca-yolo-county-supervisor-seat-d5",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-yolo-budget-2026",
+      "src-yolo-assignments-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-yolo-county-executive-2025-michael-webb",
+    "person_id": "michael-webb",
+    "seat_id": "ca-yolo-county-executive",
+    "start_date": "2025-06-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-yolo-budget-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-davis-council-seat-donna-neville-2025-donna-neville",
+    "person_id": "donna-neville",
+    "seat_id": "ca-davis-council-seat-donna-neville",
+    "start_date": "2025-12-16",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-dv-neville-mayor"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-west-sacramento-mayor-2024-martha-guerrero",
+    "person_id": "martha-guerrero",
+    "seat_id": "ca-west-sacramento-mayor",
+    "start_date": "2024-12-11",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-actblue-local-exec"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

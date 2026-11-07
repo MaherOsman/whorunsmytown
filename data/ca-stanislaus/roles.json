@@ -1,0 +1,32 @@
+[
+  {
+    "id": "role-ca-stanislaus-county-board-of-supervisors-chair-2026-vito-chiesa",
+    "person_id": "vito-chiesa",
+    "body_id": "ca-stanislaus-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-stan-minutes-2026-01-06",
+      "src-stan-sotc-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-stanislaus-county-board-of-supervisors-vice-chair-2026-terry-withrow",
+    "person_id": "terry-withrow",
+    "body_id": "ca-stanislaus-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-stan-minutes-2026-01-06",
+      "src-stan-sotc-2026"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

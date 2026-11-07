@@ -1,0 +1,89 @@
+[
+  {
+    "id": "ca-yolo-county-supervisor-seat-d1",
+    "body_id": "ca-yolo-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-yolo-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-yolo-county-supervisor-seat-d2",
+    "body_id": "ca-yolo-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-yolo-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-yolo-county-supervisor-seat-d3",
+    "body_id": "ca-yolo-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-yolo-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-yolo-county-supervisor-seat-d4",
+    "body_id": "ca-yolo-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-yolo-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-yolo-county-supervisor-seat-d5",
+    "body_id": "ca-yolo-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-yolo-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-yolo-county-executive",
+    "body_id": "ca-yolo-county-board-of-supervisors",
+    "title": "County Administrator",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-davis-council-seat-donna-neville",
+    "body_id": "ca-davis-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-west-sacramento-mayor",
+    "body_id": "ca-west-sacramento-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  }
+]

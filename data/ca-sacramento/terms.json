@@ -1,0 +1,156 @@
+[
+  {
+    "id": "term-ca-sacramento-county-supervisor-seat-d1-2026-phil-serna",
+    "person_id": "phil-serna",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d1",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sac-elected-index-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sacramento-county-supervisor-seat-d2-2026-patrick-kennedy",
+    "person_id": "patrick-kennedy",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d2",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sac-elected-index-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sacramento-county-supervisor-seat-d3-2026-rich-desmond",
+    "person_id": "rich-desmond",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d3",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sac-elected-index-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sacramento-county-supervisor-seat-d4-2026-rosario-rodriguez",
+    "person_id": "rosario-rodriguez",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d4",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sac-elected-index-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sacramento-county-supervisor-seat-d5-2026-pat-hume",
+    "person_id": "pat-hume",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d5",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sac-elected-index-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sacramento-county-executive-2024-david-villanueva",
+    "person_id": "david-villanueva",
+    "seat_id": "ca-sacramento-county-executive",
+    "start_date": "2024-01-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-sac-county-executive"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-citrus-heights-council-seat-marijane-lopez-taff-2025-marijane-lopez-taff",
+    "person_id": "marijane-lopez-taff",
+    "seat_id": "ca-citrus-heights-council-seat-marijane-lopez-taff",
+    "start_date": "2025-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-chm-lopez-taff-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-elk-grove-mayor-2020-bobbie-singh-allen",
+    "person_id": "bobbie-singh-allen",
+    "seat_id": "ca-elk-grove-mayor",
+    "start_date": "2020-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sac-elected-index-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-folsom-council-seat-justin-raithel-2025-justin-raithel",
+    "person_id": "justin-raithel",
+    "seat_id": "ca-folsom-council-seat-justin-raithel",
+    "start_date": "2025-12-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-folsom-mayor-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-rancho-cordova-council-seat-garrett-gatewood-2025-garrett-gatewood",
+    "person_id": "garrett-gatewood",
+    "seat_id": "ca-rancho-cordova-council-seat-garrett-gatewood",
+    "start_date": "2025-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-rc-gatewood"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sacramento-mayor-2024-kevin-mccarty",
+    "person_id": "kevin-mccarty",
+    "seat_id": "ca-sacramento-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sac-elected-index-2026"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

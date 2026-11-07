@@ -1,0 +1,259 @@
+[
+  {
+    "id": "term-ca-monterey-county-supervisor-seat-d1-2026-luis-alejo",
+    "person_id": "luis-alejo",
+    "seat_id": "ca-monterey-county-supervisor-seat-d1",
+    "start_date": "2026-02-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-bos",
+      "src-panetta-2026-endorsements"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-monterey-county-supervisor-seat-d2-2026-glenn-church",
+    "person_id": "glenn-church",
+    "seat_id": "ca-monterey-county-supervisor-seat-d2",
+    "start_date": "2026-02-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-bos",
+      "src-panetta-2026-endorsements"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-monterey-county-supervisor-seat-d3-2026-chris-lopez",
+    "person_id": "chris-lopez",
+    "seat_id": "ca-monterey-county-supervisor-seat-d3",
+    "start_date": "2026-02-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-bos",
+      "src-panetta-2026-endorsements"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-monterey-county-supervisor-seat-d4-2026-wendy-root-askew",
+    "person_id": "wendy-root-askew",
+    "seat_id": "ca-monterey-county-supervisor-seat-d4",
+    "start_date": "2026-02-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-bos",
+      "src-panetta-2026-endorsements"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-monterey-county-supervisor-seat-d5-2026-kate-daniels",
+    "person_id": "kate-daniels",
+    "seat_id": "ca-monterey-county-supervisor-seat-d5",
+    "start_date": "2026-02-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-bos",
+      "src-panetta-2026-endorsements"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-monterey-county-executive-2026-sonia-de-la-rosa",
+    "person_id": "sonia-de-la-rosa",
+    "seat_id": "ca-monterey-county-executive",
+    "start_date": "2026-09-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-kcr-de-la-rosa-cao"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-carmel-by-the-sea-mayor-2024-dale-byrne",
+    "person_id": "dale-byrne",
+    "seat_id": "ca-carmel-by-the-sea-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-del-rey-oaks-mayor-2024-scott-donaldson",
+    "person_id": "scott-donaldson",
+    "seat_id": "ca-del-rey-oaks-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-gonzales-mayor-2024-jose-l-rios",
+    "person_id": "jose-l-rios",
+    "seat_id": "ca-gonzales-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kcr-gonzales-2024"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-greenfield-mayor-2022-robert-white",
+    "person_id": "robert-white",
+    "seat_id": "ca-greenfield-mayor",
+    "start_date": "2022-12-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-king-city-council-seat-mike-lebarre-2024-mike-lebarre",
+    "person_id": "mike-lebarre",
+    "seat_id": "ca-king-city-council-seat-mike-lebarre",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-marina-mayor-2022-bruce-delgado",
+    "person_id": "bruce-delgado",
+    "seat_id": "ca-marina-mayor",
+    "start_date": "2022-12-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-monterey-mayor-2024-tyller-williamson",
+    "person_id": "tyller-williamson",
+    "seat_id": "ca-monterey-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-pacific-grove-mayor-2024-nick-smith",
+    "person_id": "nick-smith",
+    "seat_id": "ca-pacific-grove-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-salinas-mayor-2024-dennis-donohue",
+    "person_id": "dennis-donohue",
+    "seat_id": "ca-salinas-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sand-city-mayor-2024-mary-ann-carbone",
+    "person_id": "mary-ann-carbone",
+    "seat_id": "ca-sand-city-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-seaside-mayor-2024-ian-oglesby",
+    "person_id": "ian-oglesby",
+    "seat_id": "ca-seaside-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-soledad-mayor-2024-anna-m-velazquez",
+    "person_id": "anna-m-velazquez",
+    "seat_id": "ca-soledad-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-montco-mayors"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

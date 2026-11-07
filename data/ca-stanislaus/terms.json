@@ -1,0 +1,211 @@
+[
+  {
+    "id": "term-ca-stanislaus-county-supervisor-seat-d1-2026-buck-condit",
+    "person_id": "buck-condit",
+    "seat_id": "ca-stanislaus-county-supervisor-seat-d1",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-stanislaus-county-supervisor-seat-d2-2026-vito-chiesa",
+    "person_id": "vito-chiesa",
+    "seat_id": "ca-stanislaus-county-supervisor-seat-d2",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-stanislaus-county-supervisor-seat-d3-2026-terry-withrow",
+    "person_id": "terry-withrow",
+    "seat_id": "ca-stanislaus-county-supervisor-seat-d3",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-stanislaus-county-supervisor-seat-d4-2026-mani-grewal",
+    "person_id": "mani-grewal",
+    "seat_id": "ca-stanislaus-county-supervisor-seat-d4",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-stanislaus-county-supervisor-seat-d5-2026-channce-condit",
+    "person_id": "channce-condit",
+    "seat_id": "ca-stanislaus-county-supervisor-seat-d5",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-stanislaus-county-executive-2017-jody-hayes",
+    "person_id": "jody-hayes",
+    "seat_id": "ca-stanislaus-county-executive",
+    "start_date": "2017-08-12",
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-stan-ceo"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-ceres-mayor-2024-javier-lopez",
+    "person_id": "javier-lopez",
+    "seat_id": "ca-ceres-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-hughson-mayor-2022-george-carr",
+    "person_id": "george-carr",
+    "seat_id": "ca-hughson-mayor",
+    "start_date": "2022-12-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-modesto-mayor-2024-sue-zwahlen",
+    "person_id": "sue-zwahlen",
+    "seat_id": "ca-modesto-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-newman-mayor-2024-casey-graham",
+    "person_id": "casey-graham",
+    "seat_id": "ca-newman-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakdale-mayor-2022-cherilyn-bairos",
+    "person_id": "cherilyn-bairos",
+    "seat_id": "ca-oakdale-mayor",
+    "start_date": "2022-12-05",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-patterson-mayor-2024-michael-s-clauzel",
+    "person_id": "michael-s-clauzel",
+    "seat_id": "ca-patterson-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-riverbank-mayor-2024-rachel-hernandez",
+    "person_id": "rachel-hernandez",
+    "seat_id": "ca-riverbank-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-turlock-mayor-2022-amy-bublak",
+    "person_id": "amy-bublak",
+    "seat_id": "ca-turlock-mayor",
+    "start_date": "2022-12-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-waterford-mayor-2024-charlie-goeken",
+    "person_id": "charlie-goeken",
+    "seat_id": "ca-waterford-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-stanvote-officials"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

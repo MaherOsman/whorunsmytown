@@ -1,0 +1,155 @@
+[
+  {
+    "id": "term-ca-san-joaquin-county-supervisor-seat-d1-2026-mario-gardea",
+    "person_id": "mario-gardea",
+    "seat_id": "ca-san-joaquin-county-supervisor-seat-d1",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjc-bos-roster-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-joaquin-county-supervisor-seat-d2-2026-paul-canepa",
+    "person_id": "paul-canepa",
+    "seat_id": "ca-san-joaquin-county-supervisor-seat-d2",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjc-bos-roster-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-joaquin-county-supervisor-seat-d3-2026-sonny-dhaliwal",
+    "person_id": "sonny-dhaliwal",
+    "seat_id": "ca-san-joaquin-county-supervisor-seat-d3",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjc-bos-roster-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-joaquin-county-supervisor-seat-d4-2026-steve-ding",
+    "person_id": "steve-ding",
+    "seat_id": "ca-san-joaquin-county-supervisor-seat-d4",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjc-bos-roster-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-joaquin-county-supervisor-seat-d5-2026-robert-rickman",
+    "person_id": "robert-rickman",
+    "seat_id": "ca-san-joaquin-county-supervisor-seat-d5",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjc-bos-roster-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-joaquin-county-executive-2024-sandy-regalo",
+    "person_id": "sandy-regalo",
+    "seat_id": "ca-san-joaquin-county-executive",
+    "start_date": "2024-06-04",
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-sjc-regalo"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-lathrop-mayor-2024-paul-akinjo",
+    "person_id": "paul-akinjo",
+    "seat_id": "ca-lathrop-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjcog-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-manteca-mayor-2022-gary-singh-san-joaquin",
+    "person_id": "gary-singh-san-joaquin",
+    "seat_id": "ca-manteca-mayor",
+    "start_date": "2022-12-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjcog-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-mountain-house-council-seat-andy-su-2024-andy-su",
+    "person_id": "andy-su",
+    "seat_id": "ca-mountain-house-council-seat-andy-su",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjcog-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-stockton-mayor-2025-christina-fugazi",
+    "person_id": "christina-fugazi",
+    "seat_id": "ca-stockton-mayor",
+    "start_date": "2025-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-stockton-mayor",
+      "src-stocktonia-sotc-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-tracy-mayor-2024-dan-arriola",
+    "person_id": "dan-arriola",
+    "seat_id": "ca-tracy-mayor",
+    "start_date": "2024-12-17",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sjcog-officials"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

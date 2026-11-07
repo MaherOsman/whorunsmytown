@@ -1,0 +1,97 @@
+[
+  {
+    "id": "ca-sacramento-county-board-of-supervisors",
+    "name": "Sacramento County Board of Supervisors",
+    "place_id": "ca-sacramento-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.saccounty.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-citrus-heights-city-council",
+    "name": "Citrus Heights City Council",
+    "place_id": "ca-citrus-heights",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.citrusheights.net/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-elk-grove-city-council",
+    "name": "Elk Grove City Council",
+    "place_id": "ca-elk-grove",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.elkgrovecity.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-folsom-city-council",
+    "name": "Folsom City Council",
+    "place_id": "ca-folsom",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.folsom.ca.us/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-galt-city-council",
+    "name": "Galt City Council",
+    "place_id": "ca-galt",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofgalt.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-isleton-city-council",
+    "name": "Isleton City Council",
+    "place_id": "ca-isleton",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofisleton.com/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-rancho-cordova-city-council",
+    "name": "Rancho Cordova City Council",
+    "place_id": "ca-rancho-cordova",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofranchocordova.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-sacramento-city-council",
+    "name": "Sacramento City Council",
+    "place_id": "ca-sacramento",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 9,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofsacramento.gov/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  }
+]

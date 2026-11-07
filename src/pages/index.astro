@@ -10,7 +10,7 @@ const state = getPlace("ca");
 const election = state && nextElection(state);
 ---
 
-<Base title="Who Runs My Town" description="Enter your ZIP code or city to see who represents you in the Bay Area, Santa Cruz and San Benito, what they've done lately, and how to reach them." bare>
+<Base title="Who Runs My Town" description="Enter your ZIP code or city to see who represents you in the Bay Area, the Central Coast and the Sacramento and northern San Joaquin valleys, what they've done lately, and how to reach them." bare>
   <main>
     <section class="find wrap">
       <h1>Who represents you?</h1>
@@ -181,7 +181,7 @@ const election = state && nextElection(state);
       let table;
       try { table = await get("/lookup/zips.json"); } catch (e) { return say("Couldn't load ZIP codes. Please try again.", true); }
       const hit = table[zip];
-      if (!hit) return say(`We don't have ZIP ${zip} yet. Right now we cover the Bay Area plus Santa Cruz and San Benito counties. Try your city's name.`, true);
+      if (!hit) return say(`We don't have ZIP ${zip} yet. Right now we cover the Bay Area plus Santa Cruz, San Benito, Monterey, Sacramento, Yolo, San Joaquin, Stanislaus and Merced counties. Try your city's name.`, true);
       const chosen = area && hit.o && hit.o.includes(area) ? area : null;
       show(chosen || hit.p, chosen && chosen !== hit.p ? null : hit.d, { zip, n: hit.n, options: hit.o, chosen, matched: hit.p, d0: hit.d, x: hit.x }, scroll);
     }
@@ -205,7 +205,7 @@ const election = state && nextElection(state);
           let s;
           try { s = await get("/lookup/shapes.json"); } catch (e) { return say("Couldn't load the map data. Please try again.", true); }
           const county = s.counties.find((c) => inside(x, y, c.r));
-          if (!county) return say("You seem to be outside the counties we cover so far: the nine Bay Area counties plus Santa Cruz and San Benito.", true);
+          if (!county) return say("You seem to be outside the counties we cover so far: the nine Bay Area counties plus Santa Cruz, San Benito, Monterey, Sacramento, Yolo, San Joaquin, Stanislaus and Merced.", true);
           const city = s.cities.find((c) => inside(x, y, c.r));
           const district = s.districts.find((d) => d.c === county.id && inside(x, y, d.r));
           show(city ? city.id : county.id, district ? district.id : null, { geo: true });
@@ -228,10 +228,13 @@ const election = state && nextElection(state);
       "510": { name: "the inner East Bay", counties: [], also: ["ca-alameda", "ca-albany", "ca-berkeley", "ca-emeryville", "ca-fremont", "ca-hayward", "ca-newark", "ca-oakland", "ca-piedmont", "ca-san-leandro", "ca-union-city", "ca-el-cerrito", "ca-hercules", "ca-pinole", "ca-richmond", "ca-san-pablo", "ca-alameda-county", "ca-contra-costa-county"] },
       "925": { name: "the inland East Bay", counties: [], also: ["ca-dublin", "ca-livermore", "ca-pleasanton", "ca-antioch", "ca-brentwood", "ca-clayton", "ca-concord", "ca-danville", "ca-lafayette", "ca-martinez", "ca-moraga", "ca-oakley", "ca-orinda", "ca-pittsburg", "ca-pleasant-hill", "ca-san-ramon", "ca-walnut-creek", "ca-alameda-county", "ca-contra-costa-county"] },
       "707": { name: "the North Bay", counties: ["ca-napa-county", "ca-solano-county", "ca-sonoma-county"] },
-      "831": { name: "the Central Coast", counties: ["ca-santa-cruz-county", "ca-san-benito-county"] },
+      "831": { name: "the Central Coast", counties: ["ca-santa-cruz-county", "ca-san-benito-county", "ca-monterey-county"] },
+      "209": { name: "the northern San Joaquin Valley", counties: ["ca-san-joaquin-county", "ca-stanislaus-county", "ca-merced-county"] },
+      "916": { name: "the Sacramento area", counties: ["ca-sacramento-county"], also: ["ca-west-sacramento"] },
+      "530": { name: "Yolo County and the northern Sacramento Valley", counties: ["ca-yolo-county"], not: ["ca-west-sacramento"] },
     };
     AREA_CODES["669"] = AREA_CODES["408"]; AREA_CODES["628"] = AREA_CODES["415"];
-    AREA_CODES["341"] = AREA_CODES["510"]; AREA_CODES["369"] = AREA_CODES["707"];
+    AREA_CODES["341"] = AREA_CODES["510"]; AREA_CODES["369"] = AREA_CODES["707"]; AREA_CODES["350"] = AREA_CODES["209"]; AREA_CODES["279"] = AREA_CODES["916"];
     async function byAreaCode(code) {
       const a = AREA_CODES[code];
       const all = await places();

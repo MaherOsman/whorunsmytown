@@ -1,0 +1,85 @@
+[
+  {
+    "id": "ca-merced-county-board-of-supervisors",
+    "name": "Merced County Board of Supervisors",
+    "place_id": "ca-merced-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.countyofmerced.com/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-atwater-city-council",
+    "name": "Atwater City Council",
+    "place_id": "ca-atwater",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.atwater.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-dos-palos-city-council",
+    "name": "Dos Palos City Council",
+    "place_id": "ca-dos-palos",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofdospalos.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-gustine-city-council",
+    "name": "Gustine City Council",
+    "place_id": "ca-gustine",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofgustine.com/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-livingston-city-council",
+    "name": "Livingston City Council",
+    "place_id": "ca-livingston",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.livingstoncity.com/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-los-banos-city-council",
+    "name": "Los Banos City Council",
+    "place_id": "ca-los-banos",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.losbanos.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-merced-city-council",
+    "name": "Merced City Council",
+    "place_id": "ca-merced",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofmerced.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  }
+]

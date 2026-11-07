@@ -1,0 +1,69 @@
+[
+  {
+    "id": "role-ca-sacramento-county-board-of-supervisors-chair-2026-rosario-rodriguez",
+    "person_id": "rosario-rodriguez",
+    "body_id": "ca-sacramento-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-sac-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-sacramento-county-board-of-supervisors-vice-chair-2026-pat-hume",
+    "person_id": "pat-hume",
+    "body_id": "ca-sacramento-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-sac-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-citrus-heights-city-council-mayor-2025-marijane-lopez-taff",
+    "person_id": "marijane-lopez-taff",
+    "body_id": "ca-citrus-heights-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-10",
+    "end_date": null,
+    "source_ids": [
+      "src-chm-lopez-taff-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-folsom-city-council-mayor-2025-justin-raithel",
+    "person_id": "justin-raithel",
+    "body_id": "ca-folsom-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-09",
+    "end_date": null,
+    "source_ids": [
+      "src-folsom-mayor-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-rancho-cordova-city-council-mayor-2025-garrett-gatewood",
+    "person_id": "garrett-gatewood",
+    "body_id": "ca-rancho-cordova-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-15",
+    "end_date": null,
+    "source_ids": [
+      "src-rc-gatewood"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

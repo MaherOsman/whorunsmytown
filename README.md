@@ -4,7 +4,7 @@ Get to know the people who run your town.
 
 [whorunsmytown.org](https://whorunsmytown.org) is a free, minimal site where anyone in the U.S. can pick their state, county and city and see every official who governs it: who each one is, where they come from, how they came to run, and what they support. No address, account or personal information required.
 
-> **Status:** Phase 5. The site covers the nine Bay Area counties plus Santa Cruz and San Benito: every Board of Supervisors, and the mayor of every city and town, all sourced. Santa Clara County also has San Jose's full council and district maps; Oakland and Fremont have their full councils. The November 3, 2026 results are recorded (unofficial until certified), along with the measures and the seats that change hands in December and January.
+> **Status:** Phase 5. The site covers the nine Bay Area counties plus Santa Cruz, San Benito, Monterey, Sacramento, Yolo, San Joaquin, Stanislaus and Merced: every Board of Supervisors and county executive, and the mayor of every city and town in the original eleven counties, all sourced. The six counties added in November 2026 have every supervisor and most mayors; cities whose councils rotate the mayor's job, and the November 2026 mayor races there, are still being filled in. Santa Clara County also has San Jose's full council and district maps; Oakland and Fremont have their full councils. The November 3, 2026 results are recorded (unofficial until certified), along with the measures and the seats that change hands in December and January.
 
 ## Principles
 

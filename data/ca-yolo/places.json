@@ -1,0 +1,69 @@
+[
+  {
+    "id": "ca-yolo-county",
+    "name": "Yolo County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06113",
+    "description": "Woodland is the county seat, and the county has 4 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-yolo-county-board-of-supervisors",
+    "boundary_file": "ca-yolo/boundaries/ca-yolo-county.geojson",
+    "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
+    "website": "https://www.yolocounty.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-davis",
+    "name": "Davis",
+    "type": "city",
+    "parent_id": "ca-yolo-county",
+    "state_code": "CA",
+    "geoid": "0618100",
+    "boundary_file": "ca-yolo/boundaries/cities/ca-davis.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-davis-city-council",
+    "website": "https://www.cityofdavis.org/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-west-sacramento",
+    "name": "West Sacramento",
+    "type": "city",
+    "parent_id": "ca-yolo-county",
+    "state_code": "CA",
+    "geoid": "0684816",
+    "boundary_file": "ca-yolo/boundaries/cities/ca-west-sacramento.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-west-sacramento-city-council",
+    "website": "https://www.cityofwestsacramento.org/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-winters",
+    "name": "Winters",
+    "type": "city",
+    "parent_id": "ca-yolo-county",
+    "state_code": "CA",
+    "geoid": "0686034",
+    "boundary_file": "ca-yolo/boundaries/cities/ca-winters.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-winters-city-council",
+    "website": "https://www.cityofwinters.org/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-woodland",
+    "name": "Woodland",
+    "type": "city",
+    "parent_id": "ca-yolo-county",
+    "state_code": "CA",
+    "geoid": "0686328",
+    "boundary_file": "ca-yolo/boundaries/cities/ca-woodland.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-woodland-city-council",
+    "website": "https://www.cityofwoodland.org/",
+    "last_verified": "2026-11-07"
+  }
+]

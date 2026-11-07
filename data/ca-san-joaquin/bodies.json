@@ -1,0 +1,109 @@
+[
+  {
+    "id": "ca-san-joaquin-county-board-of-supervisors",
+    "name": "San Joaquin County Board of Supervisors",
+    "place_id": "ca-san-joaquin-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.sanjoaquin.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-escalon-city-council",
+    "name": "Escalon City Council",
+    "place_id": "ca-escalon",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofescalon.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-lathrop-city-council",
+    "name": "Lathrop City Council",
+    "place_id": "ca-lathrop",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.ci.lathrop.ca.us/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-lodi-city-council",
+    "name": "Lodi City Council",
+    "place_id": "ca-lodi",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.lodi.gov/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-manteca-city-council",
+    "name": "Manteca City Council",
+    "place_id": "ca-manteca",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.manteca.gov/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-mountain-house-city-council",
+    "name": "Mountain House City Council",
+    "place_id": "ca-mountain-house",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.mountainhouseca.gov/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-ripon-city-council",
+    "name": "Ripon City Council",
+    "place_id": "ca-ripon",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofripon.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-stockton-city-council",
+    "name": "Stockton City Council",
+    "place_id": "ca-stockton",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://www.stocktonca.gov/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-tracy-city-council",
+    "name": "Tracy City Council",
+    "place_id": "ca-tracy",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityoftracy.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  }
+]

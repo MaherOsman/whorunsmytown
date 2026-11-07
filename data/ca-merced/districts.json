@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ca-merced-county-supervisorial-d1",
+    "body_id": "ca-merced-county-board-of-supervisors",
+    "name": "Supervisorial District 1",
+    "number": 1,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-merced-county-supervisorial-d2",
+    "body_id": "ca-merced-county-board-of-supervisors",
+    "name": "Supervisorial District 2",
+    "number": 2,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-merced-county-supervisorial-d3",
+    "body_id": "ca-merced-county-board-of-supervisors",
+    "name": "Supervisorial District 3",
+    "number": 3,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-merced-county-supervisorial-d4",
+    "body_id": "ca-merced-county-board-of-supervisors",
+    "name": "Supervisorial District 4",
+    "number": 4,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-merced-county-supervisorial-d5",
+    "body_id": "ca-merced-county-board-of-supervisors",
+    "name": "Supervisorial District 5",
+    "number": 5,
+    "source_ids": [
+      "src-merced-org-chart",
+      "src-merced-board-members"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

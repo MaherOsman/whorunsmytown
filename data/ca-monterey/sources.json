@@ -1,0 +1,42 @@
+[
+  {
+    "id": "src-montco-bos",
+    "kind": "official-website",
+    "title": "Monterey County Supervisors and Their Districts",
+    "publisher": "County of Monterey",
+    "url": "https://countyofmonterey.gov/?navid=208",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-panetta-2026-endorsements",
+    "kind": "campaign-site",
+    "title": "2026 endorsements",
+    "publisher": "Jimmy Panetta for Congress",
+    "url": "https://www.jimmypanetta.com/26endorsements",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-kcr-de-la-rosa-cao",
+    "kind": "news",
+    "title": "Sonia De La Rosa appointed Monterey County Administrative Officer",
+    "publisher": "King City Rustler",
+    "url": "https://kingcityrustler.com/blog/tag/board-of-supervisors/page/6/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-montco-mayors",
+    "kind": "official-website",
+    "title": "Mayor and City Council members",
+    "publisher": "Monterey County Elections",
+    "url": "https://www.countyofmonterey.gov/government/departments-a-h/elections/candidatos/alcalde-y-concejo-de-la-ciudad/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-kcr-gonzales-2024",
+    "kind": "election-results",
+    "title": "Election results: city councils and mayors",
+    "publisher": "King City Rustler",
+    "url": "https://kingcityrustler.com/?p=1370077",
+    "retrieved": "2026-11-07"
+  }
+]

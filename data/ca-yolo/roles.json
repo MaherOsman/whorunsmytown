@@ -1,0 +1,43 @@
+[
+  {
+    "id": "role-ca-yolo-county-board-of-supervisors-chair-2026-sheila-allen",
+    "person_id": "sheila-allen",
+    "body_id": "ca-yolo-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-yolo-assignments-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-yolo-county-board-of-supervisors-vice-chair-2026-angel-barajas",
+    "person_id": "angel-barajas",
+    "body_id": "ca-yolo-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-yolo-assignments-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-davis-city-council-mayor-2025-donna-neville",
+    "person_id": "donna-neville",
+    "body_id": "ca-davis-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-16",
+    "end_date": null,
+    "source_ids": [
+      "src-dv-neville-mayor"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

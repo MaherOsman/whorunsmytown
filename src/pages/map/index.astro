@@ -73,17 +73,17 @@ const daysAway = election ? Math.round((Date.parse(election.date) - Date.parse(t
 const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
 ---
 
-<Base title="Map" description="Explore the Bay Area and Central Coast counties and cities on a map and see who governs each one." bare>
+<Base title="Map" description="Explore the Bay Area, Central Coast and Central Valley counties and cities on a map and see who governs each one." bare>
   <main class="home">
     <section class="map-intro wrap">
-      <h1>Map of the Bay Area and Central Coast</h1>
+      <h1>Map of the Bay Area, Central Coast and Central Valley</h1>
       <p class="muted">Select a county to zoom in and see its supervisors and cities. Select a city to open its page.</p>
     </section>
 
     <section class="atlas" aria-labelledby="atlas-title">
       <div class="wrap atlas-grid">
         <div class="map-col">
-          <h2 id="atlas-title" class="sr-only">Map of the Bay Area and Central Coast</h2>
+          <h2 id="atlas-title" class="sr-only">Map of the Bay Area, Central Coast and Central Valley</h2>
           <div class="map-box">
             <svg
               class="bay-map"

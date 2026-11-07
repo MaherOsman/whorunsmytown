@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ca-san-joaquin-county-supervisor-seat-d1",
+    "body_id": "ca-san-joaquin-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-san-joaquin-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-joaquin-county-supervisor-seat-d2",
+    "body_id": "ca-san-joaquin-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-san-joaquin-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-joaquin-county-supervisor-seat-d3",
+    "body_id": "ca-san-joaquin-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-san-joaquin-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-joaquin-county-supervisor-seat-d4",
+    "body_id": "ca-san-joaquin-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-san-joaquin-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-joaquin-county-supervisor-seat-d5",
+    "body_id": "ca-san-joaquin-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-san-joaquin-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-joaquin-county-executive",
+    "body_id": "ca-san-joaquin-county-board-of-supervisors",
+    "title": "County Administrator",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-lathrop-mayor",
+    "body_id": "ca-lathrop-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 2,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-manteca-mayor",
+    "body_id": "ca-manteca-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-mountain-house-council-seat-andy-su",
+    "body_id": "ca-mountain-house-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-stockton-mayor",
+    "body_id": "ca-stockton-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-tracy-mayor",
+    "body_id": "ca-tracy-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  }
+]

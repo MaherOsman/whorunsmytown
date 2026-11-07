@@ -1,0 +1,44 @@
+[
+  {
+    "id": "role-ca-san-joaquin-county-board-of-supervisors-chair-2026-sonny-dhaliwal",
+    "person_id": "sonny-dhaliwal",
+    "body_id": "ca-san-joaquin-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-sjc-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-san-joaquin-county-board-of-supervisors-vice-chair-2026-steve-ding",
+    "person_id": "steve-ding",
+    "body_id": "ca-san-joaquin-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-sjc-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-mountain-house-city-council-mayor-2024-andy-su",
+    "person_id": "andy-su",
+    "body_id": "ca-mountain-house-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-sjcog-officials"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

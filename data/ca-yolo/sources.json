@@ -1,0 +1,34 @@
+[
+  {
+    "id": "src-yolo-budget-2026",
+    "kind": "official-website",
+    "title": "Fiscal Year 2026-27 Recommended Budget",
+    "publisher": "County of Yolo",
+    "url": "https://www.yolocounty.gov/home/showpublisheddocument/88030/639161693294630000",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-yolo-assignments-2026",
+    "kind": "official-website",
+    "title": "2026 Board of Supervisors assignments",
+    "publisher": "County of Yolo",
+    "url": "https://www.yolocounty.gov/home/showdocument?id=7263",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-dv-neville-mayor",
+    "kind": "news",
+    "title": "Davis City Council welcomes new mayor, honors outgoing mayor",
+    "publisher": "Davis Vanguard",
+    "url": "https://davisvanguard.org/2026/01/swearing-in-mayor-donna-neville/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-actblue-local-exec",
+    "kind": "other",
+    "title": "Local executive candidates directory",
+    "publisher": "ActBlue",
+    "url": "https://secure.actblue.com/directory/DCAaron/all/local-exec?page=6",
+    "retrieved": "2026-11-07"
+  }
+]

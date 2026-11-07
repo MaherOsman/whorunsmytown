@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ca-yolo-county-board-of-supervisors",
+    "name": "Yolo County Board of Supervisors",
+    "place_id": "ca-yolo-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.yolocounty.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-davis-city-council",
+    "name": "Davis City Council",
+    "place_id": "ca-davis",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofdavis.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-west-sacramento-city-council",
+    "name": "West Sacramento City Council",
+    "place_id": "ca-west-sacramento",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofwestsacramento.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-winters-city-council",
+    "name": "Winters City Council",
+    "place_id": "ca-winters",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofwinters.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-woodland-city-council",
+    "name": "Woodland City Council",
+    "place_id": "ca-woodland",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofwoodland.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  }
+]

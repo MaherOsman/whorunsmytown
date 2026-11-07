@@ -1,0 +1,34 @@
+[
+  {
+    "id": "src-stanvote-officials",
+    "kind": "official-website",
+    "title": "Elected officials list (updated 10/12/26)",
+    "publisher": "Stanislaus County Elections",
+    "url": "https://www.stanvote.gov/pdf/elected-officials-list.pdf",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-stan-minutes-2026-01-06",
+    "kind": "minutes",
+    "title": "Board of Supervisors minutes, January 6, 2026",
+    "publisher": "Stanislaus County",
+    "url": "https://www.stancounty.com/bos/minutes/2026/min01-06-26.pdf",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-stan-sotc-2026",
+    "kind": "official-website",
+    "title": "State of the County address by Vito Chiesa, Chair of the Board",
+    "publisher": "Stanislaus County",
+    "url": "https://www.stancounty.com/newsfeed/pdf/SOTC2026.pdf",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-stan-ceo",
+    "kind": "official-website",
+    "title": "Chief Executive Officer",
+    "publisher": "Stanislaus County",
+    "url": "https://www.stancounty.com/news-room/bios/chief-executive-officer.shtm",
+    "retrieved": "2026-11-07"
+  }
+]

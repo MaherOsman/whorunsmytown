@@ -26,6 +26,12 @@ export const COUNTY_COLORS: Record<string, string> = {
   "06097": "#6E4B3A", // Sonoma
   "06087": "#2E6577", // Santa Cruz
   "06069": "#5C5470", // San Benito
+  "06053": "#2F6B3A", // Monterey
+  "06077": "#8C4A2F", // San Joaquin
+  "06067": "#5A4E8C", // Sacramento
+  "06113": "#3B6E8F", // Yolo
+  "06099": "#7A4A6E", // Stanislaus
+  "06047": "#5F6B1E", // Merced
 };
 export const NEUTRAL_COLOR = "#4A4F56";
 
@@ -42,4 +48,10 @@ export const REGISTRARS: Record<string, { name: string; url: string }> = {
   "06097": { name: "Sonoma County Registrar of Voters", url: "https://sonomacounty.gov/administrative-support-and-fiscal-services/registrar-of-voters" },
   "06087": { name: "Santa Cruz County Elections Department", url: "https://votescount.santacruzcountyca.gov/" },
   "06069": { name: "San Benito County Elections Office", url: "https://sbcvote.us/" },
+  "06053": { name: "Monterey County Elections", url: "https://www.countyofmonterey.gov/government/departments-a-h/elections" },
+  "06077": { name: "San Joaquin County Registrar of Voters", url: "https://www.sjgov.org/department/rov" },
+  "06067": { name: "Sacramento County Voter Registration and Elections", url: "https://elections.saccounty.gov/" },
+  "06113": { name: "Yolo County Elections Office", url: "https://www.yoloelections.org/" },
+  "06099": { name: "Stanislaus County Elections", url: "https://www.stanvote.gov/" },
+  "06047": { name: "Merced County Elections", url: "https://www.countyofmerced.com/elections" },
 };
