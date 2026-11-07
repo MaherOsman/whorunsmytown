@@ -19,13 +19,13 @@
     "seat_id": "ca-sonoma-county-supervisor-seat-d2",
     "start_date": "2026-07-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2027-01-04",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-ca-roster-2026-counties"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-sonoma-county-supervisor-seat-d3-2026-chris-coursey",
@@ -53,7 +53,8 @@
     "source_ids": [
       "src-ca-roster-2026-counties"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07",
+    "scheduled_end": "2027-01"
   },
   {
     "id": "term-ca-sonoma-county-supervisor-seat-d5-2026-lynda-hopkins",
@@ -204,12 +205,40 @@
     "seat_id": "ca-windsor-mayor",
     "start_date": "2026-07-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-15",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-ca-roster-2026-cities"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-windsor-mayor-2026-tanya-potter",
+    "person_id": "tanya-potter",
+    "seat_id": "ca-windsor-mayor",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-sonoma-nov-2026",
+      "src-nbc-sonoma-nov-2026-results"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sonoma-county-supervisor-seat-d2-2027-joanna-paun",
+    "person_id": "joanna-paun",
+    "seat_id": "ca-sonoma-county-supervisor-seat-d2",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-sonoma-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

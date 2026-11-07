@@ -73,24 +73,24 @@ const daysAway = election ? Math.round((Date.parse(election.date) - Date.parse(t
 const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
 ---
 
-<Base title="Map" description="Explore the Bay Area's counties and cities on a map and see who governs each one." bare>
+<Base title="Map" description="Explore the Bay Area and Central Coast counties and cities on a map and see who governs each one." bare>
   <main class="home">
     <section class="map-intro wrap">
-      <h1>Map of the Bay Area</h1>
+      <h1>Map of the Bay Area and Central Coast</h1>
       <p class="muted">Select a county to zoom in and see its supervisors and cities. Select a city to open its page.</p>
     </section>
 
     <section class="atlas" aria-labelledby="atlas-title">
       <div class="wrap atlas-grid">
         <div class="map-col">
-          <h2 id="atlas-title" class="sr-only">Map of the Bay Area</h2>
+          <h2 id="atlas-title" class="sr-only">Map of the Bay Area and Central Coast</h2>
           <div class="map-box">
             <svg
               class="bay-map"
               viewBox={vb(regionBox)}
               data-region={vb(regionBox)}
               role="img"
-              aria-label={`Map of the ${counties.length} Bay Area counties. Select a county to see who governs it.`}
+              aria-label={`Map of the ${counties.length} counties we cover. Select a county to see who governs it.`}
             >
               <g class="ground">
                 {countyPaths.filter((c) => !c.covered).map((c) => <path d={c.d} />)}
@@ -132,7 +132,7 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
             <div class="map-tip" role="status" hidden></div>
             <button type="button" class="map-back" data-back hidden>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 6-6 6 6 6"></path></svg>
-              All of the Bay Area
+              All counties
             </button>
           </div>
           <p class="map-note muted small">County and city outlines from the U.S. Census Bureau. Select a county to zoom in.</p>
@@ -140,7 +140,7 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
 
         <aside class="panel-col">
           <section class="cpanel" data-panel="region">
-            <h2 class="panel-h">The Bay Area</h2>
+            <h2 class="panel-h">All counties</h2>
             <dl class="panel-facts">
               <div><dt>Counties</dt><dd>{counties.length}</dd></div>
               <div><dt>Cities and towns</dt><dd>{totalTowns}</dd></div>

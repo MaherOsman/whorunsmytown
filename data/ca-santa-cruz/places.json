@@ -1,0 +1,69 @@
+[
+  {
+    "id": "ca-santa-cruz-county",
+    "name": "Santa Cruz County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06087",
+    "description": "Santa Cruz is the county seat, and the county has 4 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-santa-cruz-county-board-of-supervisors",
+    "boundary_file": "ca-santa-cruz/boundaries/ca-santa-cruz-county.geojson",
+    "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
+    "website": "https://www.santacruzcountyca.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-capitola",
+    "name": "Capitola",
+    "type": "city",
+    "parent_id": "ca-santa-cruz-county",
+    "state_code": "CA",
+    "geoid": "0611040",
+    "boundary_file": "ca-santa-cruz/boundaries/cities/ca-capitola.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-capitola-city-council",
+    "website": "https://www.cityofcapitola.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-santa-cruz",
+    "name": "Santa Cruz",
+    "type": "city",
+    "parent_id": "ca-santa-cruz-county",
+    "state_code": "CA",
+    "geoid": "0669112",
+    "boundary_file": "ca-santa-cruz/boundaries/cities/ca-santa-cruz.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-santa-cruz-city-council",
+    "website": "https://www.cityofsantacruz.com/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-scotts-valley",
+    "name": "Scotts Valley",
+    "type": "city",
+    "parent_id": "ca-santa-cruz-county",
+    "state_code": "CA",
+    "geoid": "0670588",
+    "boundary_file": "ca-santa-cruz/boundaries/cities/ca-scotts-valley.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-scotts-valley-city-council",
+    "website": "https://www.scottsvalley.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-watsonville",
+    "name": "Watsonville",
+    "type": "city",
+    "parent_id": "ca-santa-cruz-county",
+    "state_code": "CA",
+    "geoid": "0683668",
+    "boundary_file": "ca-santa-cruz/boundaries/cities/ca-watsonville.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-watsonville-city-council",
+    "website": "https://www.cityofwatsonville.org/",
+    "last_verified": "2026-11-07"
+  }
+]

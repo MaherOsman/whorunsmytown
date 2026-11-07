@@ -1,0 +1,104 @@
+[
+  {
+    "id": "term-ca-san-benito-county-supervisor-seat-d1-2026-dom-zanger",
+    "person_id": "dom-zanger",
+    "seat_id": "ca-san-benito-county-supervisor-seat-d1",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sbc-bos-agenda-2026-01-13",
+      "src-sbc-zanger-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-benito-county-supervisor-seat-d2-2026-kollin-kosmicki",
+    "person_id": "kollin-kosmicki",
+    "seat_id": "ca-san-benito-county-supervisor-seat-d2",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sbc-bos-agenda-2026-01-13"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-benito-county-supervisor-seat-d3-2026-mindy-sotelo",
+    "person_id": "mindy-sotelo",
+    "seat_id": "ca-san-benito-county-supervisor-seat-d3",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sbc-bos-agenda-2026-01-13"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-benito-county-supervisor-seat-d4-2026-angela-curro",
+    "person_id": "angela-curro",
+    "seat_id": "ca-san-benito-county-supervisor-seat-d4",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sbc-bos-agenda-2026-01-13"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-benito-county-supervisor-seat-d5-2026-ignacio-velazquez",
+    "person_id": "ignacio-velazquez",
+    "seat_id": "ca-san-benito-county-supervisor-seat-d5",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": "2026-06-26",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sbc-bos-agenda-2026-01-13",
+      "src-benitolink-velazquez-recall"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-benito-county-executive-2026-esperanza-colio-warren",
+    "person_id": "esperanza-colio-warren",
+    "seat_id": "ca-san-benito-county-executive",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-sbc-bos-agenda-2026-01-13",
+      "src-sbc-ceo-ordinance"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-hollister-mayor-2024-roxanne-stephens",
+    "person_id": "roxanne-stephens",
+    "seat_id": "ca-hollister-mayor",
+    "start_date": "2024-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-benitolink-stephens-2024",
+      "src-hollister-elections"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

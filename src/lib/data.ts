@@ -376,6 +376,12 @@ export const thresholdLabel: Record<string, string> = {
   "two-thirds": "Needs two-thirds (66.7%) yes to pass",
 };
 /** "Passed, 58.2% yes" style outcome, or undefined while pending. */
+/** A measure still being counted, with the share of yes votes so far. Not a result: nothing is called. */
+export function measureCounting(m: Measure) {
+  if (m.result && m.result !== "pending") return undefined;
+  if (m.yes_percent === undefined) return undefined;
+  return { label: `Still counting: ${m.yes_percent}% yes so far` };
+}
 export function measureOutcome(m: Measure) {
   if (!m.result || m.result === "pending") return undefined;
   return {

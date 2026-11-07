@@ -1,0 +1,146 @@
+[
+  {
+    "id": "cand-ca-2026-11-03-general-fairfield-mayor-pam-bertani",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fairfield-mayor",
+    "person_id": "pam-bertani",
+    "result": "won",
+    "votes": 11424,
+    "vote_percent": 45.2,
+    "source_ids": [
+      "src-ballotbook-solano-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fairfield-mayor-scott-tonnesen",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fairfield-mayor",
+    "person_id": "scott-tonnesen",
+    "result": "lost",
+    "votes": 5379,
+    "vote_percent": 21.3,
+    "source_ids": [
+      "src-ballotbook-solano-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fairfield-mayor-nikila-walker-gibson",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fairfield-mayor",
+    "person_id": "nikila-walker-gibson",
+    "result": "lost",
+    "votes": 4410,
+    "vote_percent": 17.4,
+    "source_ids": [
+      "src-ballotbook-solano-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fairfield-mayor-george-kennedy",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fairfield-mayor",
+    "person_id": "george-kennedy",
+    "result": "lost",
+    "votes": 4082,
+    "vote_percent": 16.1,
+    "source_ids": [
+      "src-ballotbook-solano-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-vacaville-mayor-roy-stockton",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-vacaville-mayor",
+    "person_id": "roy-stockton",
+    "result": "pending",
+    "votes": 12751,
+    "vote_percent": 50.3,
+    "source_ids": [
+      "src-ballotbook-solano-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-vacaville-mayor-sarah-chapman",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-vacaville-mayor",
+    "person_id": "sarah-chapman",
+    "result": "pending",
+    "votes": 12595,
+    "vote_percent": 49.7,
+    "source_ids": [
+      "src-ballotbook-solano-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-suisun-city-mayor-alma-hernandez",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-suisun-city-mayor",
+    "person_id": "alma-hernandez",
+    "result": "won",
+    "votes": 2757,
+    "vote_percent": 37.3,
+    "source_ids": [
+      "src-kqed-bayarea-nov-2026",
+      "src-lnm-hernandez-suisun-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-suisun-city-mayor-amit-pal",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-suisun-city-mayor",
+    "person_id": "amit-pal",
+    "result": "lost",
+    "votes": 2038,
+    "vote_percent": 27.5,
+    "source_ids": [
+      "src-kqed-bayarea-nov-2026",
+      "src-lnm-hernandez-suisun-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-suisun-city-mayor-michael-jefferson",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-suisun-city-mayor",
+    "person_id": "michael-jefferson",
+    "result": "lost",
+    "votes": 1216,
+    "vote_percent": 16.4,
+    "source_ids": [
+      "src-kqed-bayarea-nov-2026",
+      "src-lnm-hernandez-suisun-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-solano-county-supervisor-seat-d4-michael-silva",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-solano-county-supervisor-seat-d4",
+    "person_id": "michael-silva",
+    "result": "won",
+    "vote_percent": 55.0,
+    "source_ids": [
+      "src-lnm-silva-d4-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-solano-county-supervisor-seat-d4-john-carli",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-solano-county-supervisor-seat-d4",
+    "person_id": "john-carli",
+    "result": "lost",
+    "vote_percent": 45.0,
+    "source_ids": [
+      "src-lnm-silva-d4-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

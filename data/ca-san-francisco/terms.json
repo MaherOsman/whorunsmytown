@@ -110,14 +110,14 @@
     "seat_id": "ca-san-francisco-supervisor-seat-d8",
     "start_date": "2026-07-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2027-01-08",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-sf-bos",
       "src-ca-roster-2026-counties"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-san-francisco-supervisor-seat-d9-2026-jackie-fielder",
@@ -140,14 +140,14 @@
     "seat_id": "ca-san-francisco-supervisor-seat-d10",
     "start_date": "2026-07-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2027-01-08",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-sf-bos",
       "src-ca-roster-2026-counties"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-san-francisco-supervisor-seat-d11-2026-chyanne-chen",
@@ -190,5 +190,33 @@
       "src-ca-roster-2026-counties"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d8-2027-gary-mccoy",
+    "person_id": "gary-mccoy",
+    "seat_id": "ca-san-francisco-supervisor-seat-d8",
+    "start_date": "2027-01-08",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-francisco-supervisor-seat-d10-2027-theo-ellington",
+    "person_id": "theo-ellington",
+    "seat_id": "ca-san-francisco-supervisor-seat-d10",
+    "start_date": "2027-01-08",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

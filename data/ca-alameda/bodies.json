@@ -77,10 +77,9 @@
     "level": "city",
     "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
     "seat_count": 7,
-    "election_method": "not-recorded",
+    "election_method": "mixed",
     "website": "https://www.fremont.gov/",
-    "last_verified": "2026-10-28",
-    "partial": true
+    "last_verified": "2026-11-07"
   },
   {
     "id": "ca-hayward-city-council",
@@ -125,10 +124,9 @@
     "level": "city",
     "description": "Passes local laws and the budget. The elected mayor runs the city and appoints the city administrator.",
     "seat_count": 8,
-    "election_method": "not-recorded",
+    "election_method": "mixed",
     "website": "https://www.oaklandca.gov/",
-    "last_verified": "2026-10-28",
-    "partial": true
+    "last_verified": "2026-11-07"
   },
   {
     "id": "ca-piedmont-city-council",

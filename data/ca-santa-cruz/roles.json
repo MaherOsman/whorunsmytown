@@ -1,0 +1,70 @@
+[
+  {
+    "id": "role-ca-santa-cruz-county-board-of-supervisors-chair-2026-monica-martinez",
+    "person_id": "monica-martinez",
+    "body_id": "ca-santa-cruz-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-scruz-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-santa-cruz-county-board-of-supervisors-vice-chair-2026-manu-koenig",
+    "person_id": "manu-koenig",
+    "body_id": "ca-santa-cruz-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-slvpost-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-watsonville-city-council-mayor-2025-kristal-salcido",
+    "person_id": "kristal-salcido",
+    "body_id": "ca-watsonville-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-09",
+    "end_date": null,
+    "source_ids": [
+      "src-pajaronian-salcido-mayor",
+      "src-pajaronian-rotation"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-capitola-city-council-mayor-2025-margaux-morgan",
+    "person_id": "margaux-morgan",
+    "body_id": "ca-capitola-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-11",
+    "end_date": null,
+    "source_ids": [
+      "src-capitola-reorg-2026",
+      "src-capitola-mayor-morgan"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-scotts-valley-city-council-mayor-2025-donna-lind",
+    "person_id": "donna-lind",
+    "body_id": "ca-scotts-valley-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-17",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-tpg-lind-mayor"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

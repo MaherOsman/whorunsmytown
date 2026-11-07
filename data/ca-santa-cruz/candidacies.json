@@ -1,0 +1,63 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-santa-cruz-county-supervisor-seat-d4-tony-nunez",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d4",
+    "person_id": "tony-nunez",
+    "result": "won",
+    "vote_percent": 50.07,
+    "source_ids": [
+      "src-lookout-scruz-primary-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-santa-cruz-county-supervisor-seat-d4-felipe-hernandez",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d4",
+    "person_id": "felipe-hernandez",
+    "result": "lost",
+    "source_ids": [
+      "src-lookout-scruz-primary-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-santa-cruz-county-supervisor-seat-d3-justin-cummings",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d3",
+    "person_id": "justin-cummings",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-lookout-scruz-primary-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-santa-cruz-mayor-ryan-coonerty",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-santa-cruz-mayor",
+    "person_id": "ryan-coonerty",
+    "result": "won",
+    "votes": 10406,
+    "vote_percent": 54.08,
+    "source_ids": [
+      "src-sclocal-mayor-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-santa-cruz-mayor-ami-chen-mills",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-santa-cruz-mayor",
+    "person_id": "ami-chen-mills",
+    "result": "lost",
+    "votes": 8672,
+    "vote_percent": 45.07,
+    "source_ids": [
+      "src-sclocal-mayor-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "cand-ca-2026-11-03-general-st-helena-mayor-bonnie-schoch",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-st-helena-mayor",
+    "person_id": "bonnie-schoch",
+    "result": "won",
+    "votes": 813,
+    "vote_percent": 69.55,
+    "source_ids": [
+      "src-nbc-napa-nov-2026-results",
+      "src-napafocus-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-st-helena-mayor-patrick-kenealy",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-st-helena-mayor",
+    "person_id": "patrick-kenealy",
+    "result": "lost",
+    "votes": 356,
+    "vote_percent": 30.45,
+    "source_ids": [
+      "src-nbc-napa-nov-2026-results",
+      "src-napafocus-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-yountville-mayor-joe-tagliaboschi",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-yountville-mayor",
+    "person_id": "joe-tagliaboschi",
+    "result": "pending",
+    "votes": 366,
+    "vote_percent": 50.27,
+    "source_ids": [
+      "src-nbc-napa-nov-2026-results",
+      "src-napafocus-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-yountville-mayor-margie-mohler",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-yountville-mayor",
+    "person_id": "margie-mohler",
+    "result": "pending",
+    "votes": 362,
+    "vote_percent": 49.73,
+    "source_ids": [
+      "src-nbc-napa-nov-2026-results",
+      "src-napafocus-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-calistoga-mayor-kevin-eisenberg",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-calistoga-mayor",
+    "person_id": "kevin-eisenberg",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-napafocus-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

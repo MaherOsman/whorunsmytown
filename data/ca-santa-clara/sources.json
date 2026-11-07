@@ -918,5 +918,53 @@
     "publisher": "Office of Mayor Matt Mahan",
     "url": "https://www.sjmayormatt.com/news-room/sanjose-reduces-homelessness-32",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-nbc-scc-nov-2026-results",
+    "kind": "election-results",
+    "title": "Santa Clara County November 2026 election results",
+    "publisher": "NBC Bay Area",
+    "url": "https://www.nbcbayarea.com/news/local/santa-clara-county-november-2026-election-results/4164795/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-ddhq-scc-nov-2026",
+    "kind": "election-results",
+    "title": "November 3rd, 2026 Santa Clara County, CA election results",
+    "publisher": "Decision Desk HQ",
+    "url": "https://votes.decisiondeskhq.com/elections/2026-11-03/california/santa-clara",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-kqed-bayarea-nov-2026",
+    "kind": "election-results",
+    "title": "2026 Bay Area election results",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/elections/results/bayarea",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-multistate-ca-2026",
+    "kind": "election-results",
+    "title": "California 2026 election results",
+    "publisher": "MultiState",
+    "url": "https://www.multistate.us/elections/results/california-2026",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-calmatters-props-nov-2026",
+    "kind": "news",
+    "title": "What we know about results in all 14 California ballot propositions",
+    "publisher": "CalMatters",
+    "url": "https://calmatters.org/politics/elections/2026/11/california-election-result-propositions/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-ca-sos-results-nov-2026",
+    "kind": "election-results",
+    "title": "Election results, November 3, 2026 General Election",
+    "publisher": "California Secretary of State",
+    "url": "https://electionresults.sos.ca.gov/",
+    "retrieved": "2026-11-07"
   }
 ]

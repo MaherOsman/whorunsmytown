@@ -19,8 +19,12 @@
     "place_id": "ca",
     "voter_info_url": "https://vote.santaclaracounty.gov/",
     "source_ids": [
+      "src-ca-sos-results-nov-2026",
+      "src-calmatters-props-nov-2026",
       "src-scc-registrar-board"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "results_url": "https://electionresults.sos.ca.gov/",
+    "summary": "Californians elected a governor and other statewide officers, settled top-two races for Congress and the Legislature, voted on 14 statewide propositions, and decided local runoffs and measures."
   }
 ]

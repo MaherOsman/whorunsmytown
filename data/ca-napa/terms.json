@@ -103,13 +103,13 @@
     "seat_id": "ca-calistoga-mayor",
     "start_date": "2026-08-21",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-15",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-lnm-calistoga-2026"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-napa-mayor-2026-scott-sedgley",
@@ -131,13 +131,13 @@
     "seat_id": "ca-st-helena-mayor",
     "start_date": "2026-07-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-15",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-ca-roster-2026-cities"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-yountville-mayor-2026-margie-mohler",
@@ -152,5 +152,34 @@
       "src-ca-roster-2026-cities"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-st-helena-mayor-2026-bonnie-schoch",
+    "person_id": "bonnie-schoch",
+    "seat_id": "ca-st-helena-mayor",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-napa-nov-2026-results",
+      "src-napafocus-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-calistoga-mayor-2026-kevin-eisenberg",
+    "person_id": "kevin-eisenberg",
+    "seat_id": "ca-calistoga-mayor",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-napafocus-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

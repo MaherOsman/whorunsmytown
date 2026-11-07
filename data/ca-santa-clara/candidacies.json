@@ -257,71 +257,265 @@
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-san-jose-council-seat-d5",
     "person_id": "peter-ortiz",
-    "result": "pending",
+    "result": "won",
     "source_ids": [
-      "src-wikipedia-sj-2026-election",
-      "src-sjspotlight-sj-runoffs-2026"
+      "src-nbc-scc-nov-2026-results",
+      "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "votes": 7415,
+    "vote_percent": 54.65
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d5-nora-campos",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-san-jose-council-seat-d5",
     "person_id": "nora-campos",
-    "result": "pending",
+    "result": "lost",
     "source_ids": [
-      "src-wikipedia-sj-2026-election",
-      "src-sjspotlight-sj-runoffs-2026"
+      "src-nbc-scc-nov-2026-results",
+      "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "votes": 6152,
+    "vote_percent": 45.35
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d7-bien-doan",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-san-jose-council-seat-d7",
     "person_id": "bien-doan",
-    "result": "pending",
+    "result": "won",
     "source_ids": [
-      "src-wikipedia-sj-2026-election",
-      "src-sjspotlight-sj-runoffs-2026"
+      "src-nbc-scc-nov-2026-results",
+      "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "votes": 8173,
+    "vote_percent": 61.02
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d7-van-le",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-san-jose-council-seat-d7",
     "person_id": "van-le",
-    "result": "pending",
+    "result": "lost",
     "source_ids": [
-      "src-wikipedia-sj-2026-election",
-      "src-sjspotlight-sj-runoffs-2026"
+      "src-nbc-scc-nov-2026-results",
+      "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "votes": 5222,
+    "vote_percent": 38.98
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d9-genny-altwer",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-san-jose-council-seat-d9",
     "person_id": "genny-altwer",
-    "result": "pending",
+    "result": "won",
     "source_ids": [
-      "src-wikipedia-sj-2026-election",
-      "src-sjspotlight-sj-runoffs-2026"
+      "src-nbc-scc-nov-2026-results",
+      "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "votes": 10907,
+    "vote_percent": 53.93
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d9-gordon-chester",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-san-jose-council-seat-d9",
     "person_id": "gordon-chester",
-    "result": "pending",
+    "result": "lost",
     "source_ids": [
-      "src-wikipedia-sj-2026-election",
-      "src-sjspotlight-sj-runoffs-2026"
+      "src-nbc-scc-nov-2026-results",
+      "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "votes": 9318,
+    "vote_percent": 46.07
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-santa-clara-mayor-karen-hardy",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-santa-clara-mayor",
+    "person_id": "karen-hardy",
+    "result": "pending",
+    "votes": 4643,
+    "vote_percent": 23.27,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-santa-clara-mayor-kathy-watanabe",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-santa-clara-mayor",
+    "person_id": "kathy-watanabe",
+    "result": "pending",
+    "votes": 4160,
+    "vote_percent": 20.85,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-santa-clara-mayor-david-kertes",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-santa-clara-mayor",
+    "person_id": "david-kertes",
+    "result": "pending",
+    "votes": 3861,
+    "vote_percent": 19.35,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-santa-clara-mayor-kevin-park",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-santa-clara-mayor",
+    "person_id": "kevin-park",
+    "result": "pending",
+    "votes": 3514,
+    "vote_percent": 17.61,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-santa-clara-mayor-armando-ferraris",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-santa-clara-mayor",
+    "person_id": "armando-ferraris",
+    "result": "pending",
+    "votes": 2322,
+    "vote_percent": 11.64,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-santa-clara-mayor-mike-wiltberger",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-santa-clara-mayor",
+    "person_id": "mike-wiltberger",
+    "result": "pending",
+    "votes": 1452,
+    "vote_percent": 7.28,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-milpitas-mayor-carmen-montano",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-milpitas-mayor",
+    "person_id": "carmen-montano",
+    "result": "pending",
+    "votes": 5087,
+    "vote_percent": 41.09,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-milpitas-mayor-hon-lien",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-milpitas-mayor",
+    "person_id": "hon-lien",
+    "result": "pending",
+    "votes": 5027,
+    "vote_percent": 40.6,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-milpitas-mayor-santosh-sahoo",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-milpitas-mayor",
+    "person_id": "santosh-sahoo",
+    "result": "pending",
+    "votes": 1214,
+    "vote_percent": 9.81,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-milpitas-mayor-voltaire-montemayor",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-milpitas-mayor",
+    "person_id": "voltaire-montemayor",
+    "result": "pending",
+    "votes": 1053,
+    "vote_percent": 8.5,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-morgan-hill-mayor-mark-turner",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-morgan-hill-mayor",
+    "person_id": "mark-turner",
+    "result": "won",
+    "votes": 5923,
+    "vote_percent": 50.59,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-morgan-hill-mayor-deborah-africa",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-morgan-hill-mayor",
+    "person_id": "deborah-africa",
+    "result": "lost",
+    "votes": 4433,
+    "vote_percent": 37.86,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-morgan-hill-mayor-kristopher-clayton",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-morgan-hill-mayor",
+    "person_id": "kristopher-clayton",
+    "result": "lost",
+    "votes": 1352,
+    "vote_percent": 11.55,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-ddhq-scc-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

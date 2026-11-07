@@ -1,0 +1,365 @@
+[
+  {
+    "id": "cand-ca-2026-11-03-general-alameda-mayor-malia-vella",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-alameda-mayor",
+    "person_id": "malia-vella",
+    "result": "won",
+    "votes": 7767,
+    "vote_percent": 43.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-alameda-mayor-tracy-jensen",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-alameda-mayor",
+    "person_id": "tracy-jensen",
+    "result": "lost",
+    "votes": 5331,
+    "vote_percent": 30.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-dublin-mayor-sherry-hu",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-dublin-mayor",
+    "person_id": "sherry-hu",
+    "result": "won",
+    "votes": 6313,
+    "vote_percent": 59.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-dublin-mayor-michael-mccorriston",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-dublin-mayor",
+    "person_id": "michael-mccorriston",
+    "result": "lost",
+    "votes": 3623,
+    "vote_percent": 34.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-hayward-mayor-mark-salinas",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-hayward-mayor",
+    "person_id": "mark-salinas",
+    "result": "won",
+    "votes": 15930,
+    "vote_percent": 75.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-hayward-mayor-tom-wong",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-hayward-mayor",
+    "person_id": "tom-wong",
+    "result": "lost",
+    "votes": 5222,
+    "vote_percent": 25.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-pleasanton-mayor-jack-balch",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-pleasanton-mayor",
+    "person_id": "jack-balch",
+    "result": "won",
+    "votes": 11213,
+    "vote_percent": 69.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-pleasanton-mayor-julie-testa",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-pleasanton-mayor",
+    "person_id": "julie-testa",
+    "result": "lost",
+    "votes": 4958,
+    "vote_percent": 31.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-leandro-mayor-juan-gonzalez-iii",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-leandro-mayor",
+    "person_id": "juan-gonzalez-iii",
+    "result": "won",
+    "votes": 10010,
+    "vote_percent": 69.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-leandro-mayor-james-maes",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-leandro-mayor",
+    "person_id": "james-maes",
+    "result": "lost",
+    "votes": 4513,
+    "vote_percent": 31.0,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-oakland-mayor-barbara-lee",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oakland-mayor",
+    "person_id": "barbara-lee",
+    "result": "won",
+    "votes": 59313,
+    "vote_percent": 84.6,
+    "source_ids": [
+      "src-kqed-bayarea-nov-2026",
+      "src-sfchronicle-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-oakland-mayor-julius-robinson",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oakland-mayor",
+    "person_id": "julius-robinson",
+    "result": "lost",
+    "votes": 4371,
+    "vote_percent": 6.2,
+    "source_ids": [
+      "src-kqed-bayarea-nov-2026",
+      "src-sfchronicle-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-oakland-mayor-mindy-ruth-pechenuk",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oakland-mayor",
+    "person_id": "mindy-ruth-pechenuk",
+    "result": "lost",
+    "votes": 3203,
+    "vote_percent": 4.5,
+    "source_ids": [
+      "src-kqed-bayarea-nov-2026",
+      "src-sfchronicle-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-oakland-council-seat-d2-charlene-wang",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oakland-council-seat-d2",
+    "person_id": "charlene-wang",
+    "result": "won",
+    "votes": 8395,
+    "vote_percent": 63.8,
+    "source_ids": [
+      "src-kqed-alameda-nov-2026",
+      "src-kalw-oakland-incumbents-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-oakland-council-seat-d2-nate-adams",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oakland-council-seat-d2",
+    "person_id": "nate-adams",
+    "result": "lost",
+    "votes": 4759,
+    "vote_percent": 36.1,
+    "source_ids": [
+      "src-kqed-alameda-nov-2026",
+      "src-kalw-oakland-incumbents-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-oakland-council-seat-d4-janani-ramachandran",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oakland-council-seat-d4",
+    "person_id": "janani-ramachandran",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-kqed-alameda-nov-2026",
+      "src-kalw-oakland-incumbents-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-oakland-council-seat-d6-kevin-jenkins",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oakland-council-seat-d6",
+    "person_id": "kevin-jenkins",
+    "result": "won",
+    "votes": 10325,
+    "vote_percent": 83.5,
+    "source_ids": [
+      "src-kqed-alameda-nov-2026",
+      "src-kalw-oakland-incumbents-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-oakland-council-seat-d6-nancy-sidebotham",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oakland-council-seat-d6",
+    "person_id": "nancy-sidebotham",
+    "result": "lost",
+    "votes": 2033,
+    "vote_percent": 16.4,
+    "source_ids": [
+      "src-kqed-alameda-nov-2026",
+      "src-kalw-oakland-incumbents-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fremont-council-seat-d2-desrie-campbell",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fremont-council-seat-d2",
+    "person_id": "desrie-campbell",
+    "result": "won",
+    "votes": 4735,
+    "vote_percent": 70.04,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fremont-council-seat-d2-keith-parker",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fremont-council-seat-d2",
+    "person_id": "keith-parker",
+    "result": "lost",
+    "votes": 2025,
+    "vote_percent": 29.96,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fremont-council-seat-d3-kathy-kimberlin",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fremont-council-seat-d3",
+    "person_id": "kathy-kimberlin",
+    "result": "won",
+    "votes": 4014,
+    "vote_percent": 72.23,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fremont-council-seat-d3-vipin-sharma",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fremont-council-seat-d3",
+    "person_id": "vipin-sharma",
+    "result": "lost",
+    "votes": 1543,
+    "vote_percent": 27.77,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fremont-council-seat-d4-ying-min-li",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fremont-council-seat-d4",
+    "person_id": "ying-min-li",
+    "result": "won",
+    "votes": 2908,
+    "vote_percent": 42.42,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fremont-council-seat-d4-aziz-akbari",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fremont-council-seat-d4",
+    "person_id": "aziz-akbari",
+    "result": "lost",
+    "votes": 2353,
+    "vote_percent": 34.33,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fremont-council-seat-d4-manisha-pathak",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fremont-council-seat-d4",
+    "person_id": "manisha-pathak",
+    "result": "lost",
+    "votes": 1393,
+    "vote_percent": 20.32,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-fremont-council-seat-d4-anurag-mishra",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-fremont-council-seat-d4",
+    "person_id": "anurag-mishra",
+    "result": "lost",
+    "votes": 201,
+    "vote_percent": 2.93,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

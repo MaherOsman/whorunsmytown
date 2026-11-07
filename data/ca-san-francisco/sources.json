@@ -310,5 +310,21 @@
     "publisher": "SFist",
     "url": "https://sfist.com/2026/09/10/sf-mayor-declares-rent-emergency-announces-several-tenant-protection-proposals/",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-kqed-sf-nov-2026",
+    "kind": "election-results",
+    "title": "2026 San Francisco election results",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/elections/results/sanfrancisco",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-sfstandard-results-nov-2026",
+    "kind": "election-results",
+    "title": "2026 San Francisco live election results",
+    "publisher": "The San Francisco Standard",
+    "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/",
+    "retrieved": "2026-11-07"
   }
 ]

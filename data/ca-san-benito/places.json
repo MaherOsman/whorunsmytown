@@ -1,0 +1,43 @@
+[
+  {
+    "id": "ca-san-benito-county",
+    "name": "San Benito County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06069",
+    "description": "Hollister is the county seat, and the county has 2 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-san-benito-county-board-of-supervisors",
+    "boundary_file": "ca-san-benito/boundaries/ca-san-benito-county.geojson",
+    "map_context_file": "ca-santa-clara/boundaries/context-bay-area.geojson",
+    "website": "https://www.sanbenitocountyca.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-hollister",
+    "name": "Hollister",
+    "type": "city",
+    "parent_id": "ca-san-benito-county",
+    "state_code": "CA",
+    "geoid": "0634120",
+    "boundary_file": "ca-san-benito/boundaries/cities/ca-hollister.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-hollister-city-council",
+    "website": "https://hollister.ca.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-juan-bautista",
+    "name": "San Juan Bautista",
+    "type": "city",
+    "parent_id": "ca-san-benito-county",
+    "state_code": "CA",
+    "geoid": "0668014",
+    "boundary_file": "ca-san-benito/boundaries/cities/ca-san-juan-bautista.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-san-juan-bautista-city-council",
+    "website": "https://www.san-juan-bautista.ca.us/",
+    "last_verified": "2026-11-07"
+  }
+]

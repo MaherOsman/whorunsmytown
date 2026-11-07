@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ca-santa-cruz-county-board-of-supervisors",
+    "name": "Santa Cruz County Board of Supervisors",
+    "place_id": "ca-santa-cruz-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.santacruzcountyca.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-capitola-city-council",
+    "name": "Capitola City Council",
+    "place_id": "ca-capitola",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofcapitola.gov/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-santa-cruz-city-council",
+    "name": "Santa Cruz City Council",
+    "place_id": "ca-santa-cruz",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofsantacruz.com/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-scotts-valley-city-council",
+    "name": "Scotts Valley City Council",
+    "place_id": "ca-scotts-valley",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.scottsvalley.gov/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-watsonville-city-council",
+    "name": "Watsonville City Council",
+    "place_id": "ca-watsonville",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 7,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofwatsonville.org/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  }
+]

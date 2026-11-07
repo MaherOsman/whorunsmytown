@@ -10,7 +10,7 @@ const state = getPlace("ca");
 const election = state && nextElection(state);
 ---
 
-<Base title="Who Runs My Town" description="Enter your ZIP code or city to see who represents you in the Bay Area, what they've done lately, and how to reach them." bare>
+<Base title="Who Runs My Town" description="Enter your ZIP code or city to see who represents you in the Bay Area, Santa Cruz and San Benito, what they've done lately, and how to reach them." bare>
   <main>
     <section class="find wrap">
       <h1>Who represents you?</h1>
@@ -145,16 +145,20 @@ const election = state && nextElection(state);
     // A ZIP code that covers more than one area (or the center lands outside any city) gets a clear,
     // full-size choice above the results, so people can pick the place that matches their address.
     async function chooser(placeId, ctx) {
-      if (!ctx.zip || !ctx.options) return "";
+      // Part of this ZIP is in a county we don't cover yet (95377 Tracy reaches into Alameda County).
+      const outside = ctx.zip && ctx.x && !ctx.chosen
+        ? `<section class="area-choice"><p>Most of ZIP ${esc(ctx.zip)} (${esc(ctx.n || "")}) is in <strong>${esc(ctx.x.join(" and "))}</strong>, which we don't cover yet. Below is the part of the ZIP code inside the area we do cover.</p></section>`
+        : "";
+      if (!ctx.zip || !ctx.options) return outside;
       const all = await places();
       const opts = ctx.options.map((id) => all.find((p) => p.id === id)).filter(Boolean);
       const isCounty = (p) => p.k === p.id && p.n !== "San Francisco";
-      if (opts.length < 2) return "";
+      if (opts.length < 2) return outside;
       const label = (p) => (isCounty(p) ? `Outside city limits` : esc(p.n));
       const note = (p) => (isCounty(p) ? `Unincorporated ${esc(p.n)}` : "Inside city limits");
       const selected = ctx.chosen || placeId;
       const matched = all.find((p) => p.id === (ctx.matched || placeId));
-      return `<section class="area-choice" aria-labelledby="area-h">
+      return `${outside}<section class="area-choice" aria-labelledby="area-h">
         <h2 id="area-h">${ctx.chosen ? "Showing the area you chose" : "Is this where you live?"}</h2>
         <p>ZIP ${esc(ctx.zip)} covers more than one area${matched && !ctx.chosen ? `. We started with <strong>${isCounty(matched) ? `unincorporated ${esc(matched.n)}` : esc(matched.n)}</strong>, where the middle of the ZIP code falls` : ""}. Choose the one that matches your address:</p>
         <div class="area-options" role="group" aria-label="Choose your area">
@@ -177,9 +181,9 @@ const election = state && nextElection(state);
       let table;
       try { table = await get("/lookup/zips.json"); } catch (e) { return say("Couldn't load ZIP codes. Please try again.", true); }
       const hit = table[zip];
-      if (!hit) return say(`We don't have ZIP ${zip}. Right now we cover the nine Bay Area counties. Try your city's name.`, true);
+      if (!hit) return say(`We don't have ZIP ${zip} yet. Right now we cover the Bay Area plus Santa Cruz and San Benito counties. Try your city's name.`, true);
       const chosen = area && hit.o && hit.o.includes(area) ? area : null;
-      show(chosen || hit.p, chosen && chosen !== hit.p ? null : hit.d, { zip, n: hit.n, options: hit.o, chosen, matched: hit.p, d0: hit.d }, scroll);
+      show(chosen || hit.p, chosen && chosen !== hit.p ? null : hit.d, { zip, n: hit.n, options: hit.o, chosen, matched: hit.p, d0: hit.d, x: hit.x }, scroll);
     }
 
     // ---------- Your location (matched in the browser, never sent anywhere) ----------
@@ -201,7 +205,7 @@ const election = state && nextElection(state);
           let s;
           try { s = await get("/lookup/shapes.json"); } catch (e) { return say("Couldn't load the map data. Please try again.", true); }
           const county = s.counties.find((c) => inside(x, y, c.r));
-          if (!county) return say("You seem to be outside the nine Bay Area counties we cover so far.", true);
+          if (!county) return say("You seem to be outside the counties we cover so far: the nine Bay Area counties plus Santa Cruz and San Benito.", true);
           const city = s.cities.find((c) => inside(x, y, c.r));
           const district = s.districts.find((d) => d.c === county.id && inside(x, y, d.r));
           show(city ? city.id : county.id, district ? district.id : null, { geo: true });
@@ -213,6 +217,36 @@ const election = state && nextElection(state);
     document.addEventListener("click", (e) => {
       if (e.target.closest("[data-use-location]")) { e.preventDefault(); useLocation(); }
     });
+
+    // ---------- Phone area codes ----------
+    // People sometimes type their phone area code (408, 510...) instead of a ZIP code. An area code
+    // covers many cities, so list the places it serves and let them pick, rather than saying "not found".
+    const AREA_CODES = {
+      "408": { name: "the South Bay", counties: ["ca-santa-clara-county"], not: ["ca-palo-alto", "ca-mountain-view", "ca-los-altos", "ca-los-altos-hills"] },
+      "650": { name: "the Peninsula", counties: ["ca-san-mateo-county"], also: ["ca-palo-alto", "ca-mountain-view", "ca-los-altos", "ca-los-altos-hills"] },
+      "415": { name: "San Francisco and Marin", counties: ["ca-san-francisco", "ca-marin-county"] },
+      "510": { name: "the inner East Bay", counties: [], also: ["ca-alameda", "ca-albany", "ca-berkeley", "ca-emeryville", "ca-fremont", "ca-hayward", "ca-newark", "ca-oakland", "ca-piedmont", "ca-san-leandro", "ca-union-city", "ca-el-cerrito", "ca-hercules", "ca-pinole", "ca-richmond", "ca-san-pablo", "ca-alameda-county", "ca-contra-costa-county"] },
+      "925": { name: "the inland East Bay", counties: [], also: ["ca-dublin", "ca-livermore", "ca-pleasanton", "ca-antioch", "ca-brentwood", "ca-clayton", "ca-concord", "ca-danville", "ca-lafayette", "ca-martinez", "ca-moraga", "ca-oakley", "ca-orinda", "ca-pittsburg", "ca-pleasant-hill", "ca-san-ramon", "ca-walnut-creek", "ca-alameda-county", "ca-contra-costa-county"] },
+      "707": { name: "the North Bay", counties: ["ca-napa-county", "ca-solano-county", "ca-sonoma-county"] },
+      "831": { name: "the Central Coast", counties: ["ca-santa-cruz-county", "ca-san-benito-county"] },
+    };
+    AREA_CODES["669"] = AREA_CODES["408"]; AREA_CODES["628"] = AREA_CODES["415"];
+    AREA_CODES["341"] = AREA_CODES["510"]; AREA_CODES["369"] = AREA_CODES["707"];
+    async function byAreaCode(code) {
+      const a = AREA_CODES[code];
+      const all = await places();
+      const hits = all
+        .filter((p) => ((a.counties.includes(p.k) && !(a.not || []).includes(p.id)) || (a.also || []).includes(p.id)))
+        .sort((x, y) => (x.id === x.k) - (y.id === y.k) || x.n.localeCompare(y.n));
+      if (!hits.length) return say(`${code} is a phone area code, not a ZIP code. Enter your 5-digit ZIP code or your city.`, true);
+      say(`${code} is a phone area code for ${a.name}, so it covers many places. Pick yours below, or enter your 5-digit ZIP code.`);
+      list.innerHTML = hits.map((p, i) => `<li><a role="option" id="where-${i}" href="?place=${p.id}" data-pick="${p.id}" style="--c:${p.c}"><span class="tag" aria-hidden="true"></span><span class="who">${esc(p.n)}</span><span class="what">${esc(p.d)}</span></a></li>`).join("");
+      items = [...list.querySelectorAll("a")];
+      active = -1;
+      mark();
+      list.hidden = false;
+      input.setAttribute("aria-expanded", "true");
+    }
 
     // ---------- Typing a city ----------
     let items = [], active = -1;
@@ -227,7 +261,7 @@ const election = state && nextElection(state);
       const hits = all.map((p) => [rank(norm(p.n), q), p]).filter(([r]) => r < 9).sort((a, b) => a[0] - b[0] || a[1].n.localeCompare(b[1].n)).slice(0, 7).map(([, p]) => p);
       list.innerHTML = hits.length
         ? hits.map((p, i) => `<li><a role="option" id="where-${i}" href="?place=${p.id}" data-pick="${p.id}" style="--c:${p.c}"><span class="tag" aria-hidden="true"></span><span class="who">${esc(p.n)}</span><span class="what">${esc(p.d)}</span></a></li>`).join("")
-        : `<li class="none">No Bay Area city or county matches “${esc(raw)}”. Try your ZIP code.</li>`;
+        : `<li class="none">No city or county we cover matches “${esc(raw)}”. Try your ZIP code.</li>`;
       items = [...list.querySelectorAll("a")];
       active = hits.length ? 0 : -1;
       mark();
@@ -255,20 +289,24 @@ const election = state && nextElection(state);
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       const raw = input.value.trim();
-      if (/^\d{5}$/.test(raw)) { close(); return byZip(raw); }
-      if (/^\d+$/.test(raw)) return say("A ZIP code has five digits.", true);
+      const zip = raw.match(/^(\d{5})(?:[\s-]?\d{4})?$/);
+      if (zip) { close(); input.value = zip[1]; return byZip(zip[1]); }
+      const phone = raw.replace(/[()\s]/g, "");
+      if (/^\d{3}$/.test(phone) && AREA_CODES[phone]) return byAreaCode(phone);
+      if (/^\d+$/.test(phone)) return say("A ZIP code has five digits.", true);
       if (!list.hidden && active >= 0) { items[active].click(); return; }
       if (!raw) return say("Enter a ZIP code or a city name.", true);
       const all = await places();
       const q = norm(raw);
       const hit = all.find((p) => norm(p.n) === q) || all.find((p) => norm(p.n).startsWith(q));
       if (hit) { close(); input.value = hit.n; return show(hit.id, null, {}); }
-      say(`No Bay Area city or county matches “${raw}”. Try your ZIP code.`, true);
+      say(`No city or county we cover matches “${raw}”. Try your ZIP code.`, true);
     });
 
     // ---------- Open with results when the address has them (shared links, back button) ----------
     const params = new URLSearchParams(location.search);
     if (params.get("zip")) { input.value = params.get("zip"); byZip(params.get("zip"), false, params.get("area")); }
+    else if (params.get("areacode") && AREA_CODES[params.get("areacode")]) { input.value = params.get("areacode"); byAreaCode(params.get("areacode")); }
     else if (params.get("place")) show(params.get("place"), params.get("d"), {}, false);
     else if (params.get("locate")) useLocation();
   })();

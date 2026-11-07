@@ -238,5 +238,21 @@
     "publisher": "Marin LAFCO",
     "url": "https://marinlafco.specialdistrict.org/county-of-marin",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-marin-d5-recount-ends-2026",
+    "kind": "official-website",
+    "title": "District 5 election recount ends after required payment not received",
+    "publisher": "Marin County",
+    "url": "https://www.marincounty.gov/news-releases/district-5-election-recount-ends-after-required-payment-not-received",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-marin-d5-recount-begins-2026",
+    "kind": "official-website",
+    "title": "Recount to begin for District 5 supervisorial election",
+    "publisher": "Marin County",
+    "url": "https://www.marincounty.gov/news-releases/recount-begin-district-5-supervisorial-election",
+    "retrieved": "2026-11-07"
   }
 ]

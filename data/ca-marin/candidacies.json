@@ -1,0 +1,28 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-marin-county-supervisor-seat-d5-magali-limeta",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-marin-county-supervisor-seat-d5",
+    "person_id": "magali-limeta",
+    "result": "won",
+    "vote_percent": 50.27,
+    "source_ids": [
+      "src-marin-d5-recount-begins-2026",
+      "src-marin-d5-recount-ends-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-marin-county-supervisor-seat-d5-andy-podshadley",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-marin-county-supervisor-seat-d5",
+    "person_id": "andy-podshadley",
+    "result": "lost",
+    "vote_percent": 17.66,
+    "source_ids": [
+      "src-marin-d5-recount-begins-2026",
+      "src-marin-d5-recount-ends-2026"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

@@ -312,13 +312,13 @@
     "seat_id": "ca-richmond-mayor",
     "start_date": "2026-05-28",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2027-01-12",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-lnm-richmond-mayor-2026"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-san-pablo-council-seat-elizabeth-pabon-alvarado-2026-elizabeth-pabon-alvarado",
@@ -363,5 +363,20 @@
       "src-ccn-wilk-mayor"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-richmond-mayor-2027-claudia-jimenez",
+    "person_id": "claudia-jimenez",
+    "seat_id": "ca-richmond-mayor",
+    "start_date": "2027-01-12",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ccnews-results-nov6-2026",
+      "src-nbc-cc-nov-2026-results"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

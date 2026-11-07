@@ -7,6 +7,7 @@ import {
   places, districts, getBody, coveredCounties, rings, type Place, type Id,
 } from "./data";
 import { simplify, type Pt } from "./geo";
+import crosswalk from "./ca-zip-counties.json";
 
 /** Even-odd test across every ring, so holes and islands both work. */
 export function inside(lon: number, lat: number, rs: number[][][]): boolean {
@@ -58,13 +59,34 @@ export function locate(lon: number, lat: number): Located | undefined {
  *  page can say "ZIP 95030 (Los Gatos)" even when the center point is in unincorporated county land.
  *  `o` lists the areas a ZIP may cover (the center point's area first), found by testing points in
  *  rings up to about 3 km out plus the post office's own town, so the page can offer a clear choice. */
-export function zipTable(): Record<string, { p: Id; d: Id | null; n: string; o?: Id[] }> {
-  const out: Record<string, { p: Id; d: Id | null; n: string; o?: Id[] }> = {};
+export interface ZipHit { p: Id; d: Id | null; n: string; o?: Id[]; x?: string[] }
+export function zipTable(): Record<string, ZipHit> {
+  const out: Record<string, ZipHit> = {};
   const codes = (zipcodes as unknown as { codes: Record<string, { zip: string; latitude: number; longitude: number; city: string; state: string }> }).codes;
   const byName = new Map(places.filter((p) => p.type === "city" || p.type === "town").map((p) => [p.name.toLowerCase().replace(/^saint /, "st. "), p]));
+  const fipsOf = (countyId: Id) => places.find((p) => p.id === countyId)?.geoid?.slice(2);
+  const countyByFips = new Map(counties.map((c) => [c.geoid?.slice(2), c]));
   for (const z of Object.values(codes)) {
-    if (z.state !== "CA" || !/^9[45]\d{3}$/.test(z.zip)) continue;
-    const at = locate(z.longitude, z.latitude);
+    if (z.state !== "CA" || !/^9[3-6]\d{3}$/.test(z.zip)) continue;
+    const reach = crosswalk.zips[z.zip] ?? [];
+    const po = byName.get(z.city.toLowerCase().replace(/^saint /, "st. "));
+    let at = locate(z.longitude, z.latitude);
+    // The crosswalk says which counties a ZIP really reaches. When the center point lands in a
+    // county the ZIP does not reach (94589 Vallejo's center sits just over the Napa line), or
+    // outside every county we cover while part of the ZIP is inside one (95377 Tracy reaches
+    // Alameda County), start from the post office's town or the covered county instead.
+    if (reach.length && (!at || !reach.includes(fipsOf(at.county) ?? ""))) {
+      const poCounty = po ? fipsOf(po.parent_id ?? "") : undefined;
+      const county = po && poCounty && reach.includes(poCounty) ? countyByFips.get(poCounty) : reach.map((f) => countyByFips.get(f)).find(Boolean);
+      if (county) {
+        const place = po && po.parent_id === county.id ? po.id : county.id;
+        const elsewhere = reach.filter((f) => !countyByFips.has(f)).map((f) => crosswalk.counties[f] + " County");
+        const others = reach.map((f) => countyByFips.get(f)).filter((c): c is Place => !!c && c.id !== county.id).map((c) => c.id);
+        const o = [...new Set([place, county.id, ...others])];
+        out[z.zip] = { p: place, d: null, n: z.city, ...(o.length > 1 ? { o } : {}), ...(elsewhere.length ? { x: elsewhere } : {}) };
+        continue;
+      }
+    }
     if (!at) continue;
     const hits = new Map<Id, number>([[at.place, 1000]]);
     const kmLat = 1 / 111, kmLon = 1 / (111 * Math.cos((z.latitude * Math.PI) / 180));
@@ -75,7 +97,6 @@ export function zipTable(): Record<string, { p: Id; d: Id | null; n: string; o?:
         if (here && here.county === at.county) hits.set(here.place, (hits.get(here.place) ?? 0) + 1);
       }
     }
-    const po = byName.get(z.city.toLowerCase().replace(/^saint /, "st. "));
     if (po && po.parent_id === at.county && !hits.has(po.id)) hits.set(po.id, 1);
     // Drop areas touched by only one or two far points unless they are the post office's town.
     const o = [...hits].filter(([id, n]) => n >= 3 || id === po?.id).sort((a, b) => b[1] - a[1]).map(([id]) => id);

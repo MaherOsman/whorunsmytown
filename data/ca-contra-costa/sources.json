@@ -358,5 +358,21 @@
     "publisher": "News24/680",
     "url": "https://news24-680.com/?p=42647",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-ccnews-results-nov6-2026",
+    "kind": "election-results",
+    "title": "Update: 2026 Contra Costa County election results",
+    "publisher": "Contra Costa News",
+    "url": "https://contracosta.news/2026/11/06/update-2026-contra-costa-county-election-results/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-nbc-cc-nov-2026-results",
+    "kind": "election-results",
+    "title": "Contra Costa County November 2026 election results",
+    "publisher": "NBC Bay Area",
+    "url": "https://www.nbcbayarea.com/news/local/contra-costa-county-november-2026-election-results/4164699/",
+    "retrieved": "2026-11-07"
   }
 ]

@@ -89,13 +89,13 @@
     "seat_id": "ca-alameda-mayor",
     "start_date": "2026-07-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-15",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-ca-roster-2026-cities"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-albany-council-seat-peggy-mcquaid-2026-peggy-mcquaid",
@@ -280,5 +280,318 @@
       "src-ca-roster-2026-cities"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-alameda-mayor-2026-malia-vella",
+    "person_id": "malia-vella",
+    "seat_id": "ca-alameda-mayor",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-abc7-local-results-nov-2026",
+      "src-ddhq-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d1-2025-zac-unger",
+    "person_id": "zac-unger",
+    "seat_id": "ca-oakland-council-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-oakland-officials",
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d2-2025-charlene-wang",
+    "person_id": "charlene-wang",
+    "seat_id": "ca-oakland-council-seat-d2",
+    "start_date": "2025-05-20",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-oakland-officials",
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d2-2027-charlene-wang",
+    "person_id": "charlene-wang",
+    "seat_id": "ca-oakland-council-seat-d2",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-alameda-nov-2026",
+      "src-kalw-oakland-incumbents-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d3-2025-carroll-fife",
+    "person_id": "carroll-fife",
+    "seat_id": "ca-oakland-council-seat-d3",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-oakland-officials",
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d4-2023-janani-ramachandran",
+    "person_id": "janani-ramachandran",
+    "seat_id": "ca-oakland-council-seat-d4",
+    "start_date": "2023-01-09",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-oakland-officials",
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d4-2027-janani-ramachandran",
+    "person_id": "janani-ramachandran",
+    "seat_id": "ca-oakland-council-seat-d4",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-alameda-nov-2026",
+      "src-kalw-oakland-incumbents-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d5-2025-noel-gallo",
+    "person_id": "noel-gallo",
+    "seat_id": "ca-oakland-council-seat-d5",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-oakland-officials",
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d6-2023-kevin-jenkins",
+    "person_id": "kevin-jenkins",
+    "seat_id": "ca-oakland-council-seat-d6",
+    "start_date": "2023-01-09",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-oakland-officials",
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d6-2027-kevin-jenkins",
+    "person_id": "kevin-jenkins",
+    "seat_id": "ca-oakland-council-seat-d6",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-alameda-nov-2026",
+      "src-kalw-oakland-incumbents-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-d7-2025-ken-houston",
+    "person_id": "ken-houston",
+    "seat_id": "ca-oakland-council-seat-d7",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-oakland-officials",
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-oakland-council-seat-at-large-2025-rowena-brown",
+    "person_id": "rowena-brown",
+    "seat_id": "ca-oakland-council-seat-at-large",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-oakland-officials",
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-fremont-council-seat-d1-2024-teresa-keng",
+    "person_id": "teresa-keng",
+    "seat_id": "ca-fremont-council-seat-d1",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-fremont-election-info",
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-fremont-council-seat-d2-2022-desrie-campbell",
+    "person_id": "desrie-campbell",
+    "seat_id": "ca-fremont-council-seat-d2",
+    "start_date": "2022-12-13",
+    "end_date": "2026-12-08",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-fremont-election-info",
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-fremont-council-seat-d2-2026-desrie-campbell",
+    "person_id": "desrie-campbell",
+    "seat_id": "ca-fremont-council-seat-d2",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-fremont-council-seat-d3-2024-kathy-kimberlin",
+    "person_id": "kathy-kimberlin",
+    "seat_id": "ca-fremont-council-seat-d3",
+    "start_date": "2024-09-10",
+    "end_date": "2026-12-08",
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-fremont-election-info",
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-fremont-council-seat-d3-2026-kathy-kimberlin",
+    "person_id": "kathy-kimberlin",
+    "seat_id": "ca-fremont-council-seat-d3",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-fremont-council-seat-d4-2022-yang-shao",
+    "person_id": "yang-shao",
+    "seat_id": "ca-fremont-council-seat-d4",
+    "start_date": "2022-12-13",
+    "start_date_estimated": true,
+    "end_date": "2026-12-08",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-fremont-election-info",
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-fremont-council-seat-d4-2026-ying-min-li",
+    "person_id": "ying-min-li",
+    "seat_id": "ca-fremont-council-seat-d4",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-alameda-nov-2026-results",
+      "src-kqed-alameda-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-fremont-council-seat-d5-2024-yajing-zhang",
+    "person_id": "yajing-zhang",
+    "seat_id": "ca-fremont-council-seat-d5",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-fremont-election-info",
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-fremont-council-seat-d6-2024-raymond-liu",
+    "person_id": "raymond-liu",
+    "seat_id": "ca-fremont-council-seat-d6",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-fremont-election-info",
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

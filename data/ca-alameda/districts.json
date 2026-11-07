@@ -58,5 +58,135 @@
       "src-alameda-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-oakland-council-d1",
+    "body_id": "ca-oakland-city-council",
+    "name": "Council District 1",
+    "number": 1,
+    "source_ids": [
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-oakland-council-d2",
+    "body_id": "ca-oakland-city-council",
+    "name": "Council District 2",
+    "number": 2,
+    "source_ids": [
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-oakland-council-d3",
+    "body_id": "ca-oakland-city-council",
+    "name": "Council District 3",
+    "number": 3,
+    "source_ids": [
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-oakland-council-d4",
+    "body_id": "ca-oakland-city-council",
+    "name": "Council District 4",
+    "number": 4,
+    "source_ids": [
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-oakland-council-d5",
+    "body_id": "ca-oakland-city-council",
+    "name": "Council District 5",
+    "number": 5,
+    "source_ids": [
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-oakland-council-d6",
+    "body_id": "ca-oakland-city-council",
+    "name": "Council District 6",
+    "number": 6,
+    "source_ids": [
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-oakland-council-d7",
+    "body_id": "ca-oakland-city-council",
+    "name": "Council District 7",
+    "number": 7,
+    "source_ids": [
+      "src-wikipedia-oakland-council"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-fremont-council-d1",
+    "body_id": "ca-fremont-city-council",
+    "name": "Council District 1",
+    "number": 1,
+    "source_ids": [
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-fremont-council-d2",
+    "body_id": "ca-fremont-city-council",
+    "name": "Council District 2",
+    "number": 2,
+    "source_ids": [
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-fremont-council-d3",
+    "body_id": "ca-fremont-city-council",
+    "name": "Council District 3",
+    "number": 3,
+    "source_ids": [
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-fremont-council-d4",
+    "body_id": "ca-fremont-city-council",
+    "name": "Council District 4",
+    "number": 4,
+    "source_ids": [
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-fremont-council-d5",
+    "body_id": "ca-fremont-city-council",
+    "name": "Council District 5",
+    "number": 5,
+    "source_ids": [
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-fremont-council-d6",
+    "body_id": "ca-fremont-city-council",
+    "name": "Council District 6",
+    "number": 6,
+    "source_ids": [
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

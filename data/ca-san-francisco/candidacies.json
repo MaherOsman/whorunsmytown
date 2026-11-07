@@ -1,0 +1,142 @@
+[
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d2-stephen-sherrill",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d2",
+    "person_id": "stephen-sherrill",
+    "result": "won",
+    "votes": 14663,
+    "vote_percent": 90.7,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d2-monthanus-ratanapakdee",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d2",
+    "person_id": "monthanus-ratanapakdee",
+    "result": "lost",
+    "votes": 1488,
+    "vote_percent": 9.2,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d4-alan-wong",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d4",
+    "person_id": "alan-wong",
+    "result": "won",
+    "votes": 12418,
+    "vote_percent": 75.9,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d4-albert-chow",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d4",
+    "person_id": "albert-chow",
+    "result": "lost",
+    "votes": 3941,
+    "vote_percent": 24.0,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d6-matt-dorsey",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d6",
+    "person_id": "matt-dorsey",
+    "result": "won",
+    "votes": 8684,
+    "vote_percent": 80.7,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d6-alex-behrend",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d6",
+    "person_id": "alex-behrend",
+    "result": "lost",
+    "votes": 2068,
+    "vote_percent": 19.2,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d8-gary-mccoy",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d8",
+    "person_id": "gary-mccoy",
+    "result": "won",
+    "votes": 15262,
+    "vote_percent": 64.2,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d8-darshini-patel",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d8",
+    "person_id": "darshini-patel",
+    "result": "lost",
+    "votes": 8509,
+    "vote_percent": 35.7,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d10-theo-ellington",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d10",
+    "person_id": "theo-ellington",
+    "result": "won",
+    "votes": 7338,
+    "vote_percent": 66.9,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-francisco-supervisor-seat-d10-dion-jay-brookter",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-francisco-supervisor-seat-d10",
+    "person_id": "dion-jay-brookter",
+    "result": "lost",
+    "votes": 3619,
+    "vote_percent": 33.0,
+    "source_ids": [
+      "src-kqed-sf-nov-2026",
+      "src-sfstandard-results-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

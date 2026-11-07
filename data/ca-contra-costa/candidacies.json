@@ -1,0 +1,69 @@
+[
+  {
+    "id": "cand-ca-2026-11-03-general-richmond-mayor-claudia-jimenez",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-richmond-mayor",
+    "person_id": "claudia-jimenez",
+    "result": "won",
+    "votes": 13883,
+    "vote_percent": 54.31,
+    "source_ids": [
+      "src-ccnews-results-nov6-2026",
+      "src-nbc-cc-nov-2026-results"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-richmond-mayor-ahmad-anderson",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-richmond-mayor",
+    "person_id": "ahmad-anderson",
+    "result": "lost",
+    "votes": 11680,
+    "vote_percent": 45.69,
+    "source_ids": [
+      "src-ccnews-results-nov6-2026",
+      "src-nbc-cc-nov-2026-results"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-ramon-mayor-mark-armstrong",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-ramon-mayor",
+    "person_id": "mark-armstrong",
+    "result": "won",
+    "vote_percent": 74.95,
+    "source_ids": [
+      "src-ccnews-results-nov6-2026",
+      "src-nbc-cc-nov-2026-results"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-ramon-mayor-paschalis-ntatsos",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-ramon-mayor",
+    "person_id": "paschalis-ntatsos",
+    "result": "lost",
+    "vote_percent": 14.71,
+    "source_ids": [
+      "src-ccnews-results-nov6-2026",
+      "src-nbc-cc-nov-2026-results"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-ramon-mayor-emma-chigbu",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-ramon-mayor",
+    "person_id": "emma-chigbu",
+    "result": "lost",
+    "vote_percent": 10.34,
+    "source_ids": [
+      "src-ccnews-results-nov6-2026",
+      "src-nbc-cc-nov-2026-results"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

@@ -102,5 +102,29 @@
     "publisher": "Solano County",
     "url": "https://admin.solanocounty.com/depts/clerk_of_the_board/default.asp",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-ballotbook-solano-nov-2026",
+    "kind": "election-results",
+    "title": "Solano County November 2026 general election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/results?county=Solano",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-lnm-silva-d4-nov-2026",
+    "kind": "news",
+    "title": "Michael Silva in lead for Solano County supervisor seat",
+    "publisher": "Local News Matters (Bay City News)",
+    "url": "https://localnewsmatters.org/?p=198685",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-lnm-hernandez-suisun-nov-2026",
+    "kind": "news",
+    "title": "Early results show Hernandez likely to keep Suisun mayoral seat",
+    "publisher": "Local News Matters (Bay City News)",
+    "url": "https://localnewsmatters.org/?p=198570",
+    "retrieved": "2026-11-07"
   }
 ]

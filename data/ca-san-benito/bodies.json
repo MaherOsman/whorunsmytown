@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ca-san-benito-county-board-of-supervisors",
+    "name": "San Benito County Board of Supervisors",
+    "place_id": "ca-san-benito-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.sanbenitocountyca.gov/",
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-hollister-city-council",
+    "name": "Hollister City Council",
+    "place_id": "ca-hollister",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://hollister.ca.gov/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  },
+  {
+    "id": "ca-san-juan-bautista-city-council",
+    "name": "San Juan Bautista City Council",
+    "place_id": "ca-san-juan-bautista",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.san-juan-bautista.ca.us/",
+    "last_verified": "2026-11-07",
+    "partial": true
+  }
+]

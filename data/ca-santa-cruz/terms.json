@@ -1,0 +1,175 @@
+[
+  {
+    "id": "term-ca-santa-cruz-county-supervisor-seat-d1-2026-manu-koenig",
+    "person_id": "manu-koenig",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d1",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-santa-cruz-bos",
+      "src-scruz-about-board",
+      "src-slvpost-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-santa-cruz-county-supervisor-seat-d2-2026-kimberly-de-serpa",
+    "person_id": "kimberly-de-serpa",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d2",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-santa-cruz-bos",
+      "src-scruz-about-board"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-santa-cruz-county-supervisor-seat-d3-2026-justin-cummings",
+    "person_id": "justin-cummings",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d3",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-santa-cruz-bos",
+      "src-scruz-about-board"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-santa-cruz-county-supervisor-seat-d3-2027-justin-cummings",
+    "person_id": "justin-cummings",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-lookout-scruz-primary-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-santa-cruz-county-supervisor-seat-d4-2026-felipe-hernandez",
+    "person_id": "felipe-hernandez",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d4",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-santa-cruz-bos",
+      "src-scruz-about-board"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-santa-cruz-county-supervisor-seat-d4-2027-tony-nunez",
+    "person_id": "tony-nunez",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d4",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-lookout-scruz-primary-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-santa-cruz-county-supervisor-seat-d5-2026-monica-martinez",
+    "person_id": "monica-martinez",
+    "seat_id": "ca-santa-cruz-county-supervisor-seat-d5",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-wikipedia-santa-cruz-bos",
+      "src-scruz-about-board",
+      "src-scruz-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-santa-cruz-mayor-2024-fred-keeley",
+    "person_id": "fred-keeley",
+    "seat_id": "ca-santa-cruz-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": "2026-12-15",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-lookout-keeley-elected-2024",
+      "src-lookout-keeley-final-year"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-santa-cruz-mayor-2026-ryan-coonerty",
+    "person_id": "ryan-coonerty",
+    "seat_id": "ca-santa-cruz-mayor",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sclocal-mayor-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-watsonville-council-seat-kristal-salcido-2025-kristal-salcido",
+    "person_id": "kristal-salcido",
+    "seat_id": "ca-watsonville-council-seat-kristal-salcido",
+    "start_date": "2025-12-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-pajaronian-salcido-mayor"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-capitola-council-seat-margaux-morgan-2025-margaux-morgan",
+    "person_id": "margaux-morgan",
+    "seat_id": "ca-capitola-council-seat-margaux-morgan",
+    "start_date": "2025-01-30",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-capitola-mayor-morgan"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-scotts-valley-council-seat-donna-lind-2025-donna-lind",
+    "person_id": "donna-lind",
+    "seat_id": "ca-scotts-valley-council-seat-donna-lind",
+    "start_date": "2025-12-17",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-tpg-lind-mayor"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

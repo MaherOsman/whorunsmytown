@@ -2,7 +2,7 @@
 // One ballot measure: number, title, plain summary, what a yes and a no vote mean,
 // the cost estimate, and the outcome once results are recorded. Used on the
 // propositions page, city pages and the election archive.
-import { measureTypeLabel, originLabel, thresholdLabel, measureOutcome, getSource, type Measure } from "../lib/data";
+import { measureTypeLabel, originLabel, thresholdLabel, measureOutcome, measureCounting, getSource, type Measure } from "../lib/data";
 
 interface Props {
   measure: Measure;
@@ -16,6 +16,7 @@ const local = !!m.jurisdiction;
 const name = local ? `Measure ${m.number}` : `Proposition ${m.number}`;
 const anchor = local ? `measure-${m.number.toLowerCase()}` : `prop-${m.number}`;
 const outcome = measureOutcome(m);
+const counting = measureCounting(m);
 const resultSource = m.result_source_id ? getSource(m.result_source_id) : undefined;
 const H = level === 2 ? "h2" : "h3";
 const meta = [
@@ -44,6 +45,7 @@ const meta = [
         </span>
       )
     }
+    {counting && <span class="outcome counting">{counting.label}</span>}
   </header>
 
   {
@@ -161,6 +163,12 @@ const meta = [
   .outcome.failed {
     background: var(--bg);
     color: var(--text);
+  }
+  .outcome.counting {
+    background: var(--bg);
+    color: var(--muted);
+    border-style: dashed;
+    white-space: normal;
   }
   .prelim {
     font-weight: 500;

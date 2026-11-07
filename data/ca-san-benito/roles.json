@@ -1,0 +1,15 @@
+[
+  {
+    "id": "role-ca-san-benito-county-board-of-supervisors-chair-2026-dom-zanger",
+    "person_id": "dom-zanger",
+    "body_id": "ca-san-benito-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-sbc-zanger-chair-2026"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

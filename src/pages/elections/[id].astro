@@ -7,7 +7,7 @@ import MeasureCard from "../../components/MeasureCard.astro";
 import Face from "../../components/Face.astro";
 import {
   elections, candidacies, seats, bodies, terms, people, getPlace, getSource, measuresFor, localMeasuresFor, measureOutcome,
-  personUrl, placeUrl, formatDay, formatDate, today, type Election, type Measure,
+  personUrl, placeUrl, formatDay, formatDate, today, countyOf, type Election, type Measure,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -36,13 +36,19 @@ const races = seatIds
         const incumbent = terms.some((t) => t.person_id === c.person_id && t.seat_id === id && t.start_date <= election.date && (t.end_date === null || t.end_date > election.date));
         return { c, person: personById.get(c.person_id)!, incumbent };
       })
-      .sort((a, b) => (b.c.votes ?? 0) - (a.c.votes ?? 0) || a.person.name.localeCompare(b.person.name));
+      .sort((a, b) => (b.c.votes ?? 0) - (a.c.votes ?? 0) || (b.c.vote_percent ?? 0) - (a.c.vote_percent ?? 0) || a.person.name.localeCompare(b.person.name));
     return { seat, entries };
   })
   .sort((a, b) => a.seat.title.localeCompare(b.seat.title, "en", { numeric: true }));
 const byBody = bodies
-  .map((b) => ({ body: b, place: getPlace(b.place_id), races: races.filter((r) => r.seat.body_id === b.id) }))
-  .filter((g) => g.races.length > 0);
+  .map((b) => {
+    const place = getPlace(b.place_id);
+    const county = place ? countyOf(place) : undefined;
+    return { body: b, place, county, races: races.filter((r) => r.seat.body_id === b.id) };
+  })
+  .filter((g) => g.races.length > 0)
+  // Group by county (A to Z), the county's own board first, then its cities.
+  .sort((a, b) => (a.county?.name ?? "").localeCompare(b.county?.name ?? "") || (a.place?.type === "county" ? -1 : 0) - (b.place?.type === "county" ? -1 : 0) || a.body.name.localeCompare(b.body.name));
 
 const winners = mine.filter((c) => c.result === "won");
 const newFaces = races.flatMap((r) => r.entries.filter((e) => e.c.result === "won" && !e.incumbent).map((e) => ({ ...e, seat: r.seat })));
@@ -89,6 +95,12 @@ const srcs = srcIds.map((id) => getSource(id)).filter(Boolean);
         <span>{status === "upcoming" ? "seats we track on the ballot" : `seat${winners.length === 1 ? "" : "s"} decided`}</span>
       </li>
     )}
+    {status !== "upcoming" && races.some((r) => r.entries.some((e) => e.c.result === "pending")) && (
+      <li>
+        <strong>{races.filter((r) => r.entries.some((e) => e.c.result === "pending")).length}</strong>
+        <span>still too close to call</span>
+      </li>
+    )}
     {runoffs.length > 0 && status !== "upcoming" && (
       <li>
         <strong>{runoffs.length}</strong>
@@ -99,14 +111,14 @@ const srcs = srcIds.map((id) => getSource(id)).filter(Boolean);
       <li>
         <strong>{statewide.length}</strong>
         <span>
-          statewide propositions{st.pending < statewide.length ? `: ${st.passed} passed, ${st.failed} failed` : ""}
+          statewide propositions{st.pending < statewide.length ? `: ${st.passed} passed, ${st.failed} failed${st.pending ? `, ${st.pending} still counting` : ""}` : ""}
         </span>
       </li>
     )}
     {local.length > 0 && (
       <li>
         <strong>{local.length}</strong>
-        <span>local measures{lt.pending < local.length ? `: ${lt.passed} passed, ${lt.failed} failed` : ""}</span>
+        <span>local measures{lt.pending < local.length ? `: ${lt.passed} passed, ${lt.failed} failed${lt.pending ? `, ${lt.pending} still counting` : ""}` : ""}</span>
       </li>
     )}
     {election.turnout_percent !== undefined && (
@@ -142,19 +154,19 @@ const srcs = srcIds.map((id) => getSource(id)).filter(Boolean);
   {
     byBody.map((g) => (
       <section>
-        <h2>{g.body.name}</h2>
+        <h2>{g.body.name}{g.county && g.county.id !== g.place?.id && <span class="muted county-tag">{` · ${g.county.name}`}</span>}</h2>
         <div class="races">
           {g.races.map((r) => (
             <div class="race">
               <h3>{r.seat.title}</h3>
               <ul>
-                {r.entries.map((e) => (
-                  <li class:list={[e.c.result]}>
+                {r.entries.map((e, i) => (
+                  <li class:list={[e.c.result, { ahead: e.c.result === "pending" && status === "counting" && i === 0 && e.c.votes !== undefined }]}>
                     <a href={personUrl(e.person)}>{e.person.name}</a>
                     {e.incumbent && <span class="muted small"> incumbent</span>}
                     <span class="res">
                       {e.c.vote_percent !== undefined && <span class="pct">{e.c.vote_percent}%</span>}
-                      <span class="tag">{e.c.unopposed && e.c.result === "won" ? "Won, unopposed" : resultLabel[e.c.result]}</span>
+                      <span class="tag">{e.c.unopposed && e.c.result === "won" ? "Won, unopposed" : e.c.result === "pending" && status !== "upcoming" && e.c.votes !== undefined ? (i === 0 ? "Ahead so far" : "Behind so far") : resultLabel[e.c.result]}</span>
                     </span>
                   </li>
                 ))}
@@ -335,6 +347,14 @@ const srcs = srcIds.map((id) => getSource(id)).filter(Boolean);
     background: var(--accent);
     color: var(--on-accent);
     border-color: var(--accent);
+  }
+  .county-tag {
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+  .ahead .tag {
+    border-style: dashed;
+    color: var(--text);
   }
   .advanced .tag {
     background: var(--accent-soft);

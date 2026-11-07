@@ -446,14 +446,14 @@
     "seat_id": "ca-morgan-hill-mayor",
     "start_date": "2024-12-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-01",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-morganhill-council",
       "src-cascc-city-selection-2026"
     ],
-    "last_verified": "2026-10-23",
+    "last_verified": "2026-11-07",
     "scheduled_end": "2026-12"
   },
   {
@@ -528,5 +528,61 @@
       "src-cascc-city-selection-2026"
     ],
     "last_verified": "2026-10-23"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d5-2027-peter-ortiz",
+    "person_id": "peter-ortiz",
+    "seat_id": "ca-san-jose-council-seat-d5",
+    "start_date": "2027-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-kqed-bayarea-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d7-2027-bien-doan",
+    "person_id": "bien-doan",
+    "seat_id": "ca-san-jose-council-seat-d7",
+    "start_date": "2027-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-kqed-bayarea-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-san-jose-council-seat-d9-2027-genny-altwer",
+    "person_id": "genny-altwer",
+    "seat_id": "ca-san-jose-council-seat-d9",
+    "start_date": "2027-01-01",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results",
+      "src-kqed-bayarea-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-morgan-hill-mayor-2026-mark-turner",
+    "person_id": "mark-turner",
+    "seat_id": "ca-morgan-hill-mayor",
+    "start_date": "2026-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-scc-nov-2026-results"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

@@ -113,7 +113,7 @@ const showElection = election && daysAway <= 75;
       PREVIEW && (
         <aside class="preview-bar" data-preview hidden>
           <p>
-            <strong>Preview.</strong> The nine Bay Area counties are in, and city councils are being added. See something
+            <strong>Preview.</strong> The nine Bay Area counties plus Santa Cruz and San Benito are in, and city councils are being added. See something
             wrong or missing? <a href={FEEDBACK} data-feedback>Tell us</a>
           </p>
           <button type="button" class="preview-close" aria-label="Hide this notice">
@@ -346,6 +346,23 @@ const showElection = election && daysAway <= 75;
           const show = async () => {
             const q = norm(input.value.trim());
             if (q.length < 2) return close();
+            // A ZIP code or phone area code goes to the home page lookup, which knows every ZIP.
+            const digits = q.replace(/[()\s-]/g, "");
+            const zip = q.match(/^(\d{5})(?:[\s-]?\d{4})?$/);
+            if (/^\d+$/.test(digits)) {
+              const go = zip ? { u: `/?zip=${zip[1]}`, n: `ZIP code ${zip[1]}`, d: "See who represents this ZIP code" }
+                : digits.length === 3 ? { u: `/?areacode=${digits}`, n: `Area code ${digits}`, d: "See the places this phone area code covers" }
+                : null;
+              list.innerHTML = go
+                ? `<li><a role="option" id="${list.id}-0" href="${go.u}"><span class="tag" aria-hidden="true"></span><span class="who">${esc(go.n)}</span><span class="what">${esc(go.d)}</span></a></li>`
+                : `<li class="none">Keep typing: a ZIP code has five digits.</li>`;
+              items = [...list.querySelectorAll("a")];
+              active = items.length ? 0 : -1;
+              mark();
+              list.hidden = false;
+              input.setAttribute("aria-expanded", "true");
+              return;
+            }
             const data = await load();
             const hits = data
               .map((e) => [rank(e, q), e])

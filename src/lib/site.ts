@@ -10,7 +10,7 @@ export const PREVIEW = true;
 export const FEEDBACK = "/feedback/";
 
 /**
- * One wayfinding colour per Bay Area county, used for its tag, its page band and its map fill.
+ * One wayfinding colour per county we cover, used for its tag, its page band and its map fill.
  * Muted on purpose and never pure red or blue, so no county reads as a party colour.
  * Each passes 4.5:1 contrast with white text.
  */
@@ -24,6 +24,8 @@ export const COUNTY_COLORS: Record<string, string> = {
   "06085": "#4A4E9A", // Santa Clara
   "06095": "#6F6216", // Solano
   "06097": "#6E4B3A", // Sonoma
+  "06087": "#2E6577", // Santa Cruz
+  "06069": "#5C5470", // San Benito
 };
 export const NEUTRAL_COLOR = "#4A4F56";
 
@@ -38,4 +40,6 @@ export const REGISTRARS: Record<string, { name: string; url: string }> = {
   "06085": { name: "Santa Clara County Registrar of Voters", url: "https://vote.santaclaracounty.gov/" },
   "06095": { name: "Solano County Registrar of Voters", url: "https://www.solanocounty.com/elections" },
   "06097": { name: "Sonoma County Registrar of Voters", url: "https://sonomacounty.gov/administrative-support-and-fiscal-services/registrar-of-voters" },
+  "06087": { name: "Santa Cruz County Elections Department", url: "https://votescount.santacruzcountyca.gov/" },
+  "06069": { name: "San Benito County Elections Office", url: "https://sbcvote.us/" },
 };

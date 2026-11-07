@@ -71,5 +71,33 @@
       "src-piedmont-andersen"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "role-ca-oakland-city-council-president-2025-kevin-jenkins",
+    "person_id": "kevin-jenkins",
+    "body_id": "ca-oakland-city-council",
+    "title": "Council President",
+    "kind": "presiding",
+    "start_date": "2025-05-20",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-oakland-officials"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "role-ca-fremont-city-council-vice-mayor-2026-yajing-zhang",
+    "person_id": "yajing-zhang",
+    "body_id": "ca-fremont-city-council",
+    "title": "Vice Mayor",
+    "kind": "vice-presiding",
+    "start_date": "2026-03-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-fremont-districts-map-2026"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

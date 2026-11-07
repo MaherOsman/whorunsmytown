@@ -55,7 +55,7 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
 
 <Base title={place.name} description={place.description ?? `Who governs ${place.name}: officials, terms and sources.`} color={colorOf(place)}>
   <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/">Bay Area</a>
+    <a href="/">Home</a>
     {crumbs.filter((c) => c.type !== "state").map((c) => <> / <a href={placeUrl(c)}>{c.name}</a></>)}
     {" "}/ {place.name}
   </nav>

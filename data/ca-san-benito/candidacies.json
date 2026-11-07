@@ -1,0 +1,87 @@
+[
+  {
+    "id": "cand-ca-2026-11-03-general-san-benito-county-supervisor-seat-d5-ignacio-velazquez",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-benito-county-supervisor-seat-d5",
+    "person_id": "ignacio-velazquez",
+    "result": "pending",
+    "votes": 456,
+    "vote_percent": 38.9,
+    "source_ids": [
+      "src-benitolink-d5-nov-2026",
+      "src-benitolink-d5-special-date"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-benito-county-supervisor-seat-d5-rodney-bianchi",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-benito-county-supervisor-seat-d5",
+    "person_id": "rodney-bianchi",
+    "result": "pending",
+    "votes": 382,
+    "vote_percent": 32.6,
+    "source_ids": [
+      "src-benitolink-d5-nov-2026",
+      "src-benitolink-d5-special-date"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-san-benito-county-supervisor-seat-d5-john-williams-san-benito",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-san-benito-county-supervisor-seat-d5",
+    "person_id": "john-williams-san-benito",
+    "result": "pending",
+    "votes": 332,
+    "vote_percent": 28.4,
+    "source_ids": [
+      "src-benitolink-d5-nov-2026",
+      "src-benitolink-d5-special-date"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-hollister-mayor-tim-burns",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-hollister-mayor",
+    "person_id": "tim-burns",
+    "result": "pending",
+    "votes": 1293,
+    "vote_percent": 47.04,
+    "source_ids": [
+      "src-sanbenito-hollister-nov-2026",
+      "src-sanbenito-too-close-nov-2026",
+      "src-hollister-elections"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-hollister-mayor-tina-garza",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-hollister-mayor",
+    "person_id": "tina-garza",
+    "result": "pending",
+    "votes": 1166,
+    "vote_percent": 42.42,
+    "source_ids": [
+      "src-sanbenito-hollister-nov-2026",
+      "src-sanbenito-too-close-nov-2026",
+      "src-hollister-elections"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-hollister-mayor-scott-mcphail",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-hollister-mayor",
+    "person_id": "scott-mcphail",
+    "result": "pending",
+    "source_ids": [
+      "src-sanbenito-hollister-nov-2026",
+      "src-sanbenito-too-close-nov-2026",
+      "src-hollister-elections"
+    ],
+    "last_verified": "2026-11-07"
+  }
+]

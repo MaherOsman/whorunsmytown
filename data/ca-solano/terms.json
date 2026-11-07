@@ -47,13 +47,13 @@
     "seat_id": "ca-solano-county-supervisor-seat-d4",
     "start_date": "2026-01-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2027-01-04",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-dr-solano-officials-2026"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-solano-county-supervisor-seat-d5-2026-mitch-mashburn",
@@ -117,13 +117,13 @@
     "seat_id": "ca-fairfield-mayor",
     "start_date": "2026-07-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-15",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-ca-roster-2026-cities"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-rio-vista-mayor-2026-edwin-okamura",
@@ -180,5 +180,32 @@
       "src-ca-roster-2026-cities"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-fairfield-mayor-2026-pam-bertani",
+    "person_id": "pam-bertani",
+    "seat_id": "ca-fairfield-mayor",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ballotbook-solano-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-solano-county-supervisor-seat-d4-2027-michael-silva",
+    "person_id": "michael-silva",
+    "seat_id": "ca-solano-county-supervisor-seat-d4",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-lnm-silva-d4-nov-2026"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

@@ -246,5 +246,21 @@
     "publisher": "MuckRock",
     "url": "https://www.muckrock.com/agency/santa-rosa-3437/sonoma-county-board-of-supervisors-15072/",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-kqed-sonoma-nov-2026",
+    "kind": "election-results",
+    "title": "2026 Sonoma County election results",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/elections/results/sonoma",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-nbc-sonoma-nov-2026-results",
+    "kind": "election-results",
+    "title": "Sonoma County November 2026 election results",
+    "publisher": "NBC Bay Area",
+    "url": "https://www.nbcbayarea.com/news/local/sonoma-county-november-2026-election-results/4164826/",
+    "retrieved": "2026-11-07"
   }
 ]

@@ -4,7 +4,7 @@ Get to know the people who run your town.
 
 [whorunsmytown.org](https://whorunsmytown.org) is a free, minimal site where anyone in the U.S. can pick their state, county and city and see every official who governs it: who each one is, where they come from, how they came to run, and what they support. No address, account or personal information required.
 
-> **Status:** Phase 4. The site covers all nine Bay Area counties: every Board of Supervisors and county executive, and the mayor of every one of the 100 cities and towns, all sourced. Santa Clara County also has San Jose's full council, the 2026 elections, ballot measures and district maps. City councils and district maps for the other counties come next.
+> **Status:** Phase 5. The site covers the nine Bay Area counties plus Santa Cruz and San Benito: every Board of Supervisors, and the mayor of every city and town, all sourced. Santa Clara County also has San Jose's full council and district maps; Oakland and Fremont have their full councils. The November 3, 2026 results are recorded (unofficial until certified), along with the measures and the seats that change hands in December and January.
 
 ## Principles
 
@@ -66,6 +66,12 @@ Each election has a permanent page at `/elections/<election id>/`. It previews t
 4. **The election.** In `elections.json`, add `results_url`, `turnout_percent` if published, and `certified_date` when the county certifies. Until then the page says results are not final.
 
 The validator flags any election that has passed with results still marked `pending`.
+
+While votes are still being counted, a race or measure can stay `pending` with its latest `votes`/`vote_percent` (or `yes_percent`) filled in: the election page then shows "Ahead so far" or "Still counting: X% yes so far" instead of a result. Move it to `won`/`lost` or `passed`/`failed` once a news organization calls it or the count is certified. For the November 2026 election, races were recorded as decided when a lead was at least 7 points or the race was called, and measures when the yes share was at least 3.5 points past the threshold; everything closer is still `pending`. New city terms whose swearing-in date wasn't published use an estimated date (`start_date_estimated: true`); confirm them when the councils meet in December.
+
+### ZIP codes and phone area codes
+
+The home page places a ZIP code at its center point (from the `zipcodes` package) and then checks it against `src/lib/ca-zip-counties.json`, a list of every California ZIP code and the counties it reaches (HUD-USPS ZIP crosswalk, GeoNames for P.O. box ZIPs, Census 2010 ZCTA slivers). That catches ZIPs whose center falls in the wrong county (94589 Vallejo sits just over the Napa line) and ZIPs mostly outside our counties that still reach into one (95377 Tracy, 95616 Davis); the page explains which county most of the ZIP is in. Typing a ZIP+4 works, and typing a phone area code (408, 650, 415, 510, 925, 707, 831 and their overlays) lists the cities that area code serves instead of saying "not found". When a new county is added, its ZIP codes appear automatically.
 
 ## Folder layout
 

@@ -134,5 +134,21 @@
     "publisher": "City of Napa",
     "url": "https://www.cityofnapa.org/m/newsflash/Home/Detail/953",
     "retrieved": "2026-10-31"
+  },
+  {
+    "id": "src-nbc-napa-nov-2026-results",
+    "kind": "election-results",
+    "title": "Napa County November 2026 election results",
+    "publisher": "NBC Bay Area",
+    "url": "https://www.nbcbayarea.com/news/local/napa-county-november-2026-election-results/4164750/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-napafocus-nov-2026",
+    "kind": "news",
+    "title": "Napa County votes: Thompson trails across his district as Measure B heads to a win",
+    "publisher": "Napa Valley Focus",
+    "url": "https://napavalleyfocus.substack.com/p/napa-county-votes-thompson-trails",
+    "retrieved": "2026-11-07"
   }
 ]

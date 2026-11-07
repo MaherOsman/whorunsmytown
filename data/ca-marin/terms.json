@@ -61,13 +61,13 @@
     "seat_id": "ca-marin-county-supervisor-seat-d5",
     "start_date": "2026-07-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2027-01-04",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-ca-roster-2026-counties"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-11-07"
   },
   {
     "id": "term-ca-marin-county-executive-2026-derek-johnson",
@@ -236,5 +236,19 @@
       "src-ca-roster-2026-cities"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-marin-county-supervisor-seat-d5-2027-magali-limeta",
+    "person_id": "magali-limeta",
+    "seat_id": "ca-marin-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-marin-d5-recount-begins-2026",
+      "src-marin-d5-recount-ends-2026"
+    ],
+    "last_verified": "2026-11-07"
   }
 ]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "ca-san-benito-county-supervisor-seat-d1",
+    "body_id": "ca-san-benito-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-san-benito-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-benito-county-supervisor-seat-d2",
+    "body_id": "ca-san-benito-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-san-benito-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-benito-county-supervisor-seat-d3",
+    "body_id": "ca-san-benito-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-san-benito-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-benito-county-supervisor-seat-d4",
+    "body_id": "ca-san-benito-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-san-benito-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-benito-county-supervisor-seat-d5",
+    "body_id": "ca-san-benito-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-san-benito-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-san-benito-county-executive",
+    "body_id": "ca-san-benito-county-board-of-supervisors",
+    "title": "County Executive Officer",
+    "kind": "executive",
+    "district_id": null,
+    "selection": "appointed",
+    "partisan": false,
+    "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-hollister-mayor",
+    "body_id": "ca-hollister-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 2,
+    "last_verified": "2026-11-07"
+  }
+]

@@ -16,8 +16,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "passed",
+    "yes_percent": 60.53,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-2",
@@ -36,8 +39,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "passed",
+    "yes_percent": 60.82,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-3",
@@ -56,8 +62,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "passed",
+    "yes_percent": 59.95,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-4",
@@ -76,8 +85,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "pending",
+    "yes_percent": 49.14,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-5",
@@ -96,8 +108,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "pending",
+    "yes_percent": 51.5,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-37",
@@ -116,8 +131,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "passed",
+    "yes_percent": 61.84,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-38",
@@ -136,8 +154,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "pending",
+    "yes_percent": 54.68,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-39",
@@ -156,8 +177,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "failed",
+    "yes_percent": 40.01,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-40",
@@ -176,8 +200,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "failed",
+    "yes_percent": 46.07,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-41",
@@ -196,8 +223,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "pending",
+    "yes_percent": 45.99,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-42",
@@ -216,8 +246,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "pending",
+    "yes_percent": 52.63,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-43",
@@ -236,8 +269,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "pending",
+    "yes_percent": 43.57,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-44",
@@ -256,8 +292,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "failed",
+    "yes_percent": 17.98,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "ca-2026-prop-45",
@@ -276,8 +315,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-10-23",
-    "result": "pending"
+    "last_verified": "2026-11-07",
+    "result": "pending",
+    "yes_percent": 44.62,
+    "result_final": false,
+    "result_source_id": "src-multistate-ca-2026"
   },
   {
     "id": "scc-2026-11-measure-rtm",
@@ -298,8 +340,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 62.0,
+    "result_final": false,
+    "result_source_id": "src-kqed-bayarea-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-a",
@@ -322,7 +367,10 @@
       "src-lnm-scc-measures-2026"
     ],
     "result": "pending",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-11-07",
+    "yes_percent": 47.8,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-b",
@@ -344,8 +392,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 65.0,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-c",
@@ -367,8 +418,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 74.6,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-d",
@@ -390,8 +444,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "failed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 40.2,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-e",
@@ -413,8 +470,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 70.4,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-f",
@@ -436,8 +496,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 78.9,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-g",
@@ -459,8 +522,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 76.5,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-h",
@@ -482,8 +548,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 70.5,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-i",
@@ -505,8 +574,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 63.3,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-j",
@@ -529,7 +601,10 @@
       "src-lnm-scc-measures-2026"
     ],
     "result": "pending",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-11-07",
+    "yes_percent": 51.4,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-k",
@@ -551,8 +626,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 72.3,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-l",
@@ -574,8 +652,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 87.6,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-m",
@@ -597,7 +678,10 @@
       "src-lnm-scc-measures-2026"
     ],
     "result": "pending",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-11-07",
+    "yes_percent": 51.6,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-n",
@@ -619,7 +703,10 @@
       "src-lnm-scc-measures-2026"
     ],
     "result": "pending",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-11-07",
+    "yes_percent": 53.5,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-o",
@@ -640,8 +727,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 72.3,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-p",
@@ -662,8 +752,11 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 73.6,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-q",
@@ -685,7 +778,10 @@
       "src-lnm-scc-measures-2026"
     ],
     "result": "pending",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-11-07",
+    "yes_percent": 64.8,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-r",
@@ -707,7 +803,10 @@
       "src-lnm-scc-measures-2026"
     ],
     "result": "pending",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-11-07",
+    "yes_percent": 64.5,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   },
   {
     "id": "scc-2026-11-measure-s",
@@ -728,7 +827,10 @@
       "src-scc-rov-local-measures-2026",
       "src-lnm-scc-measures-2026"
     ],
-    "result": "pending",
-    "last_verified": "2026-10-23"
+    "result": "passed",
+    "last_verified": "2026-11-07",
+    "yes_percent": 91.6,
+    "result_final": false,
+    "result_source_id": "src-ddhq-scc-nov-2026"
   }
 ]
