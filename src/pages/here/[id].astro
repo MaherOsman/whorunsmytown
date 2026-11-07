@@ -33,15 +33,6 @@ const people = [...(leader ? [leader.person] : []), ...sups.map((m) => m.person)
 const work = workByPerson(people).filter((w) => w.items.length > 0);
 const districtOf = new Map(sups.map((m) => [m.person.id, m.seat.district_id ?? ""]));
 
-// The next few elections. The page hides any that have passed by the time someone visits, so the
-// following election steps up even before the site is rebuilt.
-const coming = upcomingElections(place, 3).map((e) => ({
-  e,
-  days: Math.round((Date.parse(e.date) - Date.parse(today)) / 864e5),
-  races: racesHere(place, e).filter((r) => inArea(r.seat)),
-  measures: measuresHere(place, e),
-  up: seatsUp(place, e).filter((m) => inArea(m.seat)),
-}));
 const registrar = REGISTRARS[county.geoid ?? ""];
 const src = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined).slice(0, 1);
 const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `Unincorporated ${county.name}`;
@@ -135,56 +126,6 @@ const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `
     }
   </section>
 
-  <section class="here-sec">
-    <h2>Elections that affect you</h2>
-    {
-      coming.map(({ e, days, races, measures, up }, i) => (
-        <div class="elec next" data-elec-date={e.date} hidden={i > 1}>
-          <p class="elec-when">
-            <span class="up" data-elec-label>{i === 0 ? "Next" : "After that"}</span>
-            <strong>{formatDay(e.date)}</strong>
-            {days >= 0 && <span class="elec-count" data-countdown data-date={e.date}>{days === 0 ? "today" : days === 1 ? "tomorrow" : `in ${days} days`}</span>}
-          </p>
-          <p class="elec-name">{e.name}</p>
-          {e.summary && races.length === 0 && <p class="elec-summary">{e.summary}</p>}
-          <ul class="elec-list">
-            {races.map((r) => (
-              <li data-district={supDistrict(r.seat)}>
-                <strong>{getPlace(getBody(r.seat.body_id)!.place_id)!.name}, {r.seat.title}</strong>
-                <span class="muted"> {r.entries.map((x) => x.person.name).join(" vs. ")}</span>
-              </li>
-            ))}
-            {up.map((m) => (
-              <li data-district={supDistrict(m.seat)}>
-                <strong>{county.name}, {m.seat.title}</strong>
-                <span class="muted"> Expected on the ballot. {m.person.name} holds the seat now.</span>
-              </li>
-            ))}
-            {measures.map((m) => (
-              <li>
-                <strong>Measure {m.number}: {m.title}</strong>
-                <span class="muted"> {m.jurisdiction}</span>
-              </li>
-            ))}
-          </ul>
-          {e.measures_note && (
-            <p class="elec-props"><strong>Possible statewide propositions:</strong> {e.measures_note}</p>
-          )}
-          <p class="small">
-            {races.length > 0 || measures.length > 0
-              ? <a href={`/elections/${e.id}/`}>Statewide propositions and every race we track</a>
-              : <a href={`/elections/${e.id}/`}>About this election</a>}
-            {registrar && (
-              <>
-                {" "}Your exact ballot, including school and special districts, comes on your sample ballot from the <a href={registrar.url}>{registrar.name}</a>.
-              </>
-            )}
-          </p>
-        </div>
-      ))
-    }
-    <p class="elec-past"><a href="/elections/">See past elections and results</a></p>
-  </section>
 
   <ConcernGuide place={place} supervisors={sups} />
 </article>
