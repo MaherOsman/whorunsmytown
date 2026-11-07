@@ -453,10 +453,9 @@
     "name": "Ryan Coonerty",
     "photo": {
       "file": "photos/ryan-coonerty.jpg",
-      "credit": "Richard Masoner",
-      "license": "CC BY-SA 2.0",
-      "source_id": "src-commons-photo-ryan-coonerty",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "source_id": "src-commons-photo-ryan-coonerty"
     },
     "last_verified": "2026-11-07",
     "bio": {

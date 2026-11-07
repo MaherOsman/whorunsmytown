@@ -2,6 +2,9 @@
   {
     "id": "david-haubert",
     "name": "David Haubert",
+    "official_contact": {
+      "phone": "(510) 272-6691"
+    },
     "last_verified": "2026-10-30",
     "bio": {
       "hometown": {
@@ -30,14 +33,14 @@
           ]
         }
       ]
-    },
-    "official_contact": {
-      "phone": "(510) 272-6691"
     }
   },
   {
     "id": "elisa-marquez",
     "name": "Elisa Márquez",
+    "official_contact": {
+      "phone": "(510) 272-6692"
+    },
     "last_verified": "2026-10-30",
     "bio": {
       "hometown": {
@@ -120,14 +123,14 @@
           ]
         }
       ]
-    },
-    "official_contact": {
-      "phone": "(510) 272-6692"
     }
   },
   {
     "id": "lena-tam",
     "name": "Lena Tam",
+    "official_contact": {
+      "phone": "(510) 272-6693"
+    },
     "last_verified": "2026-10-30",
     "bio": {
       "hometown": {
@@ -202,15 +205,14 @@
           ]
         }
       ]
-    },
-    "official_contact": {
-      "phone": "(510) 272-6693"
     }
   },
   {
     "id": "nate-miley",
     "name": "Nate Miley",
-    "last_verified": "2026-10-30",
+    "official_contact": {
+      "phone": "(510) 272-6694"
+    },
     "photo": {
       "file": "photos/nate-miley.jpg",
       "credit": "Kendallh2021",
@@ -218,6 +220,7 @@
       "source_id": "src-commons-photo-nate-miley",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
+    "last_verified": "2026-10-30",
     "bio": {
       "hometown": {
         "text": "Has lived in Oakland for more than 30 years.",
@@ -304,21 +307,21 @@
           ]
         }
       ]
-    },
-    "official_contact": {
-      "phone": "(510) 272-6694"
     }
   },
   {
     "id": "nikki-fortunato-bas",
     "name": "Nikki Fortunato Bas",
-    "last_verified": "2026-10-30",
+    "official_contact": {
+      "phone": "(510) 272-6695"
+    },
     "photo": {
       "file": "photos/nikki-fortunato-bas.png",
       "credit": "Alameda County",
       "license": "Public domain",
       "source_id": "src-commons-photo-nikki-fortunato-bas"
     },
+    "last_verified": "2026-10-30",
     "bio": {
       "hometown": {
         "text": "Born in New York to parents who immigrated from the Philippines.",
@@ -399,9 +402,6 @@
           ]
         }
       ]
-    },
-    "official_contact": {
-      "phone": "(510) 272-6695"
     }
   },
   {
@@ -422,13 +422,13 @@
   {
     "id": "adena-ishii",
     "name": "Adena Ishii",
-    "last_verified": "2026-10-28",
     "photo": {
       "file": "photos/adena-ishii.jpg",
       "credit": "City of Berkeley",
       "license": "Public domain",
       "source_id": "src-commons-photo-adena-ishii"
-    }
+    },
+    "last_verified": "2026-10-28"
   },
   {
     "id": "sherry-hu",
@@ -487,13 +487,13 @@
   {
     "id": "raj-salwan",
     "name": "Raj Salwan",
-    "last_verified": "2026-10-28",
     "photo": {
       "file": "photos/raj-salwan.jpg",
       "credit": "City of Fremont",
       "license": "Public domain",
       "source_id": "src-commons-photo-raj-salwan"
-    }
+    },
+    "last_verified": "2026-10-28"
   },
   {
     "id": "mark-salinas",
@@ -513,13 +513,13 @@
   {
     "id": "barbara-lee",
     "name": "Barbara Lee",
-    "last_verified": "2026-10-30",
     "photo": {
       "file": "photos/barbara-lee.jpg",
       "credit": "United States Congress",
       "license": "Public domain",
       "source_id": "src-commons-photo-barbara-lee"
     },
+    "last_verified": "2026-10-30",
     "bio": {
       "hometown": {
         "text": "Born in El Paso, Texas, and grew up there and in Los Angeles. She later moved to the Bay Area for college.",
@@ -641,7 +641,39 @@
   {
     "id": "malia-vella",
     "name": "Malia Vella",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born in Alameda. Her grandfather came from the Philippines to join the U.S. Navy.",
+        "source_ids": [
+          "src-bio2-ballotpedia-vella",
+          "src-bio2-pf-vella"
+        ]
+      },
+      "background": {
+        "text": "A labor and workers' rights attorney who has also taught as an adjunct professor at Mills College.",
+        "source_ids": [
+          "src-bio2-ballotpedia-vella"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Alameda City Council in 2016 as its first Filipina member, and later served as vice mayor. She ran for the State Assembly in 2021 and lost. She left the council at her term limit, then ran for mayor in 2026 after Mayor Marilyn Ezzy Ashcraft was termed out.",
+        "source_ids": [
+          "src-bio2-ballotpedia-vella",
+          "src-bio2-pf-vella",
+          "src-bio2-lnm-alameda-mayor"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "transportation",
+          "summary": "Traffic safety.",
+          "source_ids": [
+            "src-bio2-alamedamag-vella"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tracy-jensen",
@@ -681,42 +713,394 @@
   {
     "id": "zac-unger",
     "name": "Zac Unger",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Oakland resident who still lives on the North Oakland street where he grew up.",
+        "source_ids": [
+          "src-bio2-oak-d1"
+        ]
+      },
+      "background": {
+        "text": "He was an Oakland firefighter-paramedic for 27 years and president of the firefighters' union, Local 55. He has a master's degree from UC Berkeley, has written two books, and works as a whitewater raft guide.",
+        "source_ids": [
+          "src-bio2-oak-d1",
+          "src-bio2-berkeley-unger",
+          "src-bio2-ballotpedia-unger"
+        ]
+      },
+      "path_to_office": {
+        "text": "He served on ballot measure oversight committees and the Rockridge Community Planning Council. In 2024 he won the open District 1 seat after Dan Kalb left.",
+        "source_ids": [
+          "src-bio2-piedmont-unger",
+          "src-bio2-ballotpedia-unger"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety that doesn't compromise community values.",
+          "source_ids": [
+            "src-bio2-ballotpedia-unger"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Moving unhoused people into transitional housing, and speeding up dense, affordable infill housing.",
+          "source_ids": [
+            "src-bio2-ballotpedia-unger"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Better constituent services and a city government that works.",
+          "source_ids": [
+            "src-bio2-ballotpedia-unger"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "International Association of Firefighters Local 55",
+          "source_ids": [
+            "src-bio2-oak-d1"
+          ],
+          "role": "Former president"
+        }
+      ]
+    }
   },
   {
     "id": "charlene-wang",
     "name": "Charlene Wang",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up spending weekends with her grandparents in Oakland's Chinatown.",
+        "source_ids": [
+          "src-bio2-ktvu-wang"
+        ]
+      },
+      "background": {
+        "text": "A policy advisor with a background in civil rights and environmental justice.",
+        "source_ids": [
+          "src-bio2-ebar-wang-wins",
+          "src-bio2-ballotpedia-wang"
+        ]
+      },
+      "path_to_office": {
+        "text": "A vehicle attack pushed her to run. She won the April 2025 special election for the District 2 seat after Nikki Fortunato Bas joined the county board, and took office in May 2025. She ran for a full term in November 2026.",
+        "source_ids": [
+          "src-bio2-wind-wang",
+          "src-bio2-ebar-wang-wins",
+          "src-bio2-ballotpedia-wang"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety. She chairs the council's Public Safety Committee.",
+          "source_ids": [
+            "src-bio2-oak-d2"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Housing affordability.",
+          "source_ids": [
+            "src-bio2-oak-d2"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Economic opportunity and lively neighborhoods.",
+          "source_ids": [
+            "src-bio2-oak-d2"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "carroll-fife",
     "name": "Carroll Fife",
-    "last_verified": "2026-11-07"
+    "photo": {
+      "file": "photos/carroll-fife.jpg",
+      "credit": "Mx. Granger",
+      "license": "CC0",
+      "source_id": "src-commons-photo-carroll-fife",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Has organized in West Oakland her whole adult life. She was evicted and pushed out of the district before returning to represent it.",
+        "source_ids": [
+          "src-bio2-abc7-fife"
+        ]
+      },
+      "background": {
+        "text": "A community organizer for about two decades. She directed the Oakland office of the Alliance of Californians for Community Empowerment (ACCE) and co-founded Moms 4 Housing, which in 2019 occupied an empty investor-owned West Oakland house to protest the housing crisis.",
+        "source_ids": [
+          "src-bio2-convergence-fife",
+          "src-bio2-cbs-fife"
+        ]
+      },
+      "path_to_office": {
+        "text": "In 2020 she unseated two-term Councilmember Lynette Gibson McElhaney. She was reelected in 2024.",
+        "source_ids": [
+          "src-bio2-cbs-fife"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Treating housing as a necessity rather than a commodity, and taking housing back from speculators.",
+          "source_ids": [
+            "src-bio2-essence-fife"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Rethinking public safety.",
+          "source_ids": [
+            "src-bio2-cbs-fife"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Economic justice.",
+          "source_ids": [
+            "src-bio2-cbs-fife"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Moms 4 Housing",
+          "source_ids": [
+            "src-bio2-convergence-fife"
+          ],
+          "role": "Co-founder"
+        }
+      ]
+    }
   },
   {
     "id": "janani-ramachandran",
     "name": "Janani Ramachandran",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in the East Bay.",
+        "source_ids": [
+          "src-bio2-victory-ramachandran"
+        ]
+      },
+      "background": {
+        "text": "A public interest attorney who graduated from Stanford and Berkeley Law. She represented survivors of abuse, defended tenants facing eviction, and was a workers' rights attorney at Centro Legal de la Raza. She also sings R&B and classical Indian music.",
+        "source_ids": [
+          "src-bio2-victory-ramachandran",
+          "src-bio2-berkeleylaw-ramachandran",
+          "src-bio2-ballotpedia-ramachandran"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served on the state Commission on Asian and Pacific Islander American Affairs and ran for the Assembly in 2021. In 2022 she won the District 4 seat, becoming the youngest person elected to the council and its first South Asian member. She ran for a second term in 2026.",
+        "source_ids": [
+          "src-bio2-berkeleylaw-ramachandran",
+          "src-bio2-ballotpedia-ramachandran",
+          "src-bio2-wiki-ramachandran"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Keeping fire stations open. She led the fight to reverse planned closures, several in the Oakland Hills.",
+          "source_ids": [
+            "src-bio2-ebar-ramachandran"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Led the push to reverse the city's plan to close fire stations.",
+          "source_ids": [
+            "src-bio2-ebar-ramachandran"
+          ],
+          "year": 2025
+        }
+      ]
+    }
   },
   {
     "id": "noel-gallo",
     "name": "Noel Gallo",
-    "last_verified": "2026-11-07"
+    "photo": {
+      "file": "photos/noel-gallo.jpg",
+      "credit": "City of Oakland",
+      "license": "Public domain",
+      "source_id": "src-commons-photo-noel-gallo"
+    },
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born in Ysleta, Texas. His family moved to Oakland when he was 5, and he grew up in the Fruitvale and San Antonio neighborhoods he now represents.",
+        "source_ids": [
+          "src-bio2-wiki-gallo",
+          "src-bio2-oak-d5"
+        ]
+      },
+      "background": {
+        "text": "He graduated from UC Berkeley with a business degree and was Oakland's parks and recreation manager.",
+        "source_ids": [
+          "src-bio2-oak-d5",
+          "src-bio2-oaknorth-d5-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "In 1992 he became the first Hispanic elected to the Oakland school board, where he served about 20 years, including as president. He has been on the City Council since 2013.",
+        "source_ids": [
+          "src-bio2-wiki-gallo",
+          "src-bio2-oak-d5"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety, which he calls the district's top issue.",
+          "source_ids": [
+            "src-bio2-oaknorth-d5-2024"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Neighborhood cleanups. He leads volunteer cleanups in the Fruitvale most weekends.",
+          "source_ids": [
+            "src-bio2-oaknorth-d5-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "kevin-jenkins",
     "name": "Kevin Jenkins",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in East Oakland, the son of two Oakland Unified School District employees.",
+        "source_ids": [
+          "src-bio2-oak-d6"
+        ]
+      },
+      "path_to_office": {
+        "text": "He was elected unopposed as a Peralta Community College District trustee in 2020 and won the District 6 council seat in 2022. As council president he served as interim mayor in early 2025 after the recall of Mayor Sheng Thao. He ran for another term in 2026.",
+        "source_ids": [
+          "src-bio2-oakvoices-jenkins",
+          "src-bio2-oak-d6"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Cracking down on illegal dumping.",
+          "source_ids": [
+            "src-bio2-peralta-jenkins"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Better access to food and banking in East Oakland, and improving Hegenberger Road as the city's gateway from the airport.",
+          "source_ids": [
+            "src-bio2-peralta-jenkins",
+            "src-bio2-oakvoices-jenkins"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ken-houston",
     "name": "Ken Houston",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A contractor and community organizer. He chaired the East Oakland Beautification Council, which fights illegal dumping and graffiti, and has worked to help unhoused and formerly incarcerated people rebuild their lives.",
+        "source_ids": [
+          "src-bio2-oakwiki-houston",
+          "src-bio2-oak-d7"
+        ]
+      },
+      "path_to_office": {
+        "text": "He ran for mayor in 2014. In 2024 he narrowly won the open District 7 seat after Treva Reid chose not to run.",
+        "source_ids": [
+          "src-bio2-oakwiki-houston",
+          "src-bio2-lnm-houston"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Safer neighborhoods and engaging youth.",
+          "source_ids": [
+            "src-bio2-oak-d7"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Cleaning up illegal dumping and graffiti.",
+          "source_ids": [
+            "src-bio2-oakwiki-houston"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "East Oakland Beautification Council",
+          "source_ids": [
+            "src-bio2-oakwiki-houston"
+          ],
+          "role": "Chair"
+        }
+      ]
+    }
   },
   {
     "id": "rowena-brown",
     "name": "Rowena Brown",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A lifelong East Bay resident.",
+        "source_ids": [
+          "src-bio2-oak-atlarge"
+        ]
+      },
+      "background": {
+        "text": "She taught 8th grade, worked as a job coach and career counselor, and was district director for Assemblymember Mia Bonta.",
+        "source_ids": [
+          "src-bio2-oak-transition-2025",
+          "src-bio2-ebar-kaplan-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "She won the citywide at-large seat in 2024 after Rebecca Kaplan stepped aside, and took office in January 2025.",
+        "source_ids": [
+          "src-bio2-ebar-kaplan-2024",
+          "src-bio2-oak-atlarge"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Children, working families and safer streets.",
+          "source_ids": [
+            "src-bio2-oak-council-list"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "nate-adams",
@@ -731,17 +1115,100 @@
   {
     "id": "teresa-keng",
     "name": "Teresa Keng",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Fremont.",
+        "source_ids": [
+          "src-bio2-fremont-storymap"
+        ]
+      },
+      "background": {
+        "text": "She worked in the tech industry and has advanced science degrees. Since 2016 she and her husband have owned Milk and Honey Cafe, a Taiwanese restaurant in Fremont. She has also been working on a doctorate in education leadership at San Jose State.",
+        "source_ids": [
+          "src-bio2-tcv-statements-2024",
+          "src-bio2-milpitasbeat-keng"
+        ]
+      },
+      "path_to_office": {
+        "text": "First elected in 2018 as the first council member for North Fremont's District 1. She was reelected in 2020 and 2024.",
+        "source_ids": [
+          "src-bio2-fremont-storymap",
+          "src-bio2-tcv-2024-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Support for small businesses.",
+          "source_ids": [
+            "src-bio2-diya-fremont"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "desrie-campbell",
     "name": "Desrie Campbell",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Washington, D.C., and moved to Fremont in 1996.",
+        "source_ids": [
+          "src-bio2-fremont-storymap"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served on the Fremont Unified School District board before winning the District 2 council seat in 2022. She ran for reelection in 2026.",
+        "source_ids": [
+          "src-bio2-ballotpedia-campbell"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Reducing homelessness and adding affordable housing, including through the League of California Cities.",
+          "source_ids": [
+            "src-bio2-fremont-storymap"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "kathy-kimberlin",
     "name": "Kathy Kimberlin",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Fremont for about 40 years.",
+        "source_ids": [
+          "src-bio2-tcv-kimberlin"
+        ]
+      },
+      "background": {
+        "text": "She works as an assistant to Alameda County Supervisor David Haubert and co-founded the Tri-City Nonprofit Coalition.",
+        "source_ids": [
+          "src-bio2-tcv-kimberlin"
+        ]
+      },
+      "path_to_office": {
+        "text": "She finished second in the 2022 District 3 race. When Jenny Kassan left in 2024, the council appointed her to the seat. She ran for a full term in 2026.",
+        "source_ids": [
+          "src-bio2-lnm-kimberlin"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Tri-City Nonprofit Coalition",
+          "source_ids": [
+            "src-bio2-tcv-kimberlin"
+          ],
+          "role": "Co-founder"
+        }
+      ]
+    }
   },
   {
     "id": "yang-shao",
@@ -751,17 +1218,94 @@
   {
     "id": "yajing-zhang",
     "name": "Yajing Zhang",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Fremont for more than 20 years.",
+        "source_ids": [
+          "src-bio2-fremont-storymap"
+        ]
+      },
+      "background": {
+        "text": "A business owner with a graduate degree from UCLA.",
+        "source_ids": [
+          "src-bio2-ballotpedia-zhang"
+        ]
+      },
+      "path_to_office": {
+        "text": "She was elected to the Fremont Unified School District board in 2020 and became its president. In 2024 she won the District 5 council seat and later became vice mayor.",
+        "source_ids": [
+          "src-bio2-fremont-storymap",
+          "src-bio2-ballotpedia-zhang",
+          "src-bio2-tcv-2024-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "schools",
+          "summary": "Education reform and public services.",
+          "source_ids": [
+            "src-bio2-diya-fremont"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "raymond-liu",
     "name": "Raymond Liu",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Fremont and went through its public schools.",
+        "source_ids": [
+          "src-bio2-fremont-storymap"
+        ]
+      },
+      "background": {
+        "text": "A software engineer with a computer science degree from UC Davis.",
+        "source_ids": [
+          "src-bio2-fremont-storymap",
+          "src-bio2-ballotpedia-liu"
+        ]
+      },
+      "path_to_office": {
+        "text": "In 2024, at 26, he beat incumbent Teresa Cox by 41 votes, becoming the youngest person elected to the Fremont council.",
+        "source_ids": [
+          "src-bio2-ballotpedia-liu",
+          "src-bio2-editorial-fremont-2024",
+          "src-bio2-fremont-storymap"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Making Fremont affordable for young families, and addressing homelessness near schools.",
+          "source_ids": [
+            "src-bio2-editorial-fremont-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ying-min-li",
     "name": "Ying Min Li",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A business owner.",
+        "source_ids": [
+          "src-bio2-lnm-fremont-d4"
+        ]
+      },
+      "path_to_office": {
+        "text": "Ran in 2026 for the open District 4 seat after Councilmember Yang Shao's second term ended.",
+        "source_ids": [
+          "src-bio2-lnm-fremont-d4"
+        ]
+      }
+    }
   },
   {
     "id": "keith-parker",

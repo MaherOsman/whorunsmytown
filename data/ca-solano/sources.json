@@ -126,5 +126,69 @@
     "publisher": "Local News Matters (Bay City News)",
     "url": "https://localnewsmatters.org/?p=198570",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-dr-bertani-2024",
+    "kind": "news",
+    "title": "Bertani looking for fourth term on Fairfield council",
+    "publisher": "Daily Republic",
+    "url": "https://www.dailyrepublic.com/news/bertani-looking-for-fourth-term-on-fairfield-council/article_47b8a686-3d40-11ef-8751-37b32517a97a.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-fairfield-storymap",
+    "kind": "official-website",
+    "title": "Get to know your City Council",
+    "publisher": "City of Fairfield",
+    "url": "https://storymaps.arcgis.com/stories/026b4133ac644e81a670715b23a71e0f",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-goodparty-bertani",
+    "kind": "other",
+    "title": "Pam Bertani",
+    "publisher": "GoodParty.org",
+    "url": "https://goodparty.org/candidate/pam-bertani/fairfield-city-council-district-4",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-bertani-first",
+    "kind": "news",
+    "title": "Bertani becomes Fairfield's first Black mayor after Cat Moy resigns",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2026/06/09/bertani-becomes-fairfields-first-black-mayor-after-cat-moy-resigns-amid-residency-probe/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-bertani-lead",
+    "kind": "news",
+    "title": "Councilmember Pam Bertani far ahead of opponents for Fairfield mayor",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/?p=198585",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-silva-lead",
+    "kind": "news",
+    "title": "Michael Silva in lead for Solano County supervisor seat",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/?p=198685",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-vaccaro",
+    "kind": "news",
+    "title": "Fairfield City Council names Rick Vaccaro mayor after Cat Moy quits",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2026/06/17/fairfield-city-council-names-vacaaro-mayor-after-moy-resignation/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-well-silva",
+    "kind": "other",
+    "title": "Meet the WELL UnTapped Winter 2026 cohort",
+    "publisher": "Latinos for Water",
+    "url": "https://latinosforwater.org/meet-the-well-untapped-winter-2026-cohort/",
+    "retrieved": "2026-11-07"
   }
 ]

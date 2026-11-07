@@ -309,7 +309,57 @@
   {
     "id": "pam-bertani",
     "name": "Pam Bertani",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "An attorney who runs the Winston Bertani Law Group in downtown Fairfield. She has also worked as an educator and a scientist. In 2020 she created the Fairfield Clergy Action Network.",
+        "source_ids": [
+          "src-bio2-fairfield-storymap",
+          "src-bio2-dr-bertani-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served as vice mayor from 2018 to 2020 and again under Mayor Cat Moy. When Moy resigned in June 2026, Bertani briefly became acting mayor, the city's first Black mayor, before the council appointed Rick Vaccaro. She then led the November 2026 mayor's race by a wide margin.",
+        "source_ids": [
+          "src-bio2-dr-bertani-2024",
+          "src-bio2-lnm-bertani-first",
+          "src-bio2-lnm-vaccaro",
+          "src-bio2-lnm-bertani-lead"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Affordable housing, and caution about some housing developments.",
+          "source_ids": [
+            "src-bio2-lnm-bertani-lead"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "More community input on the California Forever development next to Fairfield.",
+          "source_ids": [
+            "src-bio2-lnm-bertani-lead"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Remaking downtown through the Heart of Fairfield plan.",
+          "source_ids": [
+            "src-bio2-goodparty-bertani"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Fairfield Clergy Action Network",
+          "source_ids": [
+            "src-bio2-dr-bertani-2024"
+          ],
+          "role": "Founder"
+        }
+      ]
+    }
   },
   {
     "id": "scott-tonnesen",
@@ -349,6 +399,31 @@
   {
     "id": "michael-silva",
     "name": "Michael Silva",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "path_to_office": {
+        "text": "Elected to the Vacaville City Council in 2020 and reelected in 2024, including time as vice mayor. In 2026 he ran for the District 4 supervisor seat held for decades by John Vasquez and led Vacaville Mayor John Carli.",
+        "source_ids": [
+          "src-bio2-well-silva",
+          "src-bio2-lnm-silva-lead"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Solano County Farm Bureau",
+          "source_ids": [
+            "src-bio2-lnm-silva-lead"
+          ],
+          "role": "Endorsed him in 2026"
+        },
+        {
+          "name": "Solano County Democratic Central Committee",
+          "source_ids": [
+            "src-bio2-lnm-silva-lead"
+          ],
+          "role": "Endorsed him in 2026"
+        }
+      ]
+    }
   }
 ]

@@ -953,7 +953,46 @@
   {
     "id": "gary-mccoy",
     "name": "Gary McCoy",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "He started as a legislative aide to then-Supervisor Scott Wiener, then worked for Rep. Nancy Pelosi for years, most recently as her political director. He also worked at the Recreation and Parks Department and the health nonprofit HealthRIGHT 360. He has spoken openly about once being homeless and in addiction.",
+        "source_ids": [
+          "src-bio2-ebar-mccoy",
+          "src-bio2-axios-mccoy"
+        ]
+      },
+      "path_to_office": {
+        "text": "He ran to replace term-limited Supervisor Rafael Mandelman and won in November 2026 over Darshini Patel, after front-runner Manny Yekutiel dropped out.",
+        "source_ids": [
+          "src-bio2-sfstandard-mccoy",
+          "src-bio2-ebar-mccoy-enters"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Jobs and affordability.",
+          "source_ids": [
+            "src-bio2-ebar-mccoy-enters"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "More housing.",
+          "source_ids": [
+            "src-bio2-ebar-mccoy-enters"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Health care access.",
+          "source_ids": [
+            "src-bio2-ebar-mccoy-enters"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "darshini-patel",
@@ -963,7 +1002,52 @@
   {
     "id": "theo-ellington",
     "name": "Theo Ellington",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A third-generation San Franciscan born and raised in Bayview.",
+        "source_ids": [
+          "src-bio2-kqed-d10"
+        ]
+      },
+      "background": {
+        "text": "He runs the Ruth Williams Bayview Opera House as executive director. Before that he was a public policy director at a law firm.",
+        "source_ids": [
+          "src-bio2-ml-d10-candidates",
+          "src-bio2-gazetteer-d10"
+        ]
+      },
+      "path_to_office": {
+        "text": "He ran for District 10 in 2018 and lost to Shamann Walton. In 2026, with Walton termed out, he won the seat decisively over nine opponents, with endorsements from Mayor Daniel Lurie and former Mayor London Breed.",
+        "source_ids": [
+          "src-bio2-ml-ellington-birthday",
+          "src-bio2-ml-ellington-wins"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Giving the southeast side the same investment as the rest of the city, with stronger commercial corridors.",
+          "source_ids": [
+            "src-bio2-lnm-d10"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "More housing that lets District 10 families stay.",
+          "source_ids": [
+            "src-bio2-lnm-d10"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "A pause on new data centers in District 10 while their environmental impact is studied.",
+          "source_ids": [
+            "src-bio2-ml-datacenter"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "dion-jay-brookter",

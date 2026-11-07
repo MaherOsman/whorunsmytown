@@ -420,7 +420,53 @@
   {
     "id": "magali-limeta",
     "name": "Magali Limeta",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Graduated from Novato schools in 2007. The daughter of Mexican immigrants, she was the first in her family to go to college.",
+        "source_ids": [
+          "src-bio2-patch-limeta",
+          "src-bio2-mcv-limeta"
+        ]
+      },
+      "background": {
+        "text": "She earned a degree in anthropology from UCLA and works in patient access and billing management at MarinHealth and UCSF.",
+        "source_ids": [
+          "src-bio2-patch-limeta",
+          "src-bio2-mcv-limeta"
+        ]
+      },
+      "path_to_office": {
+        "text": "As president of the Novato Unified School District board, she ran for the open District 5 seat in 2026 when Eric Lucan ran for the Assembly. She won in June, and a recount request ended without changing the result.",
+        "source_ids": [
+          "src-bio2-mcv-limeta",
+          "src-bio2-lnm-limeta-recount"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Careful budgeting as federal cuts reach Marin, while protecting key services.",
+          "source_ids": [
+            "src-bio2-patch-limeta"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Infrastructure and affordability.",
+          "source_ids": [
+            "src-bio2-patch-limeta"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Connecting entrepreneurs with grants and resources.",
+          "source_ids": [
+            "src-bio2-lnm-limeta-lead"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "andy-podshadley",

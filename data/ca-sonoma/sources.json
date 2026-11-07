@@ -262,5 +262,61 @@
     "publisher": "NBC Bay Area",
     "url": "https://www.nbcbayarea.com/news/local/sonoma-county-november-2026-election-results/4164826/",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-healdsburg-windsor-2020",
+    "kind": "questionnaire",
+    "title": "Q&A with Windsor mayoral candidates",
+    "publisher": "Healdsburg Tribune",
+    "url": "https://www.healdsburgtribune.com/qa-with-windsor-mayoral-candidates-part-one/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-krcb-d2-forum",
+    "kind": "news",
+    "title": "Candidates for Sonoma County's 2nd supervisor share positions on housing, disaster prep",
+    "publisher": "KRCB",
+    "url": "https://krcb.org/20260501100921/news-feed/candidates-for-sonoma-countys-2nd-supervisor-share-positions-on-housing-disaster-prep-at-petaluma-forum",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-krcb-paun",
+    "kind": "news",
+    "title": "Education, healthcare, support services front and center for 2nd District supervisor candidate Joanna Paun",
+    "publisher": "KRCB",
+    "url": "https://krcb.org/20260602101141/news-feed/education-healthcare-support-services-front-and-center-for-2nd-district-supervisor-candidate-joanna-paun",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-d2-sonoma",
+    "kind": "news",
+    "title": "4 candidates vie for Sonoma County D2 supervisor seat long held by David Rabbitt",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/?p=182309",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-pbs-d2-forum",
+    "kind": "news",
+    "title": "Youth Town Hall: Sonoma County Supervisor District 2",
+    "publisher": "NorCal Public Media",
+    "url": "https://www.pbs.org/video/youth-town-sonoma-county-supervisor-district-2-1bhmi3/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-pchc-forum",
+    "kind": "other",
+    "title": "Community candidates forum: 2nd District Supervisor",
+    "publisher": "Petaluma Health Center",
+    "url": "https://mynorthbaytickets.ticketsauce.com/e/community-candidates-forum-2nd-district-supervisor/tickets",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-potter-campaign",
+    "kind": "campaign-site",
+    "title": "Tanya Potter for Windsor mayor",
+    "publisher": "Tanya Potter campaign",
+    "url": "https://ray-iguana-7wba.squarespace.com",
+    "retrieved": "2026-11-07"
   }
 ]

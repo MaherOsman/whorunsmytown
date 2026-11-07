@@ -282,7 +282,21 @@
   {
     "id": "bonnie-schoch",
     "name": "Bonnie Schoch",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A former winery chief financial officer.",
+        "source_ids": [
+          "src-bio2-nvr-sthelena-mayor"
+        ]
+      },
+      "path_to_office": {
+        "text": "She served eight years on the St. Helena school board, then on the City Council from 2003 to 2010. She ran for mayor in 2026 after Paul Dohring chose not to seek a third term.",
+        "source_ids": [
+          "src-bio2-nvr-sthelena-mayor"
+        ]
+      }
+    }
   },
   {
     "id": "patrick-kenealy",
@@ -297,6 +311,45 @@
   {
     "id": "kevin-eisenberg",
     "name": "Kevin Eisenberg",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Los Angeles and has lived in Calistoga for about 30 years.",
+        "source_ids": [
+          "src-bio2-nvta-eisenberg"
+        ]
+      },
+      "background": {
+        "text": "A retired educator who was principal of Calistoga Junior/Senior High School and later schools superintendent. He was Rotary District Governor for Northwestern California in 2014-15 and served on city and county bicycle advisory committees.",
+        "source_ids": [
+          "src-bio2-nvta-eisenberg",
+          "src-bio2-nvr-calistoga-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Calistoga City Council in 2022.",
+        "source_ids": [
+          "src-bio2-nvta-eisenberg"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Affordable housing for middle-class workers like firefighters, police officers and teachers.",
+          "source_ids": [
+            "src-bio2-nvr-calistoga-2022"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Rotary",
+          "source_ids": [
+            "src-bio2-nvta-eisenberg"
+          ],
+          "role": "Former District Governor"
+        }
+      ]
+    }
   }
 ]

@@ -547,7 +547,38 @@
   {
     "id": "tanya-potter",
     "name": "Tanya Potter",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A probation supervisor with more than 15 years of experience in crisis response and emergency planning.",
+        "source_ids": [
+          "src-bio2-healdsburg-windsor-2020"
+        ]
+      },
+      "path_to_office": {
+        "text": "She ran for mayor in 2020, Windsor's first at-large mayoral election. She later won the District 4 Town Council seat and served three years as vice mayor before running for mayor again in 2026.",
+        "source_ids": [
+          "src-bio2-healdsburg-windsor-2020",
+          "src-bio2-potter-campaign"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "A town government that stays within its means.",
+          "source_ids": [
+            "src-bio2-potter-campaign"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "A safer, better-prepared Windsor.",
+          "source_ids": [
+            "src-bio2-potter-campaign"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "rick-massell",
@@ -557,7 +588,59 @@
   {
     "id": "joanna-paun",
     "name": "Joanna Paun",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Petaluma with her family for about 20 years.",
+        "source_ids": [
+          "src-bio2-krcb-paun"
+        ]
+      },
+      "background": {
+        "text": "She coordinates education services for foster and homeless youth at the Sonoma County Office of Education, and serves as a Petaluma schools trustee.",
+        "source_ids": [
+          "src-bio2-krcb-paun",
+          "src-bio2-lnm-d2-sonoma"
+        ]
+      },
+      "path_to_office": {
+        "text": "She first ran against longtime Supervisor David Rabbitt, who then chose not to run again. She led the June 2026 primary and faced Cotati Mayor Sylvia Lemus in November.",
+        "source_ids": [
+          "src-bio2-lnm-d2-sonoma",
+          "src-bio2-pbs-d2-forum"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Building housing near transit and services through infill.",
+          "source_ids": [
+            "src-bio2-krcb-d2-forum"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Legal protections for farmworkers and narrowing the wage gap for struggling farmers.",
+          "source_ids": [
+            "src-bio2-krcb-paun"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Acting on the county's evacuation route study with first responders.",
+          "source_ids": [
+            "src-bio2-krcb-d2-forum"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Transparent, people-first government.",
+          "source_ids": [
+            "src-bio2-pchc-forum"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "melanie-bagby",

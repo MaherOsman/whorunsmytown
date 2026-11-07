@@ -966,5 +966,205 @@
     "publisher": "California Secretary of State",
     "url": "https://electionresults.sos.ca.gov/",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ballotpedia-tordillos",
+    "kind": "other",
+    "title": "Anthony Tordillos",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Anthony_Tordillos",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-cal-local-kamei",
+    "kind": "other",
+    "title": "Rosemary Kamei",
+    "publisher": "California Local",
+    "url": "https://californialocal.com/localnews/sacramento/ca/government/show/57-city-of-san-jose/representative/783-rosemary-kamei",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-cal-local-kamei-ed",
+    "kind": "other",
+    "title": "Rosemary Kamei education",
+    "publisher": "California Local",
+    "url": "https://californialocal.com/localnews/san-joaquin/ca/government/show/57-city-of-san-jose/representative/783-rosemary-kamei",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-cal-local-turner",
+    "kind": "other",
+    "title": "Mark Turner",
+    "publisher": "California Local",
+    "url": "https://californialocal.com/localnews/santa-clara/ca/government/show/79-city-of-morgan-hill/representative/746-mark-turner",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-kqed-tordillos",
+    "kind": "news",
+    "title": "Tordillos cites desire for new type of politics in San José",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/news/12045682/tordillos-cites-desire-for-new-type-of-politics-in-san-jose-in-apparent-council-win",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ktvu-tordillos",
+    "kind": "news",
+    "title": "Tordillos declares victory in San Jose District 3 special election",
+    "publisher": "KTVU",
+    "url": "https://www.ktvu.com/news/anthony-tordillos-declares-victory-san-jose-district-3-city-council-race",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-merc-kamei",
+    "kind": "news",
+    "title": "Kamei is the best choice for S.J. City Council District 1",
+    "publisher": "The Mercury News",
+    "url": "https://www.pressreader.com/usa/the-mercury-news-weekend/20220415/281741272962468",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-mhl-turner-2024",
+    "kind": "news",
+    "title": "Turner announces reelection run",
+    "publisher": "Morgan Hill Life",
+    "url": "https://morganhilllife.com/2024/07/13/turner-mayor-announce",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-mht-kamei-vm",
+    "kind": "news",
+    "title": "Kamei tapped for San Jose vice mayor",
+    "publisher": "Morgan Hill Times",
+    "url": "https://morganhilltimes.com/kamei-tapped-for-san-jose-vice-mayor/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-mht-turner-2024",
+    "kind": "questionnaire",
+    "title": "Meet the candidates for mayor of Morgan Hill",
+    "publisher": "Morgan Hill Times",
+    "url": "https://morganhilltimes.com/meet-the-candidates-for-mayor-of-morgan-hill/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-mht-turner-chamber",
+    "kind": "news",
+    "title": "Turner to step down from Gilroy Chamber",
+    "publisher": "Morgan Hill Times",
+    "url": "https://morganhilltimes.com/news/local-politics/page/14/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-nlc-tordillos",
+    "kind": "other",
+    "title": "Anthony Tordillos",
+    "publisher": "New Leaders Council",
+    "url": "https://newleaderscouncil.org/fellow/anthony-tordillos-2024-nlc-silicon-valley-fellow",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sj-kamei",
+    "kind": "official-website",
+    "title": "Rosemary Kamei",
+    "publisher": "City of San José",
+    "url": "https://www.sanjoseca.gov/your-government/departments-offices/mayor-and-city-council/district-1/the-team/rosemary-kamei",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sji-kamei",
+    "kind": "news",
+    "title": "Rosemary Kamei announces candidacy for District 1",
+    "publisher": "San Jose Inside",
+    "url": "https://www.sanjoseinside.com/politics/201191674/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sjs-d9-funds",
+    "kind": "news",
+    "title": "San Jose council candidates raise funds ahead of election",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/san-jose-council-candidates-raise-funds-ahead-of-election/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sjs-kamei-2022",
+    "kind": "news",
+    "title": "Longtime political figure joins race for San Jose City Council seat",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/longtime-political-figure-rosemary-kamei-joins-race-for-san-jose-city-council-seat/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sjs-ortiz-2022",
+    "kind": "news",
+    "title": "Election 2022: The race for San Jose City Council District 5",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/election-2022-the-race-for-san-jose-city-council-district-5/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sjs-ortiz-candidates",
+    "kind": "news",
+    "title": "Meet the candidates running for District 5 San Jose City Council",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/meet-the-candidates-running-for-district-5-san-jose-city-council/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sjs-ortiz-education",
+    "kind": "news",
+    "title": "Peter Ortiz brings personal experience to education role",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/peter-ortiz-brings-personal-experience-to-education-role/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sjs-ortiz-primary",
+    "kind": "news",
+    "title": "Peter Ortiz ahead in early results for San Jose District 5 race",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/peter-ortiz-ahead-in-early-results-for-san-jose-district-5-race/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sjs-ortiz-reelect",
+    "kind": "news",
+    "title": "East San Jose councilmember Peter Ortiz runs for reelection",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/east-san-jose-councilmember-peter-ortiz-runs-for-reelection/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sjs-six-advance",
+    "kind": "news",
+    "title": "Six San Jose council candidates advance to November",
+    "publisher": "San José Spotlight",
+    "url": "https://sanjosespotlight.com/six-san-jose-council-candidates-advance-to-november/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-svcn-2025",
+    "kind": "other",
+    "title": "Meet and greet: newly elected city councilmembers 2025",
+    "publisher": "Silicon Valley Council of Nonprofits",
+    "url": "https://svcn.regfox.com/meet-greet-newly-elected-city-councilmembers-2025",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-svcn-nonprofit-meet",
+    "kind": "other",
+    "title": "Nonprofit Meet & Greet: San José City Council",
+    "publisher": "Silicon Valley Council of Nonprofits",
+    "url": "https://svcn.regfox.com/nonprofit-meet-greet-san-jose-city-council",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-wiki-sjcc",
+    "kind": "other",
+    "title": "San Jose City Council",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/San_Jose_City_Council",
+    "retrieved": "2026-11-07"
   }
 ]

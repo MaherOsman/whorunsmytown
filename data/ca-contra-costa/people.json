@@ -1041,7 +1041,62 @@
   {
     "id": "claudia-jimenez",
     "name": "Claudia Jiménez",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "An immigrant from Colombia.",
+        "source_ids": [
+          "src-bio2-ccpulse-jimenez"
+        ]
+      },
+      "background": {
+        "text": "Trained in architecture and environmental planning. In Colombia she worked as an architect and helped rebuild homes in an Andean community hit by flooding.",
+        "source_ids": [
+          "src-bio2-ccpulse-jimenez",
+          "src-bio2-kqed-jimenez"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Richmond City Council for District 6 in 2020 and reelected in 2024. Backed by the Richmond Progressive Alliance, she led the June 2026 mayoral primary over incumbent Eduardo Martinez and faced Ahmad Anderson in November.",
+        "source_ids": [
+          "src-bio2-ccpulse-jimenez",
+          "src-bio2-rconf-primary",
+          "src-bio2-kqed-jimenez"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Financial accountability at City Hall.",
+          "source_ids": [
+            "src-bio2-ccpulse-jimenez-qa"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Support for immigrant communities.",
+          "source_ids": [
+            "src-bio2-ccpulse-jimenez-qa"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Economic development.",
+          "source_ids": [
+            "src-bio2-ccpulse-jimenez-qa"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Richmond Progressive Alliance",
+          "source_ids": [
+            "src-bio2-kqed-jimenez"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
   },
   {
     "id": "ahmad-anderson",

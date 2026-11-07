@@ -254,5 +254,37 @@
     "publisher": "Marin County",
     "url": "https://www.marincounty.gov/news-releases/recount-begin-district-5-supervisorial-election",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-limeta-lead",
+    "kind": "news",
+    "title": "Novato school board president Limeta leads Marin supervisor race",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/?p=183864",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-limeta-recount",
+    "kind": "news",
+    "title": "Marin County District 5 recount ends, Limeta remains winner",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2026/07/22/marin-county-district-5-recount-ends-limeta-winner/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-mcv-limeta",
+    "kind": "news",
+    "title": "Limeta, Podshadley lead Marin County District 5 supervisor race",
+    "publisher": "Marin County Visitor",
+    "url": "https://www.marincountyvisitor.com/?p=59676",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-patch-limeta",
+    "kind": "questionnaire",
+    "title": "Meet Magali Limeta, candidate for Marin County Board of Supervisors",
+    "publisher": "Patch",
+    "url": "https://patch.com/california/novato/meet-magali-limeta-candidate-marin-county-board-supervisors",
+    "retrieved": "2026-11-07"
   }
 ]

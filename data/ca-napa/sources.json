@@ -150,5 +150,29 @@
     "publisher": "Napa Valley Focus",
     "url": "https://napavalleyfocus.substack.com/p/napa-county-votes-thompson-trails",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-nvr-calistoga-2022",
+    "kind": "news",
+    "title": "Election 2022: Calistoga residents to choose new mayor and council members",
+    "publisher": "Calistogan",
+    "url": "https://napavalleyregister.com/calistogan/news/election-2022-calistoga-residents-to-choose-new-mayor-and-two-new-council-members/article_7f885f10-4b4e-11ed-a6a1-cba04120096d.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-nvr-sthelena-mayor",
+    "kind": "news",
+    "title": "St. Helena Mayor Paul Dohring won't seek a third term",
+    "publisher": "St. Helena Star",
+    "url": "https://napavalleyregister.com/star/news/st-helena-mayor-paul-dohring-city-council-election/article_d1b814c9-b328-469b-b9ff-afb3936dcb72.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-nvta-eisenberg",
+    "kind": "official-website",
+    "title": "Biography of Kevin Eisenberg",
+    "publisher": "Napa Valley Transportation Authority",
+    "url": "https://nvta.ca.gov/?p=5917",
+    "retrieved": "2026-11-07"
   }
 ]

@@ -374,5 +374,37 @@
     "publisher": "NBC Bay Area",
     "url": "https://www.nbcbayarea.com/news/local/contra-costa-county-november-2026-election-results/4164699/",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ccpulse-jimenez",
+    "kind": "news",
+    "title": "Jimenez, Anderson to face off in Richmond mayoral race",
+    "publisher": "Contra Costa Pulse",
+    "url": "https://ccpulse.org/2026/09/10/jimenez-anderson-to-face-off-in-richmond-mayoral-race/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ccpulse-jimenez-qa",
+    "kind": "questionnaire",
+    "title": "Q&A: Claudia Jimenez on why Richmond needs new leadership",
+    "publisher": "Contra Costa Pulse",
+    "url": "https://ccpulse.org/?p=91570",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-kqed-jimenez",
+    "kind": "news",
+    "title": "Claudia Jiménez holds a lead in Richmond mayoral race",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/news/12107216/claudia-jimenez-holds-a-lead-in-richmond-mayoral-race",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-rconf-primary",
+    "kind": "news",
+    "title": "Shakeup in Richmond's first primary",
+    "publisher": "Richmond Confidential",
+    "url": "https://richmondconfidential.org/2026/06/03/election-results-shakeup-in-richmonds-first-primary-as-incumbent-mayor-martinezs-chances-fade-with-jimenez-taking-a-strong-lead/",
+    "retrieved": "2026-11-07"
   }
 ]

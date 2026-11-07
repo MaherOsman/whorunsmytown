@@ -458,7 +458,48 @@
       "license": "Public domain",
       "source_id": "src-commons-photo-rosemary-kamei"
     },
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "She has a political science degree from the University of Wisconsin-Madison and a master's in urban planning from San José State. She was vice president of innovation and chief operating officer at the Silicon Valley Education Foundation. Spanish was her first language.",
+        "source_ids": [
+          "src-bio2-cal-local-kamei-ed",
+          "src-bio2-sji-kamei",
+          "src-bio2-merc-kamei"
+        ]
+      },
+      "path_to_office": {
+        "text": "She started in Morgan Hill on the planning commission, then served on the Santa Clara Valley Water District board and the Santa Clara County Board of Education. She won the District 1 council seat outright in June 2022, and Mayor Matt Mahan named her vice mayor.",
+        "source_ids": [
+          "src-bio2-cal-local-kamei",
+          "src-bio2-mht-kamei-vm",
+          "src-bio2-sj-kamei"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "parks-and-recreation",
+          "summary": "More open space in District 1.",
+          "source_ids": [
+            "src-bio2-sjs-kamei-2022"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety and quality of life.",
+          "source_ids": [
+            "src-bio2-sjs-kamei-2022"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Housing and homelessness.",
+          "source_ids": [
+            "src-bio2-sjs-kamei-2022"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "pamela-campos",
@@ -487,7 +528,53 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_id": "src-commons-photo-anthony-tordillos"
     },
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Pacific, Washington. He settled in San José in 2018.",
+        "source_ids": [
+          "src-bio2-nlc-tordillos"
+        ]
+      },
+      "background": {
+        "text": "A software engineer with a degree from Yale who worked at YouTube and Google.",
+        "source_ids": [
+          "src-bio2-ballotpedia-tordillos",
+          "src-bio2-nlc-tordillos"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed to the San José Planning Commission in 2022 and later chosen as its chair. He won the 2025 special election for District 3 after Omar Torres resigned, becoming the city's first Filipino American councilmember, and ran unopposed for a full term in 2026.",
+        "source_ids": [
+          "src-bio2-svcn-2025",
+          "src-bio2-ktvu-tordillos"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Affordable housing, which he calls his top issue. He helped the city adopt a state-approved housing plan.",
+          "source_ids": [
+            "src-bio2-svcn-2025",
+            "src-bio2-ktvu-tordillos"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Addressing downtown homelessness and empty storefronts.",
+          "source_ids": [
+            "src-bio2-ktvu-tordillos"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Tracking the city's progress on priorities with data.",
+          "source_ids": [
+            "src-bio2-kqed-tordillos"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "david-cohen",
@@ -515,7 +602,61 @@
       "license": "Public domain",
       "source_id": "src-commons-photo-peter-ortiz"
     },
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in East San José, off White Road, by his mother along with two older brothers. He has spoken openly about overcoming poverty and gang involvement as a young man.",
+        "source_ids": [
+          "src-bio2-sjs-ortiz-2022",
+          "src-bio2-sjs-ortiz-education"
+        ]
+      },
+      "background": {
+        "text": "He worked in public policy for the job-training nonprofit Year Up.",
+        "source_ids": [
+          "src-bio2-sjs-ortiz-education"
+        ]
+      },
+      "path_to_office": {
+        "text": "He served on the Mt. Pleasant Elementary School District board and as president of the Santa Clara County Board of Education. He won the District 5 council seat in 2022 over Nora Campos and faced her again in 2026.",
+        "source_ids": [
+          "src-bio2-sjs-ortiz-candidates",
+          "src-bio2-sjs-ortiz-primary"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Making sure East San José is no longer left behind in city investment.",
+          "source_ids": [
+            "src-bio2-sjs-ortiz-reelect"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "A ban on new smoke shops in his district.",
+          "source_ids": [
+            "src-bio2-sjs-ortiz-reelect"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Better parks and roads and less blight.",
+          "source_ids": [
+            "src-bio2-sjs-ortiz-reelect"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "South Bay Labor Council",
+          "source_ids": [
+            "src-bio2-sjs-ortiz-primary"
+          ],
+          "role": "Endorsed him in 2026"
+        }
+      ]
+    }
   },
   {
     "id": "michael-mulcahy",
@@ -543,7 +684,31 @@
       "license": "Public domain",
       "source_id": "src-commons-photo-bien-doan"
     },
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A San José firefighter for 27 years who became the first Vietnamese American fire captain in the department's history.",
+        "source_ids": [
+          "src-bio2-svcn-nonprofit-meet"
+        ]
+      },
+      "path_to_office": {
+        "text": "He unseated Councilmember Maya Esparza in 2022 with about 54% of the vote. In the June 2026 primary he took 47.8%, just short of winning outright, and went to a November runoff.",
+        "source_ids": [
+          "src-bio2-wiki-sjcc",
+          "src-bio2-sjs-six-advance"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Safer, cleaner neighborhoods and bringing the community together.",
+          "source_ids": [
+            "src-bio2-svcn-nonprofit-meet"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "domingo-candelas",
@@ -628,7 +793,23 @@
   {
     "id": "genny-altwer",
     "name": "Genny Altwer",
-    "last_verified": "2026-10-22"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "background": {
+        "text": "A licensed marriage and family therapist and business owner.",
+        "source_ids": [
+          "src-bio2-sjs-d9-funds",
+          "src-bio2-sjs-six-advance"
+        ]
+      },
+      "path_to_office": {
+        "text": "Ran for the open District 9 seat in 2026 to replace Councilmember Pam Foley. She led the June primary and faced longtime city employee Gordon Chester in November.",
+        "source_ids": [
+          "src-bio2-sjs-d9-funds",
+          "src-bio2-sjs-six-advance"
+        ]
+      }
+    }
   },
   {
     "id": "gordon-chester",
@@ -1016,7 +1197,48 @@
   {
     "id": "mark-turner",
     "name": "Mark Turner",
-    "last_verified": "2026-10-23"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Morgan Hill since 1992, where he and his wife raised three daughters.",
+        "source_ids": [
+          "src-bio2-mht-turner-2024",
+          "src-bio2-cal-local-turner"
+        ]
+      },
+      "background": {
+        "text": "He led the Gilroy Chamber of Commerce as president and CEO for nearly a decade. In Morgan Hill he has helped with creek cleanups and school fundraising.",
+        "source_ids": [
+          "src-bio2-mht-turner-chamber",
+          "src-bio2-cal-local-turner"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected mayor in 2022 over the sitting mayor and a former councilmember, and reelected in 2024. Voters then lengthened the mayor's term to four years, starting with the 2026 election.",
+        "source_ids": [
+          "src-bio2-cal-local-turner",
+          "src-bio2-mht-turner-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Public safety. The Morgan Hill police officers' union endorsed him.",
+          "source_ids": [
+            "src-bio2-mht-turner-2024",
+            "src-bio2-mhl-turner-2024"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "A strong local economy where businesses can thrive.",
+          "source_ids": [
+            "src-bio2-mht-turner-2024",
+            "src-bio2-mhl-turner-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "emily-ann-ramos",

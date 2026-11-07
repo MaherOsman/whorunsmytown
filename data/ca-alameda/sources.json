@@ -430,5 +430,397 @@
     "publisher": "NBC Bay Area",
     "url": "https://www.nbcbayarea.com/news/local/alameda-county-november-2026-election-results/4162298/",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-abc7-fife",
+    "kind": "news",
+    "title": "Carroll Fife wins District 3",
+    "publisher": "ABC7",
+    "url": "https://abc7news.com/amp/oakland-election-results-2020-carroll-fife-city-council/7846957/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-alamedamag-vella",
+    "kind": "news",
+    "title": "Alameda's newest rising star",
+    "publisher": "Alameda Magazine",
+    "url": "https://www.alamedamagazine.com/alamedas-newest-rising-star/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ballotpedia-campbell",
+    "kind": "other",
+    "title": "Desrie Campbell",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Desrie_Campbell",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ballotpedia-liu",
+    "kind": "other",
+    "title": "Raymond Liu",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Raymond_Liu",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ballotpedia-ramachandran",
+    "kind": "other",
+    "title": "Janani Ramachandran",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Janani_Ramachandran",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ballotpedia-unger",
+    "kind": "other",
+    "title": "Zac Unger",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Zac_Unger",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ballotpedia-vella",
+    "kind": "other",
+    "title": "Malia Vella",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Malia_Vella",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ballotpedia-wang",
+    "kind": "other",
+    "title": "Charlene Wang",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Charlene_Wang",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ballotpedia-zhang",
+    "kind": "other",
+    "title": "Yajing Zhang",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Yajing_Zhang",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-berkeley-unger",
+    "kind": "news",
+    "title": "Alum Zac Unger serving on the Oakland City Council",
+    "publisher": "UC Berkeley Rausser College",
+    "url": "https://nature.berkeley.edu/node/16987",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-berkeleylaw-ramachandran",
+    "kind": "news",
+    "title": "History made in Oakland",
+    "publisher": "UC Berkeley Law",
+    "url": "https://www.law.berkeley.edu/spotlight/janani-ramachandran-oakland-city-council/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-cbs-fife",
+    "kind": "news",
+    "title": "Oakland housing activist Carroll Fife defeats incumbent in council race",
+    "publisher": "CBS News Bay Area",
+    "url": "https://www.cbsnews.com/sanfrancisco/news/oakland-housing-activist-carroll-fife-defeats-lynette-gibson-mcelhaney-city-council",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-convergence-fife",
+    "kind": "other",
+    "title": "Carroll Fife",
+    "publisher": "Convergence",
+    "url": "https://convergencemag.com/authors/carroll-fife/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-diya-fremont",
+    "kind": "news",
+    "title": "Raj Salwan to become Fremont's first Indian American mayor",
+    "publisher": "Diya TV",
+    "url": "https://test-www.diyatvusa.com/raj-salwan-to-become-fremonts-first-indian-american-mayor/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ebar-kaplan-2024",
+    "kind": "news",
+    "title": "Kaplan opts not to seek reelection to Oakland City Council",
+    "publisher": "Bay Area Reporter",
+    "url": "https://www.ebar.com/story/76435",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ebar-ramachandran",
+    "kind": "news",
+    "title": "Queer Oakland Councilmember Janani Ramachandran to seek reelection",
+    "publisher": "Bay Area Reporter",
+    "url": "https://www.ebar.com/story/154333",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ebar-wang-wins",
+    "kind": "news",
+    "title": "Wang wins Oakland seat, Tordillos poised to advance in San Jose",
+    "publisher": "Bay Area Reporter",
+    "url": "https://www.ebar.com/story/154139",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-editorial-fremont-2024",
+    "kind": "news",
+    "title": "Editorial: In Fremont, elect Salwan mayor; Keng, Zhang and Liu for council",
+    "publisher": "East Bay Times (via reprint)",
+    "url": "https://breakingnewsupdates4u.blogspot.com/2024/10/editorial-in-fremont-elect-salwan-mayor.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-essence-fife",
+    "kind": "news",
+    "title": "This mom led a movement to fix Oakland's housing crisis",
+    "publisher": "Essence",
+    "url": "https://www.essence.com/news/carroll-fife-moms-4-housing-oakland-housing-crisis",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-fremont-storymap",
+    "kind": "official-website",
+    "title": "Get to know your City Council",
+    "publisher": "City of Fremont",
+    "url": "https://storymaps.arcgis.com/stories/c2a5d45590bf4867b1c168e4b7ecd504",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ktvu-wang",
+    "kind": "news",
+    "title": "Oakland's newest city council member-elect Charlene Wang lays out ambitious goals",
+    "publisher": "KTVU",
+    "url": "https://www.ktvu.com/news/oaklands-newest-city-council-member-elect-charlene-wang-lays-out-ambitious-goals",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-alameda-mayor",
+    "kind": "news",
+    "title": "Alameda voters will choose a new mayor",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/?p=196181",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-fremont-d4",
+    "kind": "news",
+    "title": "3 candidates battle to become new District 4 councilmember",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2026/10/17/3-candidates-battle-to-become-new-district-4-councilmember/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-houston",
+    "kind": "news",
+    "title": "Ken Houston holds narrow lead in Oakland's District 7 race",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2024/11/12/ken-houston-holds-narrow-lead-over-iris-merriouns-in-oaklands-district-7-city-council-race/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-kimberlin",
+    "kind": "news",
+    "title": "Fremont City Council appoints Kathy Kimberlin",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/?p=141572",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-milpitasbeat-keng",
+    "kind": "news",
+    "title": "Teresa Keng aims to be the voice to represent Assembly District 24",
+    "publisher": "Milpitas Beat",
+    "url": "https://milpitasbeat.com/?p=12772",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oak-atlarge",
+    "kind": "official-website",
+    "title": "Rowena Brown",
+    "publisher": "City of Oakland",
+    "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/Councilmember-At-Large",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oak-council-list",
+    "kind": "official-website",
+    "title": "Council Members",
+    "publisher": "City of Oakland",
+    "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oak-d1",
+    "kind": "official-website",
+    "title": "District 1 Councilmember Zac Unger",
+    "publisher": "City of Oakland",
+    "url": "https://oaklandca.gov/officials/district-1-councilmember",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oak-d2",
+    "kind": "official-website",
+    "title": "District 2 Councilmember Charlene Wang",
+    "publisher": "City of Oakland",
+    "url": "https://www.oaklandca.gov/officials/district-2-councilmember",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oak-d5",
+    "kind": "official-website",
+    "title": "Noel Gallo",
+    "publisher": "City of Oakland",
+    "url": "https://www.oaklandca.gov/officials/noel-gallo",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oak-d6",
+    "kind": "official-website",
+    "title": "Kevin Jenkins",
+    "publisher": "City of Oakland",
+    "url": "https://www.oaklandca.gov/officials/district-6-councilmember",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oak-d7",
+    "kind": "official-website",
+    "title": "Ken Houston",
+    "publisher": "City of Oakland",
+    "url": "https://www.oaklandca.gov/Government/City-Council-Leadership/Council-Members/District-7",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oak-transition-2025",
+    "kind": "official-website",
+    "title": "Leadership transitions: Rowena Brown new Oakland Councilmember At-Large",
+    "publisher": "City of Oakland",
+    "url": "https://oaklandca.gov/news/2-6-million-returning-to-the-city-of-oakland-to-save-fire-services-leadership-transitions-nikki-fortunato-bas-takes-seat-as-alameda-county-supervisor-rowena-brown-new-oakland-councilmember-at-large-rebecca-kaplan-as-interim-councilmember-for-district",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oaknorth-d5-2024",
+    "kind": "news",
+    "title": "A Q&A with Oakland District 5 City Council candidates",
+    "publisher": "Oakland North",
+    "url": "https://elections.journalism.berkeley.edu/?p=39103",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oakvoices-jenkins",
+    "kind": "news",
+    "title": "Oakland's interim mayor offers stability after recall election",
+    "publisher": "Oakland Voices",
+    "url": "https://oaklandvoices.us/2025/01/16/oakland-interim-mayor-kevin-jenkins/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-oakwiki-houston",
+    "kind": "other",
+    "title": "Ken Houston",
+    "publisher": "Oakland Wiki",
+    "url": "https://oaklandwiki.org/Ken_Houston",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-peralta-jenkins",
+    "kind": "news",
+    "title": "Kevin Jenkins on District 6",
+    "publisher": "Peralta Citizen",
+    "url": "https://peraltacitizen.com/?p=6237",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-pf-vella",
+    "kind": "news",
+    "title": "Alameda Vice Mayor Malia Vella aims for the California Legislature",
+    "publisher": "Positively Filipino",
+    "url": "https://positivelyfilipino.squarespace.com/magazine/alameda-vice-mayor-malia-vella-aims-for-the-california-legislature",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-piedmont-unger",
+    "kind": "news",
+    "title": "A firefighter, a CPA and a stay-at-home dad run to replace Kalb",
+    "publisher": "Piedmont Exedra",
+    "url": "https://piedmontexedra.com/?p=1240545",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-tcv-2024-results",
+    "kind": "news",
+    "title": "Fremont 2024 election results",
+    "publisher": "Tri-City Voice",
+    "url": "https://tricityvoice.com/?p=39991",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-tcv-kimberlin",
+    "kind": "news",
+    "title": "Fremont appoints new City Council member",
+    "publisher": "Tri-City Voice",
+    "url": "https://tricityvoice.com/?p=39288",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-tcv-statements-2024",
+    "kind": "voter-guide",
+    "title": "Fremont candidate statements 2024",
+    "publisher": "Tri-City Voice",
+    "url": "https://tricityvoice.com/?p=39708",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-victory-ramachandran",
+    "kind": "other",
+    "title": "Janani Ramachandran",
+    "publisher": "Victory Fund",
+    "url": "https://victoryfund.org/candidate/janani-ramachandran/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-wiki-gallo",
+    "kind": "other",
+    "title": "Noel Gallo",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Noel_Gallo",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-wiki-ramachandran",
+    "kind": "other",
+    "title": "Janani Ramachandran",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Janani_Ramachandran",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-wind-wang",
+    "kind": "news",
+    "title": "Charlene Wang runs for Oakland District 2 to represent Oakland Chinatown",
+    "publisher": "Wind Newspaper",
+    "url": "https://www.windnewspaper.com/article/charlene-wang-runs-for-oakland-district-2-councilmember-on-april-15-2025-to-represent-oakland-chinatown",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-commons-photo-carroll-fife",
+    "kind": "other",
+    "title": "File:Carroll Fife at Oakland Pride 2 (cropped).jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Carroll_Fife_at_Oakland_Pride_2_(cropped).jpg",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-commons-photo-noel-gallo",
+    "kind": "other",
+    "title": "File:Noel gallo.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Noel_gallo.jpg",
+    "retrieved": "2026-11-07"
   }
 ]

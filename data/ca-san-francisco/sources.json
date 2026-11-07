@@ -326,5 +326,93 @@
     "publisher": "The San Francisco Standard",
     "url": "https://sfstandard.com/2026/11/03/san-francisco-election-results-november-2026/",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-axios-mccoy",
+    "kind": "news",
+    "title": "Gary McCoy draws on lived experience in District 8 bid",
+    "publisher": "Axios San Francisco",
+    "url": "https://www.axios.com/local/san-francisco/2025/11/18/gary-mccoy-district-8-supervisor-race-san-francisco",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ebar-mccoy",
+    "kind": "news",
+    "title": "McCoy touts neighborhood connections in D8 race",
+    "publisher": "Bay Area Reporter",
+    "url": "https://www.ebar.com/story/168363",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ebar-mccoy-enters",
+    "kind": "news",
+    "title": "Longtime Pelosi aide McCoy enters SF D8 supervisor race",
+    "publisher": "Bay Area Reporter",
+    "url": "https://www.ebar.com/story/158691",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-gazetteer-d10",
+    "kind": "news",
+    "title": "D10 supervisor debate gets personal",
+    "publisher": "Gazetteer SF",
+    "url": "https://sf.gazetteer.co/d10-supervisor-debate-gets-personal",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-kqed-d10",
+    "kind": "news",
+    "title": "San Francisco Board of Supervisors, District 10",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/elections/results/sanfrancisco/supervisor-10th-district",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-lnm-d10",
+    "kind": "news",
+    "title": "Three candidates compete for San Francisco's District 10 supervisor seat",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/2026/11/01/three-candidates-compete-for-san-franciscos-district-10-supervisor-seat/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ml-d10-candidates",
+    "kind": "news",
+    "title": "Meet the candidates: San Francisco's District 10 supervisor race",
+    "publisher": "Mission Local",
+    "url": "https://missionlocal.org/2026/10/meet-the-candidates-san-franciscos-district-10-supervisor-race/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ml-datacenter",
+    "kind": "news",
+    "title": "Meet the District 10 candidates: data center moratorium",
+    "publisher": "Mission Local",
+    "url": "https://missionlocal.org/2026/09/meet-the-district-10-candidates-data-center-moratorium/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ml-ellington-birthday",
+    "kind": "news",
+    "title": "Theo Ellington's campaign",
+    "publisher": "Mission Local",
+    "url": "https://missionlocal.org/2026/10/san-francisco-theo-ellington-district-10-birthday/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-ml-ellington-wins",
+    "kind": "news",
+    "title": "Theo Ellington wins District 10",
+    "publisher": "Mission Local",
+    "url": "https://missionlocal.org/?p=881514",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio2-sfstandard-mccoy",
+    "kind": "news",
+    "title": "Gary McCoy wins Castro seat over Darshini Patel",
+    "publisher": "San Francisco Standard",
+    "url": "https://sfstandard.com/2026/11/03/november-election-gary-mccoy-darshini-patel/",
+    "retrieved": "2026-11-07"
   }
 ]
