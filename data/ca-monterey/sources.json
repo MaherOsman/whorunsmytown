@@ -38,5 +38,133 @@
     "publisher": "King City Rustler",
     "url": "https://kingcityrustler.com/?p=1370077",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-ktvu-monterey-nov-2026",
+    "kind": "election-results",
+    "title": "Monterey County election results",
+    "publisher": "KTVU FOX 2",
+    "url": "https://media.foxtv.com/ktvu/elections/monterey.html",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-mcnow-results-nov-2026",
+    "kind": "news",
+    "title": "Live Results: Monterey County elections 2026",
+    "publisher": "Monterey County Weekly",
+    "url": "https://www.montereycountynow.com/blogs/news_blog/live-results-monterey-county-elections-2026/article_286b03a5-9b44-427c-8852-7676c2991b53.html",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-mcnow-pg-mayor-2026",
+    "kind": "news",
+    "title": "P.G. Mayor Nick Smith appears headed for a win",
+    "publisher": "Monterey County Weekly",
+    "url": "https://www.montereycountynow.com/blogs/news_blog/p-g-mayor-nick-smith-appears-headed-for-a-win-an-incumbent-and-a-newcomer/article_b2041fd1-fd3b-4bc5-beaf-ff7424f87cd5.html",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-mcnow-seaside-mayor-2026",
+    "kind": "news",
+    "title": "Ian Oglesby leads in Seaside's mayoral race",
+    "publisher": "Monterey County Weekly",
+    "url": "https://www.montereycountynow.com/blogs/news_blog/ian-oglesby-leads-in-seasides-mayoral-race-rita-burks-looks-certain-to-retain-council-seat/article_052f37e0-190b-45ed-924b-d83804573318.html",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-usmayors-results-2026",
+    "kind": "election-results",
+    "title": "Election results",
+    "publisher": "U.S. Conference of Mayors",
+    "url": "https://www.usmayors.org/elections/election-results-2/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-voteorelse-monterey-2026",
+    "kind": "voter-guide",
+    "title": "Monterey County election 2026: city races",
+    "publisher": "Vote or Else",
+    "url": "https://voteorelse.com/2026/county/monterey",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-lnm-monterey-primary-2026",
+    "kind": "voter-guide",
+    "title": "Monterey County, June 2, 2026 primary",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/monterey-county-june-2-2026/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-bio4-ballotpedia-alejo",
+    "kind": "other",
+    "title": "Luis Alejo",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Luis_Alejo",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-chamber-donohue",
+    "kind": "other",
+    "title": "Salinas Valley Business Journal, November 2025",
+    "publisher": "Salinas Valley Chamber of Commerce",
+    "url": "https://salinaschamber2023.growthzoneapp.com/ap/CloudFile/Download/rXZJEG9P",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-kion-donohue",
+    "kind": "news",
+    "title": "Dennis Donohue candidate profile",
+    "publisher": "KION 46",
+    "url": "https://kioncentralcoast.com/?p=1087320",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-lnm-donohue-2026",
+    "kind": "news",
+    "title": "Salinas mayor results",
+    "publisher": "Local News Matters",
+    "url": "https://localnewsmatters.org/?p=198653",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-mcnow-donohue-2024",
+    "kind": "news",
+    "title": "At least two contenders have already entered the race for Salinas mayor",
+    "publisher": "Monterey County Weekly",
+    "url": "https://www.montereycountynow.com/blogs/news_blog/at-least-two-contenders-have-already-entered-the-race-for-salinas-mayor/article_7ca4238c-277b-11ef-8c63-0704872791a1.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-montco-alejo",
+    "kind": "official-website",
+    "title": "District 1: Supervisor Luis Alejo",
+    "publisher": "County of Monterey",
+    "url": "https://www.countyofmonterey.gov/government/board-of-supervisors/district-1-luis-alejo",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-produce-donohue",
+    "kind": "news",
+    "title": "Mayoral candidate Dennis Donohue has great hopes for Salinas",
+    "publisher": "The Produce News",
+    "url": "https://theproducenews.com/node/1526",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-ucdavis-alejo",
+    "kind": "other",
+    "title": "Luis Alejo, Class of 2001",
+    "publisher": "UC Davis School of Law",
+    "url": "https://law.ucdavis.edu/alumni-profile/luis-alejo-class-2001",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-votesmart-alejo",
+    "kind": "other",
+    "title": "Luis Alejo biography",
+    "publisher": "Vote Smart",
+    "url": "https://justfacts.votesmart.org/candidate/biography/112270/",
+    "retrieved": "2026-11-07"
   }
 ]

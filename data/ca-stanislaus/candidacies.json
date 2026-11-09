@@ -1,1 +1,180 @@
-[]
+[
+  {
+    "id": "cand-ca-2026-11-03-general-hughson-mayor-geoff-powers",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-hughson-mayor",
+    "person_id": "geoff-powers",
+    "result": "won",
+    "vote_percent": 43.9,
+    "source_ids": [
+      "src-modestofocus-nov-2026",
+      "src-modestofocus-analysis-nov-2026",
+      "src-modbee-small-cities-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-hughson-mayor-sam-rush",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-hughson-mayor",
+    "person_id": "sam-rush",
+    "result": "lost",
+    "vote_percent": 28.9,
+    "source_ids": [
+      "src-modbee-small-cities-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-hughson-mayor-george-carr",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-hughson-mayor",
+    "person_id": "george-carr",
+    "result": "lost",
+    "vote_percent": 27.2,
+    "source_ids": [
+      "src-modestofocus-nov-2026",
+      "src-modbee-small-cities-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-patterson-mayor-gabriela-hernandez",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-patterson-mayor",
+    "person_id": "gabriela-hernandez",
+    "result": "won",
+    "vote_percent": 60.0,
+    "source_ids": [
+      "src-modestofocus-nov-2026",
+      "src-modestofocus-analysis-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-patterson-mayor-michael-s-clauzel",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-patterson-mayor",
+    "person_id": "michael-s-clauzel",
+    "result": "lost",
+    "vote_percent": 40.0,
+    "source_ids": [
+      "src-modestofocus-nov-2026",
+      "src-modestofocus-analysis-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-oakdale-mayor-cherilyn-bairos",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oakdale-mayor",
+    "person_id": "cherilyn-bairos",
+    "result": "won",
+    "votes": 3280,
+    "vote_percent": 100.0,
+    "unopposed": true,
+    "source_ids": [
+      "src-stanvote-results-nov-2026",
+      "src-modbee-small-cities-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-newman-mayor-casey-graham",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-newman-mayor",
+    "person_id": "casey-graham",
+    "result": "pending",
+    "vote_percent": 54.9,
+    "source_ids": [
+      "src-modbee-small-cities-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-newman-mayor-matthew-l-harden",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-newman-mayor",
+    "person_id": "matthew-l-harden",
+    "result": "pending",
+    "vote_percent": 45.1,
+    "source_ids": [
+      "src-modbee-small-cities-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-turlock-mayor-amy-bublak",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-turlock-mayor",
+    "person_id": "amy-bublak",
+    "result": "pending",
+    "votes": 5560,
+    "vote_percent": 48.0,
+    "source_ids": [
+      "src-localturlock-nov-2026",
+      "src-modestofocus-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-turlock-mayor-jim-reape",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-turlock-mayor",
+    "person_id": "jim-reape",
+    "result": "pending",
+    "votes": 4909,
+    "vote_percent": 42.6,
+    "source_ids": [
+      "src-localturlock-nov-2026",
+      "src-modestofocus-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-turlock-mayor-kelley-coelho",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-turlock-mayor",
+    "person_id": "kelley-coelho",
+    "result": "pending",
+    "vote_percent": 9.0,
+    "source_ids": [
+      "src-modestofocus-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-stanislaus-county-supervisor-seat-d4-mani-grewal",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-stanislaus-county-supervisor-seat-d4",
+    "person_id": "mani-grewal",
+    "result": "won",
+    "source_ids": [
+      "src-modestofocus-primary-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-stanislaus-county-supervisor-seat-d4-rally-valenzuela",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-stanislaus-county-supervisor-seat-d4",
+    "person_id": "rally-valenzuela",
+    "result": "lost",
+    "source_ids": [
+      "src-modestofocus-primary-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-stanislaus-county-supervisor-seat-d3-terry-withrow",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-stanislaus-county-supervisor-seat-d3",
+    "person_id": "terry-withrow",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-modestofocus-primary-2026"
+    ],
+    "last_verified": "2026-11-09"
+  }
+]

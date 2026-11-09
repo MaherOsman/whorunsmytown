@@ -181,7 +181,7 @@ const srcs = srcIds.map((id) => getSource(id)).filter(Boolean);
 
   {
     statewide.length > 0 && (
-      <section>
+      <section id="statewide">
         <h2>Statewide propositions</h2>
         <div class="measures">{statewide.map((m) => <MeasureCard measure={m} collapsed level={3} />)}</div>
       </section>
@@ -190,7 +190,7 @@ const srcs = srcIds.map((id) => getSource(id)).filter(Boolean);
 
   {
     local.length > 0 && (
-      <section>
+      <section id="local">
         <h2>Local measures</h2>
         {jurisdictions.map((j) => (
           <div class="jur">

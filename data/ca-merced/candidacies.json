@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "id": "cand-ca-2026-11-03-general-gustine-mayor-patrick-nagy",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-gustine-mayor",
+    "person_id": "patrick-nagy",
+    "result": "won",
+    "votes": 757,
+    "vote_percent": 93.9,
+    "unopposed": true,
+    "source_ids": [
+      "src-ballotbook-merced-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-los-banos-mayor-michael-s-amabile",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-los-banos-mayor",
+    "person_id": "michael-s-amabile",
+    "result": "won",
+    "votes": 5494,
+    "vote_percent": 94.7,
+    "unopposed": true,
+    "source_ids": [
+      "src-ballotbook-merced-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-atwater-mayor-mike-nelson",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-atwater-mayor",
+    "person_id": "mike-nelson",
+    "result": "won",
+    "source_ids": [
+      "src-ddhq-merced-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-livingston-mayor-japjeet-singh-uppal",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-livingston-mayor",
+    "person_id": "japjeet-singh-uppal",
+    "result": "won",
+    "votes": 1561,
+    "vote_percent": 65.9,
+    "source_ids": [
+      "src-ballotbook-merced-nov-2026",
+      "src-ddhq-merced-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-livingston-mayor-jason-e-roth",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-livingston-mayor",
+    "person_id": "jason-e-roth",
+    "result": "lost",
+    "votes": 804,
+    "vote_percent": 34.0,
+    "source_ids": [
+      "src-ballotbook-merced-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  }
+]

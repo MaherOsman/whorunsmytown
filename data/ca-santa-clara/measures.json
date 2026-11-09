@@ -223,11 +223,11 @@
       "src-ca-sos-vig-2026-general",
       "src-ca-sos-qualified-measures-2026"
     ],
-    "last_verified": "2026-11-07",
-    "result": "pending",
-    "yes_percent": 45.99,
+    "last_verified": "2026-11-09",
+    "result": "failed",
+    "yes_percent": 45.59,
     "result_final": false,
-    "result_source_id": "src-multistate-ca-2026"
+    "result_source_id": "src-ap-prop41-2026"
   },
   {
     "id": "ca-2026-prop-42",

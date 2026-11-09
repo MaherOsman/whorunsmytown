@@ -47,11 +47,66 @@
   {
     "id": "christina-fugazi",
     "name": "Christina Fugazi",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A fourth-generation Stocktonian.",
+        "source_ids": [
+          "src-bio4-escholarship-fugazi"
+        ]
+      },
+      "background": {
+        "text": "A science teacher for about 25 years, first at Tokay High School and then at Venture Academy, where she founded Delta VISTA Academy. She has also worked as an assistant principal.",
+        "source_ids": [
+          "src-bio4-fugazi-campaign",
+          "src-bio4-ballotready-fugazi"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on Stockton's Planning Commission from 2007 to 2014 and on the City Council from 2015 to 2022, including as vice mayor. She was elected mayor in 2024 and took office in January 2025.",
+        "source_ids": [
+          "src-bio4-ballotready-fugazi",
+          "src-bio4-stocktonia-council-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Ending the homelessness crisis.",
+          "source_ids": [
+            "src-bio4-fugazi-campaign"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Modernizing and fully staffing the police department.",
+          "source_ids": [
+            "src-bio4-fugazi-campaign"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Balancing environmental protection with economic development.",
+          "source_ids": [
+            "src-bio4-fugazi-campaign"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "dan-arriola",
     "name": "Dan Arriola",
     "last_verified": "2026-11-07"
+  },
+  {
+    "id": "minnie-diallo",
+    "name": "Minnie \"Cotton\" Diallo",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "jacob-naven",
+    "name": "Jacob Naven",
+    "last_verified": "2026-11-09"
   }
 ]

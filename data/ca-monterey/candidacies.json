@@ -1,1 +1,248 @@
-[]
+[
+  {
+    "id": "cand-ca-2026-11-03-general-monterey-mayor-tyller-williamson",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-monterey-mayor",
+    "person_id": "tyller-williamson",
+    "result": "won",
+    "votes": 5062,
+    "vote_percent": 72.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-monterey-mayor-vince-malfitano",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-monterey-mayor",
+    "person_id": "vince-malfitano",
+    "result": "lost",
+    "votes": 1964,
+    "vote_percent": 28.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-pacific-grove-mayor-nick-smith",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-pacific-grove-mayor",
+    "person_id": "nick-smith",
+    "result": "won",
+    "votes": 2990,
+    "vote_percent": 57.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026",
+      "src-mcnow-pg-mayor-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-pacific-grove-mayor-luke-coletti",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-pacific-grove-mayor",
+    "person_id": "luke-coletti",
+    "result": "lost",
+    "votes": 2287,
+    "vote_percent": 43.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026",
+      "src-mcnow-pg-mayor-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-salinas-mayor-dennis-donohue",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-salinas-mayor",
+    "person_id": "dennis-donohue",
+    "result": "won",
+    "votes": 11760,
+    "vote_percent": 62.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-salinas-mayor-peter-szalai",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-salinas-mayor",
+    "person_id": "peter-szalai",
+    "result": "lost",
+    "votes": 4004,
+    "vote_percent": 21.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-salinas-mayor-daniel-munoz",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-salinas-mayor",
+    "person_id": "daniel-munoz",
+    "result": "lost",
+    "votes": 2347,
+    "vote_percent": 12.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-salinas-mayor-hezekiah-gonzalez",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-salinas-mayor",
+    "person_id": "hezekiah-gonzalez",
+    "result": "lost",
+    "votes": 878,
+    "vote_percent": 5.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-seaside-mayor-ian-oglesby",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-seaside-mayor",
+    "person_id": "ian-oglesby",
+    "result": "won",
+    "vote_percent": 58.5,
+    "source_ids": [
+      "src-mcnow-seaside-mayor-2026",
+      "src-usmayors-results-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-seaside-mayor-alex-miller",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-seaside-mayor",
+    "person_id": "alex-miller",
+    "result": "lost",
+    "vote_percent": 41.5,
+    "source_ids": [
+      "src-mcnow-seaside-mayor-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-carmel-by-the-sea-mayor-hans-buder",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-carmel-by-the-sea-mayor",
+    "person_id": "hans-buder",
+    "result": "won",
+    "votes": 1043,
+    "vote_percent": 82.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-carmel-by-the-sea-mayor-david-boland",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-carmel-by-the-sea-mayor",
+    "person_id": "david-boland",
+    "result": "lost",
+    "votes": 228,
+    "vote_percent": 18.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-marina-mayor-mike-moeller",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-marina-mayor",
+    "person_id": "mike-moeller",
+    "result": "pending",
+    "votes": 2098,
+    "vote_percent": 46.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026",
+      "src-mcnow-results-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-marina-mayor-liesbeth-visscher",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-marina-mayor",
+    "person_id": "liesbeth-visscher",
+    "result": "pending",
+    "votes": 1663,
+    "vote_percent": 37.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026",
+      "src-mcnow-results-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-marina-mayor-ana-luz-acevedo-cabrera",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-marina-mayor",
+    "person_id": "ana-luz-acevedo-cabrera",
+    "result": "pending",
+    "votes": 785,
+    "vote_percent": 17.0,
+    "source_ids": [
+      "src-ktvu-monterey-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-del-rey-oaks-mayor-scott-donaldson",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-del-rey-oaks-mayor",
+    "person_id": "scott-donaldson",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-voteorelse-monterey-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-greenfield-mayor-robert-white",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-greenfield-mayor",
+    "person_id": "robert-white",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-voteorelse-monterey-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-sand-city-mayor-mary-ann-carbone",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-sand-city-mayor",
+    "person_id": "mary-ann-carbone",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-voteorelse-monterey-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-monterey-county-supervisor-seat-d3-chris-lopez",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-monterey-county-supervisor-seat-d3",
+    "person_id": "chris-lopez",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-lnm-monterey-primary-2026"
+    ],
+    "last_verified": "2026-11-09"
+  }
+]

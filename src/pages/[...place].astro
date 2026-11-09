@@ -12,6 +12,7 @@ import {
   places, placeSlug, placeUrl, ancestry, childPlaces, bodiesOfPlace, getBody, getSource, governance,
   placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, measuresForPlace, localMeasuresFor, getElection, type Place,
   colorOf, countyOf, formatMonthDay,
+  propositionsUrl,
 } from "../lib/data";
 
 export function getStaticPaths() {
@@ -206,7 +207,7 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
         </h2>
         <p class="muted">
           Only {place.name} voters decide {currentMeasures.length === 1 ? "this measure" : "these measures"}. Summaries follow the
-          county's impartial analysis. <a href="/propositions/">Statewide propositions and other local measures</a>
+          county's impartial analysis. <a href={propositionsUrl}>Statewide propositions and other local measures</a>
         </p>
         <div class="measure-list">{currentMeasures.map((m) => <MeasureCard measure={m} level={3} />)}</div>
       </section>
@@ -218,7 +219,7 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
       <section>
         <h2>Local measures on the {formatDate(upcoming.date)} ballot</h2>
         <p>
-          Voters in {place.name} decide <a href="/propositions/#cities">{countyMeasureCount} local measures</a> for cities,
+          Voters in {place.name} decide <a href={`${propositionsUrl}#local`}>{countyMeasureCount} local measures</a> for cities,
           school districts and special districts, on top of the statewide propositions. Which ones you see depends on where
           you live.
         </p>

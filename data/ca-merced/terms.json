@@ -93,12 +93,88 @@
     "seat_id": "ca-livingston-mayor",
     "start_date": "2024-12-17",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-08",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-gvwire-moran-2024"
     ],
     "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-merced-mayor-2024-matthew-serratto",
+    "person_id": "matthew-serratto",
+    "seat_id": "ca-merced-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-gvwire-merced-mayor-2024",
+      "src-mercedfocus-serratto-2024",
+      "src-gray-mayors-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "term-ca-gustine-mayor-2024-patrick-nagy",
+    "person_id": "patrick-nagy",
+    "seat_id": "ca-gustine-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-gray-mayors-2026",
+      "src-ballotbook-merced-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "term-ca-los-banos-mayor-2024-michael-s-amabile",
+    "person_id": "michael-s-amabile",
+    "seat_id": "ca-los-banos-mayor",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-gray-mayors-2026",
+      "src-ballotbook-merced-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "term-ca-atwater-mayor-2022-mike-nelson",
+    "person_id": "mike-nelson",
+    "seat_id": "ca-atwater-mayor",
+    "start_date": "2022-12-12",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ddhq-merced-nov-2026",
+      "src-merced-offices-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "term-ca-livingston-mayor-2026-japjeet-singh-uppal",
+    "person_id": "japjeet-singh-uppal",
+    "seat_id": "ca-livingston-mayor",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-ballotbook-merced-nov-2026",
+      "src-ddhq-merced-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
   }
 ]

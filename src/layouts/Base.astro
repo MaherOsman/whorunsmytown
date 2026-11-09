@@ -100,7 +100,6 @@ const showElection = election && daysAway <= 75;
           <li><a href="/"><strong>Find your officials</strong><span>Enter your ZIP code or city</span></a></li>
           <li><a href="/map/"><strong>Map</strong><span>Explore every county and city</span></a></li>
           {election && <li><a href={`/elections/${election.id}/`}><strong>The {formatMonthDay(election.date)} election</strong><span>Races and what's on the ballot</span></a></li>}
-          <li><a href="/propositions/"><strong>Ballot measures</strong><span>State and local measures, explained</span></a></li>
           <li><a href="/elections/"><strong>Past elections</strong><span>Results from earlier elections</span></a></li>
         </ul>
         <div class="menu-links">
@@ -128,7 +127,6 @@ const showElection = election && daysAway <= 75;
         <nav class="footer-links" aria-label="More">
           <a href="/">Find your officials</a>
           <a href="/map/">Map</a>
-          <a href="/propositions/">Ballot measures</a>
           <a href="/elections/">Election archive</a>
           <a href={FEEDBACK} data-feedback>Send feedback</a>
         </nav>

@@ -2,27 +2,220 @@
   {
     "id": "phil-serna",
     "name": "Phil Serna",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Sacramento's Curtis Park neighborhood, the son of Joe Serna Jr., the city's first Latino mayor.",
+        "source_ids": [
+          "src-bio4-sac-serna",
+          "src-bio4-csac-serna"
+        ]
+      },
+      "background": {
+        "text": "Holds a master's degree in city and regional planning from Cal Poly.",
+        "source_ids": [
+          "src-bio4-calpoly-serna"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected supervisor in 2010 and re-elected three times. He chose not to run in 2026, so his term ends in January 2027.",
+        "source_ids": [
+          "src-bio4-sac-serna",
+          "src-bio4-abridged-serna"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Latino Caucus of California Counties",
+          "source_ids": [
+            "src-bio4-csac-serna"
+          ],
+          "role": "Founding member"
+        }
+      ]
+    }
   },
   {
     "id": "patrick-kennedy",
     "name": "Patrick Kennedy",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A fourth-generation Sacramentan who grew up in the district he now represents. His family relied on public assistance when he was a child.",
+        "source_ids": [
+          "src-bio4-sac-kennedy",
+          "src-bio4-sac-kennedy-2015"
+        ]
+      },
+      "background": {
+        "text": "Earned a government degree from Sacramento State and went to law school at night, graduating from Lincoln Law School in 2001. He has practiced construction law.",
+        "source_ids": [
+          "src-bio4-sac-kennedy",
+          "src-bio4-sac-kennedy-2015"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Sacramento City Planning Commission from 1993 to 2004 and the Sacramento City Unified school board from 2008 to 2014. He was elected supervisor in 2014 and won a fourth term in June 2026.",
+        "source_ids": [
+          "src-bio4-sac-kennedy",
+          "src-bio4-capradio-kennedy-2026",
+          "src-sac-results-jun-2026"
+        ]
+      },
+      "notable_actions": [
+        {
+          "summary": "On the school board, started a task force that brought healthier, locally sourced meals to students.",
+          "source_ids": [
+            "src-bio4-sac-kennedy"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "rich-desmond",
     "name": "Rich Desmond",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "A fifth-generation Sacramento County resident who grew up in Carmichael.",
+        "source_ids": [
+          "src-bio4-sac-desmond"
+        ]
+      },
+      "background": {
+        "text": "Spent 24 years with the California Highway Patrol, rising to chief, and oversaw its legislative affairs. He is also an attorney.",
+        "source_ids": [
+          "src-bio4-sac-desmond",
+          "src-bio4-sac-desmond-old"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected supervisor in 2020 and re-elected in 2024. He chaired the board in 2023.",
+        "source_ids": [
+          "src-bio4-sac-desmond",
+          "src-bio4-sac-desmond-old"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Solving homelessness.",
+          "source_ids": [
+            "src-bio4-sac-desmond-old"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Economic development.",
+          "source_ids": [
+            "src-bio4-sac-desmond-old"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Investing in infrastructure and county services.",
+          "source_ids": [
+            "src-bio4-sac-desmond-old"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Aerospace Museum of California",
+          "source_ids": [
+            "src-bio4-sac-desmond"
+          ],
+          "role": "Volunteer board member"
+        }
+      ]
+    }
   },
   {
     "id": "rosario-rodriguez",
     "name": "Rosario Rodriguez",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "The daughter of an immigrant. She lives in Folsom.",
+        "source_ids": [
+          "src-bio4-chm-rodriguez"
+        ]
+      },
+      "background": {
+        "text": "A business owner who runs Sutter Street Taqueria in Folsom.",
+        "source_ids": [
+          "src-bio4-capradio-rodriguez"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served three years on Folsom's Historic District Commission, then was elected to the City Council in 2020 and served as mayor. She won the District 4 supervisor seat outright in March 2024 and took office in January 2025.",
+        "source_ids": [
+          "src-bio4-sac-rodriguez",
+          "src-bio4-chm-rodriguez",
+          "src-bio4-sac-rodriguez-sworn"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Reducing homelessness.",
+          "source_ids": [
+            "src-bio4-sac-rodriguez-sworn"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio4-sac-rodriguez-sworn"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Fixing county roads.",
+          "source_ids": [
+            "src-bio4-sac-rodriguez-sworn"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "pat-hume",
     "name": "Pat Hume",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Elk Grove, where his family has lived since the 1940s.",
+        "source_ids": [
+          "src-bio4-egrsf-hume"
+        ]
+      },
+      "background": {
+        "text": "Came home after college to help run the family business.",
+        "source_ids": [
+          "src-bio4-sac-hume"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on Elk Grove's first Planning Commission from 2000 and on the City Council from 2006 to 2022. He narrowly won the District 5 supervisor seat in 2022 and was re-elected without opposition in June 2026.",
+        "source_ids": [
+          "src-bio4-sac-hume",
+          "src-bio4-capradio-hume",
+          "src-sac-results-jun-2026"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Elk Grove Regional Scholarship Foundation",
+          "source_ids": [
+            "src-bio4-egrsf-hume"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
   },
   {
     "id": "david-villanueva",
@@ -37,7 +230,31 @@
   {
     "id": "bobbie-singh-allen",
     "name": "Bobbie Singh-Allen",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Came to the U.S. from India with her parents as a young child. The family settled first in Lodi and then Turlock, where she grew up. She has lived in Elk Grove for about three decades.",
+        "source_ids": [
+          "src-bio4-sacbee-singh-allen",
+          "src-bio4-capradio-singh-allen"
+        ]
+      },
+      "background": {
+        "text": "Has worked in government relations and public affairs, including land use, affordable housing and real estate.",
+        "source_ids": [
+          "src-bio4-elkgrove-mayor"
+        ]
+      },
+      "path_to_office": {
+        "text": "Joined the Elk Grove Unified School District board in 2012 and served as its president. She was elected mayor in 2020, the first directly elected Sikh woman mayor in the country, and was re-elected in 2022 and 2024.",
+        "source_ids": [
+          "src-bio4-elkgrove-mayor",
+          "src-bio4-capradio-singh-allen",
+          "src-bio4-gsac-singh-allen",
+          "src-bio4-bsa-singh-allen"
+        ]
+      }
+    }
   },
   {
     "id": "justin-raithel",
@@ -52,6 +269,89 @@
   {
     "id": "kevin-mccarty",
     "name": "Kevin McCarty",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Sacramento, where his mother raised four children on her own, and went to local public schools.",
+        "source_ids": [
+          "src-bio4-mccarty-issues",
+          "src-bio4-daybook-mccarty"
+        ]
+      },
+      "background": {
+        "text": "Attended American River College, earned a political science degree from CSU Long Beach and a master's in public policy from Sacramento State.",
+        "source_ids": [
+          "src-bio4-daybook-mccarty"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Sacramento Housing and Redevelopment Commission, then on the City Council from 2004 to 2014. He spent ten years in the State Assembly before being elected mayor in 2024. He took office in December 2024.",
+        "source_ids": [
+          "src-bio4-sac-mccarty",
+          "src-bio4-wiki-mccarty",
+          "src-bio4-capradio-mccarty"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "More housing and a clear plan for homelessness, including more temporary shelter.",
+          "source_ids": [
+            "src-bio4-capradio-mccarty",
+            "src-bio4-mccarty-issues"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Keeping police fully staffed and cracking down on retail theft.",
+          "source_ids": [
+            "src-bio4-mccarty-issues"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "After-school programs, youth sports and early education.",
+          "source_ids": [
+            "src-bio4-mccarty-issues"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Protecting the American River Parkway and expanding bike lanes and transit.",
+          "source_ids": [
+            "src-bio4-capradio-mccarty",
+            "src-bio4-mccarty-issues"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "As an Assembly member, wrote laws including the Universal Preschool Act and the American River Parkway Conservancy Act.",
+          "source_ids": [
+            "src-bio4-sac-mccarty"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "flojaune-cofer",
+    "name": "Flojaune Cofer",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "eric-guerra",
+    "name": "Eric Guerra",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "ronnie-bell",
+    "name": "Ronnie Bell",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "brian-lajda",
+    "name": "Brian Lajda",
+    "last_verified": "2026-11-09"
   }
 ]

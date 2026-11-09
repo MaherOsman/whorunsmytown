@@ -2,7 +2,76 @@
   {
     "id": "luis-alejo",
     "name": "Luis Alejo",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Watsonville. His parents and grandparents were migrant farmworkers.",
+        "source_ids": [
+          "src-bio4-votesmart-alejo",
+          "src-bio4-ucdavis-alejo"
+        ]
+      },
+      "background": {
+        "text": "A UC Davis law graduate who worked as an alternative education teacher, a staff attorney for California Rural Legal Assistance, and a staff attorney for the Monterey County Superior Court.",
+        "source_ids": [
+          "src-bio4-ucdavis-alejo",
+          "src-bio4-ballotpedia-alejo"
+        ]
+      },
+      "path_to_office": {
+        "text": "Was mayor of Watsonville from 2009 to 2010 and served in the State Assembly from 2010 to 2016. He was elected Monterey County supervisor in 2016.",
+        "source_ids": [
+          "src-bio4-votesmart-alejo",
+          "src-bio4-ballotpedia-alejo"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "other",
+          "summary": "Immigrant and civil rights.",
+          "source_ids": [
+            "src-bio4-montco-alejo"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Housing and help for people experiencing homelessness.",
+          "source_ids": [
+            "src-bio4-montco-alejo"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Broadband and clean drinking water.",
+          "source_ids": [
+            "src-bio4-montco-alejo"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Economic development.",
+          "source_ids": [
+            "src-bio4-montco-alejo"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Transportation Agency of Monterey County",
+          "source_ids": [
+            "src-bio4-montco-alejo"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "Monterey-Salinas Transit",
+          "source_ids": [
+            "src-bio4-montco-alejo"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
   },
   {
     "id": "glenn-church",
@@ -72,7 +141,61 @@
   {
     "id": "dennis-donohue",
     "name": "Dennis Donohue",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Salinas. His father, Jim Donohue, ran the city's parks and recreation department for nearly 30 years.",
+        "source_ids": [
+          "src-bio4-kion-donohue"
+        ]
+      },
+      "background": {
+        "text": "A longtime agriculture executive who led Royal Rose, a radicchio grower, and served on the board of the Grower-Shipper Association of Central California.",
+        "source_ids": [
+          "src-bio4-produce-donohue",
+          "src-bio4-kion-donohue"
+        ]
+      },
+      "path_to_office": {
+        "text": "Was mayor from 2006 to 2012, ran for county supervisor in 2016, and returned as mayor in 2024. He led his November 2026 re-election race by a wide margin.",
+        "source_ids": [
+          "src-bio4-mcnow-donohue-2024",
+          "src-bio4-lnm-donohue-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Growing economic opportunity and protecting the city's revenue.",
+          "source_ids": [
+            "src-bio4-chamber-donohue",
+            "src-bio4-mcnow-donohue-2024"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Public safety.",
+          "source_ids": [
+            "src-bio4-chamber-donohue"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Infrastructure.",
+          "source_ids": [
+            "src-bio4-chamber-donohue"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Better customer service at City Hall and a review of the city charter.",
+          "source_ids": [
+            "src-bio4-chamber-donohue",
+            "src-bio4-mcnow-donohue-2024"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "mary-ann-carbone",
@@ -88,5 +211,60 @@
     "id": "anna-m-velazquez",
     "name": "Anna M. Velazquez",
     "last_verified": "2026-11-07"
+  },
+  {
+    "id": "vince-malfitano",
+    "name": "Vince Malfitano",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "luke-coletti",
+    "name": "Luke Coletti",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "peter-szalai",
+    "name": "Peter Szalai",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "daniel-munoz",
+    "name": "Daniel Munoz",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "hezekiah-gonzalez",
+    "name": "Hezekiah Gonzalez",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "alex-miller",
+    "name": "Alex Miller",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "hans-buder",
+    "name": "Hans Buder",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "david-boland",
+    "name": "David Boland",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "mike-moeller",
+    "name": "Mike Moeller",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "liesbeth-visscher",
+    "name": "Liesbeth Visscher",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "ana-luz-acevedo-cabrera",
+    "name": "Ana Luz Acevedo-Cabrera",
+    "last_verified": "2026-11-09"
   }
 ]

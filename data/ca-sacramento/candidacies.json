@@ -1,1 +1,83 @@
-[]
+[
+  {
+    "id": "cand-ca-2026-11-03-general-sacramento-county-supervisor-seat-d1-flojaune-cofer",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d1",
+    "person_id": "flojaune-cofer",
+    "result": "pending",
+    "votes": 32350,
+    "vote_percent": 54.53,
+    "source_ids": [
+      "src-sac-results-nov-2026",
+      "src-abridged-sac-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-sacramento-county-supervisor-seat-d1-eric-guerra",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d1",
+    "person_id": "eric-guerra",
+    "result": "pending",
+    "votes": 26975,
+    "vote_percent": 45.47,
+    "source_ids": [
+      "src-sac-results-nov-2026",
+      "src-abridged-sac-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sacramento-county-supervisor-seat-d2-patrick-kennedy",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d2",
+    "person_id": "patrick-kennedy",
+    "result": "won",
+    "votes": 31866,
+    "vote_percent": 63.92,
+    "source_ids": [
+      "src-sac-results-jun-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sacramento-county-supervisor-seat-d2-ronnie-bell",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d2",
+    "person_id": "ronnie-bell",
+    "result": "lost",
+    "votes": 9749,
+    "vote_percent": 19.56,
+    "source_ids": [
+      "src-sac-results-jun-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sacramento-county-supervisor-seat-d2-brian-lajda",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d2",
+    "person_id": "brian-lajda",
+    "result": "lost",
+    "votes": 8239,
+    "vote_percent": 16.53,
+    "source_ids": [
+      "src-sac-results-jun-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-sacramento-county-supervisor-seat-d5-pat-hume",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d5",
+    "person_id": "pat-hume",
+    "result": "won",
+    "votes": 54835,
+    "vote_percent": 100.0,
+    "unopposed": true,
+    "source_ids": [
+      "src-sac-results-jun-2026"
+    ],
+    "last_verified": "2026-11-09"
+  }
+]

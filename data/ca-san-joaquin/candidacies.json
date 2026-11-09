@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "id": "cand-ca-2026-11-03-general-lathrop-mayor-paul-akinjo",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-lathrop-mayor",
+    "person_id": "paul-akinjo",
+    "result": "won",
+    "votes": 3059,
+    "vote_percent": 60.1,
+    "source_ids": [
+      "src-ballotbook-sj-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-lathrop-mayor-minnie-diallo",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-lathrop-mayor",
+    "person_id": "minnie-diallo",
+    "result": "lost",
+    "votes": 2033,
+    "vote_percent": 39.9,
+    "source_ids": [
+      "src-ballotbook-sj-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-manteca-mayor-jacob-naven",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-manteca-mayor",
+    "person_id": "jacob-naven",
+    "result": "pending",
+    "votes": 8560,
+    "vote_percent": 52.7,
+    "source_ids": [
+      "src-ballotbook-sj-nov-2026",
+      "src-manteca-results-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-manteca-mayor-gary-singh-san-joaquin",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-manteca-mayor",
+    "person_id": "gary-singh-san-joaquin",
+    "result": "pending",
+    "votes": 7684,
+    "vote_percent": 47.3,
+    "source_ids": [
+      "src-ballotbook-sj-nov-2026",
+      "src-manteca-results-2026"
+    ],
+    "last_verified": "2026-11-09"
+  }
+]

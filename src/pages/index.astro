@@ -52,7 +52,7 @@ const election = state && nextElection(state);
     <nav class="home-more wrap" aria-label="More ways to explore" data-home-more>
       <a href="/map/">Explore the map</a>
       {election && <a href={`/elections/${election.id}/`}>The {formatMonthDay(election.date)} election</a>}
-      <a href="/propositions/">Ballot measures</a>
+      <a href="/elections/">Past elections</a>
     </nav>
   </main>
 </Base>

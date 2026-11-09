@@ -75,5 +75,53 @@
     "partisan": false,
     "term_years": 2,
     "last_verified": "2026-11-07"
+  },
+  {
+    "id": "ca-merced-mayor",
+    "body_id": "ca-merced-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "ca-gustine-mayor",
+    "body_id": "ca-gustine-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 2,
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "ca-los-banos-mayor",
+    "body_id": "ca-los-banos-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 2,
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "ca-atwater-mayor",
+    "body_id": "ca-atwater-city-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-09"
   }
 ]

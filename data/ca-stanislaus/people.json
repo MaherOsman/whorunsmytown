@@ -42,7 +42,40 @@
   {
     "id": "sue-zwahlen",
     "name": "Sue Zwahlen",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Modesto. She raised six children who all went through Modesto City Schools.",
+        "source_ids": [
+          "src-bio4-signal-zwahlen",
+          "src-bio4-ballotpedia-zwahlen"
+        ]
+      },
+      "background": {
+        "text": "Earned a nursing degree from Samuel Merritt in Oakland and worked as a registered nurse for close to 40 years, much of it in the emergency room.",
+        "source_ids": [
+          "src-bio4-signal-zwahlen",
+          "src-bio4-ballotpedia-zwahlen",
+          "src-bio4-modbee-zwahlen-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Modesto City Schools board from 2009 to 2017, including as board president. She was elected mayor in 2021 and re-elected in 2024.",
+        "source_ids": [
+          "src-bio4-signal-zwahlen",
+          "src-bio4-ballotpedia-zwahlen",
+          "src-bio4-modbee-zwahlen-2024"
+        ]
+      },
+      "notable_actions": [
+        {
+          "summary": "As school board president, helped raise graduation rates and lower suspension rates.",
+          "source_ids": [
+            "src-bio4-signal-zwahlen"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "casey-graham",
@@ -73,5 +106,40 @@
     "id": "charlie-goeken",
     "name": "Charlie Goeken",
     "last_verified": "2026-11-07"
+  },
+  {
+    "id": "geoff-powers",
+    "name": "Geoff Powers",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "sam-rush",
+    "name": "Sam Rush",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "gabriela-hernandez",
+    "name": "Gabriela Hernandez",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "matthew-l-harden",
+    "name": "Matthew L. Harden",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "jim-reape",
+    "name": "Jim Reape",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "kelley-coelho",
+    "name": "Kelley Coelho",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "rally-valenzuela",
+    "name": "Rally Valenzuela",
+    "last_verified": "2026-11-09"
   }
 ]

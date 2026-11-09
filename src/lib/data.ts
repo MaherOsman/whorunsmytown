@@ -405,7 +405,13 @@ export const originLabel: Record<string, string> = {
   petition: "Placed on the ballot by voter petition signatures",
   "local-body": "Placed on the ballot by the local governing body",
 };
-export const propositionsUrl = "/propositions/";
+// Where ballot measures live: the page for the next statewide election that has some on record,
+// or, between elections, the most recent one. (The old /propositions/ page now redirects there.)
+const measureElections = elections
+  .filter((e) => e.place_id === "ca" && (measuresFor(e.id).length > 0 || localMeasuresFor(e.id).length > 0))
+  .sort((a, b) => a.date.localeCompare(b.date));
+const measureElection = measureElections.find((e) => e.date >= today) ?? measureElections[measureElections.length - 1];
+export const propositionsUrl = measureElection ? `/elections/${measureElection.id}/` : "/elections/";
 
 export const candidaciesFor = (seatId: Id, electionId?: Id) =>
   candidacies

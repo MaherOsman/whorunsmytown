@@ -46,5 +46,237 @@
     "publisher": "City of Rancho Cordova",
     "url": "https://www.cityofranchocordova.org/departments/city-council/garrett-gatewood",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-sac-results-nov-2026",
+    "kind": "election-results",
+    "title": "Election results, November 3, 2026 (semi-final)",
+    "publisher": "Sacramento County Voter Registration and Elections",
+    "url": "https://eresults.saccounty.net/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-abridged-sac-nov-2026",
+    "kind": "news",
+    "title": "Who's winning now? The latest election results for Sacramento",
+    "publisher": "Abridged",
+    "url": "https://www.abridged.org/news/key-election-results-sacramento-california/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-sac-results-jun-2026",
+    "kind": "election-results",
+    "title": "June 2, 2026 election results",
+    "publisher": "Sacramento County",
+    "url": "https://results.saccounty.gov/results/public/sacramento-county-ca/elections/68",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-bio4-abridged-serna",
+    "kind": "news",
+    "title": "Serna won't seek fifth term on Sacramento County Board of Supervisors",
+    "publisher": "Abridged",
+    "url": "https://www.abridged.org/?p=3692",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-calpoly-serna",
+    "kind": "other",
+    "title": "2018 Honoree: Phil Serna",
+    "publisher": "Cal Poly College of Architecture and Environmental Design",
+    "url": "https://caed.calpoly.edu/phil-serna",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-capradio-hume",
+    "kind": "news",
+    "title": "Interview: New Sacramento County Supervisor Pat Hume",
+    "publisher": "CapRadio",
+    "url": "https://capradio.org/articles/2023/02/07/interview-new-sacramento-county-supervisor-pat-hume-on-storm-flooding-his-predecessor-and-transportation",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-capradio-kennedy-2026",
+    "kind": "news",
+    "title": "Sacramento County District 2 race",
+    "publisher": "CapRadio",
+    "url": "https://www.capradio.org/216279",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-capradio-mccarty",
+    "kind": "news",
+    "title": "Sacramento mayoral candidate profile: Assembly member Kevin McCarty",
+    "publisher": "CapRadio",
+    "url": "https://capradio.org/articles/2024/02/27/sacramento-mayoral-candidate-profile-assembly-member-kevin-mccarty",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-capradio-rodriguez",
+    "kind": "news",
+    "title": "Best Of: Sacramento County Supervisor Rosario Rodriguez",
+    "publisher": "CapRadio",
+    "url": "https://www.capradio.org/news/insight/2025/02/20/best-of-rep-ami-bera-sacramento-county-supervisor-rosario-rodriguez-musician-dave-nachmanoff/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-capradio-singh-allen",
+    "kind": "news",
+    "title": "Bobbie Singh-Allen becomes Elk Grove's next mayor",
+    "publisher": "CapRadio",
+    "url": "https://www.capradio.org/articles/2020/11/11/bobbie-singh-allen-becomes-elk-groves-next-mayor-and-first-punjabi-american-to-hold-the-office/",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-chm-rodriguez",
+    "kind": "news",
+    "title": "Chamber hosts Supervisor Rosario Rodriguez",
+    "publisher": "Citrus Heights Messenger",
+    "url": "https://www.citrusheightsmessenger.com/2024/12/24/517781/chamber-hosts-supervisor-rosario-rodriguez",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-csac-serna",
+    "kind": "other",
+    "title": "Profiles in Leadership: Supervisor Phil Serna",
+    "publisher": "California State Association of Counties",
+    "url": "https://counties.org/post/profiles-leadership-37",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-daybook-mccarty",
+    "kind": "other",
+    "title": "Assembly District 7: Kevin McCarty biography",
+    "publisher": "Capitol Daybook",
+    "url": "https://www.capitoldaybook.com/assembly-district-7.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-egrsf-hume",
+    "kind": "other",
+    "title": "Board of Directors",
+    "publisher": "Elk Grove Regional Scholarship Foundation",
+    "url": "https://elkgroversf.org/About-Us/Board-of-Directors/index.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-elkgrove-mayor",
+    "kind": "official-website",
+    "title": "Mayor Bobbie Singh-Allen",
+    "publisher": "City of Elk Grove",
+    "url": "https://elkgrovecity.org/council-member-appointments/mayor",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-gsac-singh-allen",
+    "kind": "other",
+    "title": "Bobbie Singh-Allen",
+    "publisher": "Greater Sacramento Economic Council",
+    "url": "https://greatersacramento.com/?p=142828",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-mccarty-issues",
+    "kind": "campaign-site",
+    "title": "Kevin McCarty on the issues",
+    "publisher": "McCarty for Mayor",
+    "url": "https://mccartyformayor.com/?p=992",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sac-desmond",
+    "kind": "official-website",
+    "title": "Rich Desmond, Sacramento County Supervisor, District 3",
+    "publisher": "Sacramento County",
+    "url": "https://www.bos.saccounty.gov/content/bos/us/en/district-3/biography.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sac-desmond-old",
+    "kind": "official-website",
+    "title": "About Supervisor Rich Desmond",
+    "publisher": "Sacramento County",
+    "url": "https://bos.saccounty.gov/District3/Pages/Biography.aspx",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sac-hume",
+    "kind": "official-website",
+    "title": "About Supervisor Pat Hume",
+    "publisher": "Sacramento County",
+    "url": "https://www.bos.saccounty.gov/us/en/district-5/biography.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sac-kennedy",
+    "kind": "official-website",
+    "title": "About Supervisor Patrick Kennedy",
+    "publisher": "Sacramento County",
+    "url": "https://www.bos.saccounty.gov/content/bos/us/en/district-2/biography.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sac-kennedy-2015",
+    "kind": "official-website",
+    "title": "New supervisor joins the board",
+    "publisher": "Sacramento County",
+    "url": "https://www.saccounty.gov/news/latest-news/Pages/Archive/New-Supervisor-Joins-the-Board.aspx",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sac-mccarty",
+    "kind": "official-website",
+    "title": "Biography of Mayor McCarty",
+    "publisher": "City of Sacramento",
+    "url": "https://cityofsacramento.gov/mayor-council/mayor/biography-of-mayor-mccarty",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sac-rodriguez",
+    "kind": "official-website",
+    "title": "Rosario Rodriguez biography",
+    "publisher": "Sacramento County",
+    "url": "https://www.bos.saccounty.gov/content/bos/us/en/district-4/biography.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sac-rodriguez-sworn",
+    "kind": "official-website",
+    "title": "Rosario Rodriguez sworn in as Sacramento County Supervisor",
+    "publisher": "Sacramento County",
+    "url": "https://bos.saccounty.gov/District4/news/Pages/Rosario-Rodriguez-Swearing-In.aspx",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sac-serna",
+    "kind": "official-website",
+    "title": "About Phil Serna",
+    "publisher": "Sacramento County",
+    "url": "https://www.bos.saccounty.gov/content/bos/us/en/district-1/about-phil-serna.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-sacbee-singh-allen",
+    "kind": "news",
+    "title": "Singh-Allen won a bitter race for Elk Grove mayor",
+    "publisher": "Sacramento Bee via Yahoo News",
+    "url": "https://news.yahoo.com/singh-allen-won-bitter-race-130000660.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-wiki-mccarty",
+    "kind": "other",
+    "title": "Kevin McCarty",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kevin_McCarty",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-bsa-singh-allen",
+    "kind": "other",
+    "title": "About Bobbie Singh-Allen",
+    "publisher": "BSA Strategies",
+    "url": "https://bsa-strategies.pages.dev/",
+    "retrieved": "2026-11-09"
   }
 ]

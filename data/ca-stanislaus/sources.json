@@ -30,5 +30,77 @@
     "publisher": "Stanislaus County",
     "url": "https://www.stancounty.com/news-room/bios/chief-executive-officer.shtm",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-modestofocus-nov-2026",
+    "kind": "news",
+    "title": "Election results: incumbents fare well, mostly, in Modesto and Stanislaus County",
+    "publisher": "The Modesto Focus",
+    "url": "https://themodestofocus.org/early-election-results-incumbents-fare-well-mostly-in-modesto-and-stanislaus-county-races-early-returns-indicate/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-modestofocus-analysis-nov-2026",
+    "kind": "news",
+    "title": "Modesto- and Stanislaus-area takeaways from November midterm elections",
+    "publisher": "The Modesto Focus",
+    "url": "https://themodestofocus.org/analysis-modesto-and-stanislaus-area-takeaways-from-november-midterm-elections/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-stanvote-results-nov-2026",
+    "kind": "election-results",
+    "title": "Cumulative results report, November 3, 2026 (unofficial)",
+    "publisher": "Stanislaus County Registrar of Voters",
+    "url": "https://www.stanvote.gov/past-results/results.HTM",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-modbee-small-cities-nov-2026",
+    "kind": "news",
+    "title": "Where council and mayoral races stand in Stanislaus County's smaller cities",
+    "publisher": "Modesto Bee via Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/where-council-mayoral-races-stand-230222389.html",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-localturlock-nov-2026",
+    "kind": "news",
+    "title": "Turlock election results: Amy Bublak leads by 651 votes",
+    "publisher": "Local Turlock",
+    "url": "https://www.localturlock.com/turlock-election-results-november-2026/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-modestofocus-primary-2026",
+    "kind": "news",
+    "title": "Latest primary vote counts for races affecting Stanislaus County",
+    "publisher": "The Modesto Focus",
+    "url": "https://themodestofocus.org/election-2026-latest-primary-vote-counts-for-races-affecting-stanislaus-county/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-bio4-ballotpedia-zwahlen",
+    "kind": "other",
+    "title": "Sue Zwahlen",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Sue_Zwahlen",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-modbee-zwahlen-2024",
+    "kind": "news",
+    "title": "Modesto Mayor Zwahlen has huge lead in early returns as she seeks second term",
+    "publisher": "Modesto Bee via Yahoo News",
+    "url": "https://www.yahoo.com/news/modesto-mayor-zwahlen-huge-lead-055228369.html",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-signal-zwahlen",
+    "kind": "news",
+    "title": "Sue Zwahlen profile",
+    "publisher": "The Signal (CSU Stanislaus)",
+    "url": "https://csusignal.com/?p=9527",
+    "retrieved": "2026-11-07"
   }
 ]

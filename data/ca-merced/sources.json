@@ -30,5 +30,53 @@
     "publisher": "GV Wire",
     "url": "https://gvwire.com/2024/12/26/livingston-mayor-jose-moran-on-winning-his-race-by-nine-votes-and-plans-for-the-city",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-ballotbook-merced-nov-2026",
+    "kind": "election-results",
+    "title": "Merced County November 2026 general election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/results?county=Merced",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-ddhq-merced-nov-2026",
+    "kind": "election-results",
+    "title": "November 3rd, 2026 Merced County, CA election results",
+    "publisher": "Decision Desk HQ",
+    "url": "https://votes.decisiondeskhq.com/elections/2026-11-03/california/merced",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-merced-offices-nov-2026",
+    "kind": "official-website",
+    "title": "Positions up for election, November 3, 2026",
+    "publisher": "Merced County Elections",
+    "url": "https://www.countyofmerced.com/DocumentCenter/View/52493/Offices-up-for-election-November-3-2026",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-gray-mayors-2026",
+    "kind": "campaign-site",
+    "title": "Central Valley mayors endorse Adam Gray's re-election",
+    "publisher": "Adam Gray for Congress",
+    "url": "https://www.adamgrayforcongress.com/news/central-valley-mayors-endorse-adam-grays-re-election",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-gvwire-merced-mayor-2024",
+    "kind": "news",
+    "title": "Who will lead Merced in 2025? See where mayoral candidates stand",
+    "publisher": "GV Wire",
+    "url": "https://gvwire.com/2024/10/19/who-will-lead-merced-in-2025-see-where-mayoral-candidates-stand-on-top-issues",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-mercedfocus-serratto-2024",
+    "kind": "news",
+    "title": "Serratto on track to win Merced mayor's race",
+    "publisher": "The Merced FOCUS",
+    "url": "https://themercedfocus.org/serratto-on-track-to-win-merced-mayors-race-boyle-poised-to-serve-second-council-term/",
+    "retrieved": "2026-11-09"
   }
 ]

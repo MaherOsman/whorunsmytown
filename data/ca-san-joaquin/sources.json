@@ -46,5 +46,53 @@
     "publisher": "San Joaquin Council of Governments",
     "url": "https://www.sjcog.org/DocumentCenter/View/6247/Public-Officials-Directory-2021-2022",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-ballotbook-sj-nov-2026",
+    "kind": "election-results",
+    "title": "San Joaquin County November 2026 general election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/results?county=San+Joaquin",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-manteca-results-2026",
+    "kind": "official-website",
+    "title": "Election Results",
+    "publisher": "City of Manteca",
+    "url": "https://www.manteca.gov/333/Election-Results",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-bio4-ballotready-fugazi",
+    "kind": "other",
+    "title": "Christina Fugazi",
+    "publisher": "BallotReady",
+    "url": "https://www.ballotready.org/people/christina-fugazi",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-escholarship-fugazi",
+    "kind": "other",
+    "title": "A fourth-generation Stocktonian",
+    "publisher": "eScholarship, University of California",
+    "url": "https://escholarship.org/uc/item/00t293t5",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-fugazi-campaign",
+    "kind": "campaign-site",
+    "title": "About Christina Fugazi",
+    "publisher": "Christina Fugazi for Mayor",
+    "url": "https://christinafugaziformayor.com",
+    "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-bio4-stocktonia-council-2025",
+    "kind": "news",
+    "title": "New Stockton City Council debuts and gets to work",
+    "publisher": "Stocktonia",
+    "url": "https://stocktonia.org/news/local-government/2025/01/07/new-stockton-city-council-debuts-and-gets-to-work/",
+    "retrieved": "2026-11-07"
   }
 ]

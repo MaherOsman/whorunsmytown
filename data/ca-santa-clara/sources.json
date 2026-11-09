@@ -1254,5 +1254,21 @@
     "publisher": "Silicon Valley Voice",
     "url": "https://www.svvoice.com/?p=26246",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-nbcbay-scc-nov-2026",
+    "kind": "election-results",
+    "title": "See Santa Clara County November 2026 election results",
+    "publisher": "NBC Bay Area",
+    "url": "https://www.nbcbayarea.com/news/local/santa-clara-county-november-2026-election-results/4164795/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-ap-prop41-2026",
+    "kind": "news",
+    "title": "Proposition 41 fails as California voters reject state tax and spending-limit rules",
+    "publisher": "Associated Press via Yahoo News",
+    "url": "https://yahoo.com/news/politics/articles/proposition-41-fails-california-voters-062657516.html",
+    "retrieved": "2026-11-09"
   }
 ]
