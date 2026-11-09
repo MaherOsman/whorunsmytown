@@ -35,7 +35,7 @@
       }
     },
     "photo": {
-      "description": "Only photos we are allowed to reuse, with credit and license recorded. The file lives in public/; until it is added, the site shows initials.",
+      "description": "Only photos we are allowed to reuse, with credit and license recorded: public domain, Creative Commons, or \"Used with permission\" when the person or their office gave written permission. The file lives in public/; until it is added, the site shows initials.",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -54,12 +54,18 @@
           "type": "string"
         },
         "license": {
-          "type": "string"
+          "description": "Public domain, CC0, a CC BY license, or \"Used with permission\" (keep the permission email or letter on file and cite it in the source).",
+          "type": "string",
+          "pattern": "^([Pp]ublic domain|PD|CC0|CC[ -]BY|[Uu]sed with permission)"
         },
         "source_id": {
           "$ref": "common.schema.json#/$defs/id"
         },
         "license_url": {
+          "$ref": "common.schema.json#/$defs/url"
+        },
+        "download_url": {
+          "description": "Direct link to the image file, for photos not on Wikimedia Commons. npm run photos downloads it.",
           "$ref": "common.schema.json#/$defs/url"
         }
       }

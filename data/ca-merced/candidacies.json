@@ -64,5 +64,53 @@
       "src-ballotbook-merced-nov-2026"
     ],
     "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-merced-county-supervisor-seat-d3-luis-lara",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-merced-county-supervisor-seat-d3",
+    "person_id": "luis-lara",
+    "result": "won",
+    "vote_percent": 60.09,
+    "source_ids": [
+      "src-mfocus-d3-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-merced-county-supervisor-seat-d3-daron-mcdaniel",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-merced-county-supervisor-seat-d3",
+    "person_id": "daron-mcdaniel",
+    "result": "lost",
+    "vote_percent": 39.69,
+    "source_ids": [
+      "src-mfocus-d3-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-merced-county-supervisor-seat-d5-scott-silveira",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-merced-county-supervisor-seat-d5",
+    "person_id": "scott-silveira",
+    "result": "won",
+    "source_ids": [
+      "src-mfocus-d3-2026",
+      "src-mfocus-d5-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-merced-county-supervisor-seat-d5-miguel-alejandre",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-merced-county-supervisor-seat-d5",
+    "person_id": "miguel-alejandre",
+    "result": "lost",
+    "source_ids": [
+      "src-mfocus-d3-2026",
+      "src-mfocus-d5-2026"
+    ],
+    "last_verified": "2026-11-09"
   }
 ]

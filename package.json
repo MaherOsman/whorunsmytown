@@ -14,7 +14,9 @@
     "validate": "node scripts/validate.mjs",
     "votes": "node scripts/validate.mjs --votes",
     "leaders": "node scripts/validate.mjs --leaders",
-    "photos": "node scripts/fetch-photos.mjs"
+    "photos": "node scripts/fetch-photos.mjs",
+    "find-photos": "node scripts/find-photos.mjs",
+    "photo-outreach": "node scripts/photo-outreach.mjs"
   },
   "dependencies": {
     "@fontsource-variable/overpass": "5.3.0",

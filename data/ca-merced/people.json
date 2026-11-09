@@ -2,27 +2,284 @@
   {
     "id": "jim-pacheco",
     "name": "Jim Pacheco",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born in Turlock and lives in Le Grand.",
+        "source_ids": [
+          "src-b5-me-pacheco-sun"
+        ]
+      },
+      "background": {
+        "text": "A retired Merced County Sheriff's sergeant who later worked as a court bailiff. He has also served on several local public service boards.",
+        "source_ids": [
+          "src-b5-me-pacheco-abc",
+          "src-b5-me-pacheco-sun"
+        ]
+      },
+      "path_to_office": {
+        "text": "His first run for office was in March 2024, when he unseated two-term Supervisor Rodrigo Espinosa, winning more than half the vote in a four-way primary. He took office in January 2025.",
+        "source_ids": [
+          "src-b5-me-pacheco-sun",
+          "src-b5-me-results-2024",
+          "src-b5-me-history"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Named public safety one of the top issues facing District 1, and plans to work with the sheriff and district attorney on it.",
+          "source_ids": [
+            "src-b5-me-pacheco-sun"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Named homelessness as a top issue.",
+          "source_ids": [
+            "src-b5-me-pacheco-sun"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Named groundwater sustainability as a top issue.",
+          "source_ids": [
+            "src-b5-me-pacheco-sun"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "josh-pedrozo",
     "name": "Josh Pedrozo",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Merced County, where he grew up on a dairy farm.",
+        "source_ids": [
+          "src-b5-me-pedrozo-naco"
+        ]
+      },
+      "background": {
+        "text": "Graduated from Cal Poly San Luis Obispo in 2005 with an agricultural business degree, and taught social science for more than 12 years, including at Merced High School. He and his wife Heidi have two children.",
+        "source_ids": [
+          "src-b5-me-pedrozo-naco"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Merced City Council from 2009 until he termed out in 2018. He won the District 2 supervisor seat in 2020, and won a second term outright in March 2024 with about 69 percent over Annissa Fragoso. He chaired the board in 2025.",
+        "source_ids": [
+          "src-b5-me-pedrozo-naco",
+          "src-b5-me-results-2024",
+          "src-b5-me-pedrozo-gv"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Calls public safety a major issue, including hiring more sheriff's deputies and correctional officers.",
+          "source_ids": [
+            "src-b5-me-pedrozo-sun"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Wants faster permitting, a better image for Merced County, and workforce training that meets business needs.",
+          "source_ids": [
+            "src-b5-me-pedrozo-sun"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Testified in Sacramento against a 2025 bill to require independent commissions to draw county supervisor districts, calling it an unfunded state mandate.",
+          "source_ids": [
+            "src-b5-me-pedrozo-gv"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "NACo Agriculture and Rural Affairs Policy Steering Committee",
+          "source_ids": [
+            "src-b5-me-pedrozo-naco"
+          ],
+          "role": "Chair (2024-25)"
+        }
+      ]
+    }
   },
   {
     "id": "daron-mcdaniel",
     "name": "Daron McDaniel",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Merced County for more than 30 years. He graduated from Merced High School, Merced College and Cal State Stanislaus.",
+        "source_ids": [
+          "src-b5-me-mcdaniel-csac"
+        ]
+      },
+      "path_to_office": {
+        "text": "Has represented District 3 since 2015, and ran without an opponent until 2026. In the June 2026 primary he lost to retired CHP officer Luis Lara, about 60 to 40 percent, so his time on the board ends in January 2027.",
+        "source_ids": [
+          "src-b5-me-mcdaniel-debate",
+          "src-mfocus-d3-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Has worked to bring jobs to Castle Commerce Center, the former Castle Air Force Base, and sat on the board's Castle committee.",
+          "source_ids": [
+            "src-b5-me-mcdaniel-debate",
+            "src-b5-me-pareira-sun"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Rural County Representatives of California",
+          "source_ids": [
+            "src-b5-me-mcdaniel-rcrc"
+          ],
+          "role": "Former chair (2020)"
+        },
+        {
+          "name": "Yosemite Area Regional Transportation System",
+          "source_ids": [
+            "src-b5-me-yarts"
+          ],
+          "role": "Governing board member"
+        }
+      ]
+    }
   },
   {
     "id": "lloyd-pareira-jr",
     "name": "Lloyd Pareira Jr.",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born in Merced. He lives on a ranch in the Snelling area.",
+        "source_ids": [
+          "src-b5-me-pareira-sun",
+          "src-b5-me-pareira-tj"
+        ]
+      },
+      "background": {
+        "text": "A retired dairyman with a dairy science degree from Cal Poly San Luis Obispo. He spent 19 years on the Merced River School District board.",
+        "source_ids": [
+          "src-b5-me-pareira-sun",
+          "src-b5-me-pareira-tj"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 4 seat in 2016 over Gustine businessman Rich Ford and took office in January 2017. He was re-elected in 2020, and won a third term outright in March 2024 with about 62 percent against Dennis Brazil and Jim Soria.",
+        "source_ids": [
+          "src-b5-me-pareira-sjv",
+          "src-b5-me-results-2024"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Names staffing at the Sheriff's Office and jail as a top issue.",
+          "source_ids": [
+            "src-b5-me-pareira-sun"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Names road conditions as a top issue.",
+          "source_ids": [
+            "src-b5-me-pareira-sun"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Points to the Merced County Continuum of Care as the way to help homeless and vulnerable residents.",
+          "source_ids": [
+            "src-b5-me-pareira-tj2"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Supports faster permitting and serves on the board's Castle committee to bring businesses to the county.",
+          "source_ids": [
+            "src-b5-me-pareira-tj2",
+            "src-b5-me-pareira-sun"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Was the only supervisor to turn down a pay raise during a fight over raises for sheriff's deputies.",
+          "source_ids": [
+            "src-b5-me-pareira-sjv"
+          ],
+          "year": 2017
+        },
+        {
+          "summary": "Pointed to a $3.7 million grant for a new park in Winton as a recent win for the district.",
+          "source_ids": [
+            "src-b5-me-pareira-tj"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "scott-silveira",
     "name": "Scott Silveira",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Los Banos, where he still lives with his wife Brooke and their two children. He graduated from Dos Palos High School.",
+        "source_ids": [
+          "src-b5-me-silveira-pt",
+          "src-b5-me-yarts"
+        ]
+      },
+      "background": {
+        "text": "A third-generation dairyman who has held leadership roles in FFA, 4-H and other farm groups. He served on the Merced County Spring Fair board and the county's Local Agency Formation Commission.",
+        "source_ids": [
+          "src-b5-me-yarts"
+        ]
+      },
+      "path_to_office": {
+        "text": "Spent eight years on the Los Banos City Council before joining the Board of Supervisors. After two terms, he won a third outright in the June 2026 primary over first-time candidate Miguel Alejandre.",
+        "source_ids": [
+          "src-b5-me-silveira-forum",
+          "src-mfocus-d3-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Backs the county's current spending, noting that most discretionary money goes to public safety.",
+          "source_ids": [
+            "src-mfocus-d5-2026"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Started a pilot program to offer county services such as birth, death and marriage certificates in Los Banos one day a month.",
+          "source_ids": [
+            "src-b5-me-silveira-forum"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Yosemite Area Regional Transportation System",
+          "source_ids": [
+            "src-b5-me-yarts"
+          ],
+          "role": "Governing board director"
+        }
+      ]
+    }
   },
   {
     "id": "mark-hendrickson",
@@ -62,6 +319,48 @@
   {
     "id": "jason-e-roth",
     "name": "Jason E. Roth",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "luis-lara",
+    "name": "Luis Lara",
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Lives in Atwater.",
+        "source_ids": [
+          "src-b5-me-lara-early"
+        ]
+      },
+      "background": {
+        "text": "A recently retired officer with the Merced Area office of the California Highway Patrol.",
+        "source_ids": [
+          "src-b5-me-mcdaniel-debate",
+          "src-b5-me-lara-early"
+        ]
+      },
+      "path_to_office": {
+        "text": "Beat 11-year incumbent Daron McDaniel outright in the June 2026 primary with about 60 percent, in McDaniel's first contested race. He takes office as District 3 supervisor in January 2027.",
+        "source_ids": [
+          "src-mfocus-d3-2026",
+          "src-b5-me-mcdaniel-debate"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Says jobs for Merced County residents are his priority, and argues progress at Castle Commerce Center has been too slow since the base closed in 1995 and needs a clearer plan.",
+          "source_ids": [
+            "src-b5-me-mcdaniel-debate",
+            "src-b5-me-lara-early"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "miguel-alejandre",
+    "name": "Miguel Alejandre",
     "last_verified": "2026-11-09"
   }
 ]

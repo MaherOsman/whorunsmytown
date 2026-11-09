@@ -1,7 +1,12 @@
-// Downloads every person's photo from Wikimedia Commons into public/photos/.
+// Downloads every person's photo into public/photos/.
 // Run with: npm run photos
 //
-// Only photos recorded in the data (with credit, license and a Commons source) are fetched.
+// Only photos recorded in the data (with credit, license and source) are fetched:
+//   - Wikimedia Commons files, whose license is checked first (see below)
+//   - photos with a download_url, such as Creative Commons photos found on Flickr
+//     through npm run find-photos, or a headshot an office gave permission to use
+// A photo used with permission and no download_url is skipped: save the file the
+// office sent into public/photos/ under the name recorded in the data.
 // Files that already exist are skipped, so it is safe to run again after adding people.
 // To re-download every photo at the current size: npm run photos -- --refresh
 //
@@ -55,6 +60,7 @@ async function commonsInfo(fileTitle) {
 }
 
 const isFree = (license) => /^(public domain|pd|cc0|cc[ -]by)/i.test(license ?? "");
+const isPermission = (license) => /^used with permission/i.test(license ?? "");
 
 const regions = readdirSync(dataDir).filter((d) => d !== "sample" && statSync(join(dataDir, d)).isDirectory());
 const sources = new Map(regions.flatMap((r) => read(r, "sources.json")).map((s) => [s.id, s]));
@@ -72,10 +78,27 @@ for (const region of regions) {
       continue;
     }
     const source = sources.get(person.photo.source_id);
-    const file = source?.url.match(/\/wiki\/(File:.+)$/)?.[1];
+    const file = source?.url.match(/commons\.wikimedia\.org\/wiki\/(File:.+)$/)?.[1];
     if (!file) {
-      console.log(`SKIP    ${person.name}: photo source is not a Wikimedia Commons file page`);
-      failed++;
+      if (person.photo.download_url) {
+        try {
+          const res = await fetch(person.photo.download_url, { headers: UA });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          mkdirSync(dirname(out), { recursive: true });
+          writeFileSync(out, Buffer.from(await res.arrayBuffer()));
+          console.log(`SAVED   ${person.photo.file}  (${person.name}, ${person.photo.license})`);
+          fetched++;
+        } catch (e) {
+          console.log(`FAILED  ${person.name}: ${e.message}`);
+          failed++;
+        }
+      } else if (isPermission(person.photo.license)) {
+        console.log(`WAITING ${person.name}: used with permission; save the file you were sent as public/${person.photo.file}`);
+        skipped++;
+      } else {
+        console.log(`SKIP    ${person.name}: photo source is not a Commons file page and has no download_url`);
+        failed++;
+      }
       continue;
     }
 

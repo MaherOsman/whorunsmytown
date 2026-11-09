@@ -71,27 +71,285 @@
           "role": "Board member"
         }
       ]
+    },
+    "photo": {
+      "file": "photos/luis-alejo.jpg",
+      "credit": "Office of the California Assembly",
+      "license": "Public domain",
+      "source_id": "src-photo-luis-alejo"
     }
   },
   {
     "id": "glenn-church",
     "name": "Glenn Church",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "A fourth-generation North Monterey County resident. He was born in Salinas in 1959 and grew up in the Elkhorn and Royal Oaks area, where his family has farmed since just after the Civil War.",
+        "source_ids": [
+          "src-b5-mo-church"
+        ]
+      },
+      "background": {
+        "text": "A farmer and businessman who has worked for himself since he was 18. He started a landscape supply company while studying at UC Santa Cruz and ran it for more than 40 years. He also grows Christmas trees.",
+        "source_ids": [
+          "src-b5-mo-church",
+          "src-b5-mo-church-scl"
+        ]
+      },
+      "path_to_office": {
+        "text": "His father, Warren Church, was the North County supervisor from 1965 to 1977. Glenn didn't seriously consider running himself until after his father died in 2017. His first race was for District 2 in 2022, when he beat Regina Gage with about 59 percent of the vote to replace the retiring John Phillips. He ran for a second term in 2026.",
+        "source_ids": [
+          "src-b5-mo-church-win22",
+          "src-b5-mo-church-scl"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Says North County has been overlooked, with roads left unrepaired and trash piling up along roadsides, and wants its fair share of county services.",
+          "source_ids": [
+            "src-b5-mo-church-ann",
+            "src-b5-mo-church-win22"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Points out that District 2 holds over half of the county's unincorporated residents, who rely on their supervisor to solve local problems.",
+          "source_ids": [
+            "src-b5-mo-church"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Knocked on over 10,000 doors during his first campaign.",
+          "source_ids": [
+            "src-b5-mo-church-lwv"
+          ],
+          "year": 2022
+        }
+      ]
+    }
   },
   {
     "id": "chris-lopez",
     "name": "Chris Lopez",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in King City, where his parents Vince and Tina raised four children. He now lives in Greenfield with his wife Jazmin and their two children.",
+        "source_ids": [
+          "src-b5-mo-lopez",
+          "src-b5-mo-lopez-rustler"
+        ]
+      },
+      "background": {
+        "text": "Graduated from Claremont McKenna College, focusing on international relations and economics, and started a mariachi group there with his wife. After internships in Hong Kong and Mexico, he came home to intern for Supervisor Simon Salinas and worked his way up to chief of staff, a job he held for more than seven years.",
+        "source_ids": [
+          "src-b5-mo-lopez-cl",
+          "src-b5-mo-lopez-nat"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the open District 3 seat in June 2018 when his boss and mentor Simon Salinas retired, and took office in January 2019. He was re-elected without an opponent in 2022, and again in 2026.",
+        "source_ids": [
+          "src-b5-mo-lopez",
+          "src-b5-mo-lopez-rustler",
+          "src-lnm-monterey-primary-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Names housing as one of the biggest issues in South County.",
+          "source_ids": [
+            "src-b5-mo-lopez-weekly"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Names health care as a top issue, since many South County residents have to drive an hour or more for services.",
+          "source_ids": [
+            "src-b5-mo-lopez-weekly"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Lists road maintenance among South County's biggest needs.",
+          "source_ids": [
+            "src-b5-mo-lopez-weekly"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Rural County Representatives of California",
+          "source_ids": [
+            "src-b5-mo-lopez-ppic"
+          ],
+          "role": "Chair"
+        },
+        {
+          "name": "California Coastal Commission",
+          "source_ids": [
+            "src-b5-mo-lopez-ccc"
+          ],
+          "role": "Commissioner"
+        },
+        {
+          "name": "Natividad Board of Trustees",
+          "source_ids": [
+            "src-b5-mo-lopez-nat"
+          ],
+          "role": "Trustee"
+        },
+        {
+          "name": "Youth Orchestra Salinas",
+          "source_ids": [
+            "src-b5-mo-lopez-nat"
+          ],
+          "role": "Former board member"
+        },
+        {
+          "name": "Hartnell College Foundation",
+          "source_ids": [
+            "src-b5-mo-lopez-nat"
+          ],
+          "role": "Former board member"
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Moved the District 3 office from Salinas to Greenfield, in the middle of the district.",
+          "source_ids": [
+            "src-b5-mo-lopez-weekly"
+          ],
+          "year": 2019
+        }
+      ]
+    },
+    "photo": {
+      "file": "photos/chris-lopez.jpg",
+      "credit": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_id": "src-photo-chris-lopez"
+    }
   },
   {
     "id": "wendy-root-askew",
     "name": "Wendy Root Askew",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Her family has lived in Monterey County for four generations. She went to Pacific Grove High School and lives in Marina.",
+        "source_ids": [
+          "src-b5-mo-askew-bp",
+          "src-b5-mo-askew-kion"
+        ]
+      },
+      "background": {
+        "text": "Earned a business management degree from Cal Poly San Luis Obispo. She worked as a policy aide to District 4 Supervisor Jane Parker for over a decade, advising on health, human services and public safety, and also ran a nonprofit. Her father is a retired Army colonel.",
+        "source_ids": [
+          "src-b5-mo-askew-cl",
+          "src-b5-mo-askew-bp",
+          "src-b5-mo-askew-civic"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served one term on the Monterey Peninsula Unified School District board, starting in 2015. In 2020 she won the race to succeed her boss, Jane Parker, and was sworn in on January 5, 2021, when her colleagues also chose her as board chair. She was re-elected in 2024.",
+        "source_ids": [
+          "src-b5-mo-askew-bp",
+          "src-b5-mo-askew-mbard"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "other",
+          "summary": "Wants every resident's basic needs met in a safe and dignified way, in connected communities with access to protected natural resources.",
+          "source_ids": [
+            "src-b5-mo-askew-site",
+            "src-b5-mo-askew-mbard"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Has pushed for a civilian oversight board for the Sheriff's Office.",
+          "source_ids": [
+            "src-b5-mo-askew-cl"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Her office runs an immigration resources page with know-your-rights information.",
+          "source_ids": [
+            "src-b5-mo-askew-site"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Monterey Bay Air Resources District",
+          "source_ids": [
+            "src-b5-mo-askew-mbard"
+          ],
+          "role": "Board director"
+        }
+      ]
+    }
   },
   {
     "id": "kate-daniels",
     "name": "Kate Daniels",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "A Carmel Valley native who has lived in District 5 her whole life.",
+        "source_ids": [
+          "src-b5-mo-daniels-kion"
+        ]
+      },
+      "background": {
+        "text": "A former educator. She managed Mary Adams' 2016 campaign for supervisor and then served as Adams' chief of staff for two years. She later worked as a policy adviser to State Sen. John Laird and served on the county Planning Commission starting in 2020.",
+        "source_ids": [
+          "src-b5-mo-daniels-weekly",
+          "src-b5-mo-daniels-kion"
+        ]
+      },
+      "path_to_office": {
+        "text": "Ran in 2024 to succeed Adams, who endorsed her. She won outright in the March primary with about 59 percent of the vote against Monterey City Councilman Alan Haffa and businessman Bill Lipe, and was sworn in on January 7, 2025.",
+        "source_ids": [
+          "src-b5-mo-daniels-win",
+          "src-b5-mo-daniels-sworn"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Calls housing her top priority, and wants to rein in vacant second and third homes that are rented out to vacationers.",
+          "source_ids": [
+            "src-b5-mo-daniels-weekly"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Monterey College of Law",
+          "source_ids": [
+            "src-b5-mo-daniels-pc"
+          ],
+          "role": "Trustee"
+        },
+        {
+          "name": "Democratic Women of Monterey County",
+          "source_ids": [
+            "src-b5-mo-daniels-pc"
+          ],
+          "role": "Former president"
+        }
+      ]
+    }
   },
   {
     "id": "sonia-de-la-rosa",
@@ -131,7 +389,13 @@
   {
     "id": "tyller-williamson",
     "name": "Tyller Williamson",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-07",
+    "photo": {
+      "file": "photos/tyller-williamson.jpg",
+      "credit": "City of Monterey",
+      "license": "Public domain",
+      "source_id": "src-photo-tyller-williamson"
+    }
   },
   {
     "id": "nick-smith",

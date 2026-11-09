@@ -24,7 +24,7 @@ export interface Seat {
 }
 export interface Person {
   id: Id; name: string; official_contact?: { page?: string; email?: string; phone?: string };
-  photo?: { file: string; credit: string; license: string; license_url?: string; source_id: Id };
+  photo?: { file: string; credit: string; license: string; license_url?: string; download_url?: string; source_id: Id };
   bio?: {
     hometown?: SourcedText; background?: SourcedText; path_to_office?: SourcedText;
     supports?: { topic: string; summary: string; source_ids: Id[] }[];

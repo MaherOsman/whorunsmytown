@@ -2,27 +2,325 @@
   {
     "id": "buck-condit",
     "name": "Buck Condit",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "A Central Valley native who has lived in Stanislaus County most of his life.",
+        "source_ids": [
+          "src-b5-st-bcondit",
+          "src-b5-st-bcondit-rb2"
+        ]
+      },
+      "background": {
+        "text": "Spent 33 years as a firefighter in Stanislaus County, more than 28 of them in District 1, and was a captain with the Stanislaus Consolidated Fire Protection District for about 20 years. He also worked in the district's investigation division and as its public information officer before retiring in November 2020.",
+        "source_ids": [
+          "src-b5-st-bcondit",
+          "src-b5-st-bcondit-rb",
+          "src-b5-st-cousins"
+        ]
+      },
+      "path_to_office": {
+        "text": "Ran in 2020 for the open District 1 seat when Kristin Olsen didn't seek re-election, and beat Modesto Councilman Bill Zoslocki with about 59 percent. He took office in January 2021 and was sworn in for a second term in January 2025. His cousin Channce Condit joined the board the same day he did.",
+        "source_ids": [
+          "src-b5-st-bcondit-ol",
+          "src-b5-st-bcondit-rb",
+          "src-b5-st-cousins",
+          "src-b5-st-sworn-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Called public safety his number one priority.",
+          "source_ids": [
+            "src-b5-st-bcondit-rb"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Promised regular office hours and holds mobile office hours around the district, saying being accessible and responsive is the cornerstone of local government.",
+          "source_ids": [
+            "src-b5-st-bcondit-rb",
+            "src-b5-st-bcondit-hours"
+          ]
+        }
+      ]
+    },
+    "photo": {
+      "file": "photos/buck-condit.jpg",
+      "credit": "Stanislaus County",
+      "license": "Public domain",
+      "source_id": "src-photo-buck-condit"
+    }
   },
   {
     "id": "vito-chiesa",
     "name": "Vito Chiesa",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Hughson resident who graduated from Hughson High School.",
+        "source_ids": [
+          "src-b5-st-chiesa"
+        ]
+      },
+      "background": {
+        "text": "A farmer. He went to Modesto Junior College and earned an agriculture degree from Cal Poly San Luis Obispo. He was president of the Stanislaus County Fair Board and the Stanislaus County Farm Bureau, a state director for the California Farm Bureau, and a director of the Modesto Chamber of Commerce.",
+        "source_ids": [
+          "src-b5-st-chiesa",
+          "src-b5-st-chiesa-2008"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 2 seat in June 2008 over former Sheriff Les Weidman, 58 to 41 percent, to replace retiring Supervisor Tom Mayfield. He has run unopposed ever since, and is now in his fifth term. He chairs the board in 2026.",
+        "source_ids": [
+          "src-b5-st-chiesa-cc5",
+          "src-b5-st-sworn-2025",
+          "src-b5-st-sotc-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "transportation",
+          "summary": "Has made transportation a main focus, and championed Measure L, the countywide road tax voters passed in 2016.",
+          "source_ids": [
+            "src-b5-st-chiesa-cc17",
+            "src-b5-st-chiesa-cc4"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Counts helping get the county's finances in order among his defining work.",
+          "source_ids": [
+            "src-b5-st-chiesa-cc4"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Campaigned on protecting farmland from urban sprawl.",
+          "source_ids": [
+            "src-b5-st-chiesa-2008"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "California State Association of Counties",
+          "source_ids": [
+            "src-b5-st-chiesa-csac"
+          ],
+          "role": "Former president (2015)"
+        },
+        {
+          "name": "Stanislaus County Farm Bureau",
+          "source_ids": [
+            "src-b5-st-chiesa"
+          ],
+          "role": "Former president"
+        },
+        {
+          "name": "Stanislaus County Fair Board",
+          "source_ids": [
+            "src-b5-st-chiesa"
+          ],
+          "role": "Former president"
+        }
+      ]
+    }
   },
   {
     "id": "terry-withrow",
     "name": "Terry Withrow",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in the Modesto area most of his life. He went to St. Stanislaus School and Central Catholic High School.",
+        "source_ids": [
+          "src-b5-st-withrow"
+        ]
+      },
+      "background": {
+        "text": "A certified public accountant who also farms almonds and grapes. He helped found St. Luke's Family Practice and the Stanislaus County Farmland Trust, and served on the boards of the Gallo Center for the Arts, Central Catholic High School and the Woodland Avenue Fire District. He is married with four children.",
+        "source_ids": [
+          "src-b5-st-withrow",
+          "src-b5-st-withrow-ovb",
+          "src-b5-st-withrow-cc2"
+        ]
+      },
+      "path_to_office": {
+        "text": "Took office as District 3 supervisor in January 2011. He has been re-elected several times, including a 129-vote win over Modesto Councilman Tony Madrigal in 2018, and ran unopposed in the June 2026 primary.",
+        "source_ids": [
+          "src-b5-st-withrow",
+          "src-b5-st-withrow-cc",
+          "src-modestofocus-primary-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Supported the county ordinance that bans pumping groundwater for export outside Stanislaus County.",
+          "source_ids": [
+            "src-b5-st-withrow-vc"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Strongly supports building the Highway 132 freeway between Highway 99 and Interstate 5.",
+          "source_ids": [
+            "src-b5-st-withrow-132"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Counts the county's state-funded jail expansion among his proudest work.",
+          "source_ids": [
+            "src-b5-st-withrow-vc"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Stanislaus County Farmland Trust",
+          "source_ids": [
+            "src-b5-st-withrow"
+          ],
+          "role": "Co-founder"
+        },
+        {
+          "name": "Oak Valley Community Bank",
+          "source_ids": [
+            "src-b5-st-withrow-ovb"
+          ],
+          "role": "Board director"
+        }
+      ]
+    }
   },
   {
     "id": "mani-grewal",
     "name": "Mani Grewal",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Modesto, where he and his wife Jas are raising their four children.",
+        "source_ids": [
+          "src-b5-st-grewal"
+        ]
+      },
+      "background": {
+        "text": "Earned an accounting degree at Modesto Junior College and a business administration degree, and finished the management program at University of the Pacific's business school. He has run a real estate company, Grewal RE Holdings, since 2010. He served on the Modesto Planning Commission and the boards of the Cal State Stanislaus Foundation, the Stanislaus County Interfaith Council and the Memorial Hospital Foundation.",
+        "source_ids": [
+          "src-b5-st-grewal",
+          "src-b5-st-grewal-gov"
+        ]
+      },
+      "path_to_office": {
+        "text": "Was elected to the Modesto City Council in 2015. After Supervisor Tom Berryhill died in 2020, Gov. Gavin Newsom appointed Grewal to the District 4 seat, making him the first Sikh American to serve on a California county board of supervisors. He won a full term in 2022 and won again in the June 2026 primary.",
+        "source_ids": [
+          "src-b5-st-grewal-gov",
+          "src-b5-st-grewal-cc",
+          "src-b5-st-grewal",
+          "src-modestofocus-primary-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Highlighted the $18 million renovation of the Modesto Library in his 2024 State of the County speech.",
+          "source_ids": [
+            "src-b5-st-grewal-sotc"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Pointed to police funding as a county priority in that speech.",
+          "source_ids": [
+            "src-b5-st-grewal-sotc"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Named housing as a county priority in that speech.",
+          "source_ids": [
+            "src-b5-st-grewal-sotc"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "National Association of Counties Homeland Security Subcommittee",
+          "source_ids": [
+            "src-b5-st-grewal"
+          ],
+          "role": "Vice chair"
+        },
+        {
+          "name": "NACo Rural Action Caucus",
+          "source_ids": [
+            "src-b5-st-grewal"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
   },
   {
     "id": "channce-condit",
     "name": "Channce Condit",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Ceres since childhood.",
+        "source_ids": [
+          "src-b5-st-ccondit-qa"
+        ]
+      },
+      "background": {
+        "text": "Graduated cum laude from Cal State Stanislaus with a history degree, and worked as an economic development specialist for Opportunity Stanislaus.",
+        "source_ids": [
+          "src-b5-st-ccondit-qa"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won a Ceres City Council seat unopposed in 2018, and helped lead opposition to raising Mello-Roos taxes on Ceres residents. In 2020 he beat Ceres City Attorney Tom Hallinan for District 5 supervisor, 60 to 40 percent, and resigned from the council to take office in January 2021. He chaired the board in 2023 and was re-elected in 2024.",
+        "source_ids": [
+          "src-b5-st-ccondit-wrap",
+          "src-b5-st-ccondit-org",
+          "src-b5-st-ccondit-cc",
+          "src-b5-st-ccondit",
+          "src-b5-st-sworn-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Wants a strong voice for District 5's historically underserved communities, and holds public office hours in every community of the district.",
+          "source_ids": [
+            "src-b5-st-ccondit"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "District 5 received the largest share, $16.9 million, of the $50 million in federal pandemic relief the board set aside for community infrastructure.",
+          "source_ids": [
+            "src-b5-st-ccondit"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Led 15 community cleanups in his first term that hauled away 21 tons of trash and debris.",
+          "source_ids": [
+            "src-b5-st-ccondit"
+          ]
+        }
+      ]
+    },
+    "photo": {
+      "file": "photos/channce-condit.jpg",
+      "credit": "Stanislaus County",
+      "license": "Public domain",
+      "source_id": "src-photo-channce-condit"
+    }
   },
   {
     "id": "jody-hayes",

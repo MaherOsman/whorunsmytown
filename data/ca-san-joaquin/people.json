@@ -2,27 +2,333 @@
   {
     "id": "mario-gardea",
     "name": "Mario Gardea",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in San Joaquin County, and says he has only ever lived in District 1.",
+        "source_ids": [
+          "src-b5-sj-gardea-st3"
+        ]
+      },
+      "background": {
+        "text": "A third-generation firefighter who spent 20 years as a fire engineer with the Stockton Fire Department and led the Stockton firefighters' union, Local 456. Before that he worked construction. He is the father of four daughters.",
+        "source_ids": [
+          "src-b5-sj-gardea-iaff",
+          "src-b5-sj-gardea-st2"
+        ]
+      },
+      "path_to_office": {
+        "text": "His first run for office was in 2024. He led a five-way primary with 42 percent, then beat Lilliana Udang, a state Senate aide, with about 64 percent in November. He took office on January 6, 2025.",
+        "source_ids": [
+          "src-b5-sj-gardea-bp",
+          "src-b5-sj-gardea-st1"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Ran on public safety, and said he would work with the sheriff, district attorney and firefighters on crime.",
+          "source_ids": [
+            "src-b5-sj-gardea-st1",
+            "src-b5-sj-gardea-st3"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Made youth programs and homelessness central to his campaign.",
+          "source_ids": [
+            "src-b5-sj-gardea-st1"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Wants the county to do a better job telling people what the Board of Supervisors can do for them.",
+          "source_ids": [
+            "src-b5-sj-gardea-st2"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Stockton Professional Firefighters Local 456",
+          "source_ids": [
+            "src-b5-sj-gardea-iaff"
+          ],
+          "role": "Former president"
+        }
+      ]
+    }
   },
   {
     "id": "paul-canepa",
     "name": "Paul Canepa",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Stockton, the youngest of seven children. His family has run Canepa's Car Wash in Stockton since 1955.",
+        "source_ids": [
+          "src-b5-sj-canepa"
+        ]
+      },
+      "background": {
+        "text": "Went to St. Mary's High School and Delta College, and earned his bachelor's degree from St. Mary's College of California. After college he returned to work in the family car wash business.",
+        "source_ids": [
+          "src-b5-sj-canepa"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served six years on the Lincoln Unified school board and eight years on the Stockton City Council, including a stint as vice mayor. In 2022 he won the District 2 supervisor seat over Elbert Holman Jr. with 57 percent, replacing the termed-out Kathy Miller. He won a second term outright in the June 2026 primary with about 68 percent.",
+        "source_ids": [
+          "src-b5-sj-canepa",
+          "src-b5-sj-canepa-bp",
+          "src-lnm-sj-primary-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Championed a sanctioned tent camp in Stockton to get unhoused people off the streets, and has worked to find them shelter.",
+          "source_ids": [
+            "src-b5-sj-canepa-chair"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Points to the county's Be Well behavioral health campus in French Camp and investments in behavioral health housing.",
+          "source_ids": [
+            "src-b5-sj-canepa-2026"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Served as board chair and gave the 2025 State of the County address marking the county's 175th anniversary.",
+          "source_ids": [
+            "src-b5-sj-canepa-soc"
+          ],
+          "year": 2025
+        }
+      ]
+    }
   },
   {
     "id": "sonny-dhaliwal",
     "name": "Sonny Dhaliwal",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Grew up in a small village in Punjab, India, and came to the United States in 1985 with very little money. He has lived in San Joaquin County for decades and was Lathrop's mayor.",
+        "source_ids": [
+          "src-b5-sj-dhaliwal",
+          "src-b5-sj-inaug-2025",
+          "src-b5-sj-dhaliwal-bull2"
+        ]
+      },
+      "background": {
+        "text": "Started in local government on the Lathrop Planning Commission, then served on the City Council and became the longest-serving mayor in Lathrop's history, winning six two-year terms. He also served on the county's Local Agency Formation Commission and the San Joaquin Council of Governments.",
+        "source_ids": [
+          "src-b5-sj-dhaliwal-bull1"
+        ]
+      },
+      "path_to_office": {
+        "text": "Ran for the open District 3 seat in 2024 when Tom Patti termed out, and beat former Manteca Mayor Steve DeBrum with about 52 percent. He was sworn in on January 6, 2025, and in January 2026 his colleagues chose him as board chair. He is the first Punjabi American and first Sikh American to serve on the board.",
+        "source_ids": [
+          "src-b5-sj-dhaliwal-bp",
+          "src-b5-sj-dhaliwal"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Wants regional solutions to homelessness.",
+          "source_ids": [
+            "src-b5-sj-dhaliwal"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Wants to protect and invest in the county's water supply.",
+          "source_ids": [
+            "src-b5-sj-dhaliwal"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Wants to cut traffic congestion and expand infrastructure.",
+          "source_ids": [
+            "src-b5-sj-dhaliwal"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Wants to bring well-paying, head-of-household jobs to San Joaquin County so residents can work closer to home.",
+          "source_ids": [
+            "src-b5-sj-dhaliwal"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Delta Counties Coalition",
+          "source_ids": [
+            "src-b5-sj-dhaliwal"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "Sacramento-San Joaquin Delta Conservancy",
+          "source_ids": [
+            "src-b5-sj-dhaliwal"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "San Joaquin County Employees' Retirement Association",
+          "source_ids": [
+            "src-b5-sj-dhaliwal"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
   },
   {
     "id": "steve-ding",
     "name": "Steve Ding",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "A San Joaquin County native who graduated from Stagg High School in Stockton.",
+        "source_ids": [
+          "src-b5-sj-ding",
+          "src-b5-sj-ding-rec"
+        ]
+      },
+      "background": {
+        "text": "Went to Delta College and then Chico State. After college he came back to Stockton to work for a county supervisor, and later spent years on the staff of U.S. Rep. Richard Pombo, eventually as chief of staff. He now owns the Woodbridge Crossing restaurant.",
+        "source_ids": [
+          "src-b5-sj-ding",
+          "src-b5-sj-ding-lt",
+          "src-b5-sj-ding-rec"
+        ]
+      },
+      "path_to_office": {
+        "text": "His first run for office was in 2022, for the District 4 seat left open when Chuck Winn termed out. He beat Steve Colangelo in November and took office in January 2023. He won a second term outright in the June 2026 primary with about 58 percent over rancher Travis Castle.",
+        "source_ids": [
+          "src-b5-sj-ding-bp",
+          "src-lnm-sj-primary-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Points to the Sheriff's Office adding 27 deputies and 33 correctional officers since he took office.",
+          "source_ids": [
+            "src-b5-sj-ding-lodi"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Led a 2023 board resolution supporting climate-smart farming practices.",
+          "source_ids": [
+            "src-b5-sj-ding"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Led the board's 2023 decision not to adopt the Voter's Choice Act, keeping local polling places alongside vote centers.",
+          "source_ids": [
+            "src-b5-sj-ding"
+          ]
+        },
+        {
+          "topic": "parks-and-recreation",
+          "summary": "Added a $1.6 million county match for the Pioneer Village project at the San Joaquin County Historical Museum.",
+          "source_ids": [
+            "src-b5-sj-ding"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Worked with the sheriff and AT&T on a reward and a grant to fight copper wire theft.",
+          "source_ids": [
+            "src-b5-sj-ding"
+          ],
+          "year": 2023
+        }
+      ]
+    }
   },
   {
     "id": "robert-rickman",
     "name": "Robert Rickman",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Tracy, and a third-generation San Joaquin County resident. He graduated from Tracy High School.",
+        "source_ids": [
+          "src-b5-sj-rickman-et",
+          "src-b5-sj-rickman"
+        ]
+      },
+      "background": {
+        "text": "Spent more than two decades as an officer and sergeant with the California State Police and California Highway Patrol, retiring in 2023. He went to Delta College, earned a bachelor's degree from Sacramento State and a law degree from Humphreys School of Law. He is married with two daughters.",
+        "source_ids": [
+          "src-b5-sj-rickman-bull",
+          "src-b5-sj-rickman-bull2",
+          "src-b5-sj-rickman-et"
+        ]
+      },
+      "path_to_office": {
+        "text": "Was elected to the Tracy City Council in 2010, then served as Tracy's mayor from 2016 until he termed out in 2020. That year he won the District 5 supervisor seat, replacing Bob Elliott, and took office in January 2021. He won a second term outright in the March 2024 primary.",
+        "source_ids": [
+          "src-b5-sj-rickman-bull",
+          "src-b5-sj-inaug-2025",
+          "src-b5-sj-rickman-2021"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "other",
+          "summary": "Lists the rising cost of living as his top priority, and pushed for Tracy and then unincorporated San Joaquin County to join Ava Community Energy to save customers money.",
+          "source_ids": [
+            "src-b5-sj-rickman",
+            "src-b5-sj-rickman-ava"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Wants common-sense solutions to homelessness.",
+          "source_ids": [
+            "src-b5-sj-rickman"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Wants to reduce traffic congestion and expand infrastructure, and sits on the Tri-Valley San Joaquin Valley Regional Rail Authority.",
+          "source_ids": [
+            "src-b5-sj-rickman"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Ava Community Energy",
+          "source_ids": [
+            "src-b5-sj-rickman-ava"
+          ],
+          "role": "Board director"
+        },
+        {
+          "name": "Tri-Valley-San Joaquin Valley Regional Rail Authority",
+          "source_ids": [
+            "src-b5-sj-rickman"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
   },
   {
     "id": "sandy-regalo",
@@ -107,6 +413,16 @@
   {
     "id": "jacob-naven",
     "name": "Jacob Naven",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "lauren-cardinalli",
+    "name": "Lauren Cardinalli",
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "travis-castle",
+    "name": "Travis Castle",
     "last_verified": "2026-11-09"
   }
 ]

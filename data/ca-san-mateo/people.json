@@ -612,6 +612,13 @@
           ]
         }
       ]
+    },
+    "photo": {
+      "file": "photos/webster-lincoln.jpg",
+      "credit": "Web2linc",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_id": "src-photo-webster-lincoln"
     }
   },
   {

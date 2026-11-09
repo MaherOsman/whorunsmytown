@@ -52,5 +52,57 @@
       "src-manteca-results-2026"
     ],
     "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-san-joaquin-county-supervisor-seat-d2-paul-canepa",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-joaquin-county-supervisor-seat-d2",
+    "person_id": "paul-canepa",
+    "result": "won",
+    "votes": 14719,
+    "vote_percent": 68.06,
+    "source_ids": [
+      "src-lnm-sj-primary-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-san-joaquin-county-supervisor-seat-d2-lauren-cardinalli",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-joaquin-county-supervisor-seat-d2",
+    "person_id": "lauren-cardinalli",
+    "result": "lost",
+    "votes": 6908,
+    "vote_percent": 31.94,
+    "source_ids": [
+      "src-lnm-sj-primary-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-san-joaquin-county-supervisor-seat-d4-steve-ding",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-joaquin-county-supervisor-seat-d4",
+    "person_id": "steve-ding",
+    "result": "won",
+    "votes": 17477,
+    "vote_percent": 57.52,
+    "source_ids": [
+      "src-lnm-sj-primary-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-san-joaquin-county-supervisor-seat-d4-travis-castle",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-san-joaquin-county-supervisor-seat-d4",
+    "person_id": "travis-castle",
+    "result": "lost",
+    "votes": 12907,
+    "vote_percent": 42.48,
+    "source_ids": [
+      "src-lnm-sj-primary-2026"
+    ],
+    "last_verified": "2026-11-09"
   }
 ]

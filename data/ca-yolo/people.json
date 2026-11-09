@@ -2,27 +2,348 @@
   {
     "id": "oscar-villegas",
     "name": "Oscar Villegas",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "A lifelong resident of West Sacramento.",
+        "source_ids": [
+          "src-b5-yo-wsnl"
+        ]
+      },
+      "background": {
+        "text": "Graduated from Sacramento State in 1989 with a degree in criminal justice. He served on the West Sacramento Planning Commission and then on the West Sacramento City Council from 2000 to 2014.",
+        "source_ids": [
+          "src-b5-yo-villegas-csus",
+          "src-b5-yo-villegas-cl"
+        ]
+      },
+      "path_to_office": {
+        "text": "Gov. Jerry Brown appointed him to the vacant District 1 seat in February 2014. He won the seat outright that June and has been re-elected without an opponent in 2016, 2020 and 2024, now in his fourth term.",
+        "source_ids": [
+          "src-b5-yo-villegas-gov",
+          "src-b5-yo-villegas-ace",
+          "src-b5-yo-villegas-csacfc"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Supports planned growth, and has backed West Sacramento's Bridge District, a mixed-use waterfront neighborhood.",
+          "source_ids": [
+            "src-b5-yo-wsnl",
+            "src-b5-yo-villegas-ls"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Lists public health as one of his commitments.",
+          "source_ids": [
+            "src-b5-yo-wsnl"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Wants to protect Yolo County's farmland and natural resources.",
+          "source_ids": [
+            "src-b5-yo-wsnl"
+          ]
+        },
+        {
+          "topic": "schools",
+          "summary": "Has championed West Sacramento's universal preschool program.",
+          "source_ids": [
+            "src-b5-yo-villegas-ls"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "California Alliance for Rail and Transit (CARTA)",
+          "source_ids": [
+            "src-b5-yo-villegas-carta"
+          ],
+          "role": "Board chair"
+        },
+        {
+          "name": "CSAC Finance Corporation",
+          "source_ids": [
+            "src-b5-yo-villegas-csacfc"
+          ],
+          "role": "President"
+        },
+        {
+          "name": "Capitol Corridor Joint Powers Board",
+          "source_ids": [
+            "src-b5-yo-villegas-ls"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
   },
   {
     "id": "lucas-frerichs",
     "name": "Lucas Frerichs",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Born in New York and raised in Alaska. He moved to Davis in 1996 and graduated from Davis High School the next year.",
+        "source_ids": [
+          "src-b5-yo-frerichs-aggie"
+        ]
+      },
+      "background": {
+        "text": "Earned a government degree from Sacramento State and a certificate in land use and environmental planning from UC Davis. He spent nearly a decade as president of Yolo Mutual Housing Association, which built affordable rentals for 450 residents, and served on the boards of the Davis Food Co-op and the Yolo Basin Foundation.",
+        "source_ids": [
+          "src-b5-yo-frerichs-lw",
+          "src-b5-yo-frerichs"
+        ]
+      },
+      "path_to_office": {
+        "text": "Chaired the Davis Planning Commission, then served on the Davis City Council from 2012 to 2022, including a turn as mayor. In 2022 he won the District 2 supervisor seat over Juliette Beck with 62 percent to replace the retiring Don Saylor, and took office in January 2023. He ran for a second term in 2026.",
+        "source_ids": [
+          "src-b5-yo-frerichs-ent",
+          "src-b5-yo-frerichs-ace"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Wants Yolo County, UC Davis, nonprofits and faith groups to keep working together on homelessness and more affordable housing.",
+          "source_ids": [
+            "src-b5-yo-frerichs-focus"
+          ]
+        },
+        {
+          "topic": "budget",
+          "summary": "Sits on the board's revenue subcommittee and wants to raise county revenues.",
+          "source_ids": [
+            "src-b5-yo-frerichs-ent"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Says the county will keep protecting its immigrant residents, noting that agriculture here was built by immigrant labor.",
+          "source_ids": [
+            "src-b5-yo-frerichs-vg"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Sacramento Area Council of Governments (SACOG)",
+          "source_ids": [
+            "src-b5-yo-frerichs"
+          ],
+          "role": "Former board chair"
+        },
+        {
+          "name": "Capitol Corridor Joint Powers Authority",
+          "source_ids": [
+            "src-b5-yo-frerichs"
+          ],
+          "role": "Board member and former chair"
+        },
+        {
+          "name": "Mutual Housing California",
+          "source_ids": [
+            "src-b5-yo-frerichs"
+          ],
+          "role": "Former president (as Yolo Mutual Housing Association)"
+        }
+      ]
+    }
   },
   {
     "id": "mary-vixie-sandy",
     "name": "Mary Vixie Sandy",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Lives in Woodland.",
+        "source_ids": [
+          "src-b5-yo-sandy-gov"
+        ]
+      },
+      "background": {
+        "text": "Has spent more than 30 years in education policy. She joined the California Commission on Teacher Credentialing in 1992, later worked for the Cal State Chancellor's Office and ran a UC Davis School of Education center, and has led the Commission as executive director since 2011. She holds a doctorate in education.",
+        "source_ids": [
+          "src-b5-yo-sandy-gov",
+          "src-b5-yo-sandy"
+        ]
+      },
+      "path_to_office": {
+        "text": "Her husband, Supervisor Gary Sandy, died unexpectedly in August 2023. Gov. Gavin Newsom appointed her to his District 3 seat that October, making her the first woman to represent the district. She won a full term in March 2024 over Xóchitl Rodriguez Murillo with about 56 percent, and chaired the board in 2025.",
+        "source_ids": [
+          "src-b5-yo-sandy-gov",
+          "src-b5-yo-sandy-sworn",
+          "src-b5-yo-results-2024",
+          "src-b5-yo-wsnl"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Prioritizes water conservation and storage.",
+          "source_ids": [
+            "src-b5-yo-sandy"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Prioritizes services for unhoused residents, and chairs the Yolo Housing Executive Commission to Address Homelessness.",
+          "source_ids": [
+            "src-b5-yo-sandy",
+            "src-b5-yo-wsnl"
+          ]
+        },
+        {
+          "topic": "other",
+          "summary": "Lists advancing diversity and equity as a priority.",
+          "source_ids": [
+            "src-b5-yo-sandy"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Yolo Housing Executive Commission to Address Homelessness",
+          "source_ids": [
+            "src-b5-yo-wsnl"
+          ],
+          "role": "Chair"
+        },
+        {
+          "name": "California Commission on Teacher Credentialing",
+          "source_ids": [
+            "src-b5-yo-sandy-gov"
+          ],
+          "role": "Executive director"
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Won a national award for distinguished achievement from the American Association of Colleges for Teacher Education.",
+          "source_ids": [
+            "src-b5-yo-sandy-award"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "sheila-allen",
     "name": "Sheila Allen",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Has lived and worked in Davis for more than 30 years.",
+        "source_ids": [
+          "src-b5-yo-allen-ent"
+        ]
+      },
+      "background": {
+        "text": "A public health nurse with a Ph.D. She was a program supervisor at Yolo County Public Health and spent 13 years as executive director of Yolo Healthy Aging Alliance. She also served on the Davis school board for more than two terms, starting in 2005, and on the Yolo County Health Council and First 5 Yolo Commission.",
+        "source_ids": [
+          "src-b5-yo-allen-davisite",
+          "src-b5-yo-results-2024",
+          "src-b5-yo-allen-ent"
+        ]
+      },
+      "path_to_office": {
+        "text": "Supervisor Jim Provenza, whom she met on the Davis school board, hired her as his deputy in 2022. When he retired, she ran for his District 4 seat and won outright in March 2024 with about 60 percent against Antonio De Loera-Brust and Nathalie Mvondo. She took office in January 2025 and is board chair in 2026.",
+        "source_ids": [
+          "src-b5-yo-allen-dep",
+          "src-b5-yo-results-2024",
+          "src-b5-yo-org-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Names housing and homelessness as major concerns.",
+          "source_ids": [
+            "src-b5-yo-allen-vg"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Has pointed to the county's 2008 cuts to public health programs as a mistake, and brings a health and human services focus to the board.",
+          "source_ids": [
+            "src-b5-yo-allen-vg",
+            "src-b5-yo-results-2024"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Yolo Healthy Aging Alliance",
+          "source_ids": [
+            "src-b5-yo-allen-davisite"
+          ],
+          "role": "Former executive director"
+        }
+      ]
+    }
   },
   {
     "id": "angel-barajas",
     "name": "Angel Barajas",
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09",
+    "bio": {
+      "hometown": {
+        "text": "Lives in Woodland.",
+        "source_ids": [
+          "src-b5-yo-barajas-gov"
+        ]
+      },
+      "background": {
+        "text": "Has worked as a union labor representative. He served on the Woodland school board, the Woodland Parks and Recreation Commission, the Yolo County Fair Board and the Woodland Community College Foundation board.",
+        "source_ids": [
+          "src-b5-yo-barajas-gov",
+          "src-b5-yo-barajas-cl"
+        ]
+      },
+      "path_to_office": {
+        "text": "Unseated 15-year Supervisor Duane Chamberlain in March 2020, calling him out of touch and winning on the strength of the Woodland vote. He won a second term in March 2024 with about 71 percent over Paul Bridge, and is board vice chair in 2026.",
+        "source_ids": [
+          "src-b5-yo-chamberlain",
+          "src-b5-yo-results-2024",
+          "src-b5-yo-org-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Pushes for repairs to rural residential roads.",
+          "source_ids": [
+            "src-b5-yo-barajas-cl"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Worked with county staff and local fire chiefs to reorganize rural fire districts.",
+          "source_ids": [
+            "src-b5-yo-barajas-cl"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "During his 2020 race, criticized his opponent for being unable to vote to protect prime farmland under the Williamson Act because of business conflicts.",
+          "source_ids": [
+            "src-b5-yo-chamberlain"
+          ]
+        }
+      ],
+      "notable_actions": [
+        {
+          "summary": "Hosts a yearly Christmas toy giveaway in Dunnigan with the local fire association.",
+          "source_ids": [
+            "src-b5-yo-barajas-cl"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "michael-webb",

@@ -136,13 +136,15 @@ Then open http://localhost:4321. Pages refresh as you edit files.
 
 - `npm run build` checks the data first, then writes the finished site to `dist/`. If the validator finds an error, the build stops, so bad data can never be published.
 - `npm run preview` serves the built site from `dist/` to check it before publishing.
-- `npm run photos` downloads any missing official photos from Wikimedia Commons into `public/photos/`.
+- `npm run photos` downloads any missing official photos into `public/photos/`.
+- `npm run find-photos` searches Wikidata, Commons and Openverse for photos of everyone still showing initials, and writes a page to review them.
+- `npm run photo-outreach` lists every official still without a photo, with a ready-to-send email asking their office for one.
 
 ## Photos
 
-Only photos we may reuse are shown: public domain or Creative Commons, recorded in the data with credit, license and the Commons page they came from. The site prints that credit beside the photo. Until a photo file is added to `public/photos/`, the person's initials show instead, and the validator lists which files are missing.
+Only photos we may reuse are shown: public domain, Creative Commons, or used with the written permission of the person or their office, recorded in the data with credit, license and where they came from. The site prints that credit beside the photo. Until a photo file is added to `public/photos/`, the person's initials show instead, and the validator lists which files are missing.
 
-To add a photo: find it on [Wikimedia Commons](https://commons.wikimedia.org), check its license, add a `photo` entry and a Source for the Commons page to the person's record, then run `npm run photos`.
+To add photos, run `npm run find-photos` and pick from the review page, or ask offices with `npm run photo-outreach`. [docs/photo-outreach.md](docs/photo-outreach.md) walks through both, and how to record a photo an office sends you.
 
 Who holds each seat and role is worked out on the day the site is built, so the site should be rebuilt whenever data changes and at least once a day.
 

@@ -35,14 +35,14 @@
     "seat_id": "ca-merced-county-supervisor-seat-d3",
     "start_date": "2026-07-24",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2027-01-04",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-merced-org-chart",
       "src-merced-board-members"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-11-09"
   },
   {
     "id": "term-ca-merced-county-supervisor-seat-d4-2026-lloyd-pareira-jr",
@@ -174,6 +174,20 @@
     "source_ids": [
       "src-ballotbook-merced-nov-2026",
       "src-ddhq-merced-nov-2026"
+    ],
+    "last_verified": "2026-11-09"
+  },
+  {
+    "id": "term-ca-merced-county-supervisor-seat-d3-2027-luis-lara",
+    "person_id": "luis-lara",
+    "seat_id": "ca-merced-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-mfocus-d3-2026"
     ],
     "last_verified": "2026-11-09"
   }

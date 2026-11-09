@@ -150,3 +150,5 @@ vite.config.ts.timestamp-*
 
 # Cloudflare local dev files
 .wrangler/
+photo-candidates/
+outreach/

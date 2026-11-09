@@ -102,5 +102,253 @@
     "publisher": "The Signal (CSU Stanislaus)",
     "url": "https://csusignal.com/?p=9527",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-b5-st-bcondit",
+    "kind": "official-website",
+    "title": "District 1 - Buck Condit",
+    "publisher": "Stanislaus County",
+    "url": "https://www.stancounty.com/board/district1.shtm",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-bcondit-hours",
+    "kind": "official-website",
+    "title": "Stanislaus County Supervisor Buck Condit hosts mobile office hours",
+    "publisher": "Stanislaus County",
+    "url": "https://www.stancounty.com/news-room/news-releases/news-2021/pdf/Press-Release-20210513-ConditHours.pdf",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-bcondit-ol",
+    "kind": "news",
+    "title": "Condit steps into supervisor role",
+    "publisher": "Oakdale Leader",
+    "url": "https://oakdaleleader.com/news/condit-steps-supervisor-role",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-bcondit-rb",
+    "kind": "news",
+    "title": "Condit, Zoslocki seeking District 1 supervisor seat",
+    "publisher": "Riverbank News",
+    "url": "https://www.theriverbanknews.com/news/condit-zoslocki-seeking-district-1-supervisor-seat",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-bcondit-rb2",
+    "kind": "news",
+    "title": "Supervisor Condit working on behalf of communities",
+    "publisher": "Riverbank News",
+    "url": "https://www.theriverbanknews.com/news/supervisor-condit-working-on-behalf-of-communities",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-ccondit",
+    "kind": "official-website",
+    "title": "District 5 - Channce Condit",
+    "publisher": "Stanislaus County",
+    "url": "https://stancounty.com/board/district5.shtm",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-ccondit-cc",
+    "kind": "news",
+    "title": "Condit leaves council, joins Board of Supervisors",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/local/condit-leaves-council-joins-board-supervisors",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-ccondit-org",
+    "kind": "other",
+    "title": "Channce Condit",
+    "publisher": "The Org",
+    "url": "https://theorg.com/org/stanislaus-county/org-chart/channce-condit",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-ccondit-qa",
+    "kind": "voter-guide",
+    "title": "Candidate Q&A with Channce Condit",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/local/candidate-q-channce-condit",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-ccondit-wrap",
+    "kind": "news",
+    "title": "Condit wraps up year as Board of Supervisors chairman",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/local/condit-wraps-up-year-as-board-of-supervisors-chairman/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-chiesa",
+    "kind": "official-website",
+    "title": "District 2 - Vito Chiesa",
+    "publisher": "Stanislaus County",
+    "url": "https://www.stancounty.com/board/district2.shtm",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-chiesa-2008",
+    "kind": "news",
+    "title": "Chiesa eyes Mayfield's seat",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/regional-news/chiesa-eyes-mayfields-seat",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-chiesa-cc17",
+    "kind": "news",
+    "title": "Supervisors hope to build on past success",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/government/supervisors-hope-to-build-on-past-success/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-chiesa-cc4",
+    "kind": "news",
+    "title": "Chiesa seeking his fourth term as supervisor",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/local/chiesa-seeking-his-fourth-term-supervisor",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-chiesa-cc5",
+    "kind": "news",
+    "title": "Chiesa seeks fifth term on Board of Supervisors",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/local/chiesa-seeks-fifth-term-board-supervisors",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-chiesa-csac",
+    "kind": "other",
+    "title": "Stanislaus County Supervisor Vito Chiesa elected president of statewide association",
+    "publisher": "California State Association of Counties",
+    "url": "https://counties.org/press-release/stanislaus-county-supervisor-vito-chiesa-elected-president-statewide-association",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-cousins",
+    "kind": "news",
+    "title": "Condit cousins join Board of Supervisors Jan. 4",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/local/condit-cousins-join-board-supervisors-jan-4/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-grewal",
+    "kind": "official-website",
+    "title": "District 4 - Mani Grewal",
+    "publisher": "Stanislaus County",
+    "url": "https://www.stancounty.com/board/district4.shtm",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-grewal-cc",
+    "kind": "news",
+    "title": "Grewal replaces Berryhill on Board of Supervisors",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/local/grewal-replaces-berryhill-board-supervisors/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-grewal-gov",
+    "kind": "official-website",
+    "title": "Governor Newsom announces appointments 11.21.20",
+    "publisher": "Office of the Governor",
+    "url": "https://www.gov.ca.gov/2020/11/21/governor-newsom-announces-appointments-11-21-20",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-grewal-sotc",
+    "kind": "news",
+    "title": "Library repair, police funding and housing: State of County speech shows Stanislaus priorities",
+    "publisher": "Modesto Bee",
+    "url": "https://ca.news.yahoo.com/library-repair-police-funding-housing-202127379.html",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-sotc-2026",
+    "kind": "official-website",
+    "title": "State of the County address by Vito Chiesa, Chair of the Board",
+    "publisher": "Stanislaus County",
+    "url": "https://www.stancounty.com/newsfeed/pdf/SOTC2026.pdf",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-sworn-2025",
+    "kind": "official-website",
+    "title": "2025 swearing-in ceremony",
+    "publisher": "Stanislaus County",
+    "url": "https://stancounty.com/news-room/news-releases/news-2025/2025-Swearing-In-Ceremony-Press-Release.pdf",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-withrow",
+    "kind": "official-website",
+    "title": "District 3 - Terry Withrow",
+    "publisher": "Stanislaus County",
+    "url": "https://www.stancounty.com/board/district3.shtm",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-withrow-132",
+    "kind": "news",
+    "title": "Scott Calkins for Supervisor",
+    "publisher": "The Valley Citizen",
+    "url": "https://thevalleycitizen.com/tag/scott-calkins-for-supervisor/",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-withrow-cc",
+    "kind": "news",
+    "title": "Elected county officials begin terms",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/local/elected-county-officials-begin-terms",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-withrow-cc2",
+    "kind": "news",
+    "title": "County Board of Supervisors select chair, vice chair",
+    "publisher": "Ceres Courier",
+    "url": "https://www.cerescourier.com/news/government/county-board-of-supervisors-select-chair-vice-chair",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-withrow-ovb",
+    "kind": "news",
+    "title": "Oak Valley Bancorp and Oak Valley Community Bank add new director",
+    "publisher": "GlobeNewswire",
+    "url": "https://www.globenewswire.com/news-release/2013/11/20/922658/0/en/Oak-Valley-Bancorp-and-Oak-Valley-Community-Bank-Add-New-Director.html",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-b5-st-withrow-vc",
+    "kind": "news",
+    "title": "Supervisor's race: Frohman interviews Withrow",
+    "publisher": "The Valley Citizen",
+    "url": "https://thevalleycitizen.com/?p=2845",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-photo-buck-condit",
+    "kind": "other",
+    "title": "File:Bos-district1.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Bos-district1.jpg",
+    "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-photo-channce-condit",
+    "kind": "other",
+    "title": "File:Bos-district5.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Bos-district5.jpg",
+    "retrieved": "2026-11-09"
   }
 ]
