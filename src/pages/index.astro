@@ -4,10 +4,10 @@
 // lately, the elections that affect you, and who to contact about a problem.
 // The map has its own page (/map/), reached from the menu.
 import Base from "../layouts/Base.astro";
-import { getPlace, nextElection, formatMonthDay } from "../lib/data";
+import { getPlace, soonElection, formatMonthDay } from "../lib/data";
 
 const state = getPlace("ca");
-const election = state && nextElection(state);
+const election = state && soonElection(state);
 ---
 
 <Base title="Who Runs My Town" description="Enter your ZIP code or city to see who represents you in the Bay Area, the Central Coast and the Sacramento and northern San Joaquin valleys, what they've done lately, and how to reach them." bare>

@@ -71,12 +71,6 @@
           "role": "Board member"
         }
       ]
-    },
-    "photo": {
-      "file": "photos/luis-alejo.jpg",
-      "credit": "Office of the California Assembly",
-      "license": "Public domain",
-      "source_id": "src-photo-luis-alejo"
     }
   },
   {
@@ -228,13 +222,6 @@
           "year": 2019
         }
       ]
-    },
-    "photo": {
-      "file": "photos/chris-lopez.jpg",
-      "credit": "Gage Skidmore",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_id": "src-photo-chris-lopez"
     }
   },
   {
@@ -389,13 +376,7 @@
   {
     "id": "tyller-williamson",
     "name": "Tyller Williamson",
-    "last_verified": "2026-11-07",
-    "photo": {
-      "file": "photos/tyller-williamson.jpg",
-      "credit": "City of Monterey",
-      "license": "Public domain",
-      "source_id": "src-photo-tyller-williamson"
-    }
+    "last_verified": "2026-11-07"
   },
   {
     "id": "nick-smith",

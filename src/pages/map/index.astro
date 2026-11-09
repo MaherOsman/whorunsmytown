@@ -9,7 +9,7 @@ import Face from "../../components/Face.astro";
 import { project, simplify, boxOf, frame, labelPoint, toPath, type Pt } from "../../lib/geo";
 import {
   coveredCounties, childPlaces, placeUrl, personUrl, colorOf, shortName, getBody, governance, leadTitle,
-  districtsOfBody, shapes, rings, getPlace, nextElection, today, formatDay, formatStart, type Place, type Member,
+  districtsOfBody, shapes, rings, getPlace, nextElection, ELECTION_WINDOW_DAYS, today, formatDay, formatStart, type Place, type Member,
 } from "../../lib/data";
 
 const counties = coveredCounties();
@@ -144,7 +144,7 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
             <dl class="panel-facts">
               <div><dt>Counties</dt><dd>{counties.length}</dd></div>
               <div><dt>Cities and towns</dt><dd>{totalTowns}</dd></div>
-              {election && daysAway !== undefined && daysAway >= 0 && (
+              {election && daysAway !== undefined && daysAway >= 0 && daysAway <= ELECTION_WINDOW_DAYS && (
                 <div><dt>Next election</dt><dd>{formatDay(election.date).replace(/^\w+, /, "")} <span class="soon" data-countdown data-date={election.date}>in {daysAway} days</span></dd></div>
               )}
             </dl>

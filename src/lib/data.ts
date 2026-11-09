@@ -355,6 +355,15 @@ export function nextElection(place: Place, asOf = today): Election | undefined {
     .filter((e) => e.date >= asOf && chain.has(e.place_id))
     .sort((a, b) => a.date.localeCompare(b.date))[0];
 }
+/** Days ahead an election starts being mentioned around the site. Farther off, it's just noise. */
+export const ELECTION_WINDOW_DAYS = 75;
+/** The next election for a place, but only once it is within ELECTION_WINDOW_DAYS. */
+export function soonElection(place: Place, asOf = today): Election | undefined {
+  const e = nextElection(place, asOf);
+  if (!e) return undefined;
+  const days = Math.round((Date.parse(e.date) - Date.parse(asOf)) / 864e5);
+  return days <= ELECTION_WINDOW_DAYS ? e : undefined;
+}
 const ballotOrder = (a: Measure, b: Measure) => {
   const na = Number(a.number), nb = Number(b.number);
   if (!isNaN(na) && !isNaN(nb)) return na - nb;

@@ -5,7 +5,7 @@ import "../styles/global.css";
 import "../styles/here.css";
 import Search from "../components/Search.astro";
 import { PREVIEW, FEEDBACK } from "../lib/site";
-import { getPlace, nextElection, today, formatMonthDay } from "../lib/data";
+import { getPlace, soonElection, today, formatMonthDay } from "../lib/data";
 
 interface Props {
   title: string;
@@ -19,10 +19,10 @@ const { title, description = "Get to know the people who run your town.", bare =
 const fullTitle = title === "Who Runs My Town" ? title : `${title} | Who Runs My Town`;
 
 const state = getPlace("ca");
-const election = state && nextElection(state);
+const election = state && soonElection(state);
 const daysAway = election ? Math.round((Date.parse(election.date) - Date.parse(today)) / 864e5) : Infinity;
 const weekday = election ? ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][new Date(`${election.date}T12:00:00Z`).getUTCDay()] : "";
-const showElection = election && daysAway <= 75;
+const showElection = Boolean(election);
 ---
 
 <!doctype html>

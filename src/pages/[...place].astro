@@ -10,7 +10,7 @@ import Outline from "../components/Outline.astro";
 import ConcernGuide from "../components/ConcernGuide.astro";
 import {
   places, placeSlug, placeUrl, ancestry, childPlaces, bodiesOfPlace, getBody, getSource, governance,
-  placeTypeLabel, governmentLabel, today, formatDate, nextElection, racesFor, personUrl, measuresForPlace, localMeasuresFor, getElection, type Place,
+  placeTypeLabel, governmentLabel, today, formatDate, nextElection, ELECTION_WINDOW_DAYS, racesFor, personUrl, measuresForPlace, localMeasuresFor, getElection, type Place,
   colorOf, countyOf, formatMonthDay,
   propositionsUrl,
 } from "../lib/data";
@@ -73,7 +73,7 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
         <div><dt>People</dt><dd>{place.population.count.toLocaleString("en-US")}</dd></div>
       )}
       {whoDecides && <div><dt>Who decides</dt><dd>{whoDecides}</dd></div>}
-      {upcoming && daysAway !== undefined && daysAway >= 0 && (
+      {upcoming && daysAway !== undefined && daysAway >= 0 && daysAway <= ELECTION_WINDOW_DAYS && (
         <div>
           <dt>Next election</dt>
           <dd>
