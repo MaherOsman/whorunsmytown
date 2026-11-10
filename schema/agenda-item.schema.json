@@ -46,12 +46,13 @@
       "uniqueItems": true
     },
     "result": {
-      "description": "'upcoming' for an item on the agenda of a meeting that has not happened yet. Votes can only be recorded once it has a result.",
+      "description": "'upcoming' for an item on the agenda of a meeting that has not happened yet. Votes can only be recorded once it has a result. 'received' is for a report the body took in and voted to accept.",
       "enum": [
         "upcoming",
         "passed",
         "failed",
         "continued",
+        "received",
         "withdrawn",
         "no-action"
       ]

@@ -1,12 +1,82 @@
 [
   {
+    "id": "ca-santa-clara-bos-2026-01-27",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2026-01-27",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose",
+    "minutes_source_id": "src-minutes-scc-bos-2026-01-27",
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-02-24",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2026-02-24",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose",
+    "minutes_source_id": "src-minutes-scc-bos-2026-02-24",
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-10",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2026-03-10",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose",
+    "minutes_source_id": "src-minutes-scc-bos-2026-03-10",
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-24",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2026-03-24",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose",
+    "minutes_source_id": "src-minutes-scc-bos-2026-03-24",
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-05-19",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2026-05-19",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose",
+    "minutes_source_id": "src-minutes-scc-bos-2026-05-19",
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2026-06-02",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose",
+    "minutes_source_id": "src-minutes-scc-bos-2026-06-02",
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-10-20",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2026-10-20",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose",
+    "minutes_source_id": "src-minutes-scc-bos-2026-10-20",
+    "last_verified": "2026-11-10"
+  },
+  {
     "id": "ca-santa-clara-bos-2026-11-17",
     "body_id": "ca-santa-clara-county-board-of-supervisors",
     "date": "2026-11-17",
     "time": "9:30 AM",
     "kind": "regular",
     "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose",
-    "agenda_source_id": "src-portal-scc-bos",
+    "agenda_source_id": "src-agenda-scc-bos-2026-11-17",
     "comment": {
       "summary": "Speak in person in the Board Chambers, or by video or phone using the Zoom link printed at the top of the agenda.",
       "url": "https://bos.santaclaracounty.gov/board-supervisors/meetings-board-supervisors-and-board-policy-committees",

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ca-santa-clara-bos-2026-01-27-item-56-betty-duong",
+    "agenda_item_id": "ca-santa-clara-bos-2026-01-27-item-56",
+    "person_id": "betty-duong",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-01-27"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-01-27-item-56-otto-lee",
+    "agenda_item_id": "ca-santa-clara-bos-2026-01-27-item-56",
+    "person_id": "otto-lee",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-01-27"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-01-27-item-56-susan-ellenberg",
+    "agenda_item_id": "ca-santa-clara-bos-2026-01-27-item-56",
+    "person_id": "susan-ellenberg",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-01-27"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-01-27-item-56-margaret-abe-koga",
+    "agenda_item_id": "ca-santa-clara-bos-2026-01-27-item-56",
+    "person_id": "margaret-abe-koga",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-01-27"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-01-27-item-56-sylvia-arenas",
+    "agenda_item_id": "ca-santa-clara-bos-2026-01-27-item-56",
+    "person_id": "sylvia-arenas",
+    "value": "absent",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-01-27"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-02-24-item-8-betty-duong",
+    "agenda_item_id": "ca-santa-clara-bos-2026-02-24-item-8",
+    "person_id": "betty-duong",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-02-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-02-24-item-8-otto-lee",
+    "agenda_item_id": "ca-santa-clara-bos-2026-02-24-item-8",
+    "person_id": "otto-lee",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-02-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-02-24-item-8-margaret-abe-koga",
+    "agenda_item_id": "ca-santa-clara-bos-2026-02-24-item-8",
+    "person_id": "margaret-abe-koga",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-02-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-02-24-item-8-sylvia-arenas",
+    "agenda_item_id": "ca-santa-clara-bos-2026-02-24-item-8",
+    "person_id": "sylvia-arenas",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-02-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-02-24-item-8-susan-ellenberg",
+    "agenda_item_id": "ca-santa-clara-bos-2026-02-24-item-8",
+    "person_id": "susan-ellenberg",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-02-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-10-item-14-sylvia-arenas",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-10-item-14",
+    "person_id": "sylvia-arenas",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-10"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-10-item-14-betty-duong",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-10-item-14",
+    "person_id": "betty-duong",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-10"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-10-item-14-otto-lee",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-10-item-14",
+    "person_id": "otto-lee",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-10"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-10-item-14-susan-ellenberg",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-10-item-14",
+    "person_id": "susan-ellenberg",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-10"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-10-item-14-margaret-abe-koga",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-10-item-14",
+    "person_id": "margaret-abe-koga",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-10"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-24-item-75-sylvia-arenas",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-24-item-75",
+    "person_id": "sylvia-arenas",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-24-item-75-betty-duong",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-24-item-75",
+    "person_id": "betty-duong",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-24-item-75-otto-lee",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-24-item-75",
+    "person_id": "otto-lee",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-24-item-75-margaret-abe-koga",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-24-item-75",
+    "person_id": "margaret-abe-koga",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-24-item-75-susan-ellenberg",
+    "agenda_item_id": "ca-santa-clara-bos-2026-03-24-item-75",
+    "person_id": "susan-ellenberg",
+    "value": "absent",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-24"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-05-19-item-46-betty-duong",
+    "agenda_item_id": "ca-santa-clara-bos-2026-05-19-item-46",
+    "person_id": "betty-duong",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-05-19"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-05-19-item-46-otto-lee",
+    "agenda_item_id": "ca-santa-clara-bos-2026-05-19-item-46",
+    "person_id": "otto-lee",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-05-19"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-05-19-item-46-susan-ellenberg",
+    "agenda_item_id": "ca-santa-clara-bos-2026-05-19-item-46",
+    "person_id": "susan-ellenberg",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-05-19"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-05-19-item-46-margaret-abe-koga",
+    "agenda_item_id": "ca-santa-clara-bos-2026-05-19-item-46",
+    "person_id": "margaret-abe-koga",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-05-19"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-05-19-item-46-sylvia-arenas",
+    "agenda_item_id": "ca-santa-clara-bos-2026-05-19-item-46",
+    "person_id": "sylvia-arenas",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-05-19"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-18-sylvia-arenas",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-18",
+    "person_id": "sylvia-arenas",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-18-betty-duong",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-18",
+    "person_id": "betty-duong",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-18-otto-lee",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-18",
+    "person_id": "otto-lee",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-18-susan-ellenberg",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-18",
+    "person_id": "susan-ellenberg",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-18-margaret-abe-koga",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-18",
+    "person_id": "margaret-abe-koga",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-86-betty-duong",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-86",
+    "person_id": "betty-duong",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-86-otto-lee",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-86",
+    "person_id": "otto-lee",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-86-susan-ellenberg",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-86",
+    "person_id": "susan-ellenberg",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-86-margaret-abe-koga",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-86",
+    "person_id": "margaret-abe-koga",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-86-sylvia-arenas",
+    "agenda_item_id": "ca-santa-clara-bos-2026-06-02-item-86",
+    "person_id": "sylvia-arenas",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-10-20-item-17-sylvia-arenas",
+    "agenda_item_id": "ca-santa-clara-bos-2026-10-20-item-17",
+    "person_id": "sylvia-arenas",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-10-20"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-10-20-item-17-betty-duong",
+    "agenda_item_id": "ca-santa-clara-bos-2026-10-20-item-17",
+    "person_id": "betty-duong",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-10-20"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-10-20-item-17-otto-lee",
+    "agenda_item_id": "ca-santa-clara-bos-2026-10-20-item-17",
+    "person_id": "otto-lee",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-10-20"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-10-20-item-17-susan-ellenberg",
+    "agenda_item_id": "ca-santa-clara-bos-2026-10-20-item-17",
+    "person_id": "susan-ellenberg",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-10-20"
+    ]
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-10-20-item-17-margaret-abe-koga",
+    "agenda_item_id": "ca-santa-clara-bos-2026-10-20-item-17",
+    "person_id": "margaret-abe-koga",
+    "value": "absent",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-10-20"
+    ]
+  }
+]

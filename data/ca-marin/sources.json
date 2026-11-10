@@ -374,5 +374,13 @@
     "publisher": "City of San Rafael",
     "url": "https://www.cityofsanrafael.org/contacts/mayor-kate-colin/",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-marin-bos-calendar-2026",
+    "kind": "official-website",
+    "title": "Board of Supervisors meeting calendar for 2026",
+    "publisher": "County of Marin",
+    "url": "https://www.marincounty.gov/node/25571",
+    "retrieved": "2026-11-10"
   }
 ]

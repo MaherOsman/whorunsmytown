@@ -1,0 +1,76 @@
+[
+  {
+    "id": "cand-ca-2026-11-03-general-pacifica-council-d2-christine-boles",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-pacifica-council-seat-d2",
+    "person_id": "christine-boles",
+    "result": "won",
+    "votes": 1663,
+    "vote_percent": 75.45,
+    "source_ids": [
+      "src-nbc-smc-nov-2026-results",
+      "src-kqed-smc-nov-2026",
+      "src-pacifica-election-2026"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-pacifica-council-d2-dan-urban",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-pacifica-council-seat-d2",
+    "person_id": "dan-urban",
+    "result": "lost",
+    "votes": 541,
+    "vote_percent": 24.55,
+    "source_ids": [
+      "src-nbc-smc-nov-2026-results",
+      "src-kqed-smc-nov-2026",
+      "src-pacifica-election-2026"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-pacifica-council-d3-cindy-abbott",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-pacifica-council-seat-d3",
+    "person_id": "cindy-abbott",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-nbc-smc-nov-2026-results",
+      "src-kqed-smc-nov-2026",
+      "src-pacifica-election-2026"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-pacifica-council-d5-margo-meiman",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-pacifica-council-seat-d5",
+    "person_id": "margo-meiman",
+    "result": "won",
+    "votes": 1997,
+    "vote_percent": 66.43,
+    "source_ids": [
+      "src-nbc-smc-nov-2026-results",
+      "src-kqed-smc-nov-2026",
+      "src-pacifica-election-2026"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-pacifica-council-d5-sam-casillas",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-pacifica-council-seat-d5",
+    "person_id": "sam-casillas",
+    "result": "lost",
+    "votes": 1009,
+    "vote_percent": 33.57,
+    "source_ids": [
+      "src-nbc-smc-nov-2026-results",
+      "src-kqed-smc-nov-2026",
+      "src-pacifica-election-2026"
+    ],
+    "last_verified": "2026-11-10"
+  }
+]

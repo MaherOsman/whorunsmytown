@@ -185,16 +185,6 @@
     "last_verified": "2026-10-28"
   },
   {
-    "id": "ca-pacifica-council-seat-christine-boles",
-    "body_id": "ca-pacifica-city-council",
-    "title": "Council Member",
-    "kind": "member",
-    "district_id": null,
-    "selection": "elected",
-    "partisan": false,
-    "last_verified": "2026-10-28"
-  },
-  {
     "id": "ca-portola-valley-council-seat-craig-taylor",
     "body_id": "ca-portola-valley-town-council",
     "title": "Council Member",
@@ -264,5 +254,60 @@
     "selection": "elected",
     "partisan": false,
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-pacifica-council-seat-d1",
+    "body_id": "ca-pacifica-city-council",
+    "title": "Council Member, District 1",
+    "kind": "member",
+    "district_id": "ca-pacifica-council-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-pacifica-council-seat-d2",
+    "body_id": "ca-pacifica-city-council",
+    "title": "Council Member, District 2",
+    "kind": "member",
+    "district_id": "ca-pacifica-council-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-pacifica-council-seat-d3",
+    "body_id": "ca-pacifica-city-council",
+    "title": "Council Member, District 3",
+    "kind": "member",
+    "district_id": "ca-pacifica-council-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-pacifica-council-seat-d4",
+    "body_id": "ca-pacifica-city-council",
+    "title": "Council Member, District 4",
+    "kind": "member",
+    "district_id": "ca-pacifica-council-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-pacifica-council-seat-d5",
+    "body_id": "ca-pacifica-city-council",
+    "title": "Council Member, District 5",
+    "kind": "member",
+    "district_id": "ca-pacifica-council-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-11-10"
   }
 ]

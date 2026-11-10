@@ -117,10 +117,16 @@ const kindLabel = { pushing: "Pushing for", deciding: "Up for a vote", voted: "V
                       {kindLabel[e.kind]}
                       {e.split && <span class="chip split">Split vote</span>}
                     </p>
-                    <p class="work-title">{e.title}</p>
-                    <p>
-                      {e.text}<Cite n={cite(e.source_ids)} />
+                    <p class="work-title">
+                      {e.title}
+                      {!e.text && <Cite n={cite(e.source_ids)} />}
                     </p>
+                    {e.text && (
+                      <p>
+                        {e.text}<Cite n={cite(e.source_ids)} />
+                      </p>
+                    )}
+                    {e.official && <p class="table-official">On the agenda as: {e.official}</p>}
                     <p class="muted small">
                       {e.status && <>{e.status}. </>}
                       {e.others.length > 0 && (
@@ -320,6 +326,11 @@ const kindLabel = { pushing: "Pushing for", deciding: "Up for a vote", voted: "V
   }
   .table-entry p + p {
     margin-top: 4px;
+  }
+  .table-official {
+    font-size: 0.85rem;
+    color: var(--muted);
+    overflow-wrap: anywhere;
   }
   .table-kind {
     font-size: 0.78rem;

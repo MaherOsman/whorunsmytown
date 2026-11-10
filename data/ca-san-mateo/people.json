@@ -802,11 +802,6 @@
     }
   },
   {
-    "id": "christine-boles",
-    "name": "Christine Boles",
-    "last_verified": "2026-10-28"
-  },
-  {
     "id": "craig-taylor",
     "name": "Craig Taylor",
     "last_verified": "2026-10-30",
@@ -1068,5 +1063,171 @@
         ]
       }
     }
+  },
+  {
+    "id": "christine-boles",
+    "name": "Christine Boles",
+    "official_contact": {
+      "page": "https://www.cityofpacifica.org/government/city-council",
+      "email": "cboles@pacifica.gov"
+    },
+    "last_verified": "2026-11-10",
+    "bio": {
+      "background": {
+        "text": "An architect who owns a small business.",
+        "source_ids": [
+          "src-ballotready-boles"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to represent District 2 in 2022. The council chose her as mayor in December 2025, and voters re-elected her in November 2026 with about 75% of the vote.",
+        "source_ids": [
+          "src-pacifica-council-page",
+          "src-pacifica-reorg-2025",
+          "src-nbc-smc-nov-2026-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "greg-wright-pacifica",
+    "name": "Greg Wright",
+    "official_contact": {
+      "page": "https://www.cityofpacifica.org/government/city-council",
+      "email": "gwright@pacifica.gov"
+    },
+    "last_verified": "2026-11-10",
+    "bio": {
+      "background": {
+        "text": "Served on Pacifica's Planning Commission before joining the council.",
+        "source_ids": [
+          "src-kqed-pacifica-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 4 seat in 2024 with 53% of the vote. The council chose him as vice mayor in December 2025.",
+        "source_ids": [
+          "src-kqed-pacifica-2024",
+          "src-pacifica-reorg-2025"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mayra-espinosa",
+    "name": "Mayra Espinosa",
+    "official_contact": {
+      "page": "https://www.cityofpacifica.org/government/city-council",
+      "email": "mespinosa@pacifica.gov"
+    },
+    "last_verified": "2026-11-10",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Pacifica for more than 30 years.",
+        "source_ids": [
+          "src-espinosa-campaign-2024"
+        ]
+      },
+      "background": {
+        "text": "Describes herself as a broker, businesswoman and educator.",
+        "source_ids": [
+          "src-kqed-pacifica-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 1 seat in 2024. She ran to represent what she calls the city's most diverse district and to bring her neighbors' concerns to the council.",
+        "source_ids": [
+          "src-kqed-pacifica-2024",
+          "src-espinosa-campaign-2024"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sue-beckmeyer",
+    "name": "Sue Beckmeyer",
+    "official_contact": {
+      "page": "https://www.cityofpacifica.org/government/city-council",
+      "email": "sbeckmeyer@pacifica.gov"
+    },
+    "last_verified": "2026-11-10",
+    "bio": {
+      "path_to_office": {
+        "text": "First ran for the council in 2018 and has represented District 5. She served as mayor from December 2024 to December 2025. She did not run again in 2026, and her term ends in December.",
+        "source_ids": [
+          "src-pacifica-campaign-filings-2018",
+          "src-pacifica-reorg-2024",
+          "src-pacifica-election-2026"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mary-bier",
+    "name": "Mary Bier",
+    "official_contact": {
+      "page": "https://www.cityofpacifica.org/government/city-council",
+      "email": "mbier@pacifica.gov"
+    },
+    "last_verified": "2026-11-10",
+    "bio": {
+      "background": {
+        "text": "Worked as a program director for the Jefferson Union High School District.",
+        "source_ids": [
+          "src-pacifica-campaign-filings-2018"
+        ]
+      },
+      "path_to_office": {
+        "text": "First ran for the council in 2018 and has represented District 3. She was mayor in 2022. She did not run again in 2026, and her term ends in December.",
+        "source_ids": [
+          "src-pacifica-campaign-filings-2018",
+          "src-pacifica-bac-agenda-2022-12",
+          "src-pacifica-election-2026"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cindy-abbott",
+    "name": "Cindy Abbott",
+    "last_verified": "2026-11-10",
+    "bio": {
+      "background": {
+        "text": "Executive director of the Sanchez Art Center in Pacifica.",
+        "source_ids": [
+          "src-pacifica-bac-agenda-2025-06"
+        ]
+      },
+      "path_to_office": {
+        "text": "Ran unopposed for the District 3 seat in November 2026 and takes office in December.",
+        "source_ids": [
+          "src-pacifica-election-2026",
+          "src-kqed-smc-nov-2026"
+        ]
+      }
+    }
+  },
+  {
+    "id": "margo-meiman",
+    "name": "Margo Meiman",
+    "last_verified": "2026-11-10",
+    "bio": {
+      "path_to_office": {
+        "text": "Won the District 5 seat in November 2026 with about 66% of the vote and takes office in December.",
+        "source_ids": [
+          "src-nbc-smc-nov-2026-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dan-urban",
+    "name": "Dan Urban",
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "sam-casillas",
+    "name": "Sam Casillas",
+    "last_verified": "2026-11-10"
   }
 ]

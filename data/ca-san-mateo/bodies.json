@@ -7,6 +7,7 @@
     "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
     "seat_count": 5,
     "election_method": "by-district",
+    "meetings_url": "https://www.smcgov.org/d/board-supervisors",
     "website": "https://www.smcgov.org/",
     "last_verified": "2026-10-28"
   },
@@ -161,10 +162,10 @@
     "level": "city",
     "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
     "seat_count": 5,
-    "election_method": "not-recorded",
-    "website": "https://www.cityofpacifica.org/",
-    "last_verified": "2026-10-28",
-    "partial": true
+    "election_method": "by-district",
+    "website": "https://www.cityofpacifica.org/government/city-council",
+    "meetings_url": "https://pacificacityca.iqm2.com/Citizens/default.aspx",
+    "last_verified": "2026-11-10"
   },
   {
     "id": "ca-portola-valley-town-council",

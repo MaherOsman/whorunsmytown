@@ -63,5 +63,55 @@
       "src-san-mateo-gis-supervisorial-districts"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "ca-pacifica-council-d1",
+    "body_id": "ca-pacifica-city-council",
+    "name": "Council District 1",
+    "number": 1,
+    "source_ids": [
+      "src-pacifica-council-page"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-pacifica-council-d2",
+    "body_id": "ca-pacifica-city-council",
+    "name": "Council District 2",
+    "number": 2,
+    "source_ids": [
+      "src-pacifica-council-page"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-pacifica-council-d3",
+    "body_id": "ca-pacifica-city-council",
+    "name": "Council District 3",
+    "number": 3,
+    "source_ids": [
+      "src-pacifica-council-page"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-pacifica-council-d4",
+    "body_id": "ca-pacifica-city-council",
+    "name": "Council District 4",
+    "number": 4,
+    "source_ids": [
+      "src-pacifica-council-page"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-pacifica-council-d5",
+    "body_id": "ca-pacifica-city-council",
+    "name": "Council District 5",
+    "number": 5,
+    "source_ids": [
+      "src-pacifica-council-page"
+    ],
+    "last_verified": "2026-11-10"
   }
 ]

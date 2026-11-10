@@ -268,21 +268,6 @@
     "last_verified": "2026-10-28"
   },
   {
-    "id": "term-ca-pacifica-council-seat-christine-boles-2026-christine-boles",
-    "person_id": "christine-boles",
-    "seat_id": "ca-pacifica-council-seat-christine-boles",
-    "start_date": "2026-07-01",
-    "start_date_estimated": true,
-    "end_date": null,
-    "how": "elected",
-    "party": null,
-    "source_ids": [
-      "src-ca-roster-2026-cities",
-      "src-smc-city-selection"
-    ],
-    "last_verified": "2026-10-28"
-  },
-  {
     "id": "term-ca-portola-valley-council-seat-craig-taylor-2026-craig-taylor",
     "person_id": "craig-taylor",
     "seat_id": "ca-portola-valley-council-seat-craig-taylor",
@@ -386,5 +371,127 @@
       "src-smc-city-selection"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "term-ca-pacifica-council-seat-d1-2024-mayra-espinosa",
+    "person_id": "mayra-espinosa",
+    "seat_id": "ca-pacifica-council-seat-d1",
+    "start_date": "2024-12-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-pacifica-council-page",
+      "src-pacifica-reorg-2025"
+    ],
+    "last_verified": "2026-11-10",
+    "scheduled_end": "2028-12"
+  },
+  {
+    "id": "term-ca-pacifica-council-seat-d2-2022-christine-boles",
+    "person_id": "christine-boles",
+    "seat_id": "ca-pacifica-council-seat-d2",
+    "start_date": "2022-12-12",
+    "start_date_estimated": true,
+    "end_date": "2026-12-14",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-pacifica-council-page",
+      "src-pacifica-reorg-2025"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "term-ca-pacifica-council-seat-d2-2026-christine-boles",
+    "person_id": "christine-boles",
+    "seat_id": "ca-pacifica-council-seat-d2",
+    "start_date": "2026-12-14",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-smc-nov-2026-results",
+      "src-kqed-smc-nov-2026"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "term-ca-pacifica-council-seat-d3-2022-mary-bier",
+    "person_id": "mary-bier",
+    "seat_id": "ca-pacifica-council-seat-d3",
+    "start_date": "2022-12-12",
+    "start_date_estimated": true,
+    "end_date": "2026-12-14",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-pacifica-council-page",
+      "src-pacifica-reorg-2025"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "term-ca-pacifica-council-seat-d3-2026-cindy-abbott",
+    "person_id": "cindy-abbott",
+    "seat_id": "ca-pacifica-council-seat-d3",
+    "start_date": "2026-12-14",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-smc-nov-2026-results",
+      "src-kqed-smc-nov-2026"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "term-ca-pacifica-council-seat-d4-2024-greg-wright-pacifica",
+    "person_id": "greg-wright-pacifica",
+    "seat_id": "ca-pacifica-council-seat-d4",
+    "start_date": "2024-12-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-pacifica-council-page",
+      "src-pacifica-reorg-2025"
+    ],
+    "last_verified": "2026-11-10",
+    "scheduled_end": "2028-12"
+  },
+  {
+    "id": "term-ca-pacifica-council-seat-d5-2022-sue-beckmeyer",
+    "person_id": "sue-beckmeyer",
+    "seat_id": "ca-pacifica-council-seat-d5",
+    "start_date": "2022-12-12",
+    "start_date_estimated": true,
+    "end_date": "2026-12-14",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-pacifica-council-page",
+      "src-pacifica-reorg-2025"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "term-ca-pacifica-council-seat-d5-2026-margo-meiman",
+    "person_id": "margo-meiman",
+    "seat_id": "ca-pacifica-council-seat-d5",
+    "start_date": "2026-12-14",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-nbc-smc-nov-2026-results",
+      "src-kqed-smc-nov-2026"
+    ],
+    "last_verified": "2026-11-10"
   }
 ]

@@ -370,12 +370,14 @@ export const meetingsLink = (body: Body) => body.meetings_url ?? body.minutes_ur
 export type TableKind = "pushing" | "deciding" | "voted";
 export interface TableEntry {
   kind: TableKind; title: string; text: string; date: string; source_ids: Id[];
+  /** The item's title exactly as printed on the agenda, shown small under the plain-language headline. */
+  official?: string;
   /** Short line under the text: the vote and result, the meeting date, or who else is on it. */
   status: string; split?: boolean; others: Person[]; body?: Body;
 }
 export interface TableTopic { topic: string; entries: TableEntry[] }
 const voteWord: Record<string, string> = { yes: "Voted yes", no: "Voted no", abstain: "Abstained", absent: "Absent for the vote", recused: "Recused" };
-const resultWord: Record<string, string> = { passed: "passed", failed: "failed", continued: "was continued", withdrawn: "was withdrawn", "no-action": "had no action" };
+const resultWord: Record<string, string> = { passed: "passed", failed: "failed", continued: "was held for later", received: "was accepted", withdrawn: "was withdrawn", "no-action": "had no action" };
 
 /** Everything on one person's table, grouped by topic: what they're pushing for now, items they brought
  *  to an upcoming meeting, and how they voted. Split votes come before unanimous ones because they say the
@@ -389,15 +391,16 @@ export function onTheTable(person: Person): TableTopic[] {
   for (const a of agendaItems.filter((a) => a.result === "upcoming" && a.person_ids?.includes(person.id))) {
     const m = meetingById.get(a.meeting_id);
     if (!m || m.date < today) continue;
-    entries.push({ kind: "deciding", topic: a.topics[0], rank: 1, title: a.official_title, text: a.summary, date: m.date, source_ids: a.source_ids, status: `Up for a vote ${formatDay(m.date)}`, others: others(a.person_ids ?? []), body: bodyById.get(m.body_id) });
+    entries.push({ kind: "deciding", topic: a.topics[0], rank: 1, title: a.summary, text: "", official: a.official_title, date: m.date, source_ids: a.source_ids, status: `Up for a vote ${formatDay(m.date)}`, others: others(a.person_ids ?? []), body: bodyById.get(m.body_id) });
   }
-  for (const r of votesOf(person)) {
+  // Absences and recusals say nothing about where someone stands, so they stay off the list.
+  for (const r of votesOf(person).filter((r) => r.vote.value !== "absent" && r.vote.value !== "recused")) {
     const t = r.tally;
     const count = `${t.yes}–${t.no}`;
     entries.push({
-      kind: "voted", topic: r.item.topics[0], rank: r.tally.split ? 2 : 3, title: r.item.official_title, text: r.item.summary, date: r.meeting.date,
+      kind: "voted", topic: r.item.topics[0], rank: r.tally.split ? 2 : 3, title: r.item.summary, text: "", official: r.item.official_title, date: r.meeting.date,
       source_ids: r.item.source_ids, split: t.split, others: [], body: r.body,
-      status: `${voteWord[r.vote.value] ?? r.vote.value}. It ${resultWord[r.item.result] ?? r.item.result}${r.item.result === "passed" || r.item.result === "failed" ? ` ${count}` : ""} on ${formatDate(r.meeting.date)}`,
+      status: `${voteWord[r.vote.value] ?? r.vote.value}. It ${resultWord[r.item.result] ?? r.item.result}${t.yes + t.no > 0 ? ` ${count}` : ""} on ${formatDate(r.meeting.date)}`,
     });
   }
   const byTopic = new Map<string, typeof entries>();

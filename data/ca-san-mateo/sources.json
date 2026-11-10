@@ -366,5 +366,117 @@
     "publisher": "San Mateo Daily Journal",
     "url": "https://www.smdailyjournal.com/opinion/editorials/editorial-marty-medina-for-san-bruno-mayor/article_753f52be-81ea-11ef-b687-6b4d82e76eb2.html",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-pacifica-council-page",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Pacifica",
+    "url": "https://www.cityofpacifica.org/government/city-council",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-pacifica-reorg-2025",
+    "kind": "official-website",
+    "title": "Pacifica City Council Reorganization Notice, December 9, 2025",
+    "publisher": "City of Pacifica",
+    "url": "https://www.cityofpacifica.org/home/showpublisheddocument/21895/639008869634858123",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-pacifica-reorg-2024",
+    "kind": "official-website",
+    "title": "Reorganization of the City Council, December 10, 2024",
+    "publisher": "City of Pacifica",
+    "url": "https://www.cityofpacifica.org/home/showpublisheddocument/19391/638694378500400000",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-pacifica-election-2026",
+    "kind": "official-website",
+    "title": "November 3, 2026 Municipal Election Information",
+    "publisher": "City of Pacifica",
+    "url": "https://www.cityofpacifica.org/departments/city-clerk/prior-municipal-elections/municipal-election-november-2026",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-nbc-smc-nov-2026-results",
+    "kind": "election-results",
+    "title": "San Mateo County November 2026 election results",
+    "publisher": "NBC Bay Area",
+    "url": "https://www.nbcbayarea.com/news/local/san-mateo-county-november-2026-election-results/4164783/",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-kqed-smc-nov-2026",
+    "kind": "election-results",
+    "title": "2026 San Mateo County Election Results",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/elections/results/sanmateo",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-kqed-pacifica-2024",
+    "kind": "election-results",
+    "title": "Pacifica Races, November 2024",
+    "publisher": "KQED",
+    "url": "https://kqed.org/elections/results/sanmateo/pacifica",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-ballotready-boles",
+    "kind": "other",
+    "title": "Christine Boles",
+    "publisher": "BallotReady",
+    "url": "https://www.ballotready.org/people/christine-boles",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-espinosa-campaign-2024",
+    "kind": "campaign-site",
+    "title": "Espinosa for City Council 2024",
+    "publisher": "Mayra Espinosa campaign",
+    "url": "https://secure.actblue.com/donate/espinosa-for-city-council-2024-1",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-pacifica-bac-agenda-2025-06",
+    "kind": "agenda",
+    "title": "Beautification Advisory Committee agenda, June 2025",
+    "publisher": "City of Pacifica",
+    "url": "https://www.cityofpacifica.org/home/showpublisheddocument/20449/638847390520270000",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-pacifica-bac-agenda-2022-12",
+    "kind": "agenda",
+    "title": "Beautification Advisory Committee agenda, December 7, 2022",
+    "publisher": "City of Pacifica",
+    "url": "https://cityofpacifica.org/home/showpublisheddocument/13485/638046406170900000",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-pacifica-campaign-filings-2018",
+    "kind": "official-website",
+    "title": "Campaign contribution summary, 2018 City Council election",
+    "publisher": "City of Pacifica",
+    "url": "https://cityofpacifica.org/home/showpublisheddocument/6742/637851055278900000",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-agenda-pacifica-council-2026-11-23",
+    "kind": "agenda",
+    "title": "City Council Regular Meeting, November 23, 2026",
+    "publisher": "City of Pacifica",
+    "url": "https://pacificacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1758",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-smc-bos-meetings",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of San Mateo",
+    "url": "https://www.smcgov.org/d/board-supervisors",
+    "retrieved": "2026-11-10"
   }
 ]

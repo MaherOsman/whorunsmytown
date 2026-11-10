@@ -414,5 +414,13 @@
     "publisher": "San Francisco Standard",
     "url": "https://sfstandard.com/2026/11/03/november-election-gary-mccoy-darshini-patel/",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-sf-bos-schedule-2026",
+    "kind": "official-website",
+    "title": "Regularly Scheduled Board of Supervisors Meetings, 2026",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sfbos.org/sites/default/files/Regularly_Scheduled_Meetings_2026.pdf",
+    "retrieved": "2026-11-10"
   }
 ]

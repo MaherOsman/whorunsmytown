@@ -7,6 +7,7 @@
     "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
     "seat_count": 5,
     "election_method": "by-district",
+    "meetings_url": "https://www.marincounty.gov/departments/board/board-supervisors-meetings",
     "website": "https://www.marincounty.gov/",
     "last_verified": "2026-10-28"
   },

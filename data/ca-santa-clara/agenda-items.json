@@ -1,1 +1,123 @@
-[]
+[
+  {
+    "id": "ca-santa-clara-bos-2026-01-27-item-56",
+    "meeting_id": "ca-santa-clara-bos-2026-01-27",
+    "item_number": "56",
+    "official_title": "Consider recommendations relating to the Surveillance Use Policy for the Automated License Plate Readers for the City of Saratoga, the City of Cupertino, and the Town of Los Altos Hills.",
+    "summary": "Held license plate reader policies for Saratoga, Cupertino and Los Altos Hills for a month and asked the Sheriff for options other than the vendor Flock Safety.",
+    "topics": [
+      "public-safety"
+    ],
+    "result": "continued",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-01-27"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-02-24-item-8",
+    "meeting_id": "ca-santa-clara-bos-2026-02-24",
+    "item_number": "8",
+    "official_title": "Consider recommendations relating to the Surveillance Use Policy for the Automated License Plate Readers for the City of Saratoga, the City of Cupertino, and the Town of Los Altos Hills.",
+    "summary": "Approved, with changes, the policies for how the Sheriff uses license plate readers in Saratoga, Cupertino and Los Altos Hills.",
+    "topics": [
+      "public-safety"
+    ],
+    "result": "passed",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-02-24"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-10-item-14",
+    "meeting_id": "ca-santa-clara-bos-2026-03-10",
+    "item_number": "14",
+    "official_title": "Adoption of Ordinance No. NS-300.1001 amending Sections A22-35 and A22-36 of the Santa Clara County Ordinance Code relating to adoption of the Office of the District Attorney's Military Equipment Use Policy.",
+    "summary": "First vote on the District Attorney's military equipment policy, changed to allow use of equipment it already has but deny buying more, including ten AR-15 rifles and flash-bang devices.",
+    "topics": [
+      "public-safety"
+    ],
+    "result": "passed",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-10"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-03-24-item-75",
+    "meeting_id": "ca-santa-clara-bos-2026-03-24",
+    "item_number": "75",
+    "official_title": "Adoption of Ordinance No. NS-300.1001 amending Sections A22-35 and A22-36 of the Santa Clara County Ordinance Code relating to adoption of the Office of the District Attorney's Military Equipment Use Policy.",
+    "summary": "Final vote adopting the District Attorney's military equipment policy.",
+    "topics": [
+      "public-safety"
+    ],
+    "result": "passed",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-03-24"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-05-19-item-46",
+    "meeting_id": "ca-santa-clara-bos-2026-05-19",
+    "item_number": "46",
+    "official_title": "Consider recommendations relating to executive leadership job specifications.",
+    "summary": "Approved new and revised job descriptions for top county leadership positions, including public health roles.",
+    "topics": [
+      "governance"
+    ],
+    "result": "passed",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-05-19"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-18",
+    "meeting_id": "ca-santa-clara-bos-2026-06-02",
+    "item_number": "18",
+    "official_title": "Adoption of Ordinance No. NS-1100.137 repealing and replacing in its entirety Division C5 of the Santa Clara County Ordinance Code relating to Residential Tenant Protections.",
+    "summary": "First vote on a new county tenant protection law, replacing the old rules entirely. A motion to delay it to August failed 2 to 3.",
+    "topics": [
+      "housing"
+    ],
+    "result": "passed",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-06-02-item-86",
+    "meeting_id": "ca-santa-clara-bos-2026-06-02",
+    "item_number": "86",
+    "official_title": "Adoption of Executive Leadership Master Salary Ordinance No. NS-20.26, an Ordinance relating to the compensation of persons in leadership positions of County of Santa Clara unrepresented by recognized employee organizations.",
+    "summary": "Final vote setting pay for the county's top leaders who are not in a union.",
+    "topics": [
+      "budget",
+      "governance"
+    ],
+    "result": "passed",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-06-02"
+    ],
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-10-20-item-17",
+    "meeting_id": "ca-santa-clara-bos-2026-10-20",
+    "item_number": "17",
+    "official_title": "Receive report from the Office of the County Counsel and the Office of the Sheriff relating to potential flexibility for Military Equipment Mid-Cycle purchases.",
+    "summary": "Took a report on letting the Sheriff buy more of already approved military equipment between yearly reviews, and asked for more analysis before any change.",
+    "topics": [
+      "public-safety"
+    ],
+    "result": "received",
+    "source_ids": [
+      "src-minutes-scc-bos-2026-10-20"
+    ],
+    "last_verified": "2026-11-10"
+  }
+]

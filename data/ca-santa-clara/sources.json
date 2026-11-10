@@ -1272,19 +1272,75 @@
     "retrieved": "2026-11-09"
   },
   {
-    "id": "src-portal-scc-bos",
-    "kind": "official-website",
-    "title": "Meeting Portal: Board of Supervisors",
-    "publisher": "County of Santa Clara",
-    "url": "https://sccgov.iqm2.com/Citizens/Default.aspx",
-    "retrieved": "2026-11-10"
-  },
-  {
     "id": "src-comment-scc-bos",
     "kind": "official-website",
     "title": "Meetings of the Board of Supervisors and Board Policy Committees",
     "publisher": "County of Santa Clara",
     "url": "https://bos.santaclaracounty.gov/board-supervisors/meetings-board-supervisors-and-board-policy-committees",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-minutes-scc-bos-2026-01-27",
+    "kind": "minutes",
+    "title": "Board of Supervisors Minutes, January 27, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=11006&Inline=True",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-minutes-scc-bos-2026-02-24",
+    "kind": "minutes",
+    "title": "Board of Supervisors Minutes, February 24, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=11045&Inline=True",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-minutes-scc-bos-2026-03-10",
+    "kind": "minutes",
+    "title": "Board of Supervisors Minutes, March 10, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=11069&Inline=True",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-minutes-scc-bos-2026-03-24",
+    "kind": "minutes",
+    "title": "Board of Supervisors Minutes, March 24, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=11086&Inline=True",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-minutes-scc-bos-2026-05-19",
+    "kind": "minutes",
+    "title": "Board of Supervisors Minutes, May 19, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=11179&Inline=True",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-minutes-scc-bos-2026-06-02",
+    "kind": "minutes",
+    "title": "Board of Supervisors Minutes, June 2, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=11196&Inline=True",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-minutes-scc-bos-2026-10-20",
+    "kind": "minutes",
+    "title": "Board of Supervisors Minutes, October 20, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=11370&Inline=True",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-agenda-scc-bos-2026-11-17",
+    "kind": "agenda",
+    "title": "Board of Supervisors Regular Meeting, November 17, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=17610",
     "retrieved": "2026-11-10"
   }
 ]

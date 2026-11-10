@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ca-pacifica-council-2026-11-23",
+    "body_id": "ca-pacifica-city-council",
+    "date": "2026-11-23",
+    "time": "6:00 PM",
+    "kind": "regular",
+    "location": "Council Chambers, 2212 Beach Boulevard, Pacifica",
+    "agenda_source_id": "src-agenda-pacifica-council-2026-11-23",
+    "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-11-17",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "date": "2026-11-17",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 400 County Center, Redwood City",
+    "agenda_source_id": "src-smc-bos-meetings",
+    "last_verified": "2026-11-10"
+  }
+]
