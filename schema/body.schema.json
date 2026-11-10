@@ -56,6 +56,10 @@
     "website": {
       "$ref": "common.schema.json#/$defs/url"
     },
+    "meetings_url": {
+      "description": "The body's official page or portal for meeting dates, agendas and minutes.",
+      "$ref": "common.schema.json#/$defs/url"
+    },
     "minutes_url": {
       "description": "Where the body publishes meeting minutes.",
       "$ref": "common.schema.json#/$defs/url"

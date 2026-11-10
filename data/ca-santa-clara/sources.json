@@ -1270,5 +1270,21 @@
     "publisher": "Associated Press via Yahoo News",
     "url": "https://yahoo.com/news/politics/articles/proposition-41-fails-california-voters-062657516.html",
     "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-portal-scc-bos",
+    "kind": "official-website",
+    "title": "Meeting Portal: Board of Supervisors",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/Default.aspx",
+    "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-comment-scc-bos",
+    "kind": "official-website",
+    "title": "Meetings of the Board of Supervisors and Board Policy Committees",
+    "publisher": "County of Santa Clara",
+    "url": "https://bos.santaclaracounty.gov/board-supervisors/meetings-board-supervisors-and-board-policy-committees",
+    "retrieved": "2026-11-10"
   }
 ]

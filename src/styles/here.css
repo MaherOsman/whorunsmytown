@@ -775,3 +775,136 @@
     padding: 14px 14px 12px;
   }
 }
+
+/* The rest of the city council, as a compact list under the main reps. */
+.council {
+  margin-top: 16px;
+}
+.council-h {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.council-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
+  gap: 8px;
+}
+.council-list a {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  text-decoration: none;
+}
+.council-list a:hover {
+  background: var(--surface-2);
+}
+.council-ph {
+  flex: none;
+  width: 40px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  display: grid;
+  place-items: center;
+  background: var(--surface-2);
+  font-weight: 800;
+  overflow: hidden;
+}
+.council-list a > span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.council-name {
+  font-weight: 800;
+  line-height: 1.2;
+}
+.council-seat {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.council-soon {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin: 10px 0 0;
+  padding: 10px 12px 8px;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-sm);
+}
+.council-soon .chip {
+  flex: none;
+}
+
+/* Coming up: the next meeting of each body, with what's on the agenda and how to take part. */
+.meetings {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: 12px;
+}
+.meeting {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--county);
+  border-radius: var(--radius);
+}
+.meeting.none {
+  border-top-color: var(--line-strong);
+}
+.meeting p {
+  margin: 8px 0 0;
+}
+.meeting-when {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.meeting-when .up {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.meeting-when strong {
+  font-size: 1.1rem;
+}
+.meeting-items {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: grid;
+  gap: 8px;
+}
+.meeting-items li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+}
+.meeting-items .chip {
+  flex: none;
+}
+.meeting-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  font-weight: 700;
+}
+.council-more > summary {
+  cursor: pointer;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.council-more[open] > summary {
+  margin-bottom: 8px;
+}

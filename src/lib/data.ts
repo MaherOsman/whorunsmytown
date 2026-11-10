@@ -16,7 +16,7 @@ export interface Place {
 export interface PlaceContact { name: string; address: string; phone?: string; email?: string; report_url?: string; source_ids: Id[] }
 export interface Body {
   id: Id; name: string; place_id: Id; level: string; description?: string; seat_count: number;
-  election_method: "at-large" | "by-district" | "mixed" | "not-recorded"; website?: string; minutes_url?: string; partial?: boolean;
+  election_method: "at-large" | "by-district" | "mixed" | "not-recorded"; website?: string; meetings_url?: string; minutes_url?: string; partial?: boolean;
 }
 export interface Seat {
   id: Id; body_id: Id; title: string; kind: "member" | "executive"; presides?: boolean;
@@ -50,10 +50,14 @@ export interface Role {
   id: Id; person_id: Id; body_id: Id; title: string; kind: "presiding" | "vice-presiding";
   start_date: string; end_date: string | null; source_ids: Id[];
 }
-export interface Meeting { id: Id; body_id: Id; date: string; kind: string; minutes_source_id: Id }
+export interface Meeting {
+  id: Id; body_id: Id; date: string; time?: string; kind: string; location?: string;
+  agenda_source_id?: Id; minutes_source_id?: Id; video_url?: string;
+  comment?: { summary: string; url: string; source_ids: Id[] };
+}
 export interface AgendaItem {
   id: Id; meeting_id: Id; item_number?: string; official_title: string; summary: string;
-  topics: string[]; result: string; source_ids: Id[];
+  topics: string[]; result: string; person_ids?: Id[]; source_ids: Id[];
 }
 export interface Vote { id: Id; agenda_item_id: Id; person_id: Id; value: string; source_ids: Id[] }
 export interface Statement {
@@ -334,6 +338,98 @@ export function votesOf(person: Person): VoteRow[] {
       return { vote, item, meeting, body: bodyById.get(meeting.body_id)!, tally: tally(item.id) };
     })
     .sort((a, b) => Number(b.tally.split) - Number(a.tally.split) || b.meeting.date.localeCompare(a.meeting.date));
+}
+
+// ---------- On the table: what officials are pushing for, deciding and have voted on ----------
+
+export interface UpcomingMeeting { meeting: Meeting; body: Body; items: AgendaItem[]; agenda?: Source }
+/** Meetings from today on for these bodies, soonest first, each with the items on its agenda so far. */
+export function upcomingMeetings(bodyIds: Id[], perBody = 1): UpcomingMeeting[] {
+  const out: UpcomingMeeting[] = [];
+  for (const id of bodyIds) {
+    const body = bodyById.get(id);
+    if (!body) continue;
+    meetings
+      .filter((m) => m.body_id === id && m.date >= today)
+      .sort((a, b) => a.date.localeCompare(b.date))
+      .slice(0, perBody)
+      .forEach((meeting) =>
+        out.push({
+          meeting, body,
+          items: agendaItems.filter((a) => a.meeting_id === meeting.id).sort((a, b) => (a.item_number ?? "").localeCompare(b.item_number ?? "", undefined, { numeric: true })),
+          agenda: meeting.agenda_source_id ? sourceById.get(meeting.agenda_source_id) : undefined,
+        }),
+      );
+  }
+  return out.sort((a, b) => a.meeting.date.localeCompare(b.meeting.date));
+}
+
+/** Where a body posts its meetings: its meetings portal, else its minutes page, else its website. */
+export const meetingsLink = (body: Body) => body.meetings_url ?? body.minutes_url ?? body.website;
+
+export type TableKind = "pushing" | "deciding" | "voted";
+export interface TableEntry {
+  kind: TableKind; title: string; text: string; date: string; source_ids: Id[];
+  /** Short line under the text: the vote and result, the meeting date, or who else is on it. */
+  status: string; split?: boolean; others: Person[]; body?: Body;
+}
+export interface TableTopic { topic: string; entries: TableEntry[] }
+const voteWord: Record<string, string> = { yes: "Voted yes", no: "Voted no", abstain: "Abstained", absent: "Absent for the vote", recused: "Recused" };
+const resultWord: Record<string, string> = { passed: "passed", failed: "failed", continued: "was continued", withdrawn: "was withdrawn", "no-action": "had no action" };
+
+/** Everything on one person's table, grouped by topic: what they're pushing for now, items they brought
+ *  to an upcoming meeting, and how they voted. Split votes come before unanimous ones because they say the
+ *  most. Topics with the most going on come first. */
+export function onTheTable(person: Person): TableTopic[] {
+  const others = (ids: Id[]) => ids.filter((id) => id !== person.id).map((id) => personById.get(id)).filter((p): p is Person => !!p);
+  const entries: (TableEntry & { topic: string; rank: number })[] = [];
+  for (const w of workOf(person)) {
+    entries.push({ kind: "pushing", topic: w.topic, rank: 0, title: w.title, text: w.summary, date: w.as_of, source_ids: w.source_ids, status: "", others: others(w.person_ids), body: bodyById.get(w.body_id) });
+  }
+  for (const a of agendaItems.filter((a) => a.result === "upcoming" && a.person_ids?.includes(person.id))) {
+    const m = meetingById.get(a.meeting_id);
+    if (!m || m.date < today) continue;
+    entries.push({ kind: "deciding", topic: a.topics[0], rank: 1, title: a.official_title, text: a.summary, date: m.date, source_ids: a.source_ids, status: `Up for a vote ${formatDay(m.date)}`, others: others(a.person_ids ?? []), body: bodyById.get(m.body_id) });
+  }
+  for (const r of votesOf(person)) {
+    const t = r.tally;
+    const count = `${t.yes}–${t.no}`;
+    entries.push({
+      kind: "voted", topic: r.item.topics[0], rank: r.tally.split ? 2 : 3, title: r.item.official_title, text: r.item.summary, date: r.meeting.date,
+      source_ids: r.item.source_ids, split: t.split, others: [], body: r.body,
+      status: `${voteWord[r.vote.value] ?? r.vote.value}. It ${resultWord[r.item.result] ?? r.item.result}${r.item.result === "passed" || r.item.result === "failed" ? ` ${count}` : ""} on ${formatDate(r.meeting.date)}`,
+    });
+  }
+  const byTopic = new Map<string, typeof entries>();
+  for (const e of entries) {
+    if (!byTopic.has(e.topic)) byTopic.set(e.topic, []);
+    byTopic.get(e.topic)!.push(e);
+  }
+  return [...byTopic.entries()]
+    .map(([topic, list]) => ({ topic, entries: list.sort((a, b) => a.rank - b.rank || b.date.localeCompare(a.date)) }))
+    .sort((a, b) => b.entries.length - a.entries.length || a.topic.localeCompare(b.topic));
+}
+
+/** A calendar file for one meeting, so people can add it with one tap. Times are Pacific. */
+export function meetingIcs(m: Meeting, body: Body, url: string): string {
+  const d = m.date.replace(/-/g, "");
+  let start = `DTSTART;VALUE=DATE:${d}`, end = "";
+  if (m.time) {
+    const [, h, min, ap] = m.time.match(/^(\d{1,2}):(\d{2}) (AM|PM)$/)!;
+    const hour = (Number(h) % 12) + (ap === "PM" ? 12 : 0);
+    const pad = (n: number) => String(n).padStart(2, "0");
+    start = `DTSTART;TZID=America/Los_Angeles:${d}T${pad(hour)}${min}00`;
+    end = `DTEND;TZID=America/Los_Angeles:${d}T${pad(Math.min(hour + 3, 23))}${min}00`;
+  }
+  const esc = (t: string) => t.replace(/[\\,;]/g, (c) => `\\${c}`).replace(/\n/g, "\\n");
+  return [
+    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Who Runs My Town//Meetings//EN", "BEGIN:VEVENT",
+    `UID:${m.id}@whorunsmytown.org`, `DTSTAMP:${today.replace(/-/g, "")}T000000Z`, start, end,
+    `SUMMARY:${esc(`${body.name} meeting`)}`,
+    m.location ? `LOCATION:${esc(m.location)}` : "",
+    `DESCRIPTION:${esc(`Agenda, how to comment and what's coming up: ${url}`)}`,
+    `URL:${url}`, "END:VEVENT", "END:VCALENDAR",
+  ].filter(Boolean).join("\r\n") + "\r\n";
 }
 
 export const statementsOf = (person: Person) =>

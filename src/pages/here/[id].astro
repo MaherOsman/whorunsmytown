@@ -8,7 +8,7 @@ import Face from "../../components/Face.astro";
 import ConcernGuide from "../../components/ConcernGuide.astro";
 import {
   places, placeUrl, personUrl, colorOf, shortName, formatDay, formatMonthDay, today, getSource, getBody, getPlace,
-  type Place,
+  governance, upcomingMeetings, meetingsLink, topicLabel, type Place, type Body,
 } from "../../lib/data";
 import { hereData, howChosen, workByPerson, measuresHere, racesHere, upcomingElections, seatsUp } from "../../lib/here";
 import { REGISTRARS } from "../../lib/site";
@@ -32,6 +32,18 @@ const sups = supervisors.filter((m) => !m.seat.district_id || candidates.include
 const people = [...(leader ? [leader.person] : []), ...sups.map((m) => m.person)].filter((p, i, a) => a.findIndex((x) => x.id === p.id) === i);
 const work = workByPerson(people).filter((w) => w.items.length > 0);
 const districtOf = new Map(sups.map((m) => [m.person.id, m.seat.district_id ?? ""]));
+
+// The rest of the city council beyond the mayor, and how many seats we haven't added yet.
+const cityBody = city?.governing_body_id ? getBody(city.governing_body_id) : undefined;
+const cityGov = cityBody ? governance(cityBody) : undefined;
+const council = (cityGov?.members ?? []).filter((m) => m.person.id !== leader?.person.id);
+const missing = cityBody?.partial ? Math.max(0, cityBody.seat_count - (cityGov?.members.length ?? 0)) : 0;
+
+// Coming up: the next meeting of the city council and the county board, or where to find it if we
+// don't have it yet.
+const meetingBodies = [cityBody, getBody(county.governing_body_id!)].filter((b): b is Body => !!b && (!isSF || b.level === "county" || !city));
+const upcoming = upcomingMeetings(meetingBodies.map((b) => b.id));
+const noMeeting = meetingBodies.filter((b) => !upcoming.some((u) => u.body.id === b.id));
 
 const registrar = REGISTRARS[county.geoid ?? ""];
 const src = (ids: string[]) => ids.map((id) => getSource(id)).filter((s) => s !== undefined).slice(0, 1);
@@ -81,6 +93,40 @@ const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `
         </p>
       )
     }
+    {
+      (council.length > 0 || missing > 0) && (
+        <div class="council">
+          <h3 class="council-h">The rest of the {cityBody!.name}</h3>
+          {council.length > 0 && (
+            <details class="council-more" open={council.length <= 4}>
+            <summary>{council.length} {council.length === 1 ? "member" : "members"}</summary>
+            <ul class="council-list">
+              {council.map((m) => (
+                <li>
+                  <a href={personUrl(m.person)}>
+                    <Face person={m.person} class="council-ph" />
+                    <span>
+                      <span class="council-name">{m.person.name}</span>
+                      <span class="council-seat">{m.role?.title ?? m.seat.title}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            </details>
+          )}
+          {missing > 0 && (
+            <p class="council-soon">
+              <span class="chip">Coming soon</span>
+              <span>
+                {missing === 1 ? "One more seat" : `${missing} more seats`} on the {cityBody!.name}.{" "}
+                {cityBody!.website && <a href={cityBody!.website}>See them on the city's website</a>}
+              </span>
+            </p>
+          )}
+        </div>
+      )
+    }
     <p class="here-more">
       <a href={placeUrl(place)}>Everyone on the {getBody(place.governing_body_id!)?.name ?? "council"}</a>
       {city && <a href={placeUrl(county)}>The {county.name} board</a>}
@@ -88,7 +134,59 @@ const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `
   </section>
 
   <section class="here-sec">
-    <h2>Current work and recent actions</h2>
+    <h2>Coming up</h2>
+    <div class="meetings">
+      {
+        upcoming.map((u) => (
+          <article class="meeting">
+            <header class="meeting-when">
+              <span class="up">{u.body.name}</span>
+              <strong>{formatDay(u.meeting.date)}{u.meeting.time && <>, {u.meeting.time}</>}</strong>
+              {u.meeting.location && <span class="muted">{u.meeting.location}</span>}
+            </header>
+            {u.items.length > 0 ? (
+              <ul class="meeting-items">
+                {u.items.slice(0, 6).map((a) => (
+                  <li>
+                    <span class="chip topic">{topicLabel(a.topics[0])}</span>
+                    <span>{a.summary}</span>
+                  </li>
+                ))}
+                {u.items.length > 6 && <li class="muted">And {u.items.length - 6} more on the agenda.</li>}
+              </ul>
+            ) : (
+              <p class="muted small">The agenda isn't posted yet. Agendas for regular meetings go up at least 72 hours before.</p>
+            )}
+            {u.meeting.comment && <p class="small">{u.meeting.comment.summary}</p>}
+            <p class="meeting-links">
+              {u.agenda && <a href={u.agenda.url}>{u.items.length > 0 ? "Full agenda" : "Meeting page"}</a>}
+              {u.meeting.comment && <a href={u.meeting.comment.url}>How to speak up</a>}
+              <a href={`/meetings/${u.meeting.id}.ics`} download>Add to calendar</a>
+            </p>
+          </article>
+        ))
+      }
+      {
+        noMeeting.map((b) => (
+          <article class="meeting none">
+            <header class="meeting-when">
+              <span class="up">{b.name}</span>
+              <strong>Next meeting not added yet</strong>
+            </header>
+            {meetingsLink(b) && (
+              <p class="meeting-links">
+                <a href={meetingsLink(b)}>{b.meetings_url || b.minutes_url ? "Agendas and meetings" : "Official website"}</a>
+              </p>
+            )}
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="here-sec">
+    <h2>On the table</h2>
+    <p class="muted small">What your officials are pushing for now, and what they've done lately.</p>
     {
       work.length === 0 ? (
         <p class="muted">Nothing recorded yet for {where}. We add current work as we find it in public sources.</p>

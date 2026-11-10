@@ -279,25 +279,44 @@ for (let i = 0; i < termList.length; i++) {
   }
 }
 
-// Meetings
+// Meetings: a past meeting links its minutes; an upcoming one links its agenda or the portal listing it
+const meetingPast = new Map();
 for (const { record: m, where } of records.meeting) {
   mustRef(where, "body_id", m.body_id, "body");
-  checkSources(where, [m.minutes_source_id]);
-  const src = get(m.minutes_source_id, "source");
-  if (src && src.kind !== "minutes") warn(where, `minutes_source_id points to a "${src.kind}" source, not "minutes"`);
-  if (m.date > today) warn(where, "meeting date is in the future");
+  const past = m.date < today;
+  meetingPast.set(m.id, past);
+  if (m.minutes_source_id) {
+    checkSources(where, [m.minutes_source_id]);
+    const src = get(m.minutes_source_id, "source");
+    if (src && src.kind !== "minutes") warn(where, `minutes_source_id points to a "${src.kind}" source, not "minutes"`);
+    if (!past) error(where, "an upcoming meeting cannot have minutes yet");
+  }
+  if (m.agenda_source_id) checkSources(where, [m.agenda_source_id]);
+  if (m.comment) checkSources(where, m.comment.source_ids);
+  if (!m.minutes_source_id && !m.agenda_source_id) error(where, "a meeting needs its minutes or its agenda as a source");
+  if (past && !m.minutes_source_id) warn(where, "this meeting has happened: add its minutes when they are posted");
 }
 
-// Agenda items
+// Agenda items: upcoming items only on upcoming meetings, and nothing past stays "upcoming"
+const upcomingItems = new Set();
 for (const { record: a, where } of records["agenda-item"]) {
   mustRef(where, "meeting_id", a.meeting_id, "meeting");
   checkSources(where, a.source_ids);
+  (a.person_ids ?? []).forEach((id) => mustRef(where, "person_ids", id, "person"));
+  const past = meetingPast.get(a.meeting_id);
+  if (a.result === "upcoming") {
+    upcomingItems.add(a.id);
+    if (past) warn(where, "the meeting has happened: record the result from the minutes");
+  } else if (past === false) {
+    error(where, `the meeting has not happened yet, so the result should be "upcoming", not "${a.result}"`);
+  }
 }
 
 // Votes: each voter must have held a seat on that body on the meeting date
 const votesByItem = new Map();
 for (const { record: v, where } of records.vote) {
   mustRef(where, "agenda_item_id", v.agenda_item_id, "agenda-item");
+  if (upcomingItems.has(v.agenda_item_id)) error(where, "votes can only be recorded after the meeting, once the item has a result");
   mustRef(where, "person_id", v.person_id, "person");
   checkSources(where, v.source_ids);
   if (!votesByItem.has(v.agenda_item_id)) votesByItem.set(v.agenda_item_id, []);

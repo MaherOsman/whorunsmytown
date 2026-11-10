@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ca-santa-clara-bos-2026-11-17",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2026-11-17",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose",
+    "agenda_source_id": "src-portal-scc-bos",
+    "comment": {
+      "summary": "Speak in person in the Board Chambers, or by video or phone using the Zoom link printed at the top of the agenda.",
+      "url": "https://bos.santaclaracounty.gov/board-supervisors/meetings-board-supervisors-and-board-policy-committees",
+      "source_ids": [
+        "src-comment-scc-bos"
+      ]
+    },
+    "last_verified": "2026-11-10"
+  }
+]

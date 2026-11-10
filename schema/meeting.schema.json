@@ -2,17 +2,79 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://whorunsmytown.org/schema/meeting.schema.json",
   "title": "Meeting",
-  "description": "One meeting of a body, linked to its official minutes.",
+  "description": "One meeting of a body. A past meeting links to its official minutes; an upcoming one links to its posted agenda (or the meeting portal listing it) so the site can show what is coming up and how to take part.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "body_id", "date", "kind", "minutes_source_id", "last_verified"],
+  "required": [
+    "id",
+    "body_id",
+    "date",
+    "kind",
+    "last_verified"
+  ],
   "properties": {
-    "id": { "$ref": "common.schema.json#/$defs/id" },
-    "body_id": { "$ref": "common.schema.json#/$defs/id" },
-    "date": { "$ref": "common.schema.json#/$defs/date" },
-    "kind": { "enum": ["regular", "special", "study-session"] },
-    "minutes_source_id": { "$ref": "common.schema.json#/$defs/id" },
-    "video_url": { "$ref": "common.schema.json#/$defs/url" },
-    "last_verified": { "$ref": "common.schema.json#/$defs/lastVerified" }
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "body_id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "date": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "time": {
+      "description": "Start time as printed, e.g. 9:30 AM.",
+      "type": "string",
+      "pattern": "^\\d{1,2}:\\d{2} (AM|PM)$"
+    },
+    "kind": {
+      "enum": [
+        "regular",
+        "special",
+        "study-session"
+      ]
+    },
+    "location": {
+      "description": "Where the meeting is held, as printed on the agenda.",
+      "type": "string"
+    },
+    "agenda_source_id": {
+      "description": "The posted agenda, or the official meeting portal listing the meeting before its agenda is out. Required for an upcoming meeting.",
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "minutes_source_id": {
+      "description": "The official minutes. Required once the meeting has happened and minutes are posted.",
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "video_url": {
+      "$ref": "common.schema.json#/$defs/url"
+    },
+    "comment": {
+      "description": "How the public can take part, from the body's own instructions.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary",
+        "url",
+        "source_ids"
+      ],
+      "properties": {
+        "summary": {
+          "description": "One or two plain sentences on how to comment (in person, by video, in writing) and any deadline.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "url": {
+          "$ref": "common.schema.json#/$defs/url"
+        },
+        "source_ids": {
+          "$ref": "common.schema.json#/$defs/sourceIds"
+        }
+      }
+    },
+    "last_verified": {
+      "$ref": "common.schema.json#/$defs/lastVerified"
+    }
   }
 }

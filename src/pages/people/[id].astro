@@ -1,13 +1,14 @@
 ---
 // One page per person, read as a short bio: who they are, where they're from, how they came to run
-// and what they support, then their elections, their own words and (where minutes exist) their votes.
+// and what's on their table (current work, upcoming votes, past votes by topic), what they support,
+// then their elections and their own words.
 import Base from "../../layouts/Base.astro";
 import Face from "../../components/Face.astro";
 import PhotoCredit from "../../components/PhotoCredit.astro";
 import Cite from "../../components/Cite.astro";
 import {
-  people, officesOf, statementsOf, votesOf, getSource, placeUrl, initials, formatDate, formatYear, colorOf,
-  topicLabel, contextLabel, candidaciesOf, seatStatus, workOf, getPerson, personUrl, getBody, type Person,
+  people, officesOf, statementsOf, getSource, placeUrl, initials, formatDate, formatYear, colorOf,
+  topicLabel, contextLabel, candidaciesOf, seatStatus, onTheTable, personUrl, type Person,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -21,7 +22,8 @@ const past = offices.filter((o) => !o.current && !o.upcoming);
 const said = statementsOf(person);
 const ran = candidaciesOf(person.id);
 const statusOf = (o: (typeof offices)[number]) => seatStatus(o.seat, person);
-const did = votesOf(person);
+const table = onTheTable(person);
+const tableEntries = table.flatMap((t) => t.entries);
 const resultLabel: Record<string, string> = {
   won: "Won",
   lost: "Did not advance",
@@ -38,11 +40,6 @@ const about = [
 const supports = bio.supports ?? [];
 const groups = bio.groups ?? [];
 const actions = [...(bio.notable_actions ?? [])].sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
-const work = workOf(person).map((w) => ({
-  ...w,
-  others: w.person_ids.filter((id) => id !== person.id).map((id) => getPerson(id)).filter((x) => x !== undefined),
-  body: getBody(w.body_id),
-}));
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const monthYear = (d: string) => `${months[Number(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}`;
 
@@ -50,16 +47,15 @@ const monthYear = (d: string) => `${months[Number(d.slice(5, 7)) - 1]} ${d.slice
 const order: string[] = [];
 const note = (ids: string[]) => ids.forEach((id) => !order.includes(id) && getSource(id) && order.push(id));
 about.forEach((a) => a.part && note(a.part.source_ids));
-work.forEach((w) => note(w.source_ids));
+tableEntries.forEach((e) => note(e.source_ids));
 supports.forEach((x) => note(x.source_ids));
 groups.forEach((x) => note(x.source_ids));
 actions.forEach((x) => note(x.source_ids));
 ran.forEach((r) => note(r.candidacy.source_ids));
 said.forEach((x) => note(x.source_ids));
-did.forEach((r) => note(r.item.source_ids));
 const cite = (ids: string[]) => [...new Set(ids.map((id) => order.indexOf(id) + 1).filter((n) => n > 0))].sort((a, b) => a - b);
 const pageSources = order.map((id) => getSource(id)!);
-const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abstained", absent: "Absent", recused: "Recused" };
+const kindLabel = { pushing: "Pushing for", deciding: "Up for a vote", voted: "Voted on" } as const;
 ---
 
 <Base title={person.name} color={offices[0] ? colorOf(offices[0].place) : undefined}>
@@ -106,37 +102,47 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
   }
 
   {
-    work.length > 0 && (
-      <section id="work">
-        <h2>Currently working on</h2>
-        <ul class="topic-list">
-          {work.map((w) => (
-            <li class="card">
-              <span class="chip topic">{topicLabel(w.topic)}</span>
-              <div>
-                <p class="work-title">{w.title}</p>
-                <p>
-                  {w.summary}<Cite n={cite(w.source_ids)} />
-                </p>
-                <p class="muted small">
-                  {w.others.length > 0 && (
-                    <>
-                      Also on this:{" "}
-                      {w.others.map((o, i) => (
+    tableEntries.length > 0 && (
+      <section id="table">
+        <h2>On the table</h2>
+        <p class="muted small">What they're pushing for, what's coming up for a vote, and how they voted, by topic. Votes come from official minutes, split votes first.</p>
+        <div class="table-topics">
+          {table.map((t) => (
+            <section class="table-topic">
+              <h3 class="chip topic">{topicLabel(t.topic)}</h3>
+              <ul class="table-entries">
+                {t.entries.map((e) => (
+                  <li class={`table-entry ${e.kind}`}>
+                    <p class="table-kind">
+                      {kindLabel[e.kind]}
+                      {e.split && <span class="chip split">Split vote</span>}
+                    </p>
+                    <p class="work-title">{e.title}</p>
+                    <p>
+                      {e.text}<Cite n={cite(e.source_ids)} />
+                    </p>
+                    <p class="muted small">
+                      {e.status && <>{e.status}. </>}
+                      {e.others.length > 0 && (
                         <>
-                          {i > 0 && ", "}
-                          <a href={personUrl(o!)}>{o!.name}</a>
+                          {e.kind === "pushing" ? "Also on this" : "Brought with"}:{" "}
+                          {e.others.map((o, i) => (
+                            <>
+                              {i > 0 && ", "}
+                              <a href={personUrl(o)}>{o.name}</a>
+                            </>
+                          ))}
+                          .{" "}
                         </>
-                      ))}
-                      .{" "}
-                    </>
-                  )}
-                  {w.body && <>{w.body.name}, </>}as of {monthYear(w.as_of)}.
-                </p>
-              </div>
-            </li>
+                      )}
+                      {e.kind === "pushing" && <>{e.body && <>{e.body.name}, </>}as of {monthYear(e.date)}.</>}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </section>
           ))}
-        </ul>
+        </div>
       </section>
     )
   }
@@ -250,48 +256,6 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
   </section>
   )}
 
-  {did.length > 0 && (
-  <section id="votes">
-    <h2>Voting record</h2>
-    <p class="muted small">From official meeting minutes, where they are published. Split votes are listed first because they show the most.</p>
-    {
-      did.length > 0 && (
-        <div class="table-scroll">
-          <table>
-            <thead>
-              <tr>
-                <th>Date</th>
-                <th>Item</th>
-                <th>Their vote</th>
-                <th>Result</th>
-              </tr>
-            </thead>
-            <tbody>
-              {did.map((r) => (
-                <tr>
-                  <td class="nowrap date">{formatDate(r.meeting.date)}</td>
-                  <td>
-                    {r.item.official_title}
-                    <div class="muted small">
-                      {r.item.summary}<Cite n={cite(r.item.source_ids)} />
-                    </div>
-                  </td>
-                  <td data-label="Their vote">
-                    <strong>{voteLabel[r.vote.value]}</strong>
-                  </td>
-                  <td class="nowrap" data-label="Result">
-                    {r.item.result === "passed" ? "Passed" : r.item.result} {r.tally.yes}–{r.tally.no}
-                    {r.tally.split && <span class="chip split">Split</span>}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )
-    }
-  </section>
-  )}
 
   {
     past.length > 0 && (
@@ -325,6 +289,52 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
 </Base>
 
 <style>
+  /* On the table: one block per topic, the topic tag on top, then each item with a small kind label. */
+  .table-topics {
+    display: grid;
+    gap: 22px;
+  }
+  .table-topic h3 {
+    margin: 0 0 8px;
+  }
+  .table-entries {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .table-entry {
+    padding: 12px 0 12px 14px;
+    border-left: 3px solid var(--line);
+  }
+  .table-entry + .table-entry {
+    margin-top: 6px;
+  }
+  .table-entry.pushing {
+    border-left-color: var(--county, var(--accent));
+  }
+  .table-entry.deciding {
+    border-left-color: var(--signal);
+  }
+  .table-entry p {
+    margin: 0;
+  }
+  .table-entry p + p {
+    margin-top: 4px;
+  }
+  .table-kind {
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .table-kind .chip {
+    letter-spacing: 0;
+    text-transform: none;
+  }
   /* The photo leads the page, large enough to clearly recognize the person. */
   .person {
     display: flex;
@@ -486,7 +496,7 @@ const voteLabel: Record<string, string> = { yes: "Yes", no: "No", abstain: "Abst
   .nowrap {
     white-space: nowrap;
   }
-  /* On phones, each vote becomes a stacked block instead of a squeezed table row. */
+  /* On phones, each table row becomes a stacked block instead of a squeezed row. */
   @media (max-width: 640px) {
     thead {
       display: none;
