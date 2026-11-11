@@ -4,6 +4,7 @@
     "meeting_id": "ca-sonoma-bos-2026-11-17",
     "item_number": "47",
     "official_title": "Enhanced Infrastructure Financing District Policy Revision Recommendations",
+    "summary": "Vote on updating county rules for districts that use future property tax growth to pay for infrastructure projects.",
     "topics": [
       "budget",
       "infrastructure"
@@ -20,8 +21,9 @@
     "meeting_id": "ca-sonoma-bos-2026-11-17",
     "item_number": "48",
     "official_title": "Russian River Ad Hoc Committee Recommendations",
+    "summary": "Vote on a supervisors' committee plan for the Russian River watershed, plus $75,000 toward a watershed conference.",
     "topics": [
-      "governance"
+      "environment"
     ],
     "result": "upcoming",
     "source_ids": [
@@ -35,6 +37,7 @@
     "meeting_id": "ca-sonoma-bos-2026-11-17",
     "item_number": "49",
     "official_title": "Fiscal Year 2026-27 Fall Budget Update",
+    "summary": "Fall budget update, with votes to adjust this year's budget and to add or extend several county positions.",
     "topics": [
       "budget"
     ],
@@ -50,8 +53,9 @@
     "meeting_id": "ca-sonoma-bos-2026-11-17",
     "item_number": "51",
     "official_title": "1:40 P.M. PLP26-0019 Zoning and Land Use Technical Corrections, Consisting of Amendments to the Sonoma County General Plan Land Use and Zoning Designations and Amendments to Sonoma County Code Chapter 26 (Zoning Code), Permit Sonoma File No. PLP26-0019",
+    "summary": "Public hearing and vote to fix mapping and zoning errors in the county's land use records.",
     "topics": [
-      "other"
+      "governance"
     ],
     "result": "upcoming",
     "source_ids": [
@@ -65,6 +69,7 @@
     "meeting_id": "ca-sonoma-bos-2026-11-17",
     "item_number": "52",
     "official_title": "2:00 P.M. Housing Action Plan Implementation",
+    "summary": "Vote on zoning changes from the county's housing plan, such as allowing four cottages on a lot instead of three.",
     "topics": [
       "housing"
     ],

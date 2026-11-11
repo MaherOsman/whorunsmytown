@@ -125,8 +125,10 @@
     "meeting_id": "ca-santa-clara-bos-2026-11-17",
     "item_number": "8.a",
     "official_title": "Public hearing to consider purchase of real property located at 462-472 Vista Way, Milpitas, Assessor's Parcel No. 086-29-068, for a public purpose. Location: Supervisorial District Three.",
+    "summary": "Public hearing on the county buying a property at 462-472 Vista Way in Milpitas.",
     "topics": [
-      "other"
+      "public-health",
+      "budget"
     ],
     "result": "upcoming",
     "source_ids": [
@@ -140,8 +142,10 @@
     "meeting_id": "ca-santa-clara-bos-2026-11-17",
     "item_number": "8.b",
     "official_title": "Consider recommendations relating to the purchase of Property located at 462-472 Vista Way, Milpitas, California, Assessor's Parcel No. (APN) 086-29-068. (LA)",
+    "summary": "Vote on buying the Vista Way property in Milpitas for a county pharmacy, moving $9.3 million within the facilities budget to pay for it.",
     "topics": [
-      "other"
+      "public-health",
+      "budget"
     ],
     "result": "upcoming",
     "source_ids": [
@@ -155,9 +159,9 @@
     "meeting_id": "ca-santa-clara-bos-2026-11-17",
     "item_number": "9.a",
     "official_title": "Public hearing to consider appeal of the December 18, 2025, decision of the Planning Commission to uphold the Zoning Administrator’s decision to deny a concurrent land use application, consisting of Design Review and Grading Approval. Appellant: Jeff and Melissa Waters. Applicant: Cove Britton. Owner: The Waters Family Trust. Property Address/Location: 0 Peacock Court, Cupertino, Assessor's Parcel No. 351-42-004. Zoning: HS-d1. Supervisorial District: Five. File No.: PLN20-124-APL3. (LA)",
+    "summary": "Public hearing on an appeal by the owners of a hillside lot on Peacock Court in Cupertino after the county denied plans for a large new home there.",
     "topics": [
-      "housing",
-      "governance"
+      "housing"
     ],
     "result": "upcoming",
     "source_ids": [
@@ -171,9 +175,9 @@
     "meeting_id": "ca-santa-clara-bos-2026-11-17",
     "item_number": "9.b",
     "official_title": "Adopt Resolution denying the appeal of Jeff and Melissa Waters of the decision of the Planning Commission to uphold the Zoning Administrator’s denial of a concurrent land use application for a new 9,200-square-foot single-family residence with attached garages, a detached accessory dwelling unit with an attached indoor basketball court, and related site improvements including a driveway and septic system; and, approve the concurrent Design Review and Grading Approval application subject to conditions of approval, as modified after the June 23, 2026 Board of Supervisors public hearing, for property located at 0 Peacock Court, Cupertino. California Environmental Quality Act (CEQA): Exempt pursuant to Section 15303 (Class 3a) of the CEQA Guidelines. (LA)",
+    "summary": "Vote on a resolution that denies the owners' appeal and approves the 9,200-square-foot Peacock Court home's design and grading with conditions revised after a June hearing.",
     "topics": [
-      "housing",
-      "public-health"
+      "housing"
     ],
     "result": "upcoming",
     "source_ids": [
@@ -187,9 +191,10 @@
     "meeting_id": "ca-santa-clara-bos-2026-11-17",
     "item_number": "12",
     "official_title": "Consider recommendations relating to the Valley Homeless Healthcare Program. (Santa Clara Valley Healthcare)",
+    "summary": "Update on the county's health care program for unhoused residents, including its grant budget and a yearly review of its director.",
     "topics": [
-      "housing",
-      "public-health"
+      "public-health",
+      "housing"
     ],
     "result": "upcoming",
     "source_ids": [
@@ -203,6 +208,7 @@
     "meeting_id": "ca-santa-clara-bos-2026-11-17",
     "item_number": "13",
     "official_title": "Receive report from the Behavioral Health Services Department relating to a multi-phased plan to improve call center coordination for the behavioral health crisis response system.",
+    "summary": "Report on a plan to better coordinate the call centers that answer behavioral health crisis calls.",
     "topics": [
       "public-health"
     ],
@@ -218,9 +224,9 @@
     "meeting_id": "ca-santa-clara-bos-2026-11-17",
     "item_number": "14",
     "official_title": "Under advisement from May 19, 2026 (Item No. 18): Receive report from the Behavioral Health Services Department and the Department of Family and Children’s Services relating to increasing placement options for youth with complex needs.",
+    "summary": "Update on adding places for foster youth with complex needs to live, so fewer stay in temporary shelters.",
     "topics": [
-      "public-health",
-      "schools"
+      "public-health"
     ],
     "result": "upcoming",
     "source_ids": [
@@ -234,8 +240,9 @@
     "meeting_id": "ca-santa-clara-bos-2026-11-17",
     "item_number": "15",
     "official_title": "Receive report from Department of Family and Children’s Services relating to updates regarding child welfare reform efforts.",
+    "summary": "Regular update on the county's work to fix its child welfare system under a state corrective action plan.",
     "topics": [
-      "other"
+      "public-health"
     ],
     "result": "upcoming",
     "source_ids": [
@@ -249,6 +256,7 @@
     "meeting_id": "ca-santa-clara-bos-2026-11-17",
     "item_number": "16",
     "official_title": "Consider recommendations relating to the Blue Ribbon Commission on Child Welfare.",
+    "summary": "Discussion of who should sit on a new Blue Ribbon Commission on Child Welfare and how members will be chosen.",
     "topics": [
       "governance"
     ],
