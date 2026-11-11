@@ -1,0 +1,279 @@
+#!/usr/bin/env node
+// The data fetcher. Runs once a day (see .github/workflows/fetch-data.yml), works out which
+// watched bodies actually need a check today, and proposes changes as a pull request for a person
+// to review. Nothing it writes reaches the site until that pull request is merged, and agenda
+// items stay hidden until a reviewer writes their plain-language summary.
+//
+//   node fetch/run.mjs              do whatever is due today
+//   node fetch/run.mjs --force      check every watched body now
+//   node fetch/run.mjs --only ca-pacifica-city-council
+//   node fetch/run.mjs --dry-run    report what would change without writing files
+//
+// What gets checked, and when (all in fetch/watchlist.json + fetch/state.json):
+//   meeting calendar   every `calendar_every_days` days (default 7)
+//   agenda             daily from 5 days before each known meeting until its items are in
+//   minutes and votes  every 3 days for 60 days after each meeting until the minutes are in
+//   roster             every 30 days, report only (Legistar bodies)
+
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { DataStore, todayIso, addDays, seatedOn, matchPerson, slug } from "./lib/data.mjs";
+import { makeHttp, stats } from "./lib/http.mjs";
+import { guessTopics } from "./lib/topics.mjs";
+import * as iqm2 from "./adapters/iqm2.mjs";
+import * as legistar from "./adapters/legistar.mjs";
+
+const ADAPTERS = { iqm2, legistar };
+const args = process.argv.slice(2);
+const FORCE = args.includes("--force");
+const DRY = args.includes("--dry-run");
+const ONLY = args.includes("--only") ? args[args.indexOf("--only") + 1] : undefined;
+
+const here = (f) => new URL(f, import.meta.url).pathname;
+const watchlist = JSON.parse(readFileSync(here("watchlist.json"), "utf8"));
+const statePath = here("state.json");
+const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, "utf8")) : {};
+state.bodies ??= {};
+state.meetings ??= {};
+
+const today = todayIso();
+const http = makeHttp(state);
+const store = new DataStore();
+const report = []; // { body, lines: [], review: [], problems: [] }
+const daysSince = (iso) => (iso ? (Date.parse(today) - Date.parse(iso)) / 86_400_000 : Infinity);
+const pretty = (iso) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+
+for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
+  const adapter = ADAPTERS[watch.platform];
+  const body = store.all("bodies.json").find((b) => b.id === watch.body_id);
+  const entry = { name: body?.name ?? watch.body_id, lines: [], review: [], problems: [] };
+  if (!adapter || !body) {
+    entry.problems.push(!body ? `No body with id ${watch.body_id} in the data.` : `Unknown platform "${watch.platform}".`);
+    report.push(entry);
+    continue;
+  }
+  const bs = (state.bodies[watch.body_id] ??= {});
+  const meetings = store.list(watch.region, "meetings.json");
+  const items = store.list(watch.region, "agenda-items.json");
+  const ours = meetings.filter((m) => m.body_id === watch.body_id);
+  const itemsOf = (mid) => items.filter((a) => a.meeting_id === mid);
+
+  // ---- Is anything due? If not, this body costs nothing today.
+  const calendarDue = daysSince(bs.calendar) >= (watch.calendar_every_days ?? 7);
+  const agendaDue = ours.some((m) => m.date >= today && m.date <= addDays(today, 5) && !itemsOf(m.id).length && !state.meetings[m.id]?.agenda_done);
+  const minutesDue = ours.some(
+    (m) => m.date < today && m.date >= addDays(today, -60) && !m.minutes_source_id && daysSince(state.meetings[m.id]?.minutes_checked) >= 3,
+  );
+  const rosterDue = adapter.roster && daysSince(bs.roster) >= 30;
+  if (!FORCE && !calendarDue && !agendaDue && !minutesDue && !rosterDue) continue;
+
+  try {
+    const listed = await adapter.listMeetings(watch, http, { from: addDays(today, -60), to: addDays(today, 60) });
+    bs.calendar = today;
+    const byDate = new Map(ours.map((m) => [m.date, m]));
+    const publisher = watch.publisher;
+
+    for (const lm of listed) {
+      let m = byDate.get(lm.date);
+      const st = (state.meetings[`${watch.id_prefix}-${lm.date}`] ??= {});
+
+      // ---- Upcoming meetings: add new ones, drop fetched ones that were cancelled.
+      if (lm.date >= today) {
+        if (lm.cancelled) {
+          if (m?.fetched && !itemsOf(m.id).length) {
+            meetings.splice(meetings.indexOf(m), 1);
+            store.touch(watch.region, "meetings.json");
+            entry.lines.push(`Removed the ${pretty(lm.date)} meeting: the portal now lists it as cancelled.`);
+          } else if (m) entry.review.push(`The ${pretty(lm.date)} meeting is listed as **cancelled** on the portal. Remove it if that's right.`);
+          continue;
+        }
+        if (!m) {
+          const sid = store.source(watch.region, {
+            id: `src-agenda-${watch.id_prefix}-${lm.date}`,
+            kind: "agenda",
+            title: `${body.name} meeting, ${pretty(lm.date)}`,
+            publisher,
+            url: lm.agendaUrl,
+          });
+          m = {
+            id: `${watch.id_prefix}-${lm.date}`,
+            body_id: watch.body_id,
+            date: lm.date,
+            ...(lm.time && /^\d{1,2}:\d{2} (AM|PM)$/.test(lm.time) ? { time: lm.time } : {}),
+            kind: lm.kind,
+            ...(lm.location ? { location: lm.location } : {}),
+            agenda_source_id: sid,
+            ...(watch.comment ? { comment: watch.comment } : {}),
+            fetched: true,
+            last_verified: today,
+          };
+          meetings.push(m);
+          byDate.set(lm.date, m);
+          store.touch(watch.region, "meetings.json");
+          entry.lines.push(`New meeting: ${pretty(lm.date)}${lm.time ? `, ${lm.time}` : ""}. [Portal](${lm.agendaUrl})`);
+        }
+        // ---- Agenda posted: add the items the body will discuss (not the consent calendar).
+        if (lm.agendaPosted && !itemsOf(m.id).length && lm.date <= addDays(today, 14)) {
+          const found = await adapter.agendaItems(watch, http, lm);
+          st.agenda_done = true;
+          for (const it of found) {
+            items.push({
+              id: `${m.id}-item-${slug(it.number ?? String(found.indexOf(it) + 1))}`,
+              meeting_id: m.id,
+              ...(it.number ? { item_number: it.number } : {}),
+              official_title: it.title,
+              topics: guessTopics(it.title),
+              result: "upcoming",
+              source_ids: [m.agenda_source_id],
+              fetched: true,
+              last_verified: today,
+            });
+          }
+          if (found.length) {
+            store.touch(watch.region, "agenda-items.json");
+            entry.lines.push(`Agenda posted for ${pretty(lm.date)}: ${found.length} items (consent calendar left out). [Agenda](${lm.agendaUrl})`);
+            entry.review.push(
+              `Write a one-sentence summary for the ${pretty(lm.date)} items people should know about (they stay hidden until you do), and fix any wrong topic guesses. Search \`"meeting_id": "${m.id}"\` in \`data/${watch.region}/agenda-items.json\`.`,
+            );
+          }
+        }
+        continue;
+      }
+
+      // ---- Past meetings: link the minutes and record split votes.
+      if (lm.minutesUrl && !(m && m.minutes_source_id) && !lm.cancelled && !st.minutes_done) {
+        st.minutes_checked = today;
+        const calls = await adapter.rollCalls(watch, http, lm);
+        st.minutes_done = true;
+        const splits = calls.filter((c) => (c.votes.yes?.length ?? 0) > 0 && (c.votes.no?.length ?? 0) > 0);
+        if (!m && !splits.length) continue; // nothing worth recording for a meeting we never listed
+        const sid = store.source(watch.region, {
+          id: `src-minutes-${watch.id_prefix}-${lm.date}`,
+          kind: "minutes",
+          title: `${body.name} minutes, ${pretty(lm.date)}`,
+          publisher,
+          url: lm.minutesUrl,
+        });
+        if (!m) {
+          m = {
+            id: `${watch.id_prefix}-${lm.date}`,
+            body_id: watch.body_id,
+            date: lm.date,
+            ...(lm.time && /^\d{1,2}:\d{2} (AM|PM)$/.test(lm.time) ? { time: lm.time } : {}),
+            kind: lm.kind,
+            ...(lm.location ? { location: lm.location } : {}),
+            fetched: true,
+            last_verified: today,
+          };
+          meetings.push(m);
+        }
+        m.minutes_source_id = sid;
+        m.last_verified = today;
+        store.touch(watch.region, "meetings.json");
+
+        // Results for items we already have.
+        let resolved = 0;
+        for (const a of itemsOf(m.id).filter((a) => a.result === "upcoming")) {
+          const c = calls.find((c) => c.number && c.number === a.item_number);
+          if (c) {
+            a.result = c.result;
+            a.source_ids = [...new Set([...a.source_ids, sid])];
+            resolved++;
+          }
+        }
+        if (resolved) store.touch(watch.region, "agenda-items.json");
+        const leftover = itemsOf(m.id).filter((a) => a.result === "upcoming").length;
+        if (leftover) entry.review.push(`${leftover} item(s) from ${pretty(lm.date)} had no recorded result in the minutes. Set their result by hand.`);
+
+        // Split votes: the item plus every seated member's vote.
+        const seated = seatedOn(store, watch.body_id, lm.date);
+        const votes = store.list(watch.region, "votes.json");
+        for (const c of splits) {
+          let a = itemsOf(m.id).find((x) => c.number && x.item_number === c.number);
+          if (!a) {
+            a = {
+              id: `${m.id}-item-${slug(c.number ?? String(calls.indexOf(c) + 1))}`,
+              meeting_id: m.id,
+              ...(c.number ? { item_number: c.number } : {}),
+              official_title: c.title || `Item ${c.number}`,
+              topics: guessTopics(c.title),
+              result: c.result,
+              source_ids: [sid],
+              fetched: true,
+              last_verified: today,
+            };
+            items.push(a);
+          }
+          a.result = c.result;
+          store.touch(watch.region, "agenda-items.json");
+          const counted = new Set();
+          const unmatched = [];
+          for (const [value, names] of Object.entries(c.votes)) {
+            for (const name of names) {
+              const p = matchPerson(name, seated);
+              if (!p) {
+                unmatched.push(name);
+                continue;
+              }
+              counted.add(p.id);
+              if (!votes.some((v) => v.agenda_item_id === a.id && v.person_id === p.id)) {
+                votes.push({ id: `${a.id}-${p.id}`, agenda_item_id: a.id, person_id: p.id, value, source_ids: [sid] });
+              }
+            }
+          }
+          for (const p of seated.filter((p) => !counted.has(p.id))) {
+            if (!votes.some((v) => v.agenda_item_id === a.id && v.person_id === p.id)) {
+              votes.push({ id: `${a.id}-${p.id}`, agenda_item_id: a.id, person_id: p.id, value: "absent", source_ids: [sid] });
+            }
+          }
+          store.touch(watch.region, "votes.json");
+          const tally = `${c.votes.yes.length}–${c.votes.no.length}`;
+          entry.lines.push(`Split vote ${tally} on ${pretty(lm.date)}, item ${c.number}: ${c.title.slice(0, 120)}${c.title.length > 120 ? "…" : ""}`);
+          if (unmatched.length) entry.problems.push(`Couldn't match ${unmatched.join(", ")} to a seated member on ${pretty(lm.date)} (item ${c.number}). Check the roster.`);
+        }
+        entry.lines.push(`Minutes linked for ${pretty(lm.date)}: ${calls.length} recorded votes, ${splits.length} split. [Minutes](${lm.minutesUrl})`);
+        if (splits.length) entry.review.push(`Write a one-sentence summary for each split vote from ${pretty(lm.date)} so it shows on members' pages.`);
+      }
+    }
+
+    // ---- Roster check: report only. Changing who holds a seat always goes through a person.
+    if (adapter.roster && (FORCE || rosterDue)) {
+      const listedNames = await adapter.roster(watch, http, today);
+      bs.roster = today;
+      const seated = seatedOn(store, watch.body_id, today);
+      if (!listedNames.length) entry.problems.push(`The portal listed no current members for "${watch.board}". Check the board name in fetch/watchlist.json.`);
+      const missing = listedNames.filter((n) => !matchPerson(n, seated));
+      const extra = seated.filter((p) => !listedNames.some((n) => matchPerson(n, [p])));
+      if (missing.length) entry.review.push(`Roster: the portal lists **${missing.join(", ")}**, who isn't seated in our data.`);
+      if (extra.length && listedNames.length) entry.review.push(`Roster: our data seats **${extra.map((p) => p.name).join(", ")}**, who the portal doesn't list.`);
+    }
+  } catch (e) {
+    entry.problems.push(`Check failed: ${e.message}`);
+  }
+  if (entry.lines.length || entry.review.length || entry.problems.length) report.push(entry);
+}
+
+// ---- Write files and the pull request description.
+const written = DRY ? [] : store.save();
+if (!DRY) writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
+
+const md = [
+  `## Data updates, ${pretty(today)}`,
+  "",
+  "Proposed by the daily fetcher. Check each change against its linked source before merging. Records marked `\"fetched\": true` came from a machine; agenda items stay off the site until they have a summary.",
+  "",
+];
+for (const e of report) {
+  md.push(`### ${e.name}`);
+  if (e.lines.length) md.push("", ...e.lines.map((l) => `- ${l}`));
+  if (e.review.length) md.push("", "**For the reviewer**", "", ...e.review.map((l) => `- [ ] ${l}`));
+  if (e.problems.length) md.push("", "**Problems**", "", ...e.problems.map((l) => `- ⚠️ ${l}`));
+  md.push("");
+}
+if (!report.length) md.push("Nothing new today.", "");
+md.push(
+  `<sub>${stats.requests} requests, ${stats.notModified} unchanged, ${(stats.bytes / 1024).toFixed(0)} KB downloaded, ${stats.errors} errors. Files: ${written.length ? written.join(", ") : "none"}.</sub>`,
+);
+writeFileSync(here("report.md"), md.join("\n") + "\n");
+console.log(md.join("\n"));
+process.exitCode = report.some((e) => e.problems.some((p) => p.startsWith("Check failed"))) && !written.length ? 1 : 0;

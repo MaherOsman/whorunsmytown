@@ -75,6 +75,10 @@
     },
     "last_verified": {
       "$ref": "common.schema.json#/$defs/lastVerified"
+    },
+    "fetched": {
+      "description": "Set by the automatic fetcher (fetch/run.mjs) when it created this record.",
+      "type": "boolean"
     }
   }
 }

@@ -1,0 +1,107 @@
+# Daily data fetch. Checks only what's due (see fetch/run.mjs), then opens or updates one pull
+# request, "Data updates (automatic)", on the branch auto/data-updates. Nothing reaches the site
+# until a person reviews and merges it.
+#
+# One-time setup: Settings > Actions > General > Workflow permissions >
+# tick "Allow GitHub Actions to create and approve pull requests".
+
+name: Fetch meeting data
+
+on:
+  schedule:
+    - cron: "23 13 * * *" # 5:23 AM Pacific (6:23 during daylight time)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Check every watched body now, even if nothing is due"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: fetch-data
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: auto/data-updates
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Continue the open update pull request, if there is one
+        run: |
+          git config user.name "Who Runs My Town data bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          open=$(gh pr list --head "$BRANCH" --state open --json number -q '.[0].number')
+          if [ -n "$open" ]; then
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            if ! git merge --no-edit origin/main; then
+              echo "The update branch conflicts with main; starting a fresh one."
+              git merge --abort
+              git checkout -B "$BRANCH" origin/main
+            fi
+          else
+            # No open pull request: start fresh, so changes that were closed without merging don't come back.
+            git checkout -B "$BRANCH" origin/main
+          fi
+          echo "OPEN_PR=$open" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Restore what earlier runs already checked
+        uses: actions/cache/restore@v4
+        with:
+          path: fetch/state.json
+          key: fetch-state-${{ github.run_id }}
+          restore-keys: fetch-state-
+
+      - name: Fetch
+        run: node fetch/run.mjs ${{ inputs.force && '--force' || '' }}
+
+      - name: Save what this run checked
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: fetch/state.json
+          key: fetch-state-${{ github.run_id }}
+
+      - name: Validate
+        run: |
+          if ! node scripts/validate.mjs > validate.txt 2>&1; then
+            {
+              echo
+              echo "**⚠️ The validator found errors. Fix them before merging:**"
+              echo '```'
+              grep ERROR validate.txt | head -40
+              echo '```'
+            } >> fetch/report.md
+          fi
+
+      - name: Open or update the pull request
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes today."
+            exit 0
+          fi
+          git commit -q -m "Data updates $(TZ=America/Los_Angeles date +%F)"
+          git push --force-with-lease origin "$BRANCH"
+          if [ -n "$OPEN_PR" ]; then
+            gh pr comment "$OPEN_PR" --body-file fetch/report.md
+          else
+            gh pr create --base main --head "$BRANCH" --title "Data updates (automatic)" --body-file fetch/report.md
+          fi

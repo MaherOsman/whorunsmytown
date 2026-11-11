@@ -152,3 +152,8 @@ vite.config.ts.timestamp-*
 .wrangler/
 photo-candidates/
 outreach/
+
+# Fetcher run files (state lives in the GitHub Actions cache)
+fetch/state.json
+fetch/report.md
+validate.txt

@@ -1,0 +1,45 @@
+[
+  {
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "region": "ca-santa-clara",
+    "id_prefix": "ca-santa-clara-bos",
+    "platform": "iqm2",
+    "host": "sccgov.iqm2.com",
+    "board": "Board of Supervisors",
+    "include_types": "^(Regular|Special) Meeting$",
+    "publisher": "County of Santa Clara",
+    "comment": {
+      "summary": "Speak in person in the Board Chambers, or by video or phone using the Zoom link printed at the top of the agenda.",
+      "url": "https://bos.santaclaracounty.gov/board-supervisors/meetings-board-supervisors-and-board-policy-committees",
+      "source_ids": ["src-comment-scc-bos"]
+    }
+  },
+  {
+    "body_id": "ca-pacifica-city-council",
+    "region": "ca-san-mateo",
+    "id_prefix": "ca-pacifica-council",
+    "platform": "iqm2",
+    "host": "pacificacityca.iqm2.com",
+    "board": "City Council",
+    "include_types": "^(Regular|Special) Meeting$",
+    "publisher": "City of Pacifica"
+  },
+  {
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "region": "ca-contra-costa",
+    "id_prefix": "ca-contra-costa-bos",
+    "platform": "legistar",
+    "client": "contra-costa",
+    "board": "BOARD OF SUPERVISORS",
+    "publisher": "Contra Costa County"
+  },
+  {
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "region": "ca-sonoma",
+    "id_prefix": "ca-sonoma-bos",
+    "platform": "legistar",
+    "client": "sonoma-county",
+    "board": "Board of Supervisors",
+    "publisher": "County of Sonoma"
+  }
+]

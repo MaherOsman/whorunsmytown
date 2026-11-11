@@ -9,7 +9,6 @@
     "id",
     "meeting_id",
     "official_title",
-    "summary",
     "topics",
     "result",
     "source_ids",
@@ -32,7 +31,7 @@
       "minLength": 1
     },
     "summary": {
-      "description": "One neutral, plain-language sentence describing what the item does or did. No adjectives about its merits.",
+      "description": "One neutral, plain-language sentence describing what the item does or did, written by a person. No adjectives about its merits. Items without one stay off the site until a reviewer adds it.",
       "type": "string",
       "minLength": 1,
       "maxLength": 200
@@ -70,6 +69,10 @@
         "$ref": "common.schema.json#/$defs/id"
       },
       "uniqueItems": true
+    },
+    "fetched": {
+      "description": "Set by the automatic fetcher (fetch/run.mjs) when it created this record. A reviewer removes it, or leaves it, after checking the record against its source.",
+      "type": "boolean"
     }
   }
 }

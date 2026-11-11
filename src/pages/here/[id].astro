@@ -152,14 +152,18 @@ const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `
                     <span>{a.summary}</span>
                   </li>
                 ))}
-                {u.items.length > 6 && <li class="muted">And {u.items.length - 6} more on the agenda.</li>}
+                {u.posted > Math.min(u.items.length, 6) && <li class="muted">And {u.posted - Math.min(u.items.length, 6)} more on the agenda.</li>}
               </ul>
             ) : (
-              <p class="muted small">The agenda isn't posted yet. Agendas for regular meetings go up at least 72 hours before.</p>
+              <p class="muted small">
+                {u.posted > 0
+                  ? "The agenda is posted. We're writing plain-language summaries of what's on it."
+                  : "The agenda isn't posted yet. Agendas for regular meetings go up at least 72 hours before."}
+              </p>
             )}
             {u.meeting.comment && <p class="small">{u.meeting.comment.summary}</p>}
             <p class="meeting-links">
-              {u.agenda && <a href={u.agenda.url}>{u.items.length > 0 ? "Full agenda" : "Meeting page"}</a>}
+              {u.agenda && <a href={u.agenda.url}>{u.posted > 0 ? "Full agenda" : "Meeting page"}</a>}
               {u.meeting.comment && <a href={u.meeting.comment.url}>How to speak up</a>}
               <a href={`/meetings/${u.meeting.id}.ics`} download>Add to calendar</a>
             </p>

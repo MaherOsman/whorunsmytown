@@ -303,6 +303,7 @@ for (const { record: a, where } of records["agenda-item"]) {
   mustRef(where, "meeting_id", a.meeting_id, "meeting");
   checkSources(where, a.source_ids);
   (a.person_ids ?? []).forEach((id) => mustRef(where, "person_ids", id, "person"));
+  if (!a.summary) warn(where, `needs a plain-language summary before it shows on the site: "${a.official_title.slice(0, 90)}"`);
   const past = meetingPast.get(a.meeting_id);
   if (a.result === "upcoming") {
     upcomingItems.add(a.id);

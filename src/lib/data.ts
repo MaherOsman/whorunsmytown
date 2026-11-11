@@ -56,7 +56,7 @@ export interface Meeting {
   comment?: { summary: string; url: string; source_ids: Id[] };
 }
 export interface AgendaItem {
-  id: Id; meeting_id: Id; item_number?: string; official_title: string; summary: string;
+  id: Id; meeting_id: Id; item_number?: string; official_title: string; summary?: string;
   topics: string[]; result: string; person_ids?: Id[]; source_ids: Id[];
 }
 export interface Vote { id: Id; agenda_item_id: Id; person_id: Id; value: string; source_ids: Id[] }
@@ -337,12 +337,14 @@ export function votesOf(person: Person): VoteRow[] {
       const meeting = meetingById.get(item.meeting_id)!;
       return { vote, item, meeting, body: bodyById.get(meeting.body_id)!, tally: tally(item.id) };
     })
+    // An item shows on the site only once a person has written its plain-language summary.
+    .filter((r) => r.item.summary)
     .sort((a, b) => Number(b.tally.split) - Number(a.tally.split) || b.meeting.date.localeCompare(a.meeting.date));
 }
 
 // ---------- On the table: what officials are pushing for, deciding and have voted on ----------
 
-export interface UpcomingMeeting { meeting: Meeting; body: Body; items: AgendaItem[]; agenda?: Source }
+export interface UpcomingMeeting { meeting: Meeting; body: Body; items: AgendaItem[]; agenda?: Source; /** Items on the agenda so far, including ones still waiting for a summary. */ posted: number }
 /** Meetings from today on for these bodies, soonest first, each with the items on its agenda so far. */
 export function upcomingMeetings(bodyIds: Id[], perBody = 1): UpcomingMeeting[] {
   const out: UpcomingMeeting[] = [];
@@ -356,8 +358,9 @@ export function upcomingMeetings(bodyIds: Id[], perBody = 1): UpcomingMeeting[] 
       .forEach((meeting) =>
         out.push({
           meeting, body,
-          items: agendaItems.filter((a) => a.meeting_id === meeting.id).sort((a, b) => (a.item_number ?? "").localeCompare(b.item_number ?? "", undefined, { numeric: true })),
+          items: agendaItems.filter((a) => a.meeting_id === meeting.id && a.summary).sort((a, b) => (a.item_number ?? "").localeCompare(b.item_number ?? "", undefined, { numeric: true })),
           agenda: meeting.agenda_source_id ? sourceById.get(meeting.agenda_source_id) : undefined,
+          posted: agendaItems.filter((a) => a.meeting_id === meeting.id).length,
         }),
       );
   }
@@ -388,17 +391,17 @@ export function onTheTable(person: Person): TableTopic[] {
   for (const w of workOf(person)) {
     entries.push({ kind: "pushing", topic: w.topic, rank: 0, title: w.title, text: w.summary, date: w.as_of, source_ids: w.source_ids, status: "", others: others(w.person_ids), body: bodyById.get(w.body_id) });
   }
-  for (const a of agendaItems.filter((a) => a.result === "upcoming" && a.person_ids?.includes(person.id))) {
+  for (const a of agendaItems.filter((a) => a.summary && a.result === "upcoming" && a.person_ids?.includes(person.id))) {
     const m = meetingById.get(a.meeting_id);
     if (!m || m.date < today) continue;
-    entries.push({ kind: "deciding", topic: a.topics[0], rank: 1, title: a.summary, text: "", official: a.official_title, date: m.date, source_ids: a.source_ids, status: `Up for a vote ${formatDay(m.date)}`, others: others(a.person_ids ?? []), body: bodyById.get(m.body_id) });
+    entries.push({ kind: "deciding", topic: a.topics[0], rank: 1, title: a.summary!, text: "", official: a.official_title, date: m.date, source_ids: a.source_ids, status: `Up for a vote ${formatDay(m.date)}`, others: others(a.person_ids ?? []), body: bodyById.get(m.body_id) });
   }
   // Absences and recusals say nothing about where someone stands, so they stay off the list.
   for (const r of votesOf(person).filter((r) => r.vote.value !== "absent" && r.vote.value !== "recused")) {
     const t = r.tally;
     const count = `${t.yes}–${t.no}`;
     entries.push({
-      kind: "voted", topic: r.item.topics[0], rank: r.tally.split ? 2 : 3, title: r.item.summary, text: "", official: r.item.official_title, date: r.meeting.date,
+      kind: "voted", topic: r.item.topics[0], rank: r.tally.split ? 2 : 3, title: r.item.summary!, text: "", official: r.item.official_title, date: r.meeting.date,
       source_ids: r.item.source_ids, split: t.split, others: [], body: r.body,
       status: `${voteWord[r.vote.value] ?? r.vote.value}. It ${resultWord[r.item.result] ?? r.item.result}${t.yes + t.no > 0 ? ` ${count}` : ""} on ${formatDate(r.meeting.date)}`,
     });

@@ -1,0 +1,88 @@
+# The data fetcher
+
+Keeps meetings, agendas, minutes and split votes up to date without anyone retyping them, while
+a person still approves everything before it reaches the site.
+
+## How a day goes
+
+1. At 5:23 AM Pacific, GitHub Actions runs `fetch/run.mjs` (`.github/workflows/fetch-data.yml`).
+2. For each body in `watchlist.json` it works out what's **due**. If nothing is, that body costs
+   no requests at all.
+
+   | What | When |
+   | --- | --- |
+   | Meeting calendar | every 7 days (`calendar_every_days`) |
+   | Agenda | daily from 5 days before a known meeting until its items are in |
+   | Minutes and split votes | every 3 days, for 60 days after a meeting, until the minutes are in |
+   | Roster | every 30 days, report only (Legistar) |
+
+3. Anything new goes into the data files, marked `"fetched": true`, on the branch
+   `auto/data-updates`, and the run opens (or comments on) the pull request
+   **"Data updates (automatic)"** with a checklist for the reviewer.
+4. You review the pull request, write the one-sentence summaries, fix topic guesses, and merge.
+   Cloudflare publishes the site.
+
+If you close a pull request without merging it, the next run starts fresh from `main`, so
+rejected changes don't come back.
+
+## What it never does
+
+- Edit people, bios, terms, roles, photos or anything a person wrote.
+- Publish an agenda item or vote without a plain-language summary. The site hides items until
+  `summary` is filled in.
+- Change who holds a seat. Roster differences are only reported.
+
+## Keeping costs down
+
+- Asks servers whether a page changed since last time (ETag / Last-Modified) and skips it if not.
+- Uses Legistar's JSON API instead of scraping pages where a body is on Legistar.
+- Skips consent-calendar items (they pass together in one vote).
+- Waits between requests to the same site and identifies itself as `WhoRunsMyTownBot`.
+- Each pull request ends with a line of what the run cost: requests, unchanged pages, KB downloaded.
+
+What it has already checked is kept in `fetch/state.json`, stored in the GitHub Actions cache,
+not in the repository.
+
+## Adding a body
+
+Add an entry to `watchlist.json`:
+
+```jsonc
+// IQM2 portals (https://<host>/Citizens/)
+{
+  "body_id": "ca-pacifica-city-council",   // must exist in data/<region>/bodies.json
+  "region": "ca-san-mateo",                // the data folder
+  "id_prefix": "ca-pacifica-council",      // meeting ids become <prefix>-<date>
+  "platform": "iqm2",
+  "host": "pacificacityca.iqm2.com",
+  "board": "City Council",                 // exactly as the portal's calendar shows it
+  "include_types": "^(Regular|Special) Meeting$",
+  "publisher": "City of Pacifica",
+  "comment": { "summary": "...", "url": "...", "source_ids": ["..."] } // optional: how to speak up
+}
+
+// Legistar (https://webapi.legistar.com/v1/<client>/bodies lists the board names)
+{ "platform": "legistar", "client": "contra-costa", "board": "BOARD OF SUPERVISORS", ... }
+```
+
+Then run it once by hand: GitHub > Actions > Fetch meeting data > Run workflow, with
+"Check every watched body now" ticked.
+
+## Running it yourself
+
+```sh
+npm run fetch                 # whatever is due
+npm run fetch -- --force      # everything, now
+npm run fetch -- --only ca-pacifica-city-council --dry-run
+npm run test:fetch            # parser tests on saved pages in fetch/test/fixtures
+```
+
+## Platforms
+
+- `adapters/iqm2.mjs` — Granicus IQM2 meeting portals (Santa Clara County, Pacifica, …). Minutes
+  are read from the PDF using IQM2's standard `RESULT / AYES / NAYS` layout.
+- `adapters/legistar.mjs` — Granicus Legistar Web API (Contra Costa, Sonoma, Napa, Solano,
+  Monterey, …). Votes come straight from the API.
+
+A new platform is a new file in `adapters/` exporting `listMeetings`, `agendaItems` and
+`rollCalls` (and optionally `roster`).
