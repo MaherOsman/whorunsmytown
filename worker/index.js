@@ -1,7 +1,7 @@
 // The site's Cloudflare Worker. Every page is a static file in dist/, served straight from Cloudflare.
-// The only thing this code does is take messages from the feedback form (/feedback/) and email them
-// to the site's inbox through Cloudflare Email Routing. Nothing is stored, and the sender's IP
-// address is not included in the email.
+// This code does two things: it takes messages from the feedback form (/feedback/) and emails them
+// to the site's inbox through Cloudflare Email Routing (nothing is stored, and the sender's IP
+// address is not included in the email), and it runs the admin API behind /admin (see admin.js).
 //
 // Setup (once, in the Cloudflare dashboard):
 //   1. Email Routing on whorunsmytown.org must be on, and the inbox that should receive feedback must be
@@ -10,6 +10,7 @@
 //   FEEDBACK_FROM (below in wrangler.jsonc) is the sender shown on the email. It must be an address on
 //   whorunsmytown.org, but it doesn't need its own mailbox.
 import { EmailMessage } from "cloudflare:email";
+import { handleAdmin } from "./admin.js";
 
 const TOPICS = {
   mistake: "Report a mistake",
@@ -26,6 +27,7 @@ export default {
       if (request.method !== "POST") return new Response("Method not allowed", { status: 405, headers: { allow: "POST" } });
       return handleFeedback(request, env);
     }
+    if (url.pathname.startsWith("/api/admin")) return handleAdmin(request, env, url);
     return env.ASSETS.fetch(request);
   },
 };

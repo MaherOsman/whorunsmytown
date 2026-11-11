@@ -1,0 +1,441 @@
+---
+// The admin page. Cloudflare Access asks for an emailed sign-in code before this page or its API
+// (/api/admin, worker/admin.js) can be reached. The page itself holds no data: everything is loaded
+// from the API after sign-in, and every save is a commit to GitHub.
+import Base from "../../layouts/Base.astro";
+---
+
+<Base title="Admin" description="Review and publish updates to Who Runs My Town.">
+  <div class="admin" id="admin">
+    <header class="admin-head">
+      <h1>Admin</h1>
+      <p class="muted" id="who">Loading…</p>
+    </header>
+
+    <p class="admin-error" id="error" hidden></p>
+
+    <section class="admin-card" id="update" hidden>
+      <h2>Waiting to publish</h2>
+      <div id="update-body"></div>
+    </section>
+
+    <section class="admin-card" id="check" hidden>
+      <h2>Daily check</h2>
+      <div id="check-body"></div>
+    </section>
+
+    <section id="queue" hidden>
+      <h2>Write summaries</h2>
+      <p class="muted small">
+        One plain sentence each: what the item does or decides. Neutral words, no opinions, no em dashes. Items stay
+        hidden on the site until they have a summary, so it's fine to skip ones nobody will care about.
+      </p>
+      <div id="queue-body"></div>
+    </section>
+  </div>
+</Base>
+
+<style is:global>
+  .admin {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 8px 0 48px;
+  }
+  .admin h1 {
+    margin: 0;
+  }
+  .admin-head {
+    margin-bottom: 18px;
+  }
+  .admin-head p {
+    margin: 4px 0 0;
+  }
+  .admin-card {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    background: var(--surface);
+  }
+  .admin-card h2,
+  #queue > h2 {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+  }
+  .admin-card p {
+    margin: 6px 0;
+  }
+  .admin-error {
+    border: 1px solid #b42318;
+    color: #b42318;
+    border-radius: var(--radius);
+    padding: 10px 12px;
+    font-weight: 700;
+  }
+  .admin-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    align-items: center;
+  }
+  .admin button.primary,
+  .admin button.quiet,
+  .admin a.quiet {
+    font: inherit;
+    font-weight: 800;
+    border-radius: var(--radius-sm);
+    padding: 9px 14px;
+    cursor: pointer;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .admin button.primary {
+    background: var(--signal);
+    color: var(--on-signal);
+    border: 1px solid var(--signal);
+  }
+  .admin button.quiet,
+  .admin a.quiet {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--line-strong);
+  }
+  .admin button:disabled {
+    opacity: 0.55;
+    cursor: wait;
+  }
+  .meeting-block {
+    border: 1px solid var(--line);
+    border-top: 5px solid var(--county);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    margin: 14px 0;
+    background: var(--surface);
+  }
+  .meeting-block > header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+  .meeting-block h3 {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+  .badge {
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--muted);
+  }
+  .badge.live {
+    background: var(--signal-soft);
+    color: var(--text);
+  }
+  .review-item {
+    border-top: 1px solid var(--line);
+    padding: 12px 0 4px;
+    margin-top: 12px;
+  }
+  .review-item .kind {
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .review-item .official {
+    margin: 4px 0 8px;
+    font-size: 0.92rem;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+  .review-item textarea {
+    width: 100%;
+    min-height: 66px;
+    font: inherit;
+    padding: 8px 10px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    color: var(--text);
+    resize: vertical;
+    box-sizing: border-box;
+  }
+  .count {
+    font-size: 0.8rem;
+    color: var(--muted);
+    text-align: right;
+  }
+  .count.over,
+  .count.warn {
+    color: #b42318;
+    font-weight: 700;
+  }
+  .topic-picks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 6px 0 2px;
+  }
+  .topic-picks button {
+    font: inherit;
+    font-size: 0.82rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+  }
+  .topic-picks button[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  .status-line {
+    font-weight: 700;
+  }
+</style>
+
+<script>
+  type Item = { id: string; number?: string; title: string; topics: string[]; result: string; sourceUrl?: string };
+  type Group = {
+    ref: string;
+    where: "pending" | "live";
+    region: string;
+    meeting: { id: string; date?: string; time?: string; body: string };
+    agendaUrl?: string;
+    minutesUrl?: string;
+    items: Item[];
+  };
+  type State = {
+    ok: boolean;
+    error?: string;
+    user: string;
+    topics: string[];
+    summaryMax: number;
+    pr: null | { number: number; title: string; url: string; opened: string; updated: string };
+    previewUrl: string | null;
+    runs: { status: string; conclusion: string | null; started: string; url: string; trigger: string }[];
+    actionsUrl: string;
+    queue: Group[];
+  };
+
+  const $ = (id: string) => document.getElementById(id)!;
+  const esc = (s: string) =>
+    s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+  const day = (iso?: string) =>
+    iso
+      ? new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" })
+      : "";
+  const when = (iso: string) =>
+    new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  const topicLabel = (t: string) => t.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
+
+  function showError(msg: string) {
+    const e = $("error");
+    e.textContent = msg;
+    e.hidden = !msg;
+  }
+
+  async function api(path: string, body?: unknown) {
+    const res = await fetch(`/api/admin/${path}`, {
+      method: body ? "POST" : "GET",
+      headers: body ? { "content-type": "application/json" } : {},
+      body: body ? JSON.stringify(body) : undefined,
+      credentials: "same-origin",
+    });
+    let data: any;
+    try {
+      data = await res.json();
+    } catch {
+      throw new Error(res.status === 404 ? "The admin API isn't deployed yet." : "Your sign-in may have expired. Reload the page.");
+    }
+    if (!res.ok || data.ok === false) throw new Error(data.error ?? `Something went wrong (${res.status}).`);
+    return data;
+  }
+
+  async function busy(btn: HTMLButtonElement, label: string, work: () => Promise<void>) {
+    const old = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = label;
+    showError("");
+    try {
+      await work();
+    } catch (e) {
+      showError((e as Error).message);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = old;
+    }
+  }
+
+  function renderUpdate(s: State) {
+    const card = $("update");
+    card.hidden = false;
+    const body = $("update-body");
+    if (!s.pr) {
+      body.innerHTML = `<p>Nothing is waiting. The daily check runs every morning and anything new shows up here.</p>`;
+      return;
+    }
+    const pending = s.queue.filter((g) => g.where === "pending").reduce((n, g) => n + g.items.length, 0);
+    body.innerHTML = `
+      <p class="status-line">New meetings, agendas and votes from the daily check are ready.</p>
+      <p class="muted small">Opened ${esc(when(s.pr.opened))}. ${pending ? `${pending} item${pending === 1 ? "" : "s"} below still need a summary (they stay hidden until they have one).` : "Every item has a summary."}</p>
+      <div class="admin-row">
+        <button class="primary" id="publish">Publish to the site</button>
+        ${s.previewUrl ? `<a class="quiet" href="${esc(s.previewUrl)}" target="_blank" rel="noopener">Preview first</a>` : ""}
+        <a class="quiet" href="${esc(s.pr.url)}" target="_blank" rel="noopener">See every change</a>
+        <button class="quiet" id="discard">Discard</button>
+      </div>`;
+    const pub = $("publish") as HTMLButtonElement;
+    pub.onclick = () =>
+      busy(pub, "Publishing…", async () => {
+        if (!confirm("Publish these updates to the live site?")) return;
+        await api("publish", { number: s.pr!.number });
+        await load("Published. The site updates in about two minutes.");
+      });
+    const dis = $("discard") as HTMLButtonElement;
+    dis.onclick = () =>
+      busy(dis, "Discarding…", async () => {
+        if (!confirm("Throw away this update? The next daily check starts fresh and may find the same things again.")) return;
+        await api("discard", { number: s.pr!.number });
+        await load("Discarded.");
+      });
+  }
+
+  function renderCheck(s: State) {
+    $("check").hidden = false;
+    const last = s.runs[0];
+    const status = !last
+      ? "No checks have run yet."
+      : last.status !== "completed"
+        ? `A check is running now (started ${when(last.started)}).`
+        : last.conclusion === "success"
+          ? `Last check ${when(last.started)}: finished fine.`
+          : `Last check ${when(last.started)}: <strong>failed</strong>. <a href="${esc(last.url)}" target="_blank" rel="noopener">See what went wrong</a>.`;
+    $("check-body").innerHTML = `
+      <p>${status}</p>
+      <p class="muted small">Runs every morning at 5:23 AM. It only downloads what's due, so most mornings cost almost nothing.</p>
+      <div class="admin-row">
+        <button class="quiet" id="run">Check for updates now</button>
+        <a class="quiet" href="${esc(s.actionsUrl)}" target="_blank" rel="noopener">History</a>
+      </div>`;
+    const run = $("run") as HTMLButtonElement;
+    run.onclick = () =>
+      busy(run, "Starting…", async () => {
+        await api("run", {});
+        await load("Check started. Reload in a minute or two to see what it found.");
+      });
+  }
+
+  function renderQueue(s: State) {
+    const section = $("queue");
+    const body = $("queue-body");
+    section.hidden = false;
+    if (!s.queue.length) {
+      body.innerHTML = `<p>All caught up. Nothing needs a summary.</p>`;
+      return;
+    }
+    body.innerHTML = "";
+    for (const g of s.queue) {
+      const block = document.createElement("article");
+      block.className = "meeting-block";
+      const links = [
+        g.agendaUrl && `<a href="${esc(g.agendaUrl)}" target="_blank" rel="noopener">Agenda</a>`,
+        g.minutesUrl && `<a href="${esc(g.minutesUrl)}" target="_blank" rel="noopener">Minutes</a>`,
+      ]
+        .filter(Boolean)
+        .join(" · ");
+      block.innerHTML = `
+        <header>
+          <h3>${esc(g.meeting.body)}, ${esc(day(g.meeting.date))}</h3>
+          <span class="badge ${g.where === "live" ? "live" : ""}">${g.where === "live" ? "Saves straight to the live site" : "In the update waiting to publish"}</span>
+        </header>
+        ${links ? `<p class="small">${links}</p>` : ""}`;
+      for (const it of g.items) {
+        const div = document.createElement("div");
+        div.className = "review-item";
+        div.dataset.id = it.id;
+        const kind = it.result === "upcoming" ? "Up for a vote" : `Split vote, ${esc(it.result)}`;
+        div.innerHTML = `
+          <div class="kind">${it.number ? `Item ${esc(it.number)} · ` : ""}${kind}</div>
+          <p class="official">${esc(it.title)}${it.sourceUrl ? ` <a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener">Source</a>` : ""}</p>
+          <textarea maxlength="${s.summaryMax + 40}" placeholder="One plain sentence: what it does or decides."></textarea>
+          <div class="count"></div>
+          <div class="topic-picks">${s.topics
+            .map((t) => `<button type="button" data-topic="${t}" aria-pressed="${it.topics.includes(t)}">${esc(topicLabel(t))}</button>`)
+            .join("")}</div>`;
+        const ta = div.querySelector("textarea")!;
+        const count = div.querySelector(".count") as HTMLElement;
+        const update = () => {
+          const n = ta.value.trim().length;
+          const dash = /—/.test(ta.value);
+          count.textContent = dash ? "Please use a comma or period instead of an em dash." : n ? `${n} / ${s.summaryMax}` : "";
+          count.className = `count${n > s.summaryMax ? " over" : dash ? " warn" : ""}`;
+        };
+        ta.addEventListener("input", update);
+        div.querySelectorAll<HTMLButtonElement>(".topic-picks button").forEach((b) => {
+          b.onclick = () => b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true"));
+        });
+        block.append(div);
+      }
+      const row = document.createElement("div");
+      row.className = "admin-row";
+      row.innerHTML = `<button class="primary">Save summaries</button><span class="muted small"></span>`;
+      const save = row.querySelector("button")!;
+      const note = row.querySelector("span")!;
+      save.onclick = () =>
+        busy(save, "Saving…", async () => {
+          const updates = [...block.querySelectorAll<HTMLElement>(".review-item")]
+            .map((d) => ({
+              id: d.dataset.id!,
+              summary: d.querySelector("textarea")!.value.trim(),
+              topics: [...d.querySelectorAll('.topic-picks button[aria-pressed="true"]')].map((b) => (b as HTMLElement).dataset.topic!),
+            }))
+            .filter((u) => u.summary);
+          if (!updates.length) throw new Error("Write at least one summary before saving.");
+          if (updates.some((u) => u.summary.length > s.summaryMax)) throw new Error(`Keep each summary under ${s.summaryMax} characters.`);
+          if (updates.some((u) => /—/.test(u.summary))) throw new Error("Please replace the em dashes before saving.");
+          if (updates.some((u) => !u.topics.length)) throw new Error("Pick at least one topic for each summary you wrote.");
+          const res = await api("save", { ref: g.ref, region: g.region, updates });
+          await load(
+            res.live
+              ? `Saved ${res.saved}. The site updates in about two minutes.`
+              : `Saved ${res.saved}. They'll go live when you publish the update.`,
+          );
+        });
+      note.textContent = g.where === "live" ? "Goes live right away." : "Goes live when you publish.";
+      block.append(row);
+      body.append(block);
+    }
+  }
+
+  async function load(message = "") {
+    try {
+      const s: State = await api("state");
+      $("who").textContent = `Signed in as ${s.user}`;
+      renderUpdate(s);
+      renderCheck(s);
+      renderQueue(s);
+      showError("");
+      if (message) {
+        const p = document.createElement("p");
+        p.className = "admin-card status-line";
+        p.textContent = message;
+        $("admin").insertBefore(p, $("update"));
+        setTimeout(() => p.remove(), 8000);
+      }
+    } catch (e) {
+      $("who").textContent = "";
+      showError((e as Error).message);
+    }
+  }
+
+  load();
+</script>

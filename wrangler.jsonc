@@ -12,7 +12,12 @@
   // the FEEDBACK_TO secret, set in the Cloudflare dashboard so it never appears in this repository.
   "send_email": [{ "name": "MAILER" }],
   "vars": {
-    "FEEDBACK_FROM": "feedback-form@whorunsmytown.org"
+    "FEEDBACK_FROM": "feedback-form@whorunsmytown.org",
+    // The admin page (worker/admin.js). Its two secrets, GITHUB_TOKEN and ACCESS_AUD, are set in the
+    // Cloudflare dashboard, never here.
+    "GITHUB_REPO": "MaherOsman/whorunsmytown",
+    "ACCESS_TEAM_DOMAIN": "morning-boat-5692.cloudflareaccess.com",
+    "ADMIN_PREVIEW_URL": "https://auto-data-updates-whorunsmytown.mahers-account.workers.dev"
   },
   // Preview builds (one per pull request, e.g. the daily "Data updates" one). Cloudflare asks for
   // these to be listed separately so previews don't use production settings by accident. The
@@ -20,7 +25,11 @@
   // if the FEEDBACK_TO secret isn't set for previews, the form there just says it can't send.
   "previews": {
     "vars": {
-      "FEEDBACK_FROM": "feedback-form-preview@whorunsmytown.org"
+      "FEEDBACK_FROM": "feedback-form-preview@whorunsmytown.org",
+      // Previews have no admin secrets, so the admin API there just says it isn't set up.
+      "GITHUB_REPO": "MaherOsman/whorunsmytown",
+      "ACCESS_TEAM_DOMAIN": "morning-boat-5692.cloudflareaccess.com",
+      "ADMIN_PREVIEW_URL": ""
     },
     "send_email": [{ "name": "MAILER" }]
   }
