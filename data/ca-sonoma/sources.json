@@ -334,5 +334,21 @@
     "publisher": "County of Sonoma",
     "url": "https://sonoma-county.legistar.com/MeetingDetail.aspx?LEGID=1605&GID=738&G=84ECDCB0-E216-471C-8462-4FC1C218703C",
     "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-santa-rosa-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Santa Rosa City Council meeting, November 17, 2026",
+    "publisher": "City of Santa Rosa",
+    "url": "https://santa-rosa.legistar.com/MeetingDetail.aspx?LEGID=5421&GID=217&G=B50F27F7-D674-4B6A-B219-1F40792100B6",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-santa-rosa-council-2026-12-01",
+    "kind": "agenda",
+    "title": "Santa Rosa City Council meeting, December 1, 2026",
+    "publisher": "City of Santa Rosa",
+    "url": "https://santa-rosa.legistar.com/MeetingDetail.aspx?LEGID=5422&GID=217&G=B50F27F7-D674-4B6A-B219-1F40792100B6",
+    "retrieved": "2026-11-11"
   }
 ]

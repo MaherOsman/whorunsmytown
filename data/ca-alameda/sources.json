@@ -1062,5 +1062,45 @@
     "publisher": "Tri-City Voice",
     "url": "https://tricityvoice.com/?p=44695",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-agenda-ca-alameda-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Alameda City Council meeting, November 17, 2026",
+    "publisher": "City of Alameda",
+    "url": "https://alameda.legistar.com/MeetingDetail.aspx?LEGID=6398&GID=305&G=A0EEFE15-EEAF-45E1-AF17-DD3757E89FDA",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-fremont-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Fremont City Council meeting, November 17, 2026",
+    "publisher": "City of Fremont",
+    "url": "https://fremontcityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=2097",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-fremont-council-2026-12-01",
+    "kind": "agenda",
+    "title": "Fremont City Council meeting, December 1, 2026",
+    "publisher": "City of Fremont",
+    "url": "https://fremontcityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=2098",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-fremont-council-2026-12-08",
+    "kind": "agenda",
+    "title": "Fremont City Council meeting, December 8, 2026",
+    "publisher": "City of Fremont",
+    "url": "https://fremontcityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=2099",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-fremont-council-2026-12-15",
+    "kind": "agenda",
+    "title": "Fremont City Council meeting, December 15, 2026",
+    "publisher": "City of Fremont",
+    "url": "https://fremontcityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=2100",
+    "retrieved": "2026-11-11"
   }
 ]

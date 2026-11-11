@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ca-napa-council-2026-11-17",
+    "body_id": "ca-napa-city-council",
+    "date": "2026-11-17",
+    "time": "3:30 PM",
+    "kind": "regular",
+    "location": "City Hall Council Chambers",
+    "agenda_source_id": "src-agenda-ca-napa-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-napa-bos-2026-12-14",
+    "body_id": "ca-napa-county-board-of-supervisors",
+    "date": "2026-12-14",
+    "time": "8:30 AM",
+    "kind": "special",
+    "location": "Board of Supervisors Chambers, 1195 Third Street, Third Floor",
+    "agenda_source_id": "src-agenda-ca-napa-bos-2026-12-14",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  }
+]
