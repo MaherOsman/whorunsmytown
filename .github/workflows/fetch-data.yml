@@ -70,6 +70,10 @@ jobs:
           restore-keys: fetch-state-
 
       - name: Fetch
+        env:
+          # Optional: draft summaries for the reviewer (fetch/lib/draft.mjs). Add it under
+          # Settings > Secrets and variables > Actions. Without it, the boxes on the admin page start empty.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node fetch/run.mjs ${{ inputs.force && '--force' || '' }}
 
       - name: Save what this run checked

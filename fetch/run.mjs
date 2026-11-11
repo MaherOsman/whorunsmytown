@@ -19,6 +19,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { DataStore, todayIso, addDays, seatedOn, matchPerson, slug } from "./lib/data.mjs";
 import { makeHttp, stats } from "./lib/http.mjs";
 import { guessTopics } from "./lib/topics.mjs";
+import { draftSummaries, draftsEnabled, draftStats } from "./lib/draft.mjs";
 import * as iqm2 from "./adapters/iqm2.mjs";
 import * as legistar from "./adapters/legistar.mjs";
 
@@ -45,6 +46,7 @@ const today = todayIso();
 const http = makeHttp(state);
 const store = new DataStore();
 const report = []; // { body, lines: [], review: [], problems: [] }
+const toDraft = []; // new items that get a draft summary at the end of the run
 const daysSince = (iso) => (iso ? (Date.parse(today) - Date.parse(iso)) / 86_400_000 : Infinity);
 const pretty = (iso) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
@@ -123,7 +125,7 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
           const found = await adapter.agendaItems(watch, http, lm);
           st.agenda_done = true;
           for (const it of found) {
-            items.push({
+            const rec = {
               id: `${m.id}-item-${slug(it.number ?? String(found.indexOf(it) + 1))}`,
               meeting_id: m.id,
               ...(it.number ? { item_number: it.number } : {}),
@@ -133,7 +135,9 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
               source_ids: [m.agenda_source_id],
               fetched: true,
               last_verified: today,
-            });
+            };
+            items.push(rec);
+            toDraft.push({ watch, adapter, region: watch.region, rec, body: body.name, date: lm.date, detailUrl: it.detailUrl });
           }
           if (found.length) {
             store.touch(watch.region, "agenda-items.json");
@@ -223,6 +227,7 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
             };
             items.push(a);
           }
+          if (!a.summary && !a.draft_summary) toDraft.push({ watch, adapter, region: watch.region, rec: a, body: body.name, date: lm.date, detailUrl: c.detailUrl });
           a.result = c.result;
           store.touch(watch.region, "agenda-items.json");
           const counted = new Set();
@@ -275,6 +280,48 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
   if (entry.lines.length || entry.review.length || entry.problems.length) report.push(entry);
 }
 
+// ---- Draft summaries for what's new, reading each item's staff report for context.
+const MAX_DRAFTS = Number(process.env.MAX_DRAFTS ?? 150);
+let draftNote = draftsEnabled() ? "" : "Draft summaries are off (no ANTHROPIC_API_KEY secret).";
+if (draftsEnabled() && toDraft.length) {
+  const batch = toDraft.slice(0, MAX_DRAFTS);
+  const byMeeting = new Map();
+  for (const d of batch) {
+    const key = d.rec.meeting_id;
+    if (!byMeeting.has(key)) byMeeting.set(key, []);
+    byMeeting.get(key).push(d);
+  }
+  for (const group of byMeeting.values()) {
+    for (const d of group) {
+      try {
+        d.context = d.adapter.itemContext && d.detailUrl ? await d.adapter.itemContext(d.watch, http, { detailUrl: d.detailUrl }) : "";
+      } catch {
+        d.context = "";
+      }
+    }
+    for (let i = 0; i < group.length; i += 10) {
+      const chunk = group.slice(i, i + 10);
+      const drafts = await draftSummaries(
+        chunk.map((d) => ({ id: d.rec.id, body: d.body, date: d.date, number: d.rec.item_number, title: d.rec.official_title, result: d.rec.result, context: d.context })),
+      );
+      for (const d of chunk) {
+        const draft = drafts.get(d.rec.id);
+        if (!draft) continue;
+        // Keep the data files' field order: the draft sits right after the official title.
+        const next = {};
+        for (const [k, v] of Object.entries(d.rec)) {
+          next[k] = k === "topics" && draft.topics.length ? draft.topics : v;
+          if (k === "official_title") next.draft_summary = draft.summary;
+        }
+        for (const k of Object.keys(d.rec)) delete d.rec[k];
+        Object.assign(d.rec, next);
+        store.touch(d.region, "agenda-items.json");
+      }
+    }
+  }
+  draftNote = `Drafted ${draftStats.drafted} of ${toDraft.length} summaries for review${toDraft.length > MAX_DRAFTS ? ` (the first ${MAX_DRAFTS}; the rest get drafts on the next run)` : ""}${draftStats.failed ? `, ${draftStats.failed} drafting request(s) failed` : ""}. Drafts never show on the site until you save them on the admin page.`;
+}
+
 // ---- Write files and the pull request description.
 const written = DRY ? [] : store.save();
 if (!DRY) writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
@@ -293,8 +340,9 @@ for (const e of report) {
   md.push("");
 }
 if (!report.length) md.push("Nothing new today.", "");
+if (draftNote) md.push(draftNote, "");
 md.push(
-  `<sub>${stats.requests} requests, ${stats.notModified} unchanged, ${(stats.bytes / 1024).toFixed(0)} KB downloaded, ${stats.errors} errors. Files: ${written.length ? written.join(", ") : "none"}.</sub>`,
+  `<sub>${stats.requests} requests, ${stats.notModified} unchanged, ${(stats.bytes / 1024).toFixed(0)} KB downloaded, ${stats.errors} errors.${draftStats.requests ? ` Drafting: ${draftStats.requests} API calls, ${draftStats.inputTokens + draftStats.outputTokens} tokens.` : ""} Files: ${written.length ? written.join(", ") : "none"}.</sub>`,
 );
 writeFileSync(here("report.md"), md.join("\n") + "\n");
 console.log(md.join("\n"));

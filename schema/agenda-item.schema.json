@@ -36,6 +36,11 @@
       "minLength": 1,
       "maxLength": 200
     },
+    "draft_summary": {
+      "description": "A suggested summary written by the fetcher (fetch/lib/draft.mjs) for the reviewer to check. Never shown on the site; saving a real summary on the admin page removes it.",
+      "type": "string",
+      "maxLength": 200
+    },
     "topics": {
       "type": "array",
       "items": {

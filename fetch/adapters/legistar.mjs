@@ -67,11 +67,33 @@ async function items(watch, http, meeting) {
   return out;
 }
 
+const detailUrl = (watch, i) =>
+  i.EventItemMatterId && i.EventItemMatterGuid
+    ? `https://${watch.client}.legistar.com/LegislationDetail.aspx?ID=${i.EventItemMatterId}&GUID=${i.EventItemMatterGuid}`
+    : undefined;
+
 export async function agendaItems(watch, http, meeting) {
   return (await items(watch, http, meeting)).map((i) => ({
     number: (i.EventItemAgendaNumber ?? "").replace(/\.$/, "") || undefined,
     title: i.EventItemTitle.replace(/\s+/g, " ").trim().slice(0, 600),
+    detailUrl: detailUrl(watch, i),
   }));
+}
+
+/** The staff report behind one agenda item (its Legistar page), as plain text, for drafting. */
+export async function itemContext(watch, http, item) {
+  if (!item.detailUrl) return "";
+  const { text } = await http.get(item.detailUrl);
+  const plain = text
+    .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&#39;|&rsquo;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/\s+/g, " ");
+  const start = plain.search(/Recommended Action|Executive Summary|Title:|Title\s/i);
+  return plain.slice(Math.max(0, start), Math.max(0, start) + 2500);
 }
 
 export async function rollCalls(watch, http, meeting) {
@@ -96,6 +118,7 @@ export async function rollCalls(watch, http, meeting) {
     out.push({
       number: (i.EventItemAgendaNumber ?? "").replace(/\.$/, "") || undefined,
       title: i.EventItemTitle.replace(/\s+/g, " ").trim().slice(0, 600),
+      detailUrl: detailUrl(watch, i),
       result,
       votes: byValue,
     });

@@ -166,6 +166,12 @@ import Base from "../../layouts/Base.astro";
     resize: vertical;
     box-sizing: border-box;
   }
+  .draft-note {
+    margin: 0 0 6px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--muted);
+  }
   .count {
     font-size: 0.8rem;
     color: var(--muted);
@@ -203,7 +209,7 @@ import Base from "../../layouts/Base.astro";
 </style>
 
 <script>
-  type Item = { id: string; number?: string; title: string; topics: string[]; result: string; sourceUrl?: string };
+  type Item = { id: string; number?: string; title: string; topics: string[]; draft: string; result: string; sourceUrl?: string };
   type Group = {
     ref: string;
     where: "pending" | "live";
@@ -366,12 +372,14 @@ import Base from "../../layouts/Base.astro";
         div.innerHTML = `
           <div class="kind">${it.number ? `Item ${esc(it.number)} · ` : ""}${kind}</div>
           <p class="official">${esc(it.title)}${it.sourceUrl ? ` <a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener">Source</a>` : ""}</p>
+          ${it.draft ? `<p class="draft-note">Draft written by AI from the agenda. Check it against the source, then edit or keep it. Clear the box to skip this item.</p>` : ""}
           <textarea maxlength="${s.summaryMax + 40}" placeholder="One plain sentence: what it does or decides."></textarea>
           <div class="count"></div>
           <div class="topic-picks">${s.topics
             .map((t) => `<button type="button" data-topic="${t}" aria-pressed="${it.topics.includes(t)}">${esc(topicLabel(t))}</button>`)
             .join("")}</div>`;
         const ta = div.querySelector("textarea")!;
+        ta.value = it.draft ?? "";
         const count = div.querySelector(".count") as HTMLElement;
         const update = () => {
           const n = ta.value.trim().length;
@@ -380,6 +388,7 @@ import Base from "../../layouts/Base.astro";
           count.className = `count${n > s.summaryMax ? " over" : dash ? " warn" : ""}`;
         };
         ta.addEventListener("input", update);
+        update();
         div.querySelectorAll<HTMLButtonElement>(".topic-picks button").forEach((b) => {
           b.onclick = () => b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true"));
         });
@@ -387,7 +396,7 @@ import Base from "../../layouts/Base.astro";
       }
       const row = document.createElement("div");
       row.className = "admin-row";
-      row.innerHTML = `<button class="primary">Save summaries</button><span class="muted small"></span>`;
+      row.innerHTML = `<button class="primary">Save the filled-in summaries</button><span class="muted small"></span>`;
       const save = row.querySelector("button")!;
       const note = row.querySelector("span")!;
       save.onclick = () =>

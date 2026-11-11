@@ -85,7 +85,8 @@ export function parseOutline(html, filterOptions) {
     const isItem = /Detail_LegiFile\.aspx/.test(titleCell);
     if (!isItem || filter.skipping) continue;
     const number = numIdx === 1 ? num : `${parent}.${num}`;
-    items.push({ number, title: title.replace(/\s*\(ID#.*$/, ""), section });
+    const fileId = titleCell.match(/Detail_LegiFile\.aspx\?[^'"]*?[?&]ID=(\d+)/)?.[1];
+    items.push({ number, title: title.replace(/\s*\(ID#.*$/, ""), section, fileId });
   }
   return items;
 }
@@ -150,4 +151,12 @@ export function parseMinutes(text) {
     out.push({ number: m[1], resultText: m[2], tally: m[3], result: resultOf(m[2]), title, votes });
   });
   return out;
+}
+
+/** A legislative file page (Detail_LegiFile.aspx) -> the staff report text, for drafting summaries. */
+export function legiFileText(html, max = 2500) {
+  const body = html.match(/<body[\s\S]*<\/body>/i)?.[0] ?? html;
+  const text = strip(body.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " "));
+  const start = text.search(/Possible action|Recommended action|RECOMMENDED ACTION|FISCAL IMPLICATIONS|Category:/i);
+  return text.slice(Math.max(0, start), Math.max(0, start) + max);
 }

@@ -188,6 +188,7 @@ async function state(env, user) {
             number: a.item_number,
             title: a.official_title,
             topics: a.topics,
+            draft: a.draft_summary ?? "",
             result: a.result,
             sourceUrl: src(a.source_ids?.[0]),
           })),
@@ -238,7 +239,7 @@ async function save(env, user, { ref, region, updates }) {
     // Keep the field order the data files use: summary right after the official title.
     const next = {};
     for (const [k, v] of Object.entries(a)) {
-      if (k === "summary") continue;
+      if (k === "summary" || k === "draft_summary") continue; // the saved summary replaces the draft
       next[k] = k === "topics" ? u.topics : v;
       if (k === "official_title") next.summary = u.summary;
     }

@@ -25,6 +25,15 @@ a person still approves everything before it reaches the site.
 If you close a pull request without merging it, the next run starts fresh from `main`, so
 rejected changes don't come back.
 
+## Draft summaries
+
+When the `ANTHROPIC_API_KEY` secret is set (GitHub > Settings > Secrets and variables > Actions),
+each run reads the staff report behind every new agenda item and asks Claude for a one-sentence
+draft (`fetch/lib/draft.mjs`). Drafts are saved as `draft_summary`, which the site never shows. The
+admin page fills each box with its draft; saving turns it into the real `summary` and removes the
+draft. At most 150 items are drafted per run (`MAX_DRAFTS`); the rest are drafted the next day.
+Each pull request notes how many tokens drafting used.
+
 ## What it never does
 
 - Edit people, bios, terms, roles, photos or anything a person wrote.
