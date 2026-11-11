@@ -41,6 +41,10 @@
       "type": "string",
       "maxLength": 200
     },
+    "detail_url": {
+      "description": "The item's own page on the agency's meeting portal (staff report and attachments), when the portal has one. Set by the fetcher.",
+      "$ref": "common.schema.json#/$defs/url"
+    },
     "topics": {
       "type": "array",
       "items": {

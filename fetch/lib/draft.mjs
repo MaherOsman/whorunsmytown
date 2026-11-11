@@ -27,8 +27,8 @@ Rules for every summary:
 
 Also choose one or two topics from this list: ${TOPICS.join(", ")}.
 
-Reply with JSON only, no other text, in this shape:
-[{"id": "...", "summary": "...", "topics": ["..."]}]`;
+Reply with one line per item and nothing else. Each line is a JSON object in this shape:
+{"id": "...", "summary": "...", "topics": ["..."]}`;
 
 function clean(summary) {
   return String(summary ?? "")
@@ -39,11 +39,18 @@ function clean(summary) {
 
 /**
  * items: [{ id, body, date, number, title, result, context }] for one meeting.
- * Returns Map(id -> { summary, topics }) for drafts that pass the checks.
+ * Returns Map(id -> { summary, topics }) for drafts that pass the checks. A batch that fails is
+ * retried one item at a time, so one odd reply never costs the whole meeting its drafts.
  */
 export async function draftSummaries(items) {
   const out = new Map();
   if (!draftsEnabled() || !items.length) return out;
+  const ok = await ask(items, out);
+  if (!ok && items.length > 1) for (const it of items) if (!out.has(it.id)) await ask([it], out);
+  return out;
+}
+
+async function ask(items, out) {
   const prompt = items
     .map((it) =>
       [
@@ -70,7 +77,7 @@ export async function draftSummaries(items) {
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 400 + items.length * 120,
+        max_tokens: 1000 + items.length * 250,
         system: RULES,
         messages: [{ role: "user", content: `Write summaries for these ${items.length} agenda items.\n\n${prompt}` }],
       }),
@@ -81,17 +88,32 @@ export async function draftSummaries(items) {
     draftStats.inputTokens += data.usage?.input_tokens ?? 0;
     draftStats.outputTokens += data.usage?.output_tokens ?? 0;
     const text = data.content?.map((c) => c.text ?? "").join("") ?? "";
-    const parsed = JSON.parse(text.slice(text.indexOf("["), text.lastIndexOf("]") + 1));
-    for (const d of parsed) {
+    // Read each line on its own, so one broken line doesn't spoil the rest.
+    let got = 0;
+    for (const line of text.split("\n")) {
+      const start = line.indexOf("{"), end = line.lastIndexOf("}");
+      if (start < 0 || end <= start) continue;
+      let d;
+      try {
+        d = JSON.parse(line.slice(start, end + 1));
+      } catch {
+        continue;
+      }
       const summary = clean(d.summary);
       const topics = [...new Set((d.topics ?? []).filter((t) => TOPICS.includes(t)))].slice(0, 2);
-      if (!items.some((it) => it.id === d.id) || summary.length < 10 || summary.length > 200) continue;
+      if (!items.some((it) => it.id === d.id) || out.has(d.id) || summary.length < 10 || summary.length > 200) continue;
       out.set(d.id, { summary, topics });
       draftStats.drafted++;
+      got++;
     }
+    if (got < items.length) {
+      draftStats.failed++;
+      console.error(`Drafting: got ${got} of ${items.length} drafts (stop reason: ${data.stop_reason}).`);
+    }
+    return got === items.length;
   } catch (e) {
     draftStats.failed++;
     console.error(`Drafting failed: ${e.message}`);
+    return false;
   }
-  return out;
 }

@@ -131,6 +131,7 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
               ...(it.number ? { item_number: it.number } : {}),
               official_title: it.title,
               topics: guessTopics(it.title),
+              ...(it.detailUrl ? { detail_url: it.detailUrl } : {}),
               result: "upcoming",
               source_ids: [m.agenda_source_id],
               fetched: true,
@@ -220,6 +221,7 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
               ...(c.number ? { item_number: c.number } : {}),
               official_title: c.title || `Item ${c.number}`,
               topics: guessTopics(c.title),
+              ...(c.detailUrl ? { detail_url: c.detailUrl } : {}),
               result: c.result,
               source_ids: [sid],
               fetched: true,
@@ -282,6 +284,22 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
 
 // ---- Draft summaries for what's new, reading each item's staff report for context.
 const MAX_DRAFTS = Number(process.env.MAX_DRAFTS ?? 150);
+// Also draft anything fetched earlier that still has neither a summary nor a draft (for example
+// items from before drafting was turned on), as long as its meeting is still timely.
+if (draftsEnabled()) {
+  const queued = new Set(toDraft.map((d) => d.rec.id));
+  const meetingsById = new Map(store.all("meetings.json").map((m) => [m.id, m]));
+  const bodyNames = new Map(store.all("bodies.json").map((b) => [b.id, b.name]));
+  for (const w of watchlist) {
+    for (const a of store.list(w.region, "agenda-items.json")) {
+      const m = meetingsById.get(a.meeting_id);
+      if (!a.fetched || a.summary || a.draft_summary || queued.has(a.id) || !m || m.body_id !== w.body_id) continue;
+      if (m.date < addDays(today, -60) || m.date > addDays(today, 21)) continue;
+      queued.add(a.id);
+      toDraft.push({ watch: w, adapter: ADAPTERS[w.platform], region: w.region, rec: a, body: bodyNames.get(m.body_id) ?? m.body_id, date: m.date, detailUrl: a.detail_url });
+    }
+  }
+}
 let draftNote = draftsEnabled() ? "" : "Draft summaries are off (no ANTHROPIC_API_KEY secret).";
 if (draftsEnabled() && toDraft.length) {
   const batch = toDraft.slice(0, MAX_DRAFTS);
@@ -319,7 +337,8 @@ if (draftsEnabled() && toDraft.length) {
       }
     }
   }
-  draftNote = `Drafted ${draftStats.drafted} of ${toDraft.length} summaries for review${toDraft.length > MAX_DRAFTS ? ` (the first ${MAX_DRAFTS}; the rest get drafts on the next run)` : ""}${draftStats.failed ? `, ${draftStats.failed} drafting request(s) failed` : ""}. Drafts never show on the site until you save them on the admin page.`;
+  const missed = Math.min(toDraft.length, MAX_DRAFTS) - draftStats.drafted;
+  draftNote = `Drafted ${draftStats.drafted} of ${toDraft.length} summaries for review${toDraft.length > MAX_DRAFTS ? ` (the first ${MAX_DRAFTS}; the rest get drafts on the next run)` : ""}${missed > 0 ? `; ${missed} couldn't be drafted and will be tried again next run` : ""}. Drafts never show on the site until you save them on the admin page.`;
 }
 
 // ---- Write files and the pull request description.

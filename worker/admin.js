@@ -190,7 +190,7 @@ async function state(env, user) {
             topics: a.topics,
             draft: a.draft_summary ?? "",
             result: a.result,
-            sourceUrl: src(a.source_ids?.[0]),
+            sourceUrl: a.detail_url ?? src(a.source_ids?.[0]),
           })),
         });
       }
