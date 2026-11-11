@@ -227,7 +227,7 @@ import Base from "../../layouts/Base.astro";
     summaryMax: number;
     pr: null | { number: number; title: string; url: string; opened: string; updated: string };
     previewUrl: string | null;
-    runs: { status: string; conclusion: string | null; started: string; url: string; trigger: string }[];
+    runs: { id: number; status: string; conclusion: string | null; started: string; url: string; trigger: string }[];
     actionsUrl: string;
     queue: Group[];
   };
@@ -335,9 +335,54 @@ import Base from "../../layouts/Base.astro";
     const run = $("run") as HTMLButtonElement;
     run.onclick = () =>
       busy(run, "Starting…", async () => {
+        const before = s.runs[0]?.id;
         await api("run", {});
-        await load("Check started. Reload in a minute or two to see what it found.");
+        watchRun(before);
       });
+    // A check that's already running (started from here, GitHub or the morning schedule): follow it.
+    if (last && last.status !== "completed") watchRun(undefined, last.id);
+  }
+
+  // Follow a check while it runs, then refresh the page by itself when it's done.
+  let watching = false;
+  async function watchRun(previousId?: number, knownId?: number) {
+    if (watching) return;
+    watching = true;
+    const started = Date.now();
+    const body = $("check-body");
+    const line = document.createElement("p");
+    line.className = "status-line";
+    body.prepend(line);
+    const btn = document.getElementById("run") as HTMLButtonElement | null;
+    if (btn) btn.disabled = true;
+    try {
+      for (;;) {
+        const secs = Math.round((Date.now() - started) / 1000);
+        line.textContent = `Checking now… ${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, "0")}. This page updates by itself when it's done (usually 1 to 4 minutes).`;
+        await new Promise((r) => setTimeout(r, 10_000));
+        if (Date.now() - started > 15 * 60_000) {
+          line.textContent = "This check is taking longer than usual. Reload later, or open History to see it.";
+          return;
+        }
+        const { runs } = await api("runs");
+        const current = knownId ? runs.find((r: State["runs"][0]) => r.id === knownId) : runs.find((r: State["runs"][0]) => r.id !== previousId);
+        if (!current) continue; // GitHub takes a few seconds to list a new run
+        knownId = current.id;
+        if (current.status === "completed") {
+          await load(
+            current.conclusion === "success"
+              ? "Check finished. Anything new is below."
+              : "The check finished with an error. Open History to see what went wrong.",
+          );
+          return;
+        }
+      }
+    } catch (e) {
+      line.textContent = (e as Error).message;
+    } finally {
+      watching = false;
+      if (btn) btn.disabled = false;
+    }
   }
 
   function renderQueue(s: State) {

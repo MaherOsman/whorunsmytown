@@ -42,6 +42,7 @@ export async function handleAdmin(request, env, url) {
 
   const route = url.pathname.replace(/^\/api\/admin\/?/, "").replace(/\/$/, "");
   if (request.method === "GET" && route === "state") return json(await state(env, user));
+  if (request.method === "GET" && route === "runs") return json({ ok: true, runs: await runs(github(env)) });
 
   if (request.method !== "POST") return fail(405, "Method not allowed");
   // Only accept requests made by the admin page itself.
@@ -139,10 +140,16 @@ async function openPr(gh, env) {
 
 // ---------- What the admin page shows ----------
 
+/** The last few daily-check runs: cheap enough to ask for every few seconds while one is running. */
+async function runs(gh) {
+  const list = (await gh.call(`/actions/workflows/${WORKFLOW}/runs?per_page=3`))?.workflow_runs ?? [];
+  return list.map((r) => ({ id: r.id, status: r.status, conclusion: r.conclusion, started: r.run_started_at ?? r.created_at, url: r.html_url, trigger: r.event }));
+}
+
 async function state(env, user) {
   const gh = github(env);
   const pr = await openPr(gh, env);
-  const runs = (await gh.call(`/actions/workflows/${WORKFLOW}/runs?per_page=3`))?.workflow_runs ?? [];
+  const recent = await runs(gh);
   const refs = pr ? [{ ref: BRANCH, where: "pending" }, { ref: "main", where: "live" }] : [{ ref: "main", where: "live" }];
 
   const queue = [];
@@ -205,7 +212,7 @@ async function state(env, user) {
     summaryMax: SUMMARY_MAX,
     pr: pr && { number: pr.number, title: pr.title, url: pr.html_url, opened: pr.created_at, updated: pr.updated_at, body: pr.body },
     previewUrl: pr && env.ADMIN_PREVIEW_URL ? env.ADMIN_PREVIEW_URL : null,
-    runs: runs.map((r) => ({ status: r.status, conclusion: r.conclusion, started: r.run_started_at ?? r.created_at, url: r.html_url, trigger: r.event })),
+    runs: recent,
     actionsUrl: `https://github.com/${env.GITHUB_REPO}/actions/workflows/${WORKFLOW}`,
     queue,
   };
