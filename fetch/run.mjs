@@ -32,6 +32,12 @@ const here = (f) => new URL(f, import.meta.url).pathname;
 const watchlist = JSON.parse(readFileSync(here("watchlist.json"), "utf8"));
 const statePath = here("state.json");
 const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, "utf8")) : {};
+// Bump when the meaning of saved state changes; an old state is dropped and rebuilt.
+const STATE_VERSION = 2;
+if (state.version !== STATE_VERSION) {
+  state.meetings = {};
+  state.version = STATE_VERSION;
+}
 state.bodies ??= {};
 state.meetings ??= {};
 
@@ -144,9 +150,13 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
       if (lm.minutesUrl && !(m && m.minutes_source_id) && !lm.cancelled && !st.minutes_done) {
         st.minutes_checked = today;
         const calls = await adapter.rollCalls(watch, http, lm);
-        st.minutes_done = true;
         const splits = calls.filter((c) => (c.votes.yes?.length ?? 0) > 0 && (c.votes.no?.length ?? 0) > 0);
-        if (!m && !splits.length) continue; // nothing worth recording for a meeting we never listed
+        // Only remember "nothing here" results. Anything recorded lives in the data itself, so if a
+        // pull request is closed without merging, the next run finds and proposes it again.
+        if (!m && !splits.length) {
+          st.minutes_done = true;
+          continue;
+        }
         const sid = store.source(watch.region, {
           id: `src-minutes-${watch.id_prefix}-${lm.date}`,
           kind: "minutes",

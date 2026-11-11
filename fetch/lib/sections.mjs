@@ -13,8 +13,12 @@ export function sectionFilter({ skip = SKIP, resume = RESUME } = {}) {
   return {
     /** Call for each heading, in agenda order. */
     heading(title) {
-      if (resume.test(title)) inConsent = skipping = false;
-      else if (/consent/i.test(title)) inConsent = skipping = true;
+      // Consent wins over resume words later in the heading ("Consent Calendar - items removed
+      // from it will be considered at the end of the regular agenda"), unless the heading starts
+      // with them ("Discussion items, including those pulled from consent").
+      const lead = title.replace(/^[\s\dIVXivx.:)-]+/, "");
+      if (/consent/i.test(title) && !resume.test(lead.slice(0, 40))) inConsent = skipping = true;
+      else if (resume.test(title)) inConsent = skipping = false;
       else if (skip.test(title)) skipping = true;
       else skipping = inConsent; // a department sub-heading: skipped only inside the consent calendar
     },

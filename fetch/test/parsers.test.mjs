@@ -60,12 +60,15 @@ test("consent calendar stays skipped through department sub-headings", () => {
   for (const [kind, text] of [
     ["h", "9:00 A.M. CALL TO ORDER"], ["i", "closed-session item"],
     ["h", "VII. 10:00 A.M. CONSENT CALENDAR"], ["i", "routine contract"],
+    ["h", "Consent Calendar - Items removed from the Consent Calendar will be considered at the end of the regular agenda."], ["i", "another routine item"],
+    ["h", "Santa Clara Valley Healthcare"], ["i", "department consent item"],
     ["h", "APPOINTMENTS/REAPPOINTMENTS"], ["i", "appointment"],
     ["h", "7. DISCUSSION ITEMS"], ["i", "debated item"],
     ["h", "Board of Supervisors and Board Appointees"], ["i", "report"],
+    ["h", "8. Discussion items, including those pulled from consent"], ["i", "pulled item"],
   ]) {
     if (kind === "h") f.heading(text);
     else if (!f.skipping) seen.push(text);
   }
-  assert.deepEqual(seen, ["debated item", "report"]);
+  assert.deepEqual(seen, ["debated item", "report", "pulled item"]);
 });
