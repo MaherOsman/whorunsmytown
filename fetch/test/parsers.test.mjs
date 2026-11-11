@@ -51,3 +51,21 @@ test("roll call names match seated people", () => {
   assert.equal(matchPerson("Supervisor Lee", seated)?.id, "otto-lee");
   assert.equal(matchPerson("Smith", seated), undefined);
 });
+
+import { sectionFilter } from "../lib/sections.mjs";
+
+test("consent calendar stays skipped through department sub-headings", () => {
+  const f = sectionFilter();
+  const seen = [];
+  for (const [kind, text] of [
+    ["h", "9:00 A.M. CALL TO ORDER"], ["i", "closed-session item"],
+    ["h", "VII. 10:00 A.M. CONSENT CALENDAR"], ["i", "routine contract"],
+    ["h", "APPOINTMENTS/REAPPOINTMENTS"], ["i", "appointment"],
+    ["h", "7. DISCUSSION ITEMS"], ["i", "debated item"],
+    ["h", "Board of Supervisors and Board Appointees"], ["i", "report"],
+  ]) {
+    if (kind === "h") f.heading(text);
+    else if (!f.skipping) seen.push(text);
+  }
+  assert.deepEqual(seen, ["debated item", "report"]);
+});

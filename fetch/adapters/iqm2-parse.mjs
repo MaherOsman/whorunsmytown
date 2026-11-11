@@ -1,6 +1,8 @@
 // Pure parsers for IQM2 (Granicus "Meeting Portal") pages. No network here, so they can be tested
 // on saved pages. Used by Santa Clara County, Pacifica and many other California agencies.
 
+import { sectionFilter } from "../lib/sections.mjs";
+
 const decode = (s) =>
   s
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
@@ -56,14 +58,14 @@ export function parseCalendar(html) {
 
 /**
  * Detail_Meeting.aspx outline -> agenda items. Rows nest by leading empty cells; section headings
- * span the whole table. Only real items (linked to a legislative file) count, and whole sections
- * can be skipped (consent calendar, ceremonies, closed session) so the list stays about what the
- * body will actually debate.
+ * span the whole table. Only real items (linked to a legislative file) count, and sections like
+ * the consent calendar are skipped (see lib/sections.mjs).
  */
-export function parseOutline(html, { skipSections = /consent|opening|ceremon|public issues|public comment|closed session|adjourn|announcement/i } = {}) {
+export function parseOutline(html, filterOptions) {
   const table = html.match(/<table id='MeetingDetail'[\s\S]*?<\/table>/)?.[0];
   if (!table) return [];
   const items = [];
+  const filter = sectionFilter(filterOptions);
   let section = "", parent = null;
   for (const tr of table.match(/<tr>[\s\S]*?<\/tr>/g) ?? []) {
     const cells = tr.match(/<td[^>]*>[\s\S]*?<\/td>/g) ?? [];
@@ -75,12 +77,13 @@ export function parseOutline(html, { skipSections = /consent|opening|ceremon|pub
     if (numIdx === 0 && !num) {
       section = title; // a heading row
       parent = null;
+      filter.heading(title);
       continue;
     }
     if (/DocumentIcon/.test(cells[numIdx])) continue; // attachment row
     if (numIdx === 1) parent = num;
     const isItem = /Detail_LegiFile\.aspx/.test(titleCell);
-    if (!isItem || skipSections.test(section)) continue;
+    if (!isItem || filter.skipping) continue;
     const number = numIdx === 1 ? num : `${parent}.${num}`;
     items.push({ number, title: title.replace(/\s*\(ID#.*$/, ""), section });
   }

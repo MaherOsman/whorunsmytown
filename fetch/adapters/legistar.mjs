@@ -4,6 +4,8 @@
 // and recorded votes come per item. Consent-calendar items are skipped because they pass together
 // in one vote and would bury the items the board actually debated.
 
+import { sectionFilter } from "../lib/sections.mjs";
+
 const API = "https://webapi.legistar.com/v1";
 const q = (s) => s.replace(/'/g, "''");
 
@@ -31,16 +33,32 @@ export async function listMeetings(watch, http, { from, to }) {
     time: e.EventTime?.replace(/\s+/, " ").toUpperCase(),
     kind: /special/i.test(`${e.EventComment ?? ""} ${e.EventBodyName}`) ? "special" : "regular",
     location: cleanLocation(e.EventLocation),
-    cancelled: /cancel/i.test(`${e.EventComment ?? ""} ${e.EventAgendaStatusName ?? ""}`),
+    // Cancelled meetings, and closed sessions the public can't attend, are left out.
+    cancelled: /cancel|closed session/i.test(`${e.EventComment ?? ""} ${e.EventAgendaStatusName ?? ""}`),
     agendaUrl: e.EventInSiteURL,
     agendaPosted: Boolean(e.EventAgendaFile),
     minutesUrl: e.EventMinutesFile ?? undefined,
   }));
 }
 
+// Items in agenda order; headings (rows without a legislative file) decide which sections count.
 async function items(watch, http, meeting) {
   const { json } = await http.get(`${API}/${watch.client}/events/${meeting.ref}/eventitems`, { as: "json" });
-  return json.filter((i) => i.EventItemMatterFile && !i.EventItemConsent && i.EventItemTitle);
+  const filter = sectionFilter(watch.skip_sections ? { skip: new RegExp(watch.skip_sections, "i") } : undefined);
+  const out = [];
+  const seen = new Set(); // some agendas list the same item twice (e.g. a preview block at the top)
+  for (const i of json.sort((a, b) => a.EventItemAgendaSequence - b.EventItemAgendaSequence)) {
+    if (!i.EventItemMatterFile) {
+      filter.heading(i.EventItemTitle ?? "");
+      continue;
+    }
+    const key = `${i.EventItemAgendaNumber}|${i.EventItemMatterFile}`;
+    if (!filter.skipping && !i.EventItemConsent && i.EventItemTitle && !seen.has(key)) {
+      seen.add(key);
+      out.push(i);
+    }
+  }
+  return out;
 }
 
 export async function agendaItems(watch, http, meeting) {

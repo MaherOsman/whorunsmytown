@@ -33,8 +33,7 @@ export async function listMeetings(watch, http, { from, to }) {
 
 export async function agendaItems(watch, http, meeting) {
   const { text } = await http.get(meeting.agendaUrl);
-  const skip = watch.skip_sections ? new RegExp(watch.skip_sections, "i") : undefined;
-  return parseOutline(text, skip ? { skipSections: skip } : undefined);
+  return parseOutline(text, watch.skip_sections ? { skip: new RegExp(watch.skip_sections, "i") } : undefined);
 }
 
 export async function rollCalls(watch, http, meeting) {

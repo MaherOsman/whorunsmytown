@@ -13,5 +13,15 @@
   "send_email": [{ "name": "MAILER" }],
   "vars": {
     "FEEDBACK_FROM": "feedback-form@whorunsmytown.org"
+  },
+  // Preview builds (one per pull request, e.g. the daily "Data updates" one). Cloudflare asks for
+  // these to be listed separately so previews don't use production settings by accident. The
+  // feedback form on a preview sends from a different address so its emails are easy to tell apart;
+  // if the FEEDBACK_TO secret isn't set for previews, the form there just says it can't send.
+  "previews": {
+    "vars": {
+      "FEEDBACK_FROM": "feedback-form-preview@whorunsmytown.org"
+    },
+    "send_email": [{ "name": "MAILER" }]
   }
 }
