@@ -1342,5 +1342,13 @@
     "publisher": "County of Santa Clara",
     "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=17610",
     "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-agenda-ca-santa-clara-bos-2026-12-15",
+    "kind": "agenda",
+    "title": "Santa Clara County Board of Supervisors meeting, December 15, 2026",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=17612",
+    "retrieved": "2026-11-11"
   }
 ]
