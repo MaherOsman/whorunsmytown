@@ -20,6 +20,12 @@ const TOPICS = [
   "parks-and-recreation", "public-health", "public-safety", "schools", "transportation", "other",
 ];
 const SUMMARY_MAX = 200;
+const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
+const addDays = (iso, n) => {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+};
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json", "cache-control": "no-store" } });
@@ -148,10 +154,18 @@ async function state(env, user) {
     for (const region of regions) {
       const itemsSha = files.get(`data/${region}/agenda-items.json`);
       if (!itemsSha) continue;
-      const waiting = (await gh.blobJson(itemsSha)).filter((a) => !a.summary && !seen.has(a.id));
+      let waiting = (await gh.blobJson(itemsSha)).filter((a) => !a.summary && !seen.has(a.id));
       if (!waiting.length) continue;
       const read = async (f) => (files.get(`data/${region}/${f}`) ? gh.blobJson(files.get(`data/${region}/${f}`)) : []);
       const [meetings, bodies, sources] = await Promise.all([read("meetings.json"), read("bodies.json"), read("sources.json")]);
+      // Only what's still timely: meetings up to three weeks out, and votes from the last two months.
+      // Older items without a summary simply stay hidden on the site.
+      const dates = new Map(meetings.map((m) => [m.id, m.date]));
+      waiting = waiting.filter((a) => {
+        const d = dates.get(a.meeting_id);
+        return d && d >= addDays(today(), -60) && d <= addDays(today(), 21);
+      });
+      if (!waiting.length) continue;
       const byMeeting = new Map();
       for (const a of waiting) {
         seen.add(a.id);

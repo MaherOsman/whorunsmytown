@@ -149,11 +149,15 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
       // ---- Past meetings: link the minutes and record split votes.
       if (lm.minutesUrl && !(m && m.minutes_source_id) && !lm.cancelled && !st.minutes_done) {
         st.minutes_checked = today;
-        const calls = await adapter.rollCalls(watch, http, lm);
+        // For a council we don't have every member of yet, votes can't be recorded, so only read the
+        // minutes when we need results for agenda items we already list.
+        const needResults = m && itemsOf(m.id).some((a) => a.result === "upcoming");
+        const calls = body.partial && !needResults ? [] : await adapter.rollCalls(watch, http, lm);
         const splits = calls.filter((c) => (c.votes.yes?.length ?? 0) > 0 && (c.votes.no?.length ?? 0) > 0);
         // Only remember "nothing here" results. Anything recorded lives in the data itself, so if a
         // pull request is closed without merging, the next run finds and proposes it again.
-        if (!m && !splits.length) {
+        if (!m && (!splits.length || body.partial)) {
+          // Nothing worth recording for a meeting we never listed.
           st.minutes_done = true;
           continue;
         }
@@ -195,7 +199,12 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
         const leftover = itemsOf(m.id).filter((a) => a.result === "upcoming").length;
         if (leftover) entry.review.push(`${leftover} item(s) from ${pretty(lm.date)} had no recorded result in the minutes. Set their result by hand.`);
 
-        // Split votes: the item plus every seated member's vote.
+        // Split votes: the item plus every seated member's vote. Skipped while we don't have the whole
+        // council yet, since a vote with missing members would be misleading.
+        if (body.partial && splits.length) {
+          entry.lines.push(`Minutes linked for ${pretty(lm.date)}: ${splits.length} split vote(s) not recorded, because we don't have this council's full membership yet. [Minutes](${lm.minutesUrl})`);
+          continue;
+        }
         const seated = seatedOn(store, watch.body_id, lm.date);
         const votes = store.list(watch.region, "votes.json");
         for (const c of splits) {
@@ -251,11 +260,14 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
       const listedNames = await adapter.roster(watch, http, today);
       bs.roster = today;
       const seated = seatedOn(store, watch.body_id, today);
-      if (!listedNames.length) entry.problems.push(`The portal listed no current members for "${watch.board}". Check the board name in fetch/watchlist.json.`);
+      // Some portals don't keep member lists at all; then there's simply nothing to compare.
       const missing = listedNames.filter((n) => !matchPerson(n, seated));
       const extra = seated.filter((p) => !listedNames.some((n) => matchPerson(n, [p])));
-      if (missing.length) entry.review.push(`Roster: the portal lists **${missing.join(", ")}**, who isn't seated in our data.`);
-      if (extra.length && listedNames.length) entry.review.push(`Roster: our data seats **${extra.map((p) => p.name).join(", ")}**, who the portal doesn't list.`);
+      if (!listedNames.length) {
+        // nothing to compare
+      } else if (missing.length && body.partial) entry.review.push(`Roster: the portal lists members we haven't added yet: ${missing.join(", ")}. Adding them completes this council.`);
+      else if (missing.length) entry.review.push(`Roster: the portal lists **${missing.join(", ")}**, who isn't seated in our data.`);
+      if (extra.length && listedNames.length && !body.partial) entry.review.push(`Roster: our data seats **${extra.map((p) => p.name).join(", ")}**, who the portal doesn't list.`);
     }
   } catch (e) {
     entry.problems.push(`Check failed: ${e.message}`);

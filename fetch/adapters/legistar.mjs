@@ -8,6 +8,12 @@ import { sectionFilter } from "../lib/sections.mjs";
 
 const API = "https://webapi.legistar.com/v1";
 const q = (s) => s.replace(/'/g, "''");
+// "board" is one name, or a list when a city splits its meetings across names ("City Council - 2PM", "City Council - 5PM").
+const boardFilter = (board, field) => {
+  const names = Array.isArray(board) ? board : [board];
+  const parts = names.map((n) => `${field} eq '${q(n)}'`);
+  return parts.length === 1 ? parts[0] : `(${parts.join(" or ")})`;
+};
 
 const cleanLocation = (s) =>
   s
@@ -24,7 +30,7 @@ const VALUE = { aye: "yes", yes: "yes", yea: "yes", nay: "no", no: "no", abstain
 export async function listMeetings(watch, http, { from, to }) {
   const url =
     `${API}/${watch.client}/events?$filter=` +
-    encodeURIComponent(`EventBodyName eq '${q(watch.board)}' and EventDate ge datetime'${from}' and EventDate le datetime'${to}'`) +
+    encodeURIComponent(`${boardFilter(watch.board, "EventBodyName")} and EventDate ge datetime'${from}' and EventDate le datetime'${to}'`) +
     `&$orderby=EventDate`;
   const { json } = await http.get(url, { as: "json" });
   return json.map((e) => ({
@@ -101,7 +107,7 @@ export async function rollCalls(watch, http, meeting) {
 export async function roster(watch, http, today) {
   const url =
     `${API}/${watch.client}/officerecords?$filter=` +
-    encodeURIComponent(`OfficeRecordBodyName eq '${q(watch.board)}' and OfficeRecordEndDate ge datetime'${today}' and OfficeRecordStartDate le datetime'${today}'`);
+    encodeURIComponent(`${boardFilter(watch.board, "OfficeRecordBodyName")} and OfficeRecordEndDate ge datetime'${today}' and OfficeRecordStartDate le datetime'${today}'`);
   const { json } = await http.get(url, { as: "json" });
   return [...new Set(json.map((r) => r.OfficeRecordFullName).filter(Boolean))];
 }

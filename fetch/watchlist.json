@@ -11,7 +11,9 @@
     "comment": {
       "summary": "Speak in person in the Board Chambers, or by video or phone using the Zoom link printed at the top of the agenda.",
       "url": "https://bos.santaclaracounty.gov/board-supervisors/meetings-board-supervisors-and-board-policy-committees",
-      "source_ids": ["src-comment-scc-bos"]
+      "source_ids": [
+        "src-comment-scc-bos"
+      ]
     }
   },
   {
@@ -41,5 +43,257 @@
     "client": "sonoma-county",
     "board": "Board of Supervisors",
     "publisher": "County of Sonoma"
+  },
+  {
+    "body_id": "ca-alameda-city-council",
+    "region": "ca-alameda",
+    "id_prefix": "ca-alameda-council",
+    "platform": "legistar",
+    "client": "alameda",
+    "board": "City Council",
+    "publisher": "City of Alameda"
+  },
+  {
+    "body_id": "ca-dublin-city-council",
+    "region": "ca-alameda",
+    "id_prefix": "ca-dublin-council",
+    "platform": "legistar",
+    "client": "dublin",
+    "board": "City Council",
+    "publisher": "City of Dublin"
+  },
+  {
+    "body_id": "ca-hayward-city-council",
+    "region": "ca-alameda",
+    "id_prefix": "ca-hayward-council",
+    "platform": "legistar",
+    "client": "hayward",
+    "board": "City Council",
+    "publisher": "City of Hayward"
+  },
+  {
+    "body_id": "ca-oakland-city-council",
+    "region": "ca-alameda",
+    "id_prefix": "ca-oakland-council",
+    "platform": "legistar",
+    "client": "oakland",
+    "board": [
+      "* Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council",
+      "Special Concurrent Meeting of the Oakland Redevelopment Successor Agency/City Council",
+      "Concurrent Meeting of the Oakland Redevelopment Successor Agency/City Council/Geologic Hazard Abatement District Board",
+      "Special Concurrent Meeting of the Oakland Redevelopment Successor Agency/City Council/Geologic Hazard Abatement District Board",
+      "Special Meeting of the Oakland City Council"
+    ],
+    "publisher": "City of Oakland"
+  },
+  {
+    "body_id": "ca-hercules-city-council",
+    "region": "ca-contra-costa",
+    "id_prefix": "ca-hercules-council",
+    "platform": "legistar",
+    "client": "hercules",
+    "board": "City Council",
+    "publisher": "City of Hercules"
+  },
+  {
+    "body_id": "ca-san-pablo-city-council",
+    "region": "ca-contra-costa",
+    "id_prefix": "ca-san-pablo-council",
+    "platform": "legistar",
+    "client": "sanpablo",
+    "board": "City Council",
+    "publisher": "City of San Pablo"
+  },
+  {
+    "body_id": "ca-merced-city-council",
+    "region": "ca-merced",
+    "id_prefix": "ca-merced-council",
+    "platform": "legistar",
+    "client": "cityofmerced",
+    "board": "City Council/Public Finance and Economic Development Authority/Parking Authority",
+    "publisher": "City of Merced"
+  },
+  {
+    "body_id": "ca-salinas-city-council",
+    "region": "ca-monterey",
+    "id_prefix": "ca-salinas-council",
+    "platform": "legistar",
+    "client": "salinas",
+    "board": "City Council",
+    "publisher": "City of Salinas"
+  },
+  {
+    "body_id": "ca-napa-city-council",
+    "region": "ca-napa",
+    "id_prefix": "ca-napa-council",
+    "platform": "legistar",
+    "client": "napacity",
+    "board": "CITY COUNCIL OF THE CITY OF NAPA",
+    "publisher": "City of Napa"
+  },
+  {
+    "body_id": "ca-sacramento-city-council",
+    "region": "ca-sacramento",
+    "id_prefix": "ca-sacramento-council",
+    "platform": "legistar",
+    "client": "sacramento",
+    "board": [
+      "City Council - 2PM",
+      "City Council - 5PM"
+    ],
+    "publisher": "City of Sacramento"
+  },
+  {
+    "body_id": "ca-lodi-city-council",
+    "region": "ca-san-joaquin",
+    "id_prefix": "ca-lodi-council",
+    "platform": "legistar",
+    "client": "lodica",
+    "board": [
+      "City Council",
+      "City Council - Special"
+    ],
+    "publisher": "City of Lodi"
+  },
+  {
+    "body_id": "ca-stockton-city-council",
+    "region": "ca-san-joaquin",
+    "id_prefix": "ca-stockton-council",
+    "platform": "legistar",
+    "client": "stockton",
+    "board": [
+      "City Council and Concurrent Authorities",
+      "City Council Special"
+    ],
+    "publisher": "City of Stockton"
+  },
+  {
+    "body_id": "ca-burlingame-city-council",
+    "region": "ca-san-mateo",
+    "id_prefix": "ca-burlingame-council",
+    "platform": "legistar",
+    "client": "burlingameca",
+    "board": "City Council",
+    "publisher": "City of Burlingame"
+  },
+  {
+    "body_id": "ca-santa-clara-city-council",
+    "region": "ca-santa-clara",
+    "id_prefix": "ca-santa-clara-council",
+    "platform": "legistar",
+    "client": "santaclara",
+    "board": "City Council and Authorities Concurrent",
+    "publisher": "City of Santa Clara"
+  },
+  {
+    "body_id": "ca-san-jose-city-council",
+    "region": "ca-santa-clara",
+    "id_prefix": "ca-san-jose-council",
+    "platform": "legistar",
+    "client": "sanjose",
+    "board": "City Council",
+    "publisher": "City of San Jose"
+  },
+  {
+    "body_id": "ca-cupertino-city-council",
+    "region": "ca-santa-clara",
+    "id_prefix": "ca-cupertino-council",
+    "platform": "legistar",
+    "client": "cupertino",
+    "board": "City Council",
+    "publisher": "City of Cupertino"
+  },
+  {
+    "body_id": "ca-mountain-view-city-council",
+    "region": "ca-santa-clara",
+    "id_prefix": "ca-mountain-view-council",
+    "platform": "legistar",
+    "client": "mountainview",
+    "board": "City Council",
+    "publisher": "City of Mountain View"
+  },
+  {
+    "body_id": "ca-sunnyvale-city-council",
+    "region": "ca-santa-clara",
+    "id_prefix": "ca-sunnyvale-council",
+    "platform": "legistar",
+    "client": "sunnyvaleca",
+    "board": "City Council",
+    "publisher": "City of Sunnyvale"
+  },
+  {
+    "body_id": "ca-santa-rosa-city-council",
+    "region": "ca-sonoma",
+    "id_prefix": "ca-santa-rosa-council",
+    "platform": "legistar",
+    "client": "santa-rosa",
+    "board": "City Council",
+    "publisher": "City of Santa Rosa"
+  },
+  {
+    "body_id": "ca-monterey-county-board-of-supervisors",
+    "region": "ca-monterey",
+    "id_prefix": "ca-monterey-bos",
+    "platform": "legistar",
+    "client": "monterey",
+    "board": "Board of Supervisors",
+    "publisher": "County of Monterey"
+  },
+  {
+    "body_id": "ca-napa-county-board-of-supervisors",
+    "region": "ca-napa",
+    "id_prefix": "ca-napa-bos",
+    "platform": "legistar",
+    "client": "napa",
+    "board": "Board of Supervisors",
+    "publisher": "County of Napa"
+  },
+  {
+    "body_id": "ca-solano-county-board-of-supervisors",
+    "region": "ca-solano",
+    "id_prefix": "ca-solano-bos",
+    "platform": "legistar",
+    "client": "solano",
+    "board": "Board of Supervisors",
+    "publisher": "County of Solano"
+  },
+  {
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "region": "ca-san-mateo",
+    "id_prefix": "ca-san-mateo-bos",
+    "platform": "legistar",
+    "client": "sanmateocounty",
+    "board": "BOARD OF SUPERVISORS",
+    "publisher": "County of San Mateo"
+  },
+  {
+    "body_id": "ca-fremont-city-council",
+    "region": "ca-alameda",
+    "id_prefix": "ca-fremont-council",
+    "platform": "iqm2",
+    "host": "fremontcityca.iqm2.com",
+    "include_types": "^(Regular|Special) Meeting$",
+    "board": "City Council",
+    "publisher": "City of Fremont"
+  },
+  {
+    "body_id": "ca-orinda-city-council",
+    "region": "ca-contra-costa",
+    "id_prefix": "ca-orinda-council",
+    "platform": "iqm2",
+    "host": "orindaca.iqm2.com",
+    "include_types": "^(Regular|Special) Meeting$",
+    "board": "City Council",
+    "publisher": "City of Orinda"
+  },
+  {
+    "body_id": "ca-cotati-city-council",
+    "region": "ca-sonoma",
+    "id_prefix": "ca-cotati-council",
+    "platform": "iqm2",
+    "host": "cotaticityca.iqm2.com",
+    "include_types": "^(Regular|Special) Meeting$",
+    "board": "City Council",
+    "publisher": "City of Cotati"
   }
 ]

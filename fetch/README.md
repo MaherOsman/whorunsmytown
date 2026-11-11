@@ -77,6 +77,18 @@ npm run fetch -- --only ca-pacifica-city-council --dry-run
 npm run test:fetch            # parser tests on saved pages in fetch/test/fixtures
 ```
 
+## What's watched (Nov 2026)
+
+30 bodies: the boards of supervisors for Santa Clara, Contra Costa, Sonoma, San Mateo, Napa, Solano
+and Monterey counties, and the city councils of San Jose, Oakland, Fremont, Sacramento, Stockton,
+Santa Rosa, Hayward, Sunnyvale, Santa Clara, Salinas, Alameda, Napa, Merced, Mountain View,
+Cupertino, Dublin, Lodi, Burlingame, San Pablo, Hercules, Orinda, Cotati and Pacifica.
+
+For a council we don't have every member of yet (`"partial": true` in bodies.json), meetings and
+agendas are added but split votes aren't recorded, and the roster check lists the members still
+to add. Everything else in the Bay Area uses other meeting systems (Granicus, PrimeGov, CivicPlus
+and plain city websites) that need their own adapter.
+
 ## Platforms
 
 - `adapters/iqm2.mjs` — Granicus IQM2 meeting portals (Santa Clara County, Pacifica, …). Minutes
