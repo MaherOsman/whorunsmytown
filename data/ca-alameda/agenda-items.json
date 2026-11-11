@@ -1,0 +1,63 @@
+[
+  {
+    "id": "ca-alameda-council-2026-11-17-item-7-a",
+    "meeting_id": "ca-alameda-council-2026-11-17",
+    "item_number": "7-A",
+    "official_title": "Presentation by East Bay Municipal Utility District on the San Leandro Channel Crossing Pipeline Project.",
+    "topics": [
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-alameda-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-alameda-council-2026-11-17-item-7-b",
+    "meeting_id": "ca-alameda-council-2026-11-17",
+    "item_number": "7-B",
+    "official_title": "Introduction of Ordinance Approving the Amended and Restated Lease Agreement Between the City of Alameda and Greenway Golf Associates, Inc. for the Chuck Corica Golf Complex. [Requires four affirmative votes] (Recreation 10051400) [Not heard November 4, 2026]",
+    "topics": [
+      "parks-and-recreation"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-alameda-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-alameda-council-2026-11-17-item-7-c",
+    "meeting_id": "ca-alameda-council-2026-11-17",
+    "item_number": "7-C",
+    "official_title": "Recommendation to Direct Staff to Explore Integrating the Housing Authority of the City of Alameda into the City of Alameda, or Other Models of Governance, in Order to Advance the City’s Supportive Housing Priorities. (City Manager 10021030)",
+    "topics": [
+      "housing"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-alameda-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-alameda-council-2026-11-17-item-11-a",
+    "meeting_id": "ca-alameda-council-2026-11-17",
+    "item_number": "11-A",
+    "official_title": "Mayor’s Nominations for Appointments to the Commission on Persons with Disabilities, Mayor’s Economic Development Advisory Panel, Recreation and Park Commission, and Social Service Human Relations Board.",
+    "topics": [
+      "parks-and-recreation",
+      "economic-development"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-alameda-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  }
+]

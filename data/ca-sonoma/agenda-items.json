@@ -79,5 +79,82 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-11-17-item-4-1",
+    "meeting_id": "ca-santa-rosa-council-2026-11-17",
+    "item_number": "4.1",
+    "official_title": "PERSONNEL BOARD INTERVIEWS The Council will interview applicants for the Personnel Board to fill one at-large position with a four-year term expiring December 31, 2030.",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-11-17-item-10-1",
+    "meeting_id": "ca-santa-rosa-council-2026-11-17",
+    "item_number": "10.1",
+    "official_title": "REPORT OF SETTLEMENTS AND ACTIVE LITIGATION The City Attorney will report on all settlements authorized by Council in closed session that were finalized in October 2026, which includes but may not be limited to all settlements or judgments requiring the City to pay more than $50,000. The City Attorney will also provide a summary of pending litigation against the City.",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-11-17-item-12-2-1",
+    "meeting_id": "ca-santa-rosa-council-2026-11-17",
+    "item_number": "12.2.1",
+    "official_title": "APPOINTMENTS TO FILL VACANCIES ON THE BICYCLE AND PEDESTRIAN ADVISORY BOARD, BOARD OF BUILDING REGULATIONS APPEALS, HOUSING AUTHORITY, MARIN/SONOMA MOSQUITO AND VECTOR CONTROL DISTRICT BOARD OF TRUSTEES, AND THE PERSONNEL BOARD The Council may vote to make appointments to the Bicycle and Pedestrian Advisory Board, Board of Building Regulations Appeals, Housing Authority, Marin/Sonoma Mosquito and Vector Control District Board of Trustees, and the Personnel Board to fill current and upcoming vacancies.",
+    "topics": [
+      "housing",
+      "transportation"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-11-17-item-17-1",
+    "meeting_id": "ca-santa-rosa-council-2026-11-17",
+    "item_number": "17.1",
+    "official_title": "PUBLIC HEARING - SANTA ROSA CITYBUS SHORT-RANGE TRANSIT PLAN SERVICE CHANGE PROPOSAL BACKGROUND: This public hearing will provide the opportunity for the public and Council to review and comment on proposed transit service changes developed as part of the Santa Rosa CityBus Short-Range Transit Plan update. The proposed transit service changes are intended to improve systemwide service reliability and connectivity to SMART and Sonoma County Transit. Due to financial constraints, these changes include a mix of proposed service increases and reductions affecting CityBus routes 1, 9, 10, 15, 16, a",
+    "topics": [
+      "transportation",
+      "budget"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-11-17-item-22-1",
+    "meeting_id": "ca-santa-rosa-council-2026-11-17",
+    "item_number": "22.1",
+    "official_title": "UPCOMING MEETINGS LIST",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
   }
 ]

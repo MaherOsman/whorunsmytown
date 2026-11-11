@@ -278,5 +278,77 @@
     "publisher": "BSA Strategies",
     "url": "https://bsa-strategies.pages.dev/",
     "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, November 17, 2026",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3553&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2026-11-24",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, November 24, 2026",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3555&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2026-11-26",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, November 26, 2026",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3843&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2026-12-01",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, December 1, 2026",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3557&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2026-12-08",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, December 8, 2026",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3559&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2026-12-15",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, December 15, 2026",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3561&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2026-12-22",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, December 22, 2026",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3564&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2026-12-25",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, December 25, 2026",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3793&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2026-12-29",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, December 29, 2026",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3567&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2026-11-11"
   }
 ]

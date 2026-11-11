@@ -238,5 +238,21 @@
     "publisher": "Town of Yountville",
     "url": "https://townofyountville.com/441/Mayor-and-Council-Members-Bios",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-agenda-ca-napa-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Napa City Council meeting, November 17, 2026",
+    "publisher": "City of Napa",
+    "url": "https://napacity.legistar.com/MeetingDetail.aspx?LEGID=2055&GID=602&G=14D7B727-D8FF-4C40-AAD6-87DED36BC6F8",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-napa-bos-2026-12-14",
+    "kind": "agenda",
+    "title": "Napa County Board of Supervisors meeting, December 14, 2026",
+    "publisher": "County of Napa",
+    "url": "https://napa.legistar.com/MeetingDetail.aspx?LEGID=2325&GID=833&G=F04B971E-D758-4DCE-9A94-5E774824527E",
+    "retrieved": "2026-11-11"
   }
 ]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ca-alameda-council-2026-11-17",
+    "body_id": "ca-alameda-city-council",
+    "date": "2026-11-17",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "City Hall, 2263 Santa Clara Avenue, Council Chambers, 3rd Floor, Alameda CA 94501",
+    "agenda_source_id": "src-agenda-ca-alameda-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-fremont-council-2026-11-17",
+    "body_id": "ca-fremont-city-council",
+    "date": "2026-11-17",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "City Council Chambers, 3300 Capitol Avenue, Building A, Fremont, CA 94538",
+    "agenda_source_id": "src-agenda-ca-fremont-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-fremont-council-2026-12-01",
+    "body_id": "ca-fremont-city-council",
+    "date": "2026-12-01",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "City Council Chambers, 3300 Capitol Avenue, Building A, Fremont, CA 94538",
+    "agenda_source_id": "src-agenda-ca-fremont-council-2026-12-01",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-fremont-council-2026-12-08",
+    "body_id": "ca-fremont-city-council",
+    "date": "2026-12-08",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "City Council Chambers, 3300 Capitol Avenue, Building A, Fremont, CA 94538",
+    "agenda_source_id": "src-agenda-ca-fremont-council-2026-12-08",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-fremont-council-2026-12-15",
+    "body_id": "ca-fremont-city-council",
+    "date": "2026-12-15",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "City Council Chambers, 3300 Capitol Avenue, Building A, Fremont, CA 94538",
+    "agenda_source_id": "src-agenda-ca-fremont-council-2026-12-15",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  }
+]
