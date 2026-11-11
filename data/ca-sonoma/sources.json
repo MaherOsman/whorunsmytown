@@ -326,5 +326,21 @@
     "publisher": "County of Sonoma",
     "url": "https://sonoma-county.legistar.com/MeetingDetail.aspx?LEGID=1603&GID=738&G=84ECDCB0-E216-471C-8462-4FC1C218703C",
     "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-agenda-ca-sonoma-bos-2026-11-20",
+    "kind": "agenda",
+    "title": "Sonoma County Board of Supervisors meeting, November 20, 2026",
+    "publisher": "County of Sonoma",
+    "url": "https://sonoma-county.legistar.com/MeetingDetail.aspx?LEGID=1604&GID=738&G=84ECDCB0-E216-471C-8462-4FC1C218703C",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sonoma-bos-2026-12-08",
+    "kind": "agenda",
+    "title": "Sonoma County Board of Supervisors meeting, December 8, 2026",
+    "publisher": "County of Sonoma",
+    "url": "https://sonoma-county.legistar.com/MeetingDetail.aspx?LEGID=1605&GID=738&G=84ECDCB0-E216-471C-8462-4FC1C218703C",
+    "retrieved": "2026-11-11"
   }
 ]

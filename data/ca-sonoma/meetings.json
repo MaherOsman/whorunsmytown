@@ -8,5 +8,27 @@
     "location": "Board of Supervisors Chambers, 575 Administration Drive, Room 102A, Santa Rosa, and online",
     "agenda_source_id": "src-agenda-sonoma-bos-2026-11-17",
     "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-20",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "date": "2026-11-20",
+    "time": "9:00 AM",
+    "kind": "special",
+    "location": "Virtual/Board of Supervisors Chambers, 575 Administration Drive 102A",
+    "agenda_source_id": "src-agenda-ca-sonoma-bos-2026-11-20",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-12-08",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "date": "2026-12-08",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "Virtual/Board of Supervisors Chambers, 575 Administration Drive 102A",
+    "agenda_source_id": "src-agenda-ca-sonoma-bos-2026-12-08",
+    "fetched": true,
+    "last_verified": "2026-11-11"
   }
 ]

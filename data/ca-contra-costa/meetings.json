@@ -8,5 +8,16 @@
     "location": "Administration Building, 1025 Escobar Street, Martinez",
     "agenda_source_id": "src-agenda-cc-bos-2026-11-17",
     "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-09-15",
+    "body_id": "ca-contra-costa-county-board-of-supervisors",
+    "date": "2026-09-15",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "Administration Building, 1025 Escobar Street, Martinez",
+    "fetched": true,
+    "last_verified": "2026-11-11",
+    "minutes_source_id": "src-minutes-ca-contra-costa-bos-2026-09-15"
   }
 ]

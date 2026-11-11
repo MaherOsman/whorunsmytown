@@ -1,0 +1,787 @@
+[
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-48",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "48",
+    "official_title": "Russian River Ad Hoc Committee Recommendations",
+    "topics": [
+      "governance"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-8",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "8",
+    "official_title": "Update to Recorder Fees in accordance with changes in California law, effective January 1, 2027",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-9",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "9",
+    "official_title": "Recorder Notification Program Implementation",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-10",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "10",
+    "official_title": "Community Foundation Sonoma County’s - Resilient Organization Community Grants Program",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-14",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "14",
+    "official_title": "Interim Housing Logistics Support Bridge Agreement",
+    "topics": [
+      "housing"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-15",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "15",
+    "official_title": "Caltrans Federal Transit Administration Section 5310 Grant Funding Agreement and Position Extension Request",
+    "topics": [
+      "transportation"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-16",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "16",
+    "official_title": "Conservation Sonoma Habitat Conservation Plan - US Fish and Wildlife Service Section 6 Grant",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-17",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "17",
+    "official_title": "Amendments to Joint Powers Agreements for Groundwater Sustainability Agencies",
+    "topics": [
+      "environment"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-18",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "18",
+    "official_title": "Acceptance of Ocean Protection Council SB 1 Grant Award for the North Bay Tidal Infrastructure, Development and Ecosystem Resilience (TIDE) Plan",
+    "topics": [
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-19",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "19",
+    "official_title": "Acceptance of Ocean Protection Council SB 1 Grant Award for the Pacific Coast Shoreline and Upland Resilience Framework (SURF) Plan",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-22",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "22",
+    "official_title": "Construction Contract for Pine Mountain Generator and Battery Backup",
+    "topics": [
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-23",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "23",
+    "official_title": "Fifth Amendment to the Contract with Moffatt & Nichol for Design and Construction Support of the Watmaugh Road Bridge over Sonoma Creek Replacement Project.",
+    "topics": [
+      "transportation",
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-24",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "24",
+    "official_title": "Award of Construction Contract for the Eagle Nest Slide Repair Project",
+    "topics": [
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-25",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "25",
+    "official_title": "Sonoma County Transit Depot (SCTD) Roof & HVAC Repairs",
+    "topics": [
+      "transportation",
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-26",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "26",
+    "official_title": "SR-12 Pedestrian Crossing Improvements Project Specific Maintenance Agreement with Caltrans",
+    "topics": [
+      "transportation"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-27",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "27",
+    "official_title": "FY 2027 State of Good Repair Grant Program",
+    "topics": [
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-28",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "28",
+    "official_title": "Award the construction contract for the Boyes Boulevard Bridge Mitigation, Watering and Plant Maintenance Project.",
+    "topics": [
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-29",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "29",
+    "official_title": "Sixth Amendment to the Professional Services Agreement with Dewberry Engineers, Inc. for design of the Wohler Road Bridge over Russian River Seismic Retrofit (County Project No. C01136)",
+    "topics": [
+      "transportation"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-30",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "30",
+    "official_title": "Continued Establishment of Revised Quiet Zones at Railroad Crossings in Sonoma County",
+    "topics": [
+      "transportation"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-32",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "32",
+    "official_title": "U.S. Fish and Wildlife Service Partners for Fish and Wildlife Program Agreement",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-33",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "33",
+    "official_title": "​Agreement for In-Custody Death Forensic Pathology Services as required by Government Code Section §27491.56​",
+    "topics": [
+      "public-safety"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-34",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "34",
+    "official_title": "Russian River Watershed Resiliency Program Support",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-36",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "36",
+    "official_title": "Approve Grant of Easements to Pacific Gas and Electric Company, and to the City of Petaluma for Access and Utility Rights",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-39",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "39",
+    "official_title": "Board of Supervisors Countywide Reappointments to the Independent Citizens’ Pension Committee.",
+    "topics": [
+      "governance"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-44",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "44",
+    "official_title": "Adopt a Gold Resolution Commemorating 25 years of Compassion Without Borders (Third District)",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-46",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "46",
+    "official_title": "Adopt a Gold Resolution recognizing Scott Kincaid for his years of service in supporting Sonoma County adult and youth workforce programs",
+    "topics": [
+      "schools",
+      "economic-development"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-47",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "47",
+    "official_title": "Enhanced Infrastructure Financing District Policy Revision Recommendations",
+    "topics": [
+      "budget",
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-51",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "51",
+    "official_title": "1:40 P.M. PLP26-0019 Zoning and Land Use Technical Corrections, Consisting of Amendments to the Sonoma County General Plan Land Use and Zoning Designations and Amendments to Sonoma County Code Chapter 26 (Zoning Code), Permit Sonoma File No. PLP26-0019",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-52",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "52",
+    "official_title": "2:00 P.M. Housing Action Plan Implementation",
+    "topics": [
+      "housing"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-40",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "40",
+    "official_title": "Approve the Appointment of Matthew Vickers to the Cazadero Community Services District for a four-year term beginning December 4, 2026, and ending December 13, 2030. (Fifth District)",
+    "topics": [
+      "governance"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-41",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "41",
+    "official_title": "Approve the Appointments of Jennifer Butler and David Upchurch to the Graton Community Services District for a four-year term beginning December 4, 2026, and ending December 13, 2030. (Fifth District)",
+    "topics": [
+      "governance"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-11",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "11",
+    "official_title": "California Green Business Network Pollution Prevention Grant",
+    "topics": [
+      "economic-development"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-7",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "7",
+    "official_title": "2027 Board of Supervisors Meeting Calendar",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-38",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "38",
+    "official_title": "Appointments of Directors to Special District vacancies per California Elections Code Sections 10515(a), (b).",
+    "topics": [
+      "governance"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-42",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "42",
+    "official_title": "Term Standardization for Board of Supervisors Appointees to the Fair and Exposition Board.",
+    "topics": [
+      "governance"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-6",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "6",
+    "official_title": "Award of Investment Advisor Services and Changes to County of Sonoma Investment Policy Statement",
+    "topics": [
+      "governance"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-12",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "12",
+    "official_title": "​​Public Health Agreements: Axon Body-Worn Camera Agreement and Tuberculosis Controller Services​",
+    "topics": [
+      "public-health"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-13",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "13",
+    "official_title": "Public Health Nursing Services",
+    "topics": [
+      "public-health"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-20",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "20",
+    "official_title": "Amendment to the Agreement with Avenu Analytics, Inc. for Restitution Collection Software",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-21",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "21",
+    "official_title": "Community Service Coordination Services for Justice-Involved Youth",
+    "topics": [
+      "schools"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-45",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "45",
+    "official_title": "​​Adopt a Gold Resolution proclaiming December 1, 2026 as World AIDS Day in Sonoma County​",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-1",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "1",
+    "official_title": "The Board of Supervisors will consider the following in closed session: Conference with Legal Counsel - Existing Litigation - County of Sonoma v. Scalabrini, Sonoma County Superior Court Case No. 24CV05977 (Government Code section 54956.9(d)(1))",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-35",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "35",
+    "official_title": "Receive Report and Make Findings to Continue Emergency Work to Stabilize Hazardous Conditions Resulting from Degradation within the Penngrove Sanitation Zone’s Collections System.",
+    "topics": [
+      "public-safety"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-49",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "49",
+    "official_title": "Fiscal Year 2026-27 Fall Budget Update",
+    "topics": [
+      "budget"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-53",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "53",
+    "official_title": "Permit and Resource Management Department: Review and possible action on the following: Acts and Determinations of Administrative Certificate of Compliance Acts and Determinations of Airport Land Use Commission Acts and Determinations of Design Review Committee Acts and Determinations of Environmental Review Committee Acts and Determinations of Landmarks Commission Acts and Determinations of Planning Commission/Zoning Administrator Acts and Determinations of Project Review and Advisory Committee Administrative Determinations of the Director of Permit and Resource Management, including actions ",
+    "topics": [
+      "public-health",
+      "environment"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-31",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "31",
+    "official_title": "Blanket Purchase Order Agreements for As Needed Temporary Staffing Services",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-37",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "37",
+    "official_title": "Approve the Appointment of Michael Thompson to the Marin/Sonoma Mosquito and Vector Control District Board to fill the County At Large seat as a representative of the County of Sonoma for a term of four years beginning January 4, 2027, and ending January 5, 2031. (Countywide)",
+    "topics": [
+      "governance"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-43",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "43",
+    "official_title": "Adopt a Gold Resolution Proclaiming November 2026, Family Court Awareness Month in Sonoma County (Countywide)",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-3",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "3",
+    "official_title": "The Board of Supervisors will consider the following in closed session: Conference with Legal Counsel -Anticipated Litigation: Significant exposure to litigation (Government Code section 54956.9(d)(2)) 1 case",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-2",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "2",
+    "official_title": "The Board of Supervisors will consider the following in closed session: Conference with Legal Counsel- Existing Litigation Name of case: (Government Code section 54956.9(d)(1)); Alicia Reeves vs. County of Sonoma Workers’ Compensation Appeals Board Nos. Unassigned, Unassigned",
+    "topics": [
+      "budget"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-4",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "4",
+    "official_title": "The Board of Supervisors will consider the following in closed session: Conference with Legal Counsel- Existing Litigation Name of case: Kainlauri v County of Sonoma, Sonoma County Superior Court, Case No. 25CV07132(Government Code section 54956.9(d)(1))",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-5",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "5",
+    "official_title": "The Board of Supervisors will consider the following in closed session: Conference with Legal Counsel- Existing Litigation Name of case: Barbara Molland et.al. v. County of Sonoma, et.al. Sonoma County Superior Court case no. 25CV03803 (Government Code section 54956.9(d)(1))",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  }
+]

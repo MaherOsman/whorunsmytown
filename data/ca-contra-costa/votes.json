@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ca-contra-costa-bos-2026-09-15-item-d-1-candace-andersen",
+    "agenda_item_id": "ca-contra-costa-bos-2026-09-15-item-d-1",
+    "person_id": "candace-andersen",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-ca-contra-costa-bos-2026-09-15"
+    ]
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-09-15-item-d-1-ken-carlson",
+    "agenda_item_id": "ca-contra-costa-bos-2026-09-15-item-d-1",
+    "person_id": "ken-carlson",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-ca-contra-costa-bos-2026-09-15"
+    ]
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-09-15-item-d-1-diane-burgis",
+    "agenda_item_id": "ca-contra-costa-bos-2026-09-15-item-d-1",
+    "person_id": "diane-burgis",
+    "value": "yes",
+    "source_ids": [
+      "src-minutes-ca-contra-costa-bos-2026-09-15"
+    ]
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-09-15-item-d-1-john-gioia",
+    "agenda_item_id": "ca-contra-costa-bos-2026-09-15-item-d-1",
+    "person_id": "john-gioia",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-ca-contra-costa-bos-2026-09-15"
+    ]
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-09-15-item-d-1-shanelle-scales-preston",
+    "agenda_item_id": "ca-contra-costa-bos-2026-09-15-item-d-1",
+    "person_id": "shanelle-scales-preston",
+    "value": "no",
+    "source_ids": [
+      "src-minutes-ca-contra-costa-bos-2026-09-15"
+    ]
+  }
+]

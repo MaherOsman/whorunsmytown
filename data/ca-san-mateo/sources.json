@@ -478,5 +478,21 @@
     "publisher": "County of San Mateo",
     "url": "https://www.smcgov.org/d/board-supervisors",
     "retrieved": "2026-11-10"
+  },
+  {
+    "id": "src-agenda-ca-pacifica-council-2026-12-14",
+    "kind": "agenda",
+    "title": "Pacifica City Council meeting, December 14, 2026",
+    "publisher": "City of Pacifica",
+    "url": "https://pacificacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1759",
+    "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-pacifica-council-2026-12-28",
+    "kind": "agenda",
+    "title": "Pacifica City Council meeting, December 28, 2026",
+    "publisher": "City of Pacifica",
+    "url": "https://pacificacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1760",
+    "retrieved": "2026-11-11"
   }
 ]
