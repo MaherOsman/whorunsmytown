@@ -18,5 +18,27 @@
     "location": "Board of Supervisors Chambers, 400 County Center, Redwood City",
     "agenda_source_id": "src-smc-bos-meetings",
     "last_verified": "2026-11-10"
+  },
+  {
+    "id": "ca-pacifica-council-2026-12-14",
+    "body_id": "ca-pacifica-city-council",
+    "date": "2026-12-14",
+    "time": "6:00 PM",
+    "kind": "regular",
+    "location": "Council Chambers, 2212 Beach Blvd, Pacifica, CA 94044",
+    "agenda_source_id": "src-agenda-ca-pacifica-council-2026-12-14",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-pacifica-council-2026-12-28",
+    "body_id": "ca-pacifica-city-council",
+    "date": "2026-12-28",
+    "time": "6:00 PM",
+    "kind": "regular",
+    "location": "Council Chambers, 2212 Beach Blvd, Pacifica, CA 94044",
+    "agenda_source_id": "src-agenda-ca-pacifica-council-2026-12-28",
+    "fetched": true,
+    "last_verified": "2026-11-11"
   }
 ]

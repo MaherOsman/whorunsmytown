@@ -1,0 +1,78 @@
+[
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-47",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "47",
+    "official_title": "Enhanced Infrastructure Financing District Policy Revision Recommendations",
+    "topics": [
+      "budget",
+      "infrastructure"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-48",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "48",
+    "official_title": "Russian River Ad Hoc Committee Recommendations",
+    "topics": [
+      "governance"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-49",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "49",
+    "official_title": "Fiscal Year 2026-27 Fall Budget Update",
+    "topics": [
+      "budget"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-51",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "51",
+    "official_title": "1:40 P.M. PLP26-0019 Zoning and Land Use Technical Corrections, Consisting of Amendments to the Sonoma County General Plan Land Use and Zoning Designations and Amendments to Sonoma County Code Chapter 26 (Zoning Code), Permit Sonoma File No. PLP26-0019",
+    "topics": [
+      "other"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-11-17-item-52",
+    "meeting_id": "ca-sonoma-bos-2026-11-17",
+    "item_number": "52",
+    "official_title": "2:00 P.M. Housing Action Plan Implementation",
+    "topics": [
+      "housing"
+    ],
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-sonoma-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  }
+]
