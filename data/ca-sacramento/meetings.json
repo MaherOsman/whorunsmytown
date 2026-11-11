@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ca-sacramento-council-2026-11-17",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2026-11-17",
+    "time": "5:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sacramento-council-2026-11-24",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2026-11-24",
+    "time": "5:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2026-11-24",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sacramento-council-2026-11-26",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2026-11-26",
+    "time": "2:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2026-11-26",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sacramento-council-2026-12-01",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2026-12-01",
+    "time": "2:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2026-12-01",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sacramento-council-2026-12-08",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2026-12-08",
+    "time": "5:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2026-12-08",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sacramento-council-2026-12-15",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2026-12-15",
+    "time": "5:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2026-12-15",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sacramento-council-2026-12-22",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2026-12-22",
+    "time": "5:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2026-12-22",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sacramento-council-2026-12-25",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2026-12-25",
+    "time": "5:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2026-12-25",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sacramento-council-2026-12-29",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2026-12-29",
+    "time": "5:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2026-12-29",
+    "fetched": true,
+    "last_verified": "2026-11-11"
+  }
+]
