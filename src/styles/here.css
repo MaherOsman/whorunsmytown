@@ -846,23 +846,28 @@
   flex: none;
 }
 
-/* Coming up: the next meeting of each body, with what's on the agenda and how to take part. */
+/* Coming up: the next meeting of each body. One full-width card per meeting: when and where on the
+   left, what's on the agenda on the right (stacked on phones). Three items show; the rest fold away. */
 .meetings {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
   gap: 12px;
 }
 .meeting {
-  padding: 12px 14px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px 24px;
+  padding: 12px 16px;
   border: 1px solid var(--line);
-  border-top: 5px solid var(--county);
+  border-left: 5px solid var(--county);
   border-radius: var(--radius);
 }
-.meeting.none {
-  border-top-color: var(--line-strong);
+@media (min-width: 760px) {
+  .meeting {
+    grid-template-columns: 15rem minmax(0, 1fr);
+  }
 }
 .meeting p {
-  margin: 8px 0 0;
+  margin: 6px 0 0;
 }
 .meeting-when {
   display: flex;
@@ -870,29 +875,58 @@
   gap: 2px;
 }
 .meeting-when .up {
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--muted);
 }
 .meeting-when strong {
-  font-size: 1.1rem;
+  font-size: 1.05rem;
 }
 .meeting-items {
   list-style: none;
   padding: 0;
-  margin: 10px 0 0;
+  margin: 0;
   display: grid;
-  gap: 8px;
+  gap: 6px;
 }
 .meeting-items li {
-  display: flex;
-  gap: 10px;
-  align-items: baseline;
+  padding-left: 12px;
+  border-left: 2px solid var(--line);
+  line-height: 1.4;
 }
-.meeting-items .chip {
-  flex: none;
+.topic-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.topic-tag::before {
+  content: "· ";
+}
+.meeting-more {
+  margin-top: 6px;
+}
+.meeting-more > summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+.meeting-more[open] > summary {
+  margin-bottom: 6px;
+}
+.meetings-none {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0 0;
+  display: grid;
+  gap: 4px;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.meetings-none strong {
+  color: var(--text);
 }
 .meeting-links {
   display: flex;

@@ -137,53 +137,77 @@ const where = city ? `${city.name}, ${county.name}` : isSF ? "San Francisco" : `
     <h2>Coming up</h2>
     <div class="meetings">
       {
-        upcoming.map((u) => (
-          <article class="meeting">
-            <header class="meeting-when">
-              <span class="up">{u.body.name}</span>
-              <strong>{formatDay(u.meeting.date)}{u.meeting.time && <>, {u.meeting.time}</>}</strong>
-              {u.meeting.location && <span class="muted">{u.meeting.location}</span>}
-            </header>
-            {u.items.length > 0 ? (
-              <ul class="meeting-items">
-                {u.items.slice(0, 6).map((a) => (
-                  <li>
-                    <span class="chip topic">{topicLabel(a.topics[0])}</span>
-                    <span>{a.summary}</span>
-                  </li>
-                ))}
-                {u.posted > Math.min(u.items.length, 6) && <li class="muted">And {u.posted - Math.min(u.items.length, 6)} more on the agenda.</li>}
-              </ul>
-            ) : (
-              <p class="muted small">
-                {u.posted > 0
-                  ? "The agenda is posted. We're writing plain-language summaries of what's on it."
-                  : "The agenda isn't posted yet. Agendas for regular meetings go up at least 72 hours before."}
-              </p>
-            )}
-            {u.meeting.comment && <p class="small">{u.meeting.comment.summary}</p>}
-            <p class="meeting-links">
-              {u.agenda && <a href={u.agenda.url}>{u.posted > 0 ? "Full agenda" : "Meeting page"}</a>}
-              {u.meeting.comment && <a href={u.meeting.comment.url}>How to speak up</a>}
-              <a href={`/meetings/${u.meeting.id}.ics`} download>Add to calendar</a>
-            </p>
-          </article>
-        ))
+        upcoming.map((u) => {
+          const shown = u.items.slice(0, 3);
+          const more = u.items.slice(3);
+          const unsummarized = u.posted - u.items.length;
+          return (
+            <article class="meeting">
+              <header class="meeting-when">
+                <span class="up">{u.body.name}</span>
+                <strong>
+                  {formatDay(u.meeting.date)}
+                  {u.meeting.time && <>, {u.meeting.time}</>}
+                </strong>
+                {u.meeting.location && <span class="muted small">{u.meeting.location}</span>}
+              </header>
+              <div class="meeting-body">
+                {u.items.length > 0 ? (
+                  <>
+                    <ul class="meeting-items">
+                      {shown.map((a) => (
+                        <li>
+                          {a.summary} <span class="topic-tag">{topicLabel(a.topics[0])}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    {more.length > 0 && (
+                      <details class="meeting-more">
+                        <summary>
+                          {more.length} more {more.length === 1 ? "item" : "items"}
+                        </summary>
+                        <ul class="meeting-items">
+                          {more.map((a) => (
+                            <li>
+                              {a.summary} <span class="topic-tag">{topicLabel(a.topics[0])}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    )}
+                    {unsummarized > 0 && <p class="muted small">Plus {unsummarized} routine {unsummarized === 1 ? "item" : "items"} on the full agenda.</p>}
+                  </>
+                ) : (
+                  <p class="muted small">
+                    {u.posted > 0
+                      ? "The agenda is posted. We're writing plain-language summaries of what's on it."
+                      : "The agenda isn't posted yet. Agendas for regular meetings go up at least 72 hours before."}
+                  </p>
+                )}
+                {u.meeting.comment && <p class="small muted">{u.meeting.comment.summary}</p>}
+                <p class="meeting-links">
+                  {u.agenda && <a href={u.agenda.url}>{u.posted > 0 ? "Full agenda" : "Meeting page"}</a>}
+                  {u.meeting.comment && <a href={u.meeting.comment.url}>How to speak up</a>}
+                  <a href={`/meetings/${u.meeting.id}.ics`} download>
+                    Add to calendar
+                  </a>
+                </p>
+              </div>
+            </article>
+          );
+        })
       }
       {
-        noMeeting.map((b) => (
-          <article class="meeting none">
-            <header class="meeting-when">
-              <span class="up">{b.name}</span>
-              <strong>Next meeting not added yet</strong>
-            </header>
-            {meetingsLink(b) && (
-              <p class="meeting-links">
-                <a href={meetingsLink(b)}>{b.meetings_url || b.minutes_url ? "Agendas and meetings" : "Official website"}</a>
-              </p>
-            )}
-          </article>
-        ))
+        noMeeting.length > 0 && (
+          <ul class="meetings-none">
+            {noMeeting.map((b) => (
+              <li>
+                <strong>{b.name}:</strong> next meeting not added yet.{" "}
+                {meetingsLink(b) && <a href={meetingsLink(b)}>{b.meetings_url || b.minutes_url ? "Agendas and meetings" : "Official website"}</a>}
+              </li>
+            ))}
+          </ul>
+        )
       }
     </div>
   </section>
