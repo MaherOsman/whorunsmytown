@@ -15,5 +15,92 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-11-17-item-d-1",
+    "meeting_id": "ca-contra-costa-bos-2026-11-17",
+    "item_number": "D.1",
+    "official_title": "CONSIDER adopting Resolution No. 2026-427 establishing a County policy for responding to immigration issues consistent with model policies developed by the California Attorney General, as required by Senate Bill 580, with additional provisions related to responding to immigration authorities, as recommended by the Co-Directors of the Office of Racial Equity and Social Justice. (Kendra Carr and Peter Kim, Co-Directors, Office of Racial Equity and Social Justice)",
+    "draft_summary": "Vote on a county policy for responding to immigration issues, based on state model policies, with added rules on contact with immigration authorities.",
+    "topics": [
+      "governance",
+      "public-safety"
+    ],
+    "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22288&GUID=596A7ABF-0AF9-4AFC-9D11-AA8C630DBD1B",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-cc-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-11-17-item-d-2",
+    "meeting_id": "ca-contra-costa-bos-2026-11-17",
+    "item_number": "D.2",
+    "official_title": "CONSIDER accepting a report on the County's multi-agency Juvenile Justice Coordinating Council, as recommended by the Public Protection Committee. (Esa Ehmen-Krause, Chief Probation Officer)",
+    "draft_summary": "Accept a report from the Chief Probation Officer on the county's multi-agency Juvenile Justice Coordinating Council.",
+    "topics": [
+      "public-safety"
+    ],
+    "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=21547&GUID=ED13AF9D-371E-4842-B30D-DE037D0CE1AD",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-cc-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-11-17-item-d-3",
+    "meeting_id": "ca-contra-costa-bos-2026-11-17",
+    "item_number": "D.3",
+    "official_title": "CONSIDER accepting the monthly update on the activities and oversight of the County's Head Start Program and provide guidance. (Marla Stuart, Employment and Human Services Director)",
+    "draft_summary": "Accept the monthly update on the county's Head Start program activities and oversight, and give staff guidance.",
+    "topics": [
+      "schools"
+    ],
+    "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=16767&GUID=5FC97955-94EA-42E9-9ABB-031848924298",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-cc-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-11-17-item-d-4",
+    "meeting_id": "ca-contra-costa-bos-2026-11-17",
+    "item_number": "D.4",
+    "official_title": "CONSIDER accepting $4,467,249 in new, one-time revenue for CalFresh and Medi-Cal eligibility work, authorizing the Employment & Human Services Department to add 46 new FTE using new one-time, Measure X, and Net County Cost revenue in FY26/27 and transitioning to MX revenue in FY27/28 through the budget processes, as necessary, and providing guidance. (Marla Stuart, Employment and Human Services Director and Ann Barrett, Workforce Services Bureau Director)",
+    "draft_summary": "Vote to accept $4,467,249 in one-time funds for CalFresh and Medi-Cal eligibility work and add 46 positions to the Employment and Human Services Department.",
+    "topics": [
+      "budget"
+    ],
+    "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=20198&GUID=410F1514-8AE1-4089-B893-C4CABEB4F227",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-cc-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-11-17-item-d-5",
+    "meeting_id": "ca-contra-costa-bos-2026-11-17",
+    "item_number": "D.5",
+    "official_title": "CONSIDER receiving a report from the County Administrator on the status of the current audit of Contra Costa County’s financial statements and the Assessor’s response to the audit, CONSIDER receiving any response from the Assessor, and CONSIDER approving and authorizing the issuance of one or more subpoenas to the Assessor and other Assessor’s Office employees to provide testimony and produce documents that are necessary for Contra Costa County to complete the current audit of the County’s financial statements for the fiscal year ending June 30, 2026 (Monica Nino, County Administrator).",
+    "draft_summary": "Receive an update on the county audit and the Assessor's response, and vote on subpoenas for Assessor's Office staff to testify and provide documents.",
+    "topics": [
+      "governance",
+      "budget"
+    ],
+    "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22353&GUID=C163008B-1CA0-4175-814A-B30FDA9ED509",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-cc-bos-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-13"
   }
 ]
