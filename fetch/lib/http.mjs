@@ -42,6 +42,12 @@ export function makeHttp(state) {
         stats.requests++;
         res = await fetch(url, { headers: h, redirect: "follow", signal: AbortSignal.timeout(60_000) });
         if (res.status >= 500 && attempt < 3) throw new Error(`HTTP ${res.status}`);
+        // "Too many requests": wait as long as the site asks (up to 30 seconds) and try once more.
+        if (res.status === 429 && attempt < 2) {
+          const wait = Math.min(Number(res.headers.get("retry-after")) || 10, 30);
+          await new Promise((r) => setTimeout(r, wait * 1000));
+          continue;
+        }
         break;
       } catch (e) {
         if (attempt >= 3) {

@@ -60,6 +60,7 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
     report.push(entry);
     continue;
   }
+  if (watch.paused) continue; // see the "paused" note on the entry in watchlist.json
   const bs = (state.bodies[watch.body_id] ??= {});
   const meetings = store.list(watch.region, "meetings.json");
   const items = store.list(watch.region, "agenda-items.json");
@@ -276,8 +277,13 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
       else if (missing.length) entry.review.push(`Roster: the portal lists **${missing.join(", ")}**, who isn't seated in our data.`);
       if (extra.length && listedNames.length && !body.partial) entry.review.push(`Roster: our data seats **${extra.map((p) => p.name).join(", ")}**, who the portal doesn't list.`);
     }
+    bs.failures = 0;
   } catch (e) {
-    entry.problems.push(`Check failed: ${e.message}`);
+    // One bad day (a site down, a busy server) isn't worth an alarm: it's retried tomorrow. Only a
+    // body that keeps failing makes the run itself fail, which the admin page then shows.
+    bs.failures = (bs.failures ?? 0) + 1;
+    bs.last_error = e.message;
+    entry.problems.push(`Check failed${bs.failures > 1 ? ` (${bs.failures} runs in a row)` : ""}: ${e.message}. It will be tried again next run.`);
   }
   if (entry.lines.length || entry.review.length || entry.problems.length) report.push(entry);
 }
@@ -365,4 +371,11 @@ md.push(
 );
 writeFileSync(here("report.md"), md.join("\n") + "\n");
 console.log(md.join("\n"));
-process.exitCode = report.some((e) => e.problems.some((p) => p.startsWith("Check failed"))) && !written.length ? 1 : 0;
+const stuck = watchlist.filter((w) => !w.paused && (state.bodies[w.body_id]?.failures ?? 0) >= 3);
+if (stuck.length) {
+  console.error(
+    `\nThese have failed 3 or more runs in a row and need a look (fix the entry in fetch/watchlist.json, or add "paused" to it):\n` +
+      stuck.map((w) => `- ${w.body_id}: ${state.bodies[w.body_id].last_error}`).join("\n"),
+  );
+}
+process.exitCode = stuck.length ? 1 : 0;

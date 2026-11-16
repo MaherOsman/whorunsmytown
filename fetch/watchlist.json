@@ -274,7 +274,8 @@
     "host": "fremontcityca.iqm2.com",
     "include_types": "^(Regular|Special) Meeting$",
     "board": "City Council",
-    "publisher": "City of Fremont"
+    "publisher": "City of Fremont",
+    "paused": "Fremont's meeting portal answers every request from GitHub's servers with HTTP 429 (too many requests), so it can't be checked automatically. Its council is already complete on the site; add meetings by hand or remove this line to try again."
   },
   {
     "body_id": "ca-orinda-city-council",
