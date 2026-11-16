@@ -52,6 +52,13 @@ Each pull request notes how many tokens drafting used.
 What it has already checked is kept in `fetch/state.json`, stored in the GitHub Actions cache,
 not in the repository.
 
+## When a site fails
+
+A site that's down or busy for a day is retried the next run, and the run still finishes fine. A
+body that fails 3 runs in a row makes the run fail, so the admin page's "Daily check" shows it,
+with the error in the run's log. To stop checking a body, add `"paused": "why"` to its entry in
+`watchlist.json` (Fremont is paused this way: its portal blocks requests from GitHub's servers).
+
 ## Adding a body
 
 Add an entry to `watchlist.json`:
