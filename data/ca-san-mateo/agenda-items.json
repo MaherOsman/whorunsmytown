@@ -52,5 +52,23 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-burlingame-council-2026-11-16-item-a",
+    "meeting_id": "ca-burlingame-council-2026-11-16",
+    "item_number": "a",
+    "official_title": "Adoption of an Ordinance to Modify Chapter 6.55, “San Francisco Peninsula Tourism Marketing District,” of Title 6 of the Burlingame Municipal Code Modifying the San Francisco Peninsula Tourism Marketing District; CEQA Determination: Exempt Pursuant To State CEQA Guidelines Sections 15378 And 15061(B)(3), and Adoption of a Resolution of Modification",
+    "draft_summary": "Vote on changes to the San Francisco Peninsula Tourism Marketing District rules, a related resolution, and an exemption from state environmental review.",
+    "topics": [
+      "economic-development",
+      "governance"
+    ],
+    "detail_url": "https://burlingameca.legistar.com/LegislationDetail.aspx?ID=11602&GUID=AAED27F5-70F2-42D4-A62C-C7BEE0C8A331",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-burlingame-council-2026-11-16"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
   }
 ]

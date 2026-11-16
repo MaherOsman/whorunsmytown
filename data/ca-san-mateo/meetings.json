@@ -40,5 +40,16 @@
     "agenda_source_id": "src-agenda-ca-pacifica-council-2026-12-28",
     "fetched": true,
     "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-burlingame-council-2026-11-16",
+    "body_id": "ca-burlingame-city-council",
+    "date": "2026-11-16",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "OLD BURLINGAME CITY HALL, 501 PRIMROSE ROAD",
+    "agenda_source_id": "src-agenda-ca-burlingame-council-2026-11-16",
+    "fetched": true,
+    "last_verified": "2026-11-15"
   }
 ]

@@ -53,5 +53,27 @@
     "agenda_source_id": "src-agenda-ca-fremont-council-2026-12-15",
     "fetched": true,
     "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-dublin-council-2027-01-12",
+    "body_id": "ca-dublin-city-council",
+    "date": "2027-01-12",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "Peter W. Snyder Council Chamber,, 100 Civic Plaza, Dublin, CA",
+    "agenda_source_id": "src-agenda-ca-dublin-council-2027-01-12",
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-hayward-council-2026-11-17",
+    "body_id": "ca-hayward-city-council",
+    "date": "2026-11-17",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "City Hall, Council Chambers, 777 B Street, Hayward",
+    "agenda_source_id": "src-agenda-ca-hayward-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-15"
   }
 ]

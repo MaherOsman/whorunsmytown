@@ -67,5 +67,58 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-hayward-council-2026-11-17-item-13",
+    "meeting_id": "ca-hayward-council-2026-11-17",
+    "item_number": "13",
+    "official_title": "Transient Occupancy Tax: Resolution Denying Appeal from Fairfield Inn & Suites Hayward and Upholding Tax and License Administrator's Decision to Deny Administrative Waiver of a Portion of Transient Occupancy Tax Payments (Report from Finance Director Hilbrants)",
+    "draft_summary": "Vote on whether to deny a hotel's appeal and keep the city's decision not to waive part of its hotel occupancy tax payments.",
+    "topics": [
+      "budget",
+      "governance"
+    ],
+    "detail_url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=11097&GUID=99703E3F-D7D1-4AF5-8CDD-5AE63EA904FE",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-hayward-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-hayward-council-2026-11-17-item-14",
+    "meeting_id": "ca-hayward-council-2026-11-17",
+    "item_number": "14",
+    "official_title": "Hayward Municipal Code Amendment: Introduction of a Revised Prohibition of Wasteful Water Practices Ordinance 17-07 Amending Chapter 11, Article 2, Section 11-2.47, of the City of Hayward’s Municipal Code, Prohibiting the Use of Potable Water for Nonfunctional Turf Irrigation, and Finding the Amendments Categorically Exempt from California Environmental Quality Act (CEQA) Review Pursuant to Section 15061(b)(3) of the CEQA Guidelines (Report from Public Works Director Ameri)",
+    "draft_summary": "Introduce a revised ordinance banning the use of drinking water to irrigate lawns that serve no functional purpose.",
+    "topics": [
+      "environment",
+      "governance"
+    ],
+    "detail_url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=11107&GUID=8F632DD1-55AD-4065-833B-AF0A345942CE",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-hayward-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-hayward-council-2026-11-17-item-15",
+    "meeting_id": "ca-hayward-council-2026-11-17",
+    "item_number": "15",
+    "official_title": "Hayward Municipal Code Amendment: Introduction of Ordinance related to Recycling of Construction and Demolition Debris and Finding that the Action is Exempt from CEQA (Report from Public Works Director Ameri)",
+    "draft_summary": "Introduce an ordinance on recycling leftover material from construction and demolition projects, which the city finds exempt from state environmental review.",
+    "topics": [
+      "environment"
+    ],
+    "detail_url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=11110&GUID=2979E74B-BDAE-4254-82BA-A57F8B2094AB",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-hayward-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
   }
 ]

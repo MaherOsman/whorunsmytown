@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ca-salinas-council-2026-11-17",
+    "body_id": "ca-salinas-city-council",
+    "date": "2026-11-17",
+    "time": "4:00 PM",
+    "kind": "regular",
+    "location": "SALINAS ROTUNDA",
+    "agenda_source_id": "src-agenda-ca-salinas-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-monterey-bos-2026-11-17",
+    "body_id": "ca-monterey-county-board-of-supervisors",
+    "date": "2026-11-17",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "Closed Session 9:00 to 10:30 a.m.; Open Session Reconvenes at 10:30 a.m.",
+    "agenda_source_id": "src-agenda-ca-monterey-bos-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  }
+]

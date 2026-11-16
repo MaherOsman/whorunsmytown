@@ -1102,5 +1102,21 @@
     "publisher": "City of Fremont",
     "url": "https://fremontcityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=2100",
     "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-dublin-council-2027-01-12",
+    "kind": "agenda",
+    "title": "Dublin City Council meeting, January 12, 2027",
+    "publisher": "City of Dublin",
+    "url": "https://dublin.legistar.com/MeetingDetail.aspx?LEGID=963&GID=1026&G=14138C28-0910-4747-A45E-585A19D3C991",
+    "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-hayward-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Hayward City Council meeting, November 17, 2026",
+    "publisher": "City of Hayward",
+    "url": "https://hayward.legistar.com/MeetingDetail.aspx?LEGID=4636&GID=606&G=8BD172FB-745A-490A-8888-40A9A73ADBF6",
+    "retrieved": "2026-11-15"
   }
 ]

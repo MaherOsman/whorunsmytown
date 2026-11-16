@@ -494,5 +494,13 @@
     "publisher": "City of Pacifica",
     "url": "https://pacificacityca.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1760",
     "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-burlingame-council-2026-11-16",
+    "kind": "agenda",
+    "title": "Burlingame City Council meeting, November 16, 2026",
+    "publisher": "City of Burlingame",
+    "url": "https://burlingameca.legistar.com/MeetingDetail.aspx?LEGID=2539&GID=451&G=5D73FA28-DE43-495F-B7C9-D5A72AD13DDD",
+    "retrieved": "2026-11-15"
   }
 ]
