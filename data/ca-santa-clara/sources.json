@@ -1350,5 +1350,53 @@
     "publisher": "County of Santa Clara",
     "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=17612",
     "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-santa-clara-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Santa Clara City Council meeting, November 17, 2026",
+    "publisher": "City of Santa Clara",
+    "url": "https://santaclara.legistar.com/MeetingDetail.aspx?LEGID=4894&GID=693&G=51628CB4-1CB3-4C6E-87AA-7605356B8A63",
+    "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-san-jose-council-2026-11-16",
+    "kind": "agenda",
+    "title": "San Jose City Council meeting, November 16, 2026",
+    "publisher": "City of San Jose",
+    "url": "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8084&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF",
+    "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-san-jose-council-2026-11-17",
+    "kind": "agenda",
+    "title": "San Jose City Council meeting, November 17, 2026",
+    "publisher": "City of San Jose",
+    "url": "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8124&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF",
+    "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-cupertino-council-2026-11-16",
+    "kind": "agenda",
+    "title": "Cupertino City Council meeting, November 16, 2026",
+    "publisher": "City of Cupertino",
+    "url": "https://cupertino.legistar.com/MeetingDetail.aspx?LEGID=5376&GID=341&G=74359C04-A5F0-4CB2-A97A-0032996BB90E",
+    "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-mountain-view-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Mountain View City Council meeting, November 17, 2026",
+    "publisher": "City of Mountain View",
+    "url": "https://mountainview.legistar.com/MeetingDetail.aspx?LEGID=3369&GID=344&G=37932D0B-039B-4529-B6D8-73445A1D4799",
+    "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-sunnyvale-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Sunnyvale City Council meeting, November 17, 2026",
+    "publisher": "City of Sunnyvale",
+    "url": "https://sunnyvaleca.legistar.com/MeetingDetail.aspx?LEGID=4529&GID=270&G=FA76FAAA-7A74-41EA-9143-F2DB1947F9A5",
+    "retrieved": "2026-11-15"
   }
 ]

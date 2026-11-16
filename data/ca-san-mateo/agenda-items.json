@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ca-san-mateo-bos-2026-11-17-item-9",
+    "meeting_id": "ca-san-mateo-bos-2026-11-17",
+    "item_number": "9",
+    "official_title": "Public Hearing for the consideration of the Coastal Commission Notification of Action on Local Coastal Program Amendment and suggested amendments to the San Mateo County Ordinance Code: A) Open the public hearing B) Close the public hearing C) Adopt a resolution acknowledging receipt of the California Coastal Commission conditional certificatio1n of the County’s amendments to County Ordinance Code Chapter 8.400, Protected Tree Ordinance (Article 7 - Tree & Natural Resources Protection) -; adopting the Coastal Commission’s modification to the Local Coastal Program; and directing submittal of th",
+    "draft_summary": "Public hearing on changes the state Coastal Commission made to the county's protected tree ordinance, with a vote to accept those changes.",
+    "topics": [
+      "environment",
+      "governance"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95234&GUID=AB41BDD5-BEB8-4B10-A96C-03F52109E1F4",
+    "result": "upcoming",
+    "source_ids": [
+      "src-smc-bos-meetings"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-11-17-item-10",
+    "meeting_id": "ca-san-mateo-bos-2026-11-17",
+    "item_number": "10",
+    "official_title": "Adopt an Interim Urgency Ordinance of the County of San Mateo making findings and establishing a temporary moratorium on the siting, construction, conversion, and/or operation of new or expanded data centers within the unincorporated area of San Mateo County, to the full extent authorized under state and federal law.",
+    "draft_summary": "Vote on an urgent temporary ban on building, expanding, or running new data centers in unincorporated San Mateo County.",
+    "topics": [
+      "governance",
+      "infrastructure"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95464&GUID=FCF630FF-CD66-4353-98EE-1A6276B071A3",
+    "result": "upcoming",
+    "source_ids": [
+      "src-smc-bos-meetings"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-11-17-item-11",
+    "meeting_id": "ca-san-mateo-bos-2026-11-17",
+    "item_number": "11",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of Measure K reserve funds, not to exceed $680,000, to the Kings Mountain Volunteer Fire Brigade, Inc for eligible acquisition costs of one replacement Type 3 wildland fire engine, and authorizing and directing the County Executive, or designee(s), in coordination with the County Attorney, to negotiate and execute the corresponding grant agreement with Kings Mountain Fire Brigade, Inc.",
+    "draft_summary": "Vote on a one-time grant of up to $680,000 from Measure K reserve funds to Kings Mountain Volunteer Fire Brigade to buy a replacement wildland fire engine.",
+    "topics": [
+      "public-safety",
+      "budget"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95471&GUID=C8253A52-56AB-415F-B98B-CB29A097DCB3",
+    "result": "upcoming",
+    "source_ids": [
+      "src-smc-bos-meetings"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-burlingame-council-2026-11-16-item-a",
+    "meeting_id": "ca-burlingame-council-2026-11-16",
+    "item_number": "a",
+    "official_title": "Adoption of an Ordinance to Modify Chapter 6.55, “San Francisco Peninsula Tourism Marketing District,” of Title 6 of the Burlingame Municipal Code Modifying the San Francisco Peninsula Tourism Marketing District; CEQA Determination: Exempt Pursuant To State CEQA Guidelines Sections 15378 And 15061(B)(3), and Adoption of a Resolution of Modification",
+    "draft_summary": "Vote on changes to the San Francisco Peninsula Tourism Marketing District rules, a related resolution, and an exemption from state environmental review.",
+    "topics": [
+      "economic-development",
+      "governance"
+    ],
+    "detail_url": "https://burlingameca.legistar.com/LegislationDetail.aspx?ID=11602&GUID=AAED27F5-70F2-42D4-A62C-C7BEE0C8A331",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-burlingame-council-2026-11-16"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  }
+]

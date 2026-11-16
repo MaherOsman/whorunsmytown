@@ -350,5 +350,21 @@
     "publisher": "City of Santa Rosa",
     "url": "https://santa-rosa.legistar.com/MeetingDetail.aspx?LEGID=5422&GID=217&G=B50F27F7-D674-4B6A-B219-1F40792100B6",
     "retrieved": "2026-11-11"
+  },
+  {
+    "id": "src-agenda-ca-sonoma-bos-2026-12-10",
+    "kind": "agenda",
+    "title": "Sonoma County Board of Supervisors meeting, December 10, 2026",
+    "publisher": "County of Sonoma",
+    "url": "https://sonoma-county.legistar.com/MeetingDetail.aspx?LEGID=1618&GID=738&G=84ECDCB0-E216-471C-8462-4FC1C218703C",
+    "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-sonoma-bos-2026-12-15",
+    "kind": "agenda",
+    "title": "Sonoma County Board of Supervisors meeting, December 15, 2026",
+    "publisher": "County of Sonoma",
+    "url": "https://sonoma-county.legistar.com/MeetingDetail.aspx?LEGID=1606&GID=738&G=84ECDCB0-E216-471C-8462-4FC1C218703C",
+    "retrieved": "2026-11-15"
   }
 ]

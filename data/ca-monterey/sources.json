@@ -350,5 +350,21 @@
     "publisher": "Monterey County Weekly",
     "url": "https://www.montereycountynow.com/people/face_to_face/chris-lopez/article_bd9ee8fa-e56c-11e9-a0d4-c3d28cc4f181.html",
     "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-agenda-ca-salinas-council-2026-11-17",
+    "kind": "agenda",
+    "title": "Salinas City Council meeting, November 17, 2026",
+    "publisher": "City of Salinas",
+    "url": "https://salinas.legistar.com/MeetingDetail.aspx?LEGID=2921&GID=385&G=3DFDF47A-861D-4DBF-ACCC-C1814D9739AD",
+    "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-monterey-bos-2026-11-17",
+    "kind": "agenda",
+    "title": "Monterey County Board of Supervisors meeting, November 17, 2026",
+    "publisher": "County of Monterey",
+    "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=9188&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587",
+    "retrieved": "2026-11-15"
   }
 ]

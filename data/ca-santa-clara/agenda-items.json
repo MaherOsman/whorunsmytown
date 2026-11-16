@@ -266,5 +266,247 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-san-jose-council-2026-11-16-item-1",
+    "meeting_id": "ca-san-jose-council-2026-11-16",
+    "official_title": "Language Access Instructions / Instrucciones de interpretación / Hướng dẫn diễn giải",
+    "draft_summary": "Council will consider an item titled Language Access Instructions; the staff report details are not yet available.",
+    "topics": [
+      "governance",
+      "other"
+    ],
+    "detail_url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=15915&GUID=615F2E10-BDB6-4332-9319-F40D57363982",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-jose-council-2026-11-16"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-san-jose-council-2026-11-16-item-2",
+    "meeting_id": "ca-san-jose-council-2026-11-16",
+    "official_title": "Improving Affordability for San José Residents Study Session",
+    "draft_summary": "Study session on ways to improve affordability for San Jose residents, a discussion meeting for the council.",
+    "topics": [
+      "housing",
+      "economic-development"
+    ],
+    "detail_url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16497&GUID=F18E06E8-1D52-4931-BF93-2A1B8F9150A8",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-jose-council-2026-11-16"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-san-jose-council-2026-11-17-item-1",
+    "meeting_id": "ca-san-jose-council-2026-11-17",
+    "official_title": "Language Access Instructions / Instrucciones de interpretación / Hướng dẫn diễn giải",
+    "draft_summary": "Item on language access instructions, titled in English, Spanish and Vietnamese; the staff report text is missing, so what the council will do is unclear.",
+    "topics": [
+      "governance",
+      "other"
+    ],
+    "detail_url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=15915&GUID=615F2E10-BDB6-4332-9319-F40D57363982",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-jose-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-mountain-view-council-2026-11-17-item-6-1",
+    "meeting_id": "ca-mountain-view-council-2026-11-17",
+    "item_number": "6.1",
+    "official_title": "Ordinances Amending Chapter 19 of the Mountain View City Code Relating to the Rental of Recreational Vehicles to be Used for Lodging in the Public Right-of-Way and Parking Unhitched Trailers in the Public Right-of-Way",
+    "draft_summary": "Consider ordinances changing city code rules on renting RVs for lodging and parking unhitched trailers on public right-of-way.",
+    "topics": [
+      "governance",
+      "other"
+    ],
+    "detail_url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10822&GUID=44BB7382-FF3E-4B9C-973F-930C8D42F1CA",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-mountain-view-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-mountain-view-council-2026-11-17-item-6-2",
+    "meeting_id": "ca-mountain-view-council-2026-11-17",
+    "item_number": "6.2",
+    "official_title": "Extension of Interim Urgency Ordinance for Detention or Custodial Facilities",
+    "draft_summary": "Consider extending a temporary urgency ordinance covering detention or custodial facilities.",
+    "topics": [
+      "public-safety",
+      "governance"
+    ],
+    "detail_url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10914&GUID=36A148BF-B90C-4AC2-818F-960FF9CFD9FF",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-mountain-view-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-mountain-view-council-2026-11-17-item-6-3",
+    "meeting_id": "ca-mountain-view-council-2026-11-17",
+    "item_number": "6.3",
+    "official_title": "R3 Zoning District Update - Adoption of R3 and R4 Zoning Ordinance Text and Zoning Map Amendments, Precise Plan Amendments, General Plan Land Use and Design Element Text and Map Amendments, and Other Related Actions",
+    "draft_summary": "Vote on adopting zoning text and map changes for R3 and R4 zoning districts, plus related general plan updates.",
+    "topics": [
+      "housing",
+      "governance"
+    ],
+    "detail_url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10383&GUID=09B91C06-B1F7-454D-94A5-114AE90D62D8",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-mountain-view-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-mountain-view-council-2026-11-17-item-6-4",
+    "meeting_id": "ca-mountain-view-council-2026-11-17",
+    "item_number": "6.4",
+    "official_title": "Amendment to Chapter 41 of the City Code to Update the Park Land Dedication or Fees in Lieu Provisions and Establish a Parks and Recreation Facilities Fee",
+    "draft_summary": "Consider updating rules on park land donations and fees paid in place of land, and creating a parks and recreation facilities fee.",
+    "topics": [
+      "parks-and-recreation",
+      "budget"
+    ],
+    "detail_url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10913&GUID=12ACC1B9-EB24-4FF6-A23F-B5EA4E9191D2",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-mountain-view-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-sunnyvale-council-2026-11-17-item-3",
+    "meeting_id": "ca-sunnyvale-council-2026-11-17",
+    "item_number": "3",
+    "official_title": "Direct Staff to Prepare an Implementation Plan and Undertake California Environmental Quality Act (CEQA) Review of an Interim Housing Community at 1240 Fair Oaks Way; and Find this Action Exempt from CEQA Pursuant to CEQA Guidelines Section 15262",
+    "draft_summary": "Direct staff to prepare a plan for an interim housing community at 1240 Fair Oaks Way and begin state environmental review, which the council would find exempt.",
+    "topics": [
+      "housing"
+    ],
+    "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17040&GUID=07503ED3-BE8F-40A2-8CB9-773135763D0E",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sunnyvale-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-sunnyvale-council-2026-11-17-item-4",
+    "meeting_id": "ca-sunnyvale-council-2026-11-17",
+    "item_number": "4",
+    "official_title": "Consideration of an RV Permit Parking Program on Caribbean Drive; Direction to Study the Feasibility of a Safe Parking Pilot Program at 241 Commercial Street; Find These Actions Exempt from the California Environmental Quality Act (“CEQA”) Pursuant to CEQA Guidelines Sections 15301 and 15262; and Approve Budget Modification No. 13 for $122,000",
+    "draft_summary": "Consider RV permit parking on Caribbean Drive, direct a study of a safe parking pilot at 241 Commercial Street, and approve $122,000 in budget changes.",
+    "topics": [
+      "budget",
+      "housing"
+    ],
+    "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=16560&GUID=FDFA7349-24F5-4F19-B1FF-F3310A4228A9",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sunnyvale-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-sunnyvale-council-2026-11-17-item-5",
+    "meeting_id": "ca-sunnyvale-council-2026-11-17",
+    "item_number": "5",
+    "official_title": "Approve an Amendment to the Employment Agreement Between the City of Sunnyvale and City Attorney Rebecca Moon to Modify the City Attorney Salary and Benefits, and Adopt a Resolution Amending the Salary Resolution to Increase the City Attorney Salary Range",
+    "draft_summary": "Vote on changes to City Attorney Rebecca Moon's salary and benefits and increase the salary range for the city attorney job.",
+    "topics": [
+      "governance",
+      "budget"
+    ],
+    "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17288&GUID=83CCE35F-F490-4F43-965D-EF04A169275E",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sunnyvale-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-sunnyvale-council-2026-11-17-item-4",
+    "meeting_id": "ca-sunnyvale-council-2026-11-17",
+    "official_title": "Tentative Council Meeting Agenda Calendar",
+    "draft_summary": "Consider RV permit parking on Caribbean Drive, direct a study of a safe parking pilot at 241 Commercial Street, and approve $122,000 in budget changes.",
+    "topics": [
+      "budget",
+      "housing"
+    ],
+    "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17010&GUID=C407A6C1-4B3D-4F29-90DB-2376EA3AA60B",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sunnyvale-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-sunnyvale-council-2026-11-17-item-5",
+    "meeting_id": "ca-sunnyvale-council-2026-11-17",
+    "official_title": "Board/Commission Meeting Minutes",
+    "draft_summary": "Vote on changes to City Attorney Rebecca Moon's salary and benefits and increase the salary range for the city attorney job.",
+    "topics": [
+      "governance",
+      "budget"
+    ],
+    "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17020&GUID=C9DA1AF8-30F9-47B7-8044-FF268B10CE2C",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sunnyvale-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-sunnyvale-council-2026-11-17-item-6",
+    "meeting_id": "ca-sunnyvale-council-2026-11-17",
+    "official_title": "Climate Action Playbook FY 2025/26 Update (Information Only)",
+    "draft_summary": "Update on the Climate Action Playbook for fiscal year 2025/26, presented for information only, with no vote.",
+    "topics": [
+      "environment"
+    ],
+    "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17219&GUID=97816412-F7BD-4BC2-9C7F-A3F28897FEA2",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sunnyvale-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-sunnyvale-council-2026-11-17-item-7",
+    "meeting_id": "ca-sunnyvale-council-2026-11-17",
+    "official_title": "Board/Commission Resignation (Information Only)",
+    "draft_summary": "Information on a resignation from a city board or commission, presented for information only, with no vote.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=16221&GUID=9DAA1FAB-6B06-46AA-A72E-17E311F53ACE",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sunnyvale-council-2026-11-17"
+    ],
+    "fetched": true,
+    "last_verified": "2026-11-15"
   }
 ]

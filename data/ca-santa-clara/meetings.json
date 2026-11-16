@@ -103,5 +103,69 @@
     },
     "fetched": true,
     "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-santa-clara-council-2026-11-17",
+    "body_id": "ca-santa-clara-city-council",
+    "date": "2026-11-17",
+    "time": "5:30 PM",
+    "kind": "regular",
+    "location": "Hybrid Meeting, City Hall Council Chambers/Virtual, 1500 Warburton Avenue, Santa Clara, CA 95050",
+    "agenda_source_id": "src-agenda-ca-santa-clara-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-san-jose-council-2026-11-16",
+    "body_id": "ca-san-jose-city-council",
+    "date": "2026-11-16",
+    "time": "1:30 PM",
+    "kind": "regular",
+    "agenda_source_id": "src-agenda-ca-san-jose-council-2026-11-16",
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-san-jose-council-2026-11-17",
+    "body_id": "ca-san-jose-city-council",
+    "date": "2026-11-17",
+    "time": "1:30 PM",
+    "kind": "regular",
+    "agenda_source_id": "src-agenda-ca-san-jose-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-cupertino-council-2026-11-16",
+    "body_id": "ca-cupertino-city-council",
+    "date": "2026-11-16",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "10300 Torre Avenue, Conference Room C and via Teleconference; and Teleconference Location Pursuant to Gov. Code 54953(b)(2): Aria Resort Lobby, 3730 S Las Vegas Blvd, Las Vegas, NV 89158",
+    "agenda_source_id": "src-agenda-ca-cupertino-council-2026-11-16",
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-mountain-view-council-2026-11-17",
+    "body_id": "ca-mountain-view-city-council",
+    "date": "2026-11-17",
+    "time": "5:00 PM",
+    "kind": "special",
+    "location": "Council Chambers and Video Conference, 500 Castro St., Mountain View, CA 94041",
+    "agenda_source_id": "src-agenda-ca-mountain-view-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-sunnyvale-council-2026-11-17",
+    "body_id": "ca-sunnyvale-city-council",
+    "date": "2026-11-17",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "Online and Council Chambers, City Hall, 456 W. Olive Ave., Sunnyvale, CA 94086",
+    "agenda_source_id": "src-agenda-ca-sunnyvale-council-2026-11-17",
+    "fetched": true,
+    "last_verified": "2026-11-15"
   }
 ]
