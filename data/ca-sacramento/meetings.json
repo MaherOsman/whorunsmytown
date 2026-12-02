@@ -97,5 +97,16 @@
     "agenda_source_id": "src-agenda-ca-sacramento-council-2026-12-01-2",
     "fetched": true,
     "last_verified": "2026-11-18"
+  },
+  {
+    "id": "ca-sacramento-council-2027-01-12",
+    "body_id": "ca-sacramento-city-council",
+    "date": "2027-01-12",
+    "time": "2:00 PM",
+    "kind": "regular",
+    "location": "City Hall Complex, 915 I Street, Sacramento, CA 95814",
+    "agenda_source_id": "src-agenda-ca-sacramento-council-2027-01-12",
+    "fetched": true,
+    "last_verified": "2026-12-02"
   }
 ]

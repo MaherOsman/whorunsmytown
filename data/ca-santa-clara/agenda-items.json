@@ -400,9 +400,10 @@
       "housing"
     ],
     "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17040&GUID=07503ED3-BE8F-40A2-8CB9-773135763D0E",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-ca-sunnyvale-council-2026-11-17"
+      "src-agenda-ca-sunnyvale-council-2026-11-17",
+      "src-minutes-ca-sunnyvale-council-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-15"
@@ -418,9 +419,10 @@
       "housing"
     ],
     "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=16560&GUID=FDFA7349-24F5-4F19-B1FF-F3310A4228A9",
-    "result": "upcoming",
+    "result": "continued",
     "source_ids": [
-      "src-agenda-ca-sunnyvale-council-2026-11-17"
+      "src-agenda-ca-sunnyvale-council-2026-11-17",
+      "src-minutes-ca-sunnyvale-council-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-15"
@@ -436,9 +438,10 @@
       "budget"
     ],
     "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17288&GUID=83CCE35F-F490-4F43-965D-EF04A169275E",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-ca-sunnyvale-council-2026-11-17"
+      "src-agenda-ca-sunnyvale-council-2026-11-17",
+      "src-minutes-ca-sunnyvale-council-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-15"

@@ -1398,5 +1398,29 @@
     "publisher": "City of Sunnyvale",
     "url": "https://sunnyvaleca.legistar.com/MeetingDetail.aspx?LEGID=4529&GID=270&G=FA76FAAA-7A74-41EA-9143-F2DB1947F9A5",
     "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-santa-clara-bos-2027-01-12",
+    "kind": "agenda",
+    "title": "Santa Clara County Board of Supervisors meeting, January 12, 2027",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=18519",
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-agenda-ca-santa-clara-bos-2027-01-26",
+    "kind": "agenda",
+    "title": "Santa Clara County Board of Supervisors meeting, January 26, 2027",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=18520",
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-minutes-ca-sunnyvale-council-2026-11-17",
+    "kind": "minutes",
+    "title": "Sunnyvale City Council minutes, November 17, 2026",
+    "publisher": "City of Sunnyvale",
+    "url": "https://legistar.granicus.com/Sunnyvale/meetings/2026/11/4529_M_City_Council_26-11-17_Meeting_Minutes.pdf",
+    "retrieved": "2026-12-02"
   }
 ]

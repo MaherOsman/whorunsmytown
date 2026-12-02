@@ -166,6 +166,43 @@
     "location": "Online and Council Chambers, City Hall, 456 W. Olive Ave., Sunnyvale, CA 94086",
     "agenda_source_id": "src-agenda-ca-sunnyvale-council-2026-11-17",
     "fetched": true,
-    "last_verified": "2026-11-15"
+    "last_verified": "2026-12-02",
+    "minutes_source_id": "src-minutes-ca-sunnyvale-council-2026-11-17"
+  },
+  {
+    "id": "ca-santa-clara-bos-2027-01-12",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2027-01-12",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose, CA 95110",
+    "agenda_source_id": "src-agenda-ca-santa-clara-bos-2027-01-12",
+    "comment": {
+      "summary": "Speak in person in the Board Chambers, or by video or phone using the Zoom link printed at the top of the agenda.",
+      "url": "https://bos.santaclaracounty.gov/board-supervisors/meetings-board-supervisors-and-board-policy-committees",
+      "source_ids": [
+        "src-comment-scc-bos"
+      ]
+    },
+    "fetched": true,
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-santa-clara-bos-2027-01-26",
+    "body_id": "ca-santa-clara-county-board-of-supervisors",
+    "date": "2027-01-26",
+    "time": "9:30 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 70 West Hedding Street, San Jose, CA 95110",
+    "agenda_source_id": "src-agenda-ca-santa-clara-bos-2027-01-26",
+    "comment": {
+      "summary": "Speak in person in the Board Chambers, or by video or phone using the Zoom link printed at the top of the agenda.",
+      "url": "https://bos.santaclaracounty.gov/board-supervisors/meetings-board-supervisors-and-board-policy-committees",
+      "source_ids": [
+        "src-comment-scc-bos"
+      ]
+    },
+    "fetched": true,
+    "last_verified": "2026-12-02"
   }
 ]
