@@ -107,5 +107,41 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-12-08-item-d-1",
+    "meeting_id": "ca-contra-costa-bos-2026-12-08",
+    "item_number": "D.1",
+    "official_title": "RECEIVE the Measure X Needs Assessment and Program Evaluation Report prepared by Raimi + Associates; PROVIDE feedback to staff on the assessment and evaluation process and methodology; and PROVIDE direction to staff on FY27–28 Measure X cost of living adjustments. (Adam Nguyen, County Finance Director; Kym Dorman, Principal, Raimi + Associates; Paige Kruza, Intermediate Associate, Raimi + Associates; Dr. Richard Bernard, Partner, FM3 Research; Lucia Del Puppo, Senior Vice President, FM3 Research)",
+    "draft_summary": "Receive the Measure X needs assessment and program evaluation report, and give staff feedback and direction on cost of living adjustments for fiscal years 2027-28.",
+    "topics": [
+      "budget",
+      "governance"
+    ],
+    "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22077&GUID=B33D2CDF-8B62-42E2-A63A-5C8788294CD8",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-contra-costa-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-12-08-item-d-2",
+    "meeting_id": "ca-contra-costa-bos-2026-12-08",
+    "item_number": "D.2",
+    "official_title": "RECEIVE report on implementation of the Federal D. Glover Community Wellness Network, and AUTHORIZE the Co-Directors of the Office of Racial Equity and Social Justice (ORESJ), or designee, to execute contracts with Jeweld Legacy Group LLC as Implementation Lead Entity (three years, not to exceed $2,150,000) and 13 community-based organizations as the initial Service Provider Cohort (two years, total not to exceed $3,750,000), as recommended by the Equity Committee, (Kendra Carr and Peter Kim, ORESJ Co-Directors).",
+    "draft_summary": "Authorize contracts for the Federal D. Glover Community Wellness Network, up to $2,150,000 to Jeweld Legacy Group and $3,750,000 to 13 community groups.",
+    "topics": [
+      "public-health",
+      "budget"
+    ],
+    "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22571&GUID=41174C81-F8EE-4F5E-B004-38E5722F469C",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-contra-costa-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

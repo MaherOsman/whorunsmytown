@@ -9,9 +9,10 @@
       "other"
     ],
     "detail_url": "https://napacity.legistar.com/LegislationDetail.aspx?ID=10043&GUID=7825D751-2EC3-451D-8E2F-3397A45351BA",
-    "result": "upcoming",
+    "result": "failed",
     "source_ids": [
-      "src-agenda-ca-napa-council-2026-11-17"
+      "src-agenda-ca-napa-council-2026-11-17",
+      "src-minutes-ca-napa-council-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-13"
@@ -32,5 +33,108 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-napa-council-2026-12-08-item-5-a",
+    "meeting_id": "ca-napa-council-2026-12-08",
+    "item_number": "5.A",
+    "official_title": "Results of the November 3, 2026 General Municipal Election",
+    "draft_summary": "Report on the results of the November 3, 2026 city election for Napa City Council.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://napacity.legistar.com/LegislationDetail.aspx?ID=10051&GUID=5338A0D0-2653-4FA7-AD60-30105F918389",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-napa-council-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-napa-bos-2026-12-08-item-a",
+    "meeting_id": "ca-napa-bos-2026-12-08",
+    "item_number": "A",
+    "official_title": "Presentation of the Pet of the Week. (No Fiscal Impact)",
+    "draft_summary": "Hear a presentation honoring the Pet of the Week.",
+    "topics": [
+      "other"
+    ],
+    "detail_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=13450&GUID=5035E496-A7AD-4676-977D-99DEBAEF6EE3",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-napa-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-napa-bos-2026-12-08-item-a",
+    "meeting_id": "ca-napa-bos-2026-12-08",
+    "item_number": "A",
+    "official_title": "Receive a presentation on the status of Napa County vacancies, recruitment, and retention efforts for 2026. (No Fiscal Impact)",
+    "draft_summary": "Hear a presentation honoring the Pet of the Week.",
+    "topics": [
+      "other"
+    ],
+    "detail_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=15245&GUID=983B6CA0-E94D-4045-9155-B828D034E6C0",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-napa-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-napa-bos-2026-12-08-item-b",
+    "meeting_id": "ca-napa-bos-2026-12-08",
+    "item_number": "B",
+    "official_title": "Adopt a Resolution to adopt the Napa County Regional Climate Action and Adaptation Plan, the Initial Study/Mitigated Negative Declaration, and Mitigation Monitoring and Reporting Program. (No Fiscal Impact)",
+    "draft_summary": "Vote on adopting Napa County's Regional Climate Action and Adaptation Plan, along with its environmental review and monitoring program.",
+    "topics": [
+      "environment"
+    ],
+    "detail_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=15126&GUID=B4E894DD-D0A5-4C00-8785-C032FB3D9629",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-napa-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-napa-bos-2026-12-08-item-c",
+    "meeting_id": "ca-napa-bos-2026-12-08",
+    "item_number": "C",
+    "official_title": "Adopt an Ordinance of the Napa County Board of Supervisors, State of California, amending various sections of Title 18, Zoning, to implement administrative and efficiency-based amendments, technical based modifications, and other non-substantive changes. (No Fiscal Impact)",
+    "draft_summary": "Vote on an ordinance making administrative, technical and other non-substantive updates to Napa County's zoning code, Title 18.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=15274&GUID=4CE368A4-4CCF-4A8E-8374-E73705E6A2E8",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-napa-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-napa-bos-2026-12-08-item-d",
+    "meeting_id": "ca-napa-bos-2026-12-08",
+    "item_number": "D",
+    "official_title": "Adopt a Resolution establishing certain Williamson Act Agricultural Preserves (Types A & H); and approve and authorize two new contracts as identified in the attached Resolution. (Fiscal Impact: Less annual property tax revenues; General, Library and Fire Funds; Not Budgeted; Discretionary)",
+    "draft_summary": "Vote on creating Williamson Act farmland preserves and approving two new contracts, which means less yearly property tax revenue.",
+    "topics": [
+      "budget",
+      "environment"
+    ],
+    "detail_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=15244&GUID=C7496874-03E8-45EA-A7B6-FF94CBF2155F",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-napa-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

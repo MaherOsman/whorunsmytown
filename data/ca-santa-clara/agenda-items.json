@@ -511,5 +511,93 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-san-jose-council-2026-12-08-item-1",
+    "meeting_id": "ca-san-jose-council-2026-12-08",
+    "official_title": "Language Access Instructions / Instrucciones de interpretación / Hướng dẫn diễn giải",
+    "draft_summary": "Council will consider language access instructions, with the title also given in Spanish and Vietnamese. The staff report text was unavailable.",
+    "topics": [
+      "governance",
+      "other"
+    ],
+    "detail_url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=15915&GUID=615F2E10-BDB6-4332-9319-F40D57363982",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-jose-council-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-jose-council-2026-12-08-item-10-2",
+    "meeting_id": "ca-san-jose-council-2026-12-08",
+    "item_number": "10.2",
+    "official_title": "Amendment to Title 20 (Zoning Code) and Establishment of City Council Policy 6-39, Large Energy Projects Uniform Development Standards. - TO BE HEARD CONCURRENTLY WITH ITEM 8.1, TO BE HEARD LAST AND NOT BEFORE 4:00 P.M.",
+    "draft_summary": "Council will hear proposed zoning code changes and a new policy setting uniform rules for large energy projects, not before 4 p.m.",
+    "topics": [
+      "environment",
+      "infrastructure"
+    ],
+    "detail_url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16550&GUID=98A8D03D-A335-4066-B007-CCD5620C48E5",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-jose-council-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-mountain-view-council-2026-12-08-item-6-1",
+    "meeting_id": "ca-mountain-view-council-2026-12-08",
+    "item_number": "6.1",
+    "official_title": "Amendment to Chapter 41 of City Code (Second Reading) and Adoption of Fee Studies, Park Project List, and Park Fees",
+    "draft_summary": "Vote on a second reading of an amendment to city code Chapter 41, and on adopting fee studies, a park project list, and park fees.",
+    "topics": [
+      "parks-and-recreation",
+      "budget"
+    ],
+    "detail_url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10894&GUID=9D22A015-3B17-45F4-AA36-E4D052A51B35",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-mountain-view-council-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-mountain-view-council-2026-12-08-item-6-2",
+    "meeting_id": "ca-mountain-view-council-2026-12-08",
+    "item_number": "6.2",
+    "official_title": "Historic Register Update and Downtown Historic District Initiation",
+    "draft_summary": "Vote on updating the historic register and starting the process to create a downtown historic district.",
+    "topics": [
+      "other"
+    ],
+    "detail_url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10416&GUID=9F9BD075-7A92-4C5E-85D6-E8570CB554BD",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-mountain-view-council-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-mountain-view-council-2026-12-08-item-7-1",
+    "meeting_id": "ca-mountain-view-council-2026-12-08",
+    "item_number": "7.1",
+    "official_title": "Ordinance of the City of Mountain View Amending Chapter 33 of the Mountain View City Code to Increase the Transient Occupancy Tax Rate to 15%",
+    "draft_summary": "Vote on an ordinance to raise the tax on hotel stays, known as the transient occupancy tax, to 15%.",
+    "topics": [
+      "budget",
+      "governance"
+    ],
+    "detail_url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10827&GUID=A1FD53D1-51C7-482C-8D23-038499F20E8C",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-mountain-view-council-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

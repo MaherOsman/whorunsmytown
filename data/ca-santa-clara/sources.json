@@ -1422,5 +1422,21 @@
     "publisher": "City of Sunnyvale",
     "url": "https://legistar.granicus.com/Sunnyvale/meetings/2026/11/4529_M_City_Council_26-11-17_Meeting_Minutes.pdf",
     "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-agenda-ca-san-jose-council-2026-12-08",
+    "kind": "agenda",
+    "title": "San Jose City Council meeting, December 8, 2026",
+    "publisher": "City of San Jose",
+    "url": "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8127&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-agenda-ca-mountain-view-council-2026-12-08",
+    "kind": "agenda",
+    "title": "Mountain View City Council meeting, December 8, 2026",
+    "publisher": "City of Mountain View",
+    "url": "https://mountainview.legistar.com/MeetingDetail.aspx?LEGID=3370&GID=344&G=37932D0B-039B-4529-B6D8-73445A1D4799",
+    "retrieved": "2026-12-04"
   }
 ]

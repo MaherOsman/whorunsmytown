@@ -285,5 +285,56 @@
     ],
     "fetched": true,
     "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-12-15-item-18-2",
+    "meeting_id": "ca-santa-rosa-council-2026-12-15",
+    "item_number": "18.2",
+    "official_title": "ADMINISTRATION OF OATH OF OFFICE TO NEWLY ELECTED COUNCIL MEMBERS, PRESENTATION OF CERTIFICATES OF ELECTION, AND SEATING OF THE NEWLY ELECTED COUNCIL MEMBERS",
+    "draft_summary": "Swear in newly elected Santa Rosa City Council members, present their election certificates, and seat them on the council.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17851&GUID=5ADB62C4-8DD2-45C0-BE51-5CCCB43E27E6",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-12-15-item-18-3",
+    "meeting_id": "ca-santa-rosa-council-2026-12-15",
+    "item_number": "18.3",
+    "official_title": "ELECTION OF MAYOR The City Clerk recommends that the Council elect a Mayor in accordance with Section 15 of the Santa Rosa City Charter and Section XII of the City Council Manual of Procedures and Protocols. This item has no impact on current fiscal year budget.",
+    "draft_summary": "Vote to elect a mayor for the Santa Rosa City Council, as recommended by the City Clerk.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17852&GUID=2E3DEF31-15EF-4776-833D-81EA188DBD81",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-12-15-item-18-4",
+    "meeting_id": "ca-santa-rosa-council-2026-12-15",
+    "item_number": "18.4",
+    "official_title": "ELECTION OF VICE MAYOR The City Clerk recommends that the Council elect a Vice Mayor in accordance with Section 15 of the Santa Rosa City Charter and Section XII of the City Council Manual of Procedures and Protocols. This item has no impact on current fiscal year budget.",
+    "draft_summary": "Vote to elect a vice mayor for the Santa Rosa City Council, as recommended by the City Clerk.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17853&GUID=7BBEC067-E461-4C27-8342-C1241276E4E8",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

@@ -21,5 +21,16 @@
     "agenda_source_id": "src-agenda-ca-monterey-bos-2026-11-17",
     "fetched": true,
     "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-monterey-bos-2026-12-08",
+    "body_id": "ca-monterey-county-board-of-supervisors",
+    "date": "2026-12-08",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "and Wednesday, December 9, 2026; Closed Session 9:00 to 10:30 a.m.; Open Session Reconvenes at 10:30 a.m.",
+    "agenda_source_id": "src-agenda-ca-monterey-bos-2026-12-08",
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

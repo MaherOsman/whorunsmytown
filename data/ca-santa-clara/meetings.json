@@ -204,5 +204,26 @@
     },
     "fetched": true,
     "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-san-jose-council-2026-12-08",
+    "body_id": "ca-san-jose-city-council",
+    "date": "2026-12-08",
+    "time": "1:30 PM",
+    "kind": "regular",
+    "agenda_source_id": "src-agenda-ca-san-jose-council-2026-12-08",
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-mountain-view-council-2026-12-08",
+    "body_id": "ca-mountain-view-city-council",
+    "date": "2026-12-08",
+    "time": "6:30 PM",
+    "kind": "regular",
+    "location": "Council Chambers and Video Conference, 500 Castro St., Mountain View, CA 94041",
+    "agenda_source_id": "src-agenda-ca-mountain-view-council-2026-12-08",
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

@@ -374,5 +374,13 @@
     "publisher": "City of Salinas",
     "url": "https://legistar2.granicus.com/salinas/meetings/2026/11/2921_M_City_Council_26-11-17_Meeting_Minutes.pdf",
     "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-agenda-ca-monterey-bos-2026-12-08",
+    "kind": "agenda",
+    "title": "Monterey County Board of Supervisors meeting, December 8, 2026",
+    "publisher": "County of Monterey",
+    "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=9219&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587",
+    "retrieved": "2026-12-04"
   }
 ]
