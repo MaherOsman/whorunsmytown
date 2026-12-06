@@ -8,6 +8,12 @@
 export const SKIP = /consent|opening|call to order|roll call|pledge|invocation|ceremon|commendation|proclamation|presentation|public issues|public comment|closed session|closing|adjourn|announcement|minutes approval|approval of the agenda|page break/i;
 export const RESUME = /regular (agenda|calendar)|items for discussion|discussion items|departmental|time certain|public hearing|new business|old business|unfinished business|general business|action items/i;
 
+// Rows that sit outside a skipped section but are housekeeping, not business: interpretation
+// notices, the council's own calendar, minutes of other boards, members' comments.
+export const PROCEDURAL = /^(subject:\s*)?(language access instructions|tentative (council )?meeting agenda calendar|(board\/commission )?meeting minutes\b|(city )?council comments\b|request to add (an )?item to (a )?future agenda)/i;
+
+export const isProcedural = (title = "") => PROCEDURAL.test(title.replace(/\s+/g, " ").trim());
+
 export function sectionFilter({ skip = SKIP, resume = RESUME } = {}) {
   let skipping = false, inConsent = false;
   return {

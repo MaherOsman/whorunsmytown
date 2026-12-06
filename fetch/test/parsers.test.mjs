@@ -72,3 +72,19 @@ test("consent calendar stays skipped through department sub-headings", () => {
   }
   assert.deepEqual(seen, ["debated item", "report", "pulled item"]);
 });
+
+test("housekeeping rows are left out", async () => {
+  const { isProcedural } = await import("../lib/sections.mjs");
+  for (const t of [
+    "Language Access Instructions / Instrucciones de interpretación / Hướng dẫn diễn giải",
+    "Tentative Council Meeting Agenda Calendar",
+    "Board/Commission Meeting Minutes",
+    "SUBJECT: City Council Comments REPORT IN BRIEF Provides an opportunity for the Mayor",
+    "SUBJECT: Request to Add Item to Future Agenda REPORT IN BRIEF Provides members",
+  ]) assert.ok(isProcedural(t), t);
+  for (const t of [
+    "Approval of Minutes Retention Policy Update",
+    "Consideration of an RV Permit Parking Program on Caribbean Drive",
+    "Receive a presentation on the status of Napa County vacancies",
+  ]) assert.ok(!isProcedural(t), t);
+});

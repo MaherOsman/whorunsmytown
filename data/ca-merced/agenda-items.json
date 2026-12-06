@@ -144,37 +144,111 @@
     "last_verified": "2026-11-13"
   },
   {
-    "id": "ca-merced-council-2026-11-16-item-k-1",
-    "meeting_id": "ca-merced-council-2026-11-16",
-    "item_number": "K.1",
-    "official_title": "SUBJECT: Request to Add Item to Future Agenda REPORT IN BRIEF Provides members of the City Council to request that an item be placed on a future City Council agenda for initial consideration by the City Council.",
-    "draft_summary": "Council members can ask that an item be placed on a future council agenda for first consideration.",
+    "id": "ca-merced-council-2026-12-07-item-l-1",
+    "meeting_id": "ca-merced-council-2026-12-07",
+    "item_number": "L.1",
+    "official_title": "SUBJECT: Approval of First Amendment to Master Services Agreement with Hinderliter de Llamas and Associates for Consultation Services for Sales, Use and Transaction Tax REPORT IN BRIEF Considers approving the First Amendment to Master Services Agreement with Hinderliter de Llamas and Associates (HdL) for Consultation Services for Sales, Use and Transaction Tax. RECOMMENDATION City Council - Adopt a motion: A. Approving First Amendment to Master Services Agreement with Hinderliter de Llamas and Associates for Consultation Services for Sales, Use, and Transaction Tax; and, B. Authorizing the Cit",
+    "draft_summary": "Vote on approving an amendment to a contract with Hinderliter de Llamas and Associates, a firm providing consulting help on the city's sales and use tax.",
     "topics": [
+      "budget",
       "governance"
     ],
-    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12423&GUID=8176FD93-6B6D-41EE-99D9-EF51C2F67995",
+    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12525&GUID=E1551190-F03F-4B52-854E-5237C4E6ECC4",
     "result": "upcoming",
     "source_ids": [
-      "src-agenda-ca-merced-council-2026-11-16"
+      "src-agenda-ca-merced-council-2026-12-07"
     ],
     "fetched": true,
-    "last_verified": "2026-11-13"
+    "last_verified": "2026-12-04"
   },
   {
-    "id": "ca-merced-council-2026-11-16-item-k-2",
-    "meeting_id": "ca-merced-council-2026-11-16",
-    "item_number": "K.2",
-    "official_title": "SUBJECT: City Council Comments REPORT IN BRIEF Provides an opportunity for the Mayor and/or Council Member(s) to make a brief announcement on any activity(ies) she/he has attended on behalf of the City and to make a brief announcement on future community events and/or activities. The Brown Act does not allow discussion or action by the legislative body under this section.",
-    "draft_summary": "Mayor and council members share brief updates on their recent activities and upcoming community events; the state open meetings law bars discussion or action.",
+    "id": "ca-merced-council-2026-12-07-item-l-2",
+    "meeting_id": "ca-merced-council-2026-12-07",
+    "item_number": "L.2",
+    "official_title": "SUBJECT: Adoption of a Resolution Authorizing Examination of Sales or Transactions and Use Tax Records REPORT IN BRIEF Considers adoption of a Resolution authorizing designated City officers, employees and the City’s tax consultant to examine confidential sales or transactions and use tax records maintained by the California Department of Tax and Fee Administration (CDTFA), including records related to Measure B. RECOMMENDATION City Council - Adopt a motion: Adopting Resolution 2026-77, a Resolution of the City Council of the City of Merced Authorizing Examination of Sales or Transactions and ",
+    "draft_summary": "Vote on a resolution letting city officers, staff and the city's tax consultant review confidential state sales tax records, including records related to Measure B.",
     "topics": [
+      "budget",
       "governance"
     ],
-    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12424&GUID=9BD3FBE3-863B-4CE0-BAD2-AB275FE73D84",
+    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12527&GUID=3B949044-C5F2-4D5E-BFC5-D720BA214EE2",
     "result": "upcoming",
     "source_ids": [
-      "src-agenda-ca-merced-council-2026-11-16"
+      "src-agenda-ca-merced-council-2026-12-07"
     ],
     "fetched": true,
-    "last_verified": "2026-11-13"
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-merced-council-2026-12-07-item-l-3",
+    "meeting_id": "ca-merced-council-2026-12-07",
+    "item_number": "L.3",
+    "official_title": "SUBJECT: Adoption of a Resolution Authorizing the City Manager to Execute Agreements with the California Department of Tax and Fee Administration for Implementation of a Local Transactions and Use Tax and Appropriating $175,000 from the General Fund REPORT IN BRIEF Considers adoption of a Resolution approving the Preparatory Agreement and Administrative Agreement with the California Department of Tax and Fee Administration (CDTFA) and authorizing the City Manager to execute the agreements and other necessary documents to implement and administer the local transactions and use tax approved by v",
+    "draft_summary": "Vote on letting the city manager sign agreements with the state tax agency to set up a local sales tax, and allocating $175,000 from the general fund for it.",
+    "topics": [
+      "budget",
+      "governance"
+    ],
+    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12528&GUID=19BFA730-618C-425C-B8BA-411F762368CB",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-merced-council-2026-12-07"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-merced-council-2026-12-07-item-l-4",
+    "meeting_id": "ca-merced-council-2026-12-07",
+    "item_number": "L.4",
+    "official_title": "SUBJECT: Adopting a Resolution Establishing a Merced County Board of Education - City of Merced Joint Powers Financing Authority to fund critical infrastructure for the Virginia Smith Trust (VST) Development Project RECOMMENDATION City Council - Adopt a motion: A. Adopting Resolution 2026-76, A Resolution of the City Council of Merced, California, Authorizing the Execution and Delivery of a Joint Exercise of Powers Agreement of the Merced County Board of Education - City of Merced Joint Powers Financing Authority; and, B. Appointing two members and an alternate to serve on the Joint Powers Aut",
+    "draft_summary": "Vote on creating a joint financing authority with the Merced County Board of Education to fund infrastructure for the Virginia Smith Trust development project.",
+    "topics": [
+      "schools",
+      "infrastructure"
+    ],
+    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12521&GUID=26F680C4-A201-4671-A1FD-994942B51563",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-merced-council-2026-12-07"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-merced-council-2026-12-07-item-l-5",
+    "meeting_id": "ca-merced-council-2026-12-07",
+    "item_number": "L.5",
+    "official_title": "SUBJECT: Approval to Authorize a Service Agreement with Provost & Pritchard Consulting Group for Consulting Services and Additional Monitoring, and Approval of a $101,200 Supplemental Appropriation from the Water System Operations Fund (6001) REPORT IN BRIEF Considers approval to waive the competitive bid process pursuant to Merced Municipal Code Section 3.04.210 and approving the agreement with Provost & Pritchard Consulting Group for additional ground water reporting and investigation at the Airport Remediation Site as required by the California Regional Water Quality Control Board in a not ",
+    "draft_summary": "Vote to waive competitive bidding and approve a $101,200 contract with Provost & Pritchard for added groundwater reporting at the Airport Remediation Site.",
+    "topics": [
+      "environment",
+      "budget"
+    ],
+    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12520&GUID=DBA3DAB5-5A6D-489B-B4BE-EC68E8B009EB",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-merced-council-2026-12-07"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-merced-council-2026-12-07-item-l-6",
+    "meeting_id": "ca-merced-council-2026-12-07",
+    "item_number": "L.6",
+    "official_title": "SUBJECT: Approval to Accept Race Registration Fees from the Gateway to Yosemite 5K/10K Run Walk in the amount of $9,168.00 and Appropriate to the Merced Applegate Zoo Capital Project Fund CP220072 REPORT IN BRIEF Considers accepting race registration fees of $9,168 as revenue and appropriating into the Merced Applegate Zoo Capital Project Fund CP220072 to be spent on facility upgrades. RECOMMENDATION City Council - Adopt a motion: A. Accepting $9,178 from the Gateway to Yosemite Race Registration; and, B. Increasing revenue in Fund 1018-Parks and Community Services in the amount of $9,168 in r",
+    "draft_summary": "Vote to accept $9,168 in registration fees from the Gateway to Yosemite 5K/10K and spend them on facility upgrades at the Applegate Zoo.",
+    "topics": [
+      "parks-and-recreation",
+      "budget"
+    ],
+    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12513&GUID=627BBC38-8EE6-4F48-911A-772E790F122D",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-merced-council-2026-12-07"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

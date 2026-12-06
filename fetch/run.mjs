@@ -19,6 +19,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { DataStore, todayIso, addDays, seatedOn, matchPerson, slug } from "./lib/data.mjs";
 import { makeHttp, stats } from "./lib/http.mjs";
 import { guessTopics } from "./lib/topics.mjs";
+import { isProcedural } from "./lib/sections.mjs";
 import { draftSummaries, draftsEnabled, draftStats } from "./lib/draft.mjs";
 import * as iqm2 from "./adapters/iqm2.mjs";
 import * as legistar from "./adapters/legistar.mjs";
@@ -66,6 +67,19 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
   const items = store.list(watch.region, "agenda-items.json");
   const ours = meetings.filter((m) => m.body_id === watch.body_id);
   const itemsOf = (mid) => items.filter((a) => a.meeting_id === mid);
+  // Item ids must be unique. Agendas reuse letters across sections (two "A" items) and some rows
+  // have no number at all, so a plain position could land on another item's number. Fall back to
+  // the Legistar file id, then a counter.
+  const itemId = (mid, number, position, url) => {
+    const taken = new Set(items.map((a) => a.id));
+    const matter = url?.match(/[?&]ID=(\d+)/i)?.[1];
+    const base = `${mid}-item-${slug(number ?? (matter ? `m${matter}` : String(position)))}`;
+    if (!taken.has(base)) return base;
+    if (matter && !taken.has(`${base}-m${matter}`)) return `${base}-m${matter}`;
+    let n = 2;
+    while (taken.has(`${base}-${n}`)) n++;
+    return `${base}-${n}`;
+  };
 
   // ---- Is anything due? If not, this body costs nothing today.
   const calendarDue = daysSince(bs.calendar) >= (watch.calendar_every_days ?? 7);
@@ -123,11 +137,11 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
         }
         // ---- Agenda posted: add the items the body will discuss (not the consent calendar).
         if (lm.agendaPosted && !itemsOf(m.id).length && lm.date <= addDays(today, 14)) {
-          const found = await adapter.agendaItems(watch, http, lm);
+          const found = (await adapter.agendaItems(watch, http, lm)).filter((it) => !isProcedural(it.title));
           st.agenda_done = true;
           for (const it of found) {
             const rec = {
-              id: `${m.id}-item-${slug(it.number ?? String(found.indexOf(it) + 1))}`,
+              id: itemId(m.id, it.number, found.indexOf(it) + 1, it.detailUrl),
               meeting_id: m.id,
               ...(it.number ? { item_number: it.number } : {}),
               official_title: it.title,
@@ -217,7 +231,7 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
           let a = itemsOf(m.id).find((x) => c.number && x.item_number === c.number);
           if (!a) {
             a = {
-              id: `${m.id}-item-${slug(c.number ?? String(calls.indexOf(c) + 1))}`,
+              id: itemId(m.id, c.number, calls.indexOf(c) + 1, c.detailUrl),
               meeting_id: m.id,
               ...(c.number ? { item_number: c.number } : {}),
               official_title: c.title || `Item ${c.number}`,
