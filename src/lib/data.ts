@@ -524,10 +524,12 @@ const measureElections = elections
 const measureElection = measureElections.find((e) => e.date >= today) ?? measureElections[measureElections.length - 1];
 export const propositionsUrl = measureElection ? `/elections/${measureElection.id}/` : "/elections/";
 
+/** Sort key that lists winners (and runoff qualifiers) first, for races recorded without vote counts. */
+export const resultRank = (result: string) => (result === "won" || result === "advanced" ? 0 : 1);
 export const candidaciesFor = (seatId: Id, electionId?: Id) =>
   candidacies
     .filter((c) => c.seat_id === seatId && (!electionId || c.election_id === electionId))
-    .sort((a, b) => (b.votes ?? 0) - (a.votes ?? 0));
+    .sort((a, b) => resultRank(a.result) - resultRank(b.result) || (b.votes ?? 0) - (a.votes ?? 0));
 export const candidaciesOf = (personId: Id) =>
   candidacies
     .filter((c) => c.person_id === personId)
@@ -542,7 +544,7 @@ export function racesFor(body: Body, year: string) {
       entries: candidacies
         .filter((c) => c.seat_id === seat.id && electionById.get(c.election_id)?.date.startsWith(year))
         .map((c) => ({ candidacy: c, person: personById.get(c.person_id)!, election: electionById.get(c.election_id)! }))
-        .sort((a, b) => (b.candidacy.votes ?? 0) - (a.candidacy.votes ?? 0)),
+        .sort((a, b) => resultRank(a.candidacy.result) - resultRank(b.candidacy.result) || (b.candidacy.votes ?? 0) - (a.candidacy.votes ?? 0)),
     }))
     .filter((r) => r.entries.length > 0);
 }

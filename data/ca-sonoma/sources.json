@@ -253,7 +253,7 @@
     "title": "2026 Sonoma County election results",
     "publisher": "KQED",
     "url": "https://www.kqed.org/elections/results/sonoma",
-    "retrieved": "2026-11-07"
+    "retrieved": "2026-12-06"
   },
   {
     "id": "src-nbc-sonoma-nov-2026-results",
@@ -366,5 +366,29 @@
     "publisher": "County of Sonoma",
     "url": "https://sonoma-county.legistar.com/MeetingDetail.aspx?LEGID=1606&GID=738&G=84ECDCB0-E216-471C-8462-4FC1C218703C",
     "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-minutes-ca-santa-rosa-council-2026-11-17",
+    "kind": "minutes",
+    "title": "Santa Rosa City Council minutes, November 17, 2026",
+    "publisher": "City of Santa Rosa",
+    "url": "https://legistar.granicus.com/santarosa/meetings/2026/11/5421_M_City_Council_26-11-17_Regular_Meeting_Minutes.pdf",
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-agenda-ca-santa-rosa-council-2026-12-15",
+    "kind": "agenda",
+    "title": "Santa Rosa City Council meeting, December 15, 2026",
+    "publisher": "City of Santa Rosa",
+    "url": "https://santa-rosa.legistar.com/MeetingDetail.aspx?LEGID=5423&GID=217&G=B50F27F7-D674-4B6A-B219-1F40792100B6",
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-pressdemocrat-bagby-wins-2026",
+    "kind": "news",
+    "title": "Election results: Melanie Bagby wins Sonoma County's 4th District supervisor race",
+    "publisher": "The Press Democrat",
+    "url": "https://www.pressdemocrat.com/2026/11/17/election-results-melanie-bagby-wins-sonoma-countys-4th-district-supervisor-race/",
+    "retrieved": "2026-12-06"
   }
 ]

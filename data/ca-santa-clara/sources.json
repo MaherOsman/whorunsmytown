@@ -1398,5 +1398,101 @@
     "publisher": "City of Sunnyvale",
     "url": "https://sunnyvaleca.legistar.com/MeetingDetail.aspx?LEGID=4529&GID=270&G=FA76FAAA-7A74-41EA-9143-F2DB1947F9A5",
     "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-santa-clara-bos-2027-01-12",
+    "kind": "agenda",
+    "title": "Santa Clara County Board of Supervisors meeting, January 12, 2027",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=18519",
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-agenda-ca-santa-clara-bos-2027-01-26",
+    "kind": "agenda",
+    "title": "Santa Clara County Board of Supervisors meeting, January 26, 2027",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=18520",
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-minutes-ca-sunnyvale-council-2026-11-17",
+    "kind": "minutes",
+    "title": "Sunnyvale City Council minutes, November 17, 2026",
+    "publisher": "City of Sunnyvale",
+    "url": "https://legistar.granicus.com/Sunnyvale/meetings/2026/11/4529_M_City_Council_26-11-17_Meeting_Minutes.pdf",
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-agenda-ca-san-jose-council-2026-12-08",
+    "kind": "agenda",
+    "title": "San Jose City Council meeting, December 8, 2026",
+    "publisher": "City of San Jose",
+    "url": "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8127&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-agenda-ca-mountain-view-council-2026-12-08",
+    "kind": "agenda",
+    "title": "Mountain View City Council meeting, December 8, 2026",
+    "publisher": "City of Mountain View",
+    "url": "https://mountainview.legistar.com/MeetingDetail.aspx?LEGID=3370&GID=344&G=37932D0B-039B-4529-B6D8-73445A1D4799",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-kqed-scc-nov-2026",
+    "kind": "election-results",
+    "title": "Santa Clara County November 2026 election results",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/elections/results/santaclara",
+    "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-chronicle-hardy-mayor-2026",
+    "kind": "news",
+    "title": "Santa Clara's next mayor on 49ers: 'They should stay out of city politics'",
+    "publisher": "San Francisco Chronicle",
+    "url": "https://www.sfchronicle.com/sports/49ers/article/santa-clara-s-next-mayor-says-49ers-should-22538520.php",
+    "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-santaclaranews-hardy-wins-2026",
+    "kind": "news",
+    "title": "Hardy Wins Santa Clara Mayor's Race; Williams and Crutchlow Win Council Seats",
+    "publisher": "Santa Clara News",
+    "url": "https://santaclaranews.org/2026/11/17/hardy-wins-santa-clara-mayors-race-williams-and-crutchlow-win-council-seats/",
+    "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-milpitasbeat-nov15-2026",
+    "kind": "news",
+    "title": "Milpitas Election Updates for Mayor, City Council, and School Board",
+    "publisher": "The Milpitas Beat",
+    "url": "https://milpitasbeat.com/milpitas-election-updates-for-mayor-city-council-and-school-board/",
+    "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-nbc-ca-props-results-2026",
+    "kind": "election-results",
+    "title": "See California propositions results from November election",
+    "publisher": "NBC Bay Area",
+    "url": "https://www.nbcbayarea.com/news/local/california-propositions-election-results/4164851/",
+    "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-kqed-props-roundup-2026",
+    "kind": "news",
+    "title": "California Proposition Roundup: What Passed and What Failed",
+    "publisher": "KQED",
+    "url": "https://www.kqed.org/news/12108185/california-proposition-roundup-results-so-far",
+    "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-cacityfinance-nov-2026-final",
+    "kind": "election-results",
+    "title": "Local Revenue Measure Results, November 2026 (final)",
+    "publisher": "CaliforniaCityFinance.com",
+    "url": "https://www.californiacityfinance.com/Votes2611final.pdf",
+    "retrieved": "2026-12-06"
   }
 ]

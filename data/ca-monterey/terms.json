@@ -164,13 +164,13 @@
     "seat_id": "ca-marina-mayor",
     "start_date": "2022-12-06",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-08",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-montco-mayors"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "term-ca-monterey-mayor-2024-tyller-williamson",
@@ -269,5 +269,20 @@
       "src-ktvu-monterey-nov-2026"
     ],
     "last_verified": "2026-11-09"
+  },
+  {
+    "id": "term-ca-marina-mayor-2026-mike-moeller",
+    "person_id": "mike-moeller",
+    "seat_id": "ca-marina-mayor",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-mcnow-marina-nov19-2026",
+      "src-mcnow-certified-nov-2026"
+    ],
+    "last_verified": "2026-12-06"
   }
 ]

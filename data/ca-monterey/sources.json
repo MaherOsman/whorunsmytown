@@ -366,5 +366,37 @@
     "publisher": "County of Monterey",
     "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=9188&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587",
     "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-minutes-ca-salinas-council-2026-11-17",
+    "kind": "minutes",
+    "title": "Salinas City Council minutes, November 17, 2026",
+    "publisher": "City of Salinas",
+    "url": "https://legistar2.granicus.com/salinas/meetings/2026/11/2921_M_City_Council_26-11-17_Meeting_Minutes.pdf",
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-agenda-ca-monterey-bos-2026-12-08",
+    "kind": "agenda",
+    "title": "Monterey County Board of Supervisors meeting, December 8, 2026",
+    "publisher": "County of Monterey",
+    "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=9219&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-mcnow-marina-nov19-2026",
+    "kind": "news",
+    "title": "Burciaga maintains lead in Marina City Council race",
+    "publisher": "Monterey County Weekly",
+    "url": "https://www.montereycountynow.com/blogs/news_blog/burciaga-maintains-lead-in-marina-city-council-race/article_17ec2857-340c-4ac5-8a57-459fabc3b2f5.html",
+    "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-mcnow-certified-nov-2026",
+    "kind": "news",
+    "title": "The newly elected prepare to take their seats in Monterey County",
+    "publisher": "Monterey County Weekly",
+    "url": "https://www.montereycountynow.com/blogs/opinion_blog/the-newly-elected-prepare-to-take-their-seats-in-monterey-county/article_dbe3c4d6-445a-4c4f-a8ee-9cfaab6b81c7.html",
+    "retrieved": "2026-12-06"
   }
 ]

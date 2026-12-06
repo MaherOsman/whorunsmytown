@@ -7,7 +7,7 @@ import MeasureCard from "../../components/MeasureCard.astro";
 import Face from "../../components/Face.astro";
 import {
   elections, candidacies, seats, bodies, terms, people, getPlace, getSource, measuresFor, localMeasuresFor, measureOutcome,
-  personUrl, placeUrl, formatDay, formatDate, today, countyOf, type Election, type Measure,
+  personUrl, placeUrl, formatDay, formatDate, today, countyOf, resultRank, type Election, type Measure,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -36,7 +36,7 @@ const races = seatIds
         const incumbent = terms.some((t) => t.person_id === c.person_id && t.seat_id === id && t.start_date <= election.date && (t.end_date === null || t.end_date > election.date));
         return { c, person: personById.get(c.person_id)!, incumbent };
       })
-      .sort((a, b) => (b.c.votes ?? 0) - (a.c.votes ?? 0) || (b.c.vote_percent ?? 0) - (a.c.vote_percent ?? 0) || a.person.name.localeCompare(b.person.name));
+      .sort((a, b) => resultRank(a.c.result) - resultRank(b.c.result) || (b.c.votes ?? 0) - (a.c.votes ?? 0) || (b.c.vote_percent ?? 0) - (a.c.vote_percent ?? 0) || a.person.name.localeCompare(b.person.name));
     return { seat, entries };
   })
   .sort((a, b) => a.seat.title.localeCompare(b.seat.title, "en", { numeric: true }));

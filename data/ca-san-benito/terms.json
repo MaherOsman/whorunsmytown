@@ -92,13 +92,43 @@
     "seat_id": "ca-hollister-mayor",
     "start_date": "2024-12-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-15",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-benitolink-stephens-2024",
       "src-hollister-elections"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-06"
+  },
+  {
+    "id": "term-ca-san-benito-county-supervisor-seat-d5-2026-rodney-bianchi",
+    "person_id": "rodney-bianchi",
+    "seat_id": "ca-san-benito-county-supervisor-seat-d5",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-benitolink-d5-final-2026",
+      "src-sanbenito-certified-nov-2026"
+    ],
+    "last_verified": "2026-12-06"
+  },
+  {
+    "id": "term-ca-hollister-mayor-2026-tina-garza",
+    "person_id": "tina-garza",
+    "seat_id": "ca-hollister-mayor",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sanbenito-certified-nov-2026",
+      "src-benitolink-d5-final-2026"
+    ],
+    "last_verified": "2026-12-06"
   }
 ]

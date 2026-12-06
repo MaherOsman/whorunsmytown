@@ -47,13 +47,13 @@
     "seat_id": "ca-sonoma-county-supervisor-seat-d4",
     "start_date": "2026-07-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2027-01-04",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-ca-roster-2026-counties"
     ],
-    "last_verified": "2026-11-07",
+    "last_verified": "2026-12-06",
     "scheduled_end": "2027-01"
   },
   {
@@ -240,5 +240,20 @@
       "src-kqed-sonoma-nov-2026"
     ],
     "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sonoma-county-supervisor-seat-d4-2027-melanie-bagby",
+    "person_id": "melanie-bagby",
+    "seat_id": "ca-sonoma-county-supervisor-seat-d4",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-sonoma-nov-2026",
+      "src-pressdemocrat-bagby-wins-2026"
+    ],
+    "last_verified": "2026-12-06"
   }
 ]

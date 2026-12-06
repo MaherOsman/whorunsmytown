@@ -262,5 +262,45 @@
     "publisher": "County of Napa",
     "url": "https://napa.legistar.com/MeetingDetail.aspx?LEGID=2139&GID=833&G=F04B971E-D758-4DCE-9A94-5E774824527E",
     "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-minutes-ca-napa-council-2026-11-17",
+    "kind": "minutes",
+    "title": "Napa City Council minutes, November 17, 2026",
+    "publisher": "City of Napa",
+    "url": "https://napacity.legistar1.com/napacity/meetings/2026/11/2055_M_CITY_COUNCIL_OF_THE_CITY_OF_NAPA_26-11-17_Meeting_Minutes.pdf",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-agenda-ca-napa-council-2026-12-08",
+    "kind": "agenda",
+    "title": "Napa City Council meeting, December 8, 2026",
+    "publisher": "City of Napa",
+    "url": "https://napacity.legistar.com/MeetingDetail.aspx?LEGID=2076&GID=602&G=14D7B727-D8FF-4C40-AAD6-87DED36BC6F8",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-agenda-ca-napa-council-2026-12-15",
+    "kind": "agenda",
+    "title": "Napa City Council meeting, December 15, 2026",
+    "publisher": "City of Napa",
+    "url": "https://napacity.legistar.com/MeetingDetail.aspx?LEGID=2054&GID=602&G=14D7B727-D8FF-4C40-AAD6-87DED36BC6F8",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-agenda-ca-napa-bos-2026-12-08",
+    "kind": "agenda",
+    "title": "Napa County Board of Supervisors meeting, December 8, 2026",
+    "publisher": "County of Napa",
+    "url": "https://napa.legistar.com/MeetingDetail.aspx?LEGID=2140&GID=833&G=F04B971E-D758-4DCE-9A94-5E774824527E",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-pressdemocrat-yountville-final-2026",
+    "kind": "news",
+    "title": "Yountville mayor race decided by 27 votes as Napa County election count finalized",
+    "publisher": "The Press Democrat",
+    "url": "https://www.pressdemocrat.com/2026/12/03/yountville-mayor-27-votes/",
+    "retrieved": "2026-12-06"
   }
 ]

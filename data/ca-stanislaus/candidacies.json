@@ -84,64 +84,72 @@
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-newman-mayor",
     "person_id": "casey-graham",
-    "result": "pending",
-    "vote_percent": 54.9,
+    "result": "won",
+    "vote_percent": 55.18,
     "source_ids": [
+      "src-westside-newman-dec-2026",
       "src-modbee-small-cities-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06",
+    "votes": 1507
   },
   {
     "id": "cand-ca-2026-11-03-general-newman-mayor-matthew-l-harden",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-newman-mayor",
     "person_id": "matthew-l-harden",
-    "result": "pending",
-    "vote_percent": 45.1,
+    "result": "lost",
+    "vote_percent": 44.82,
     "source_ids": [
+      "src-westside-newman-dec-2026",
       "src-modbee-small-cities-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06",
+    "votes": 1224
   },
   {
     "id": "cand-ca-2026-11-03-general-turlock-mayor-amy-bublak",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-turlock-mayor",
     "person_id": "amy-bublak",
-    "result": "pending",
-    "votes": 5560,
-    "vote_percent": 48.0,
+    "result": "won",
+    "votes": 9843,
+    "vote_percent": 46.49,
     "source_ids": [
+      "src-localturlock-official-nov25-2026",
       "src-localturlock-nov-2026",
       "src-modestofocus-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-turlock-mayor-jim-reape",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-turlock-mayor",
     "person_id": "jim-reape",
-    "result": "pending",
-    "votes": 4909,
-    "vote_percent": 42.6,
+    "result": "lost",
+    "votes": 9316,
+    "vote_percent": 44.0,
     "source_ids": [
+      "src-localturlock-official-nov25-2026",
       "src-localturlock-nov-2026",
       "src-modestofocus-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-turlock-mayor-kelley-coelho",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-turlock-mayor",
     "person_id": "kelley-coelho",
-    "result": "pending",
-    "vote_percent": 9.0,
+    "result": "lost",
+    "vote_percent": 9.51,
     "source_ids": [
+      "src-localturlock-official-nov25-2026",
       "src-modestofocus-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06",
+    "votes": 2013
   },
   {
     "id": "cand-ca-2026-06-02-primary-stanislaus-county-supervisor-seat-d4-mani-grewal",

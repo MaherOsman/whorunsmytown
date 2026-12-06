@@ -100,25 +100,27 @@
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-sonoma-county-supervisor-seat-d4",
     "person_id": "melanie-bagby",
-    "result": "pending",
-    "votes": 9821,
-    "vote_percent": 52.0,
+    "result": "won",
+    "votes": 19826,
+    "vote_percent": 51.98,
     "source_ids": [
-      "src-kqed-sonoma-nov-2026"
+      "src-kqed-sonoma-nov-2026",
+      "src-pressdemocrat-bagby-wins-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-sonoma-county-supervisor-seat-d4-tom-schwedhelm",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-sonoma-county-supervisor-seat-d4",
     "person_id": "tom-schwedhelm",
-    "result": "pending",
-    "votes": 9063,
-    "vote_percent": 47.9,
+    "result": "lost",
+    "votes": 18315,
+    "vote_percent": 48.02,
     "source_ids": [
-      "src-kqed-sonoma-nov-2026"
+      "src-kqed-sonoma-nov-2026",
+      "src-pressdemocrat-bagby-wins-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   }
 ]

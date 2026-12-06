@@ -414,14 +414,14 @@
     "seat_id": "ca-milpitas-mayor",
     "start_date": "2024-12-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-08",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-scc-rov-milpitas",
       "src-milpitas-2026-election"
     ],
-    "last_verified": "2026-10-23",
+    "last_verified": "2026-12-06",
     "scheduled_end": "2026-12"
   },
   {
@@ -490,13 +490,13 @@
     "seat_id": "ca-santa-clara-mayor",
     "start_date": "2022-12-01",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-08",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-santaclara-gillmor"
     ],
-    "last_verified": "2026-10-23",
+    "last_verified": "2026-12-06",
     "scheduled_end": "2026-12"
   },
   {
@@ -584,5 +584,38 @@
       "src-nbc-scc-nov-2026-results"
     ],
     "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-santa-clara-mayor-2026-karen-hardy",
+    "person_id": "karen-hardy",
+    "seat_id": "ca-santa-clara-mayor",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-scc-nov-2026",
+      "src-nbc-scc-nov-2026-results",
+      "src-santaclaranews-hardy-wins-2026",
+      "src-chronicle-hardy-mayor-2026"
+    ],
+    "last_verified": "2026-12-06"
+  },
+  {
+    "id": "term-ca-milpitas-mayor-2026-carmen-montano",
+    "person_id": "carmen-montano",
+    "seat_id": "ca-milpitas-mayor",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-kqed-scc-nov-2026",
+      "src-nbc-scc-nov-2026-results",
+      "src-milpitasbeat-nov15-2026"
+    ],
+    "last_verified": "2026-12-06"
   }
 ]

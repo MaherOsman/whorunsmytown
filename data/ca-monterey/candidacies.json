@@ -161,41 +161,41 @@
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-marina-mayor",
     "person_id": "mike-moeller",
-    "result": "pending",
-    "votes": 2098,
-    "vote_percent": 46.0,
+    "result": "won",
     "source_ids": [
+      "src-mcnow-marina-nov19-2026",
+      "src-mcnow-certified-nov-2026",
       "src-ktvu-monterey-nov-2026",
       "src-mcnow-results-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-marina-mayor-liesbeth-visscher",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-marina-mayor",
     "person_id": "liesbeth-visscher",
-    "result": "pending",
-    "votes": 1663,
-    "vote_percent": 37.0,
+    "result": "lost",
     "source_ids": [
+      "src-mcnow-marina-nov19-2026",
+      "src-mcnow-certified-nov-2026",
       "src-ktvu-monterey-nov-2026",
       "src-mcnow-results-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-marina-mayor-ana-luz-acevedo-cabrera",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-marina-mayor",
     "person_id": "ana-luz-acevedo-cabrera",
-    "result": "pending",
-    "votes": 785,
-    "vote_percent": 17.0,
+    "result": "lost",
     "source_ids": [
+      "src-mcnow-marina-nov19-2026",
+      "src-mcnow-certified-nov-2026",
       "src-ktvu-monterey-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-del-rey-oaks-mayor-scott-donaldson",

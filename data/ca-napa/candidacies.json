@@ -32,28 +32,26 @@
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-yountville-mayor",
     "person_id": "joe-tagliaboschi",
-    "result": "pending",
-    "votes": 366,
-    "vote_percent": 50.27,
+    "result": "won",
     "source_ids": [
+      "src-pressdemocrat-yountville-final-2026",
       "src-nbc-napa-nov-2026-results",
       "src-napafocus-nov-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-yountville-mayor-margie-mohler",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-yountville-mayor",
     "person_id": "margie-mohler",
-    "result": "pending",
-    "votes": 362,
-    "vote_percent": 49.73,
+    "result": "lost",
     "source_ids": [
+      "src-pressdemocrat-yountville-final-2026",
       "src-nbc-napa-nov-2026-results",
       "src-napafocus-nov-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-calistoga-mayor-kevin-eisenberg",
