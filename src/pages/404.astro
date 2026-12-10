@@ -1,0 +1,31 @@
+---
+// Shown for any address that doesn't match a page. Cloudflare serves it with a 404 status
+// (assets.not_found_handling in wrangler.jsonc).
+import Base from "../layouts/Base.astro";
+import Search from "../components/Search.astro";
+import { FEEDBACK } from "../lib/site";
+---
+
+<Base title="Page not found" description="This page doesn't exist on Who Runs My Town.">
+  <h1>Page not found</h1>
+  <p class="intro">The address may be mistyped, or the page may have moved. Search for a city, county or official instead.</p>
+  <div class="nf-search"><Search id="nf-search" /></div>
+  <p class="nf-links">
+    <a href="/">Find your officials by ZIP code</a>
+    <a href="/map/">Browse the map</a>
+    <a href={FEEDBACK} data-feedback>Report a broken link</a>
+  </p>
+</Base>
+
+<style>
+  .nf-search {
+    max-width: 520px;
+    margin: 20px 0;
+  }
+  .nf-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    font-weight: 700;
+  }
+</style>

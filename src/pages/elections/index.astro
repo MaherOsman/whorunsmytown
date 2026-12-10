@@ -22,8 +22,8 @@ const years = [...new Set(info.map((i) => i.e.date.slice(0, 4)))];
   </nav>
   <h1>Elections</h1>
   <p class="muted">
-    A permanent record of each election we cover: who ran for the seats we track, who won, and what every proposition and
-    local measure did and how it turned out.
+    Each election on the site, with who ran for local office, who won, and how every proposition and local measure turned
+    out.
   </p>
 
   {
@@ -40,7 +40,7 @@ const years = [...new Set(info.map((i) => i.e.date.slice(0, 4)))];
                   <strong>{i.e.name}</strong>
                   <span class="muted small">
                     {[
-                      i.seats ? `${i.seats} seat${i.seats === 1 ? "" : "s"} we track` : "",
+                      i.seats ? `${i.seats} local race${i.seats === 1 ? "" : "s"}` : "",
                       i.measures ? `${i.measures} ballot measures` : "",
                       i.upcoming ? "Upcoming" : i.won || i.decided ? "Results in" : "Results not added yet",
                     ]
