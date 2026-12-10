@@ -124,9 +124,10 @@
       "governance"
     ],
     "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17807&GUID=8037E9B3-BF72-46A5-A265-C4844D99A289",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-ca-santa-rosa-council-2026-11-17"
+      "src-agenda-ca-santa-rosa-council-2026-11-17",
+      "src-minutes-ca-santa-rosa-council-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-11"
@@ -164,5 +165,176 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-11"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-12-08-item-49",
+    "meeting_id": "ca-sonoma-bos-2026-12-08",
+    "item_number": "49",
+    "official_title": "10:10 A.M. Establish the Arnold Drive Underground Utility District No. 1",
+    "draft_summary": "Consider establishing the Arnold Drive Underground Utility District No. 1.",
+    "topics": [
+      "infrastructure"
+    ],
+    "detail_url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15448&GUID=DC3CDC86-C64C-48F4-8620-EDAA96F99611",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sonoma-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-12-08-item-50",
+    "meeting_id": "ca-sonoma-bos-2026-12-08",
+    "item_number": "50",
+    "official_title": "10:12 A.M. Establish the Geyserville Avenue Underground Utility District No. 1",
+    "draft_summary": "Consider establishing the Geyserville Avenue Underground Utility District No. 1.",
+    "topics": [
+      "infrastructure"
+    ],
+    "detail_url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15449&GUID=D6A7B892-B964-4606-9931-FC11AE5080CF",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sonoma-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-12-08-item-51",
+    "meeting_id": "ca-sonoma-bos-2026-12-08",
+    "item_number": "51",
+    "official_title": "10:14 A.M. Establish the Main Street Underground Utility District No. 1",
+    "draft_summary": "Consider establishing the Main Street Underground Utility District No. 1.",
+    "topics": [
+      "infrastructure"
+    ],
+    "detail_url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15451&GUID=60F42B2E-8B7E-44B6-9EC9-BB6D329FAA87",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sonoma-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-12-08-item-52",
+    "meeting_id": "ca-sonoma-bos-2026-12-08",
+    "item_number": "52",
+    "official_title": "10:16 A.M. Establish the Mirabel Road Underground Utility District No. 1",
+    "draft_summary": "Consider establishing the Mirabel Road Underground Utility District No. 1.",
+    "topics": [
+      "infrastructure"
+    ],
+    "detail_url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15453&GUID=752DC4D9-D632-4B44-874C-6E1C10801262",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sonoma-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-12-08-item-53",
+    "meeting_id": "ca-sonoma-bos-2026-12-08",
+    "item_number": "53",
+    "official_title": "10:18 A.M. Establish the Old Redwood Highway Underground Utility District No. 1",
+    "draft_summary": "Consider establishing the Old Redwood Highway Underground Utility District No. 1.",
+    "topics": [
+      "infrastructure"
+    ],
+    "detail_url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15454&GUID=0B62C375-A71B-490F-99C7-0924F3DF9842",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sonoma-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-12-08-item-54",
+    "meeting_id": "ca-sonoma-bos-2026-12-08",
+    "item_number": "54",
+    "official_title": "10:20 A.M. Establish the Petaluma Hill Road Underground Utility District No. 1",
+    "draft_summary": "Consider establishing the Petaluma Hill Road Underground Utility District No. 1.",
+    "topics": [
+      "infrastructure"
+    ],
+    "detail_url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15456&GUID=AC61D5E5-D097-455F-A5AC-EB4F0D47A9B4",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sonoma-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-sonoma-bos-2026-12-08-item-55",
+    "meeting_id": "ca-sonoma-bos-2026-12-08",
+    "item_number": "55",
+    "official_title": "Introduction of an Ordinance Revising Speed Limits on Certain Sections of County Highways - First Read",
+    "draft_summary": "Introduce an ordinance that would revise speed limits on certain sections of county highways, for its first reading.",
+    "topics": [
+      "transportation",
+      "public-safety"
+    ],
+    "detail_url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15458&GUID=6C264C37-54DF-4F36-86B5-BE1E2CB4A88D",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sonoma-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-12-15-item-18-2",
+    "meeting_id": "ca-santa-rosa-council-2026-12-15",
+    "item_number": "18.2",
+    "official_title": "ADMINISTRATION OF OATH OF OFFICE TO NEWLY ELECTED COUNCIL MEMBERS, PRESENTATION OF CERTIFICATES OF ELECTION, AND SEATING OF THE NEWLY ELECTED COUNCIL MEMBERS",
+    "draft_summary": "Swear in newly elected Santa Rosa City Council members, present their election certificates, and seat them on the council.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17851&GUID=5ADB62C4-8DD2-45C0-BE51-5CCCB43E27E6",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-12-15-item-18-3",
+    "meeting_id": "ca-santa-rosa-council-2026-12-15",
+    "item_number": "18.3",
+    "official_title": "ELECTION OF MAYOR The City Clerk recommends that the Council elect a Mayor in accordance with Section 15 of the Santa Rosa City Charter and Section XII of the City Council Manual of Procedures and Protocols. This item has no impact on current fiscal year budget.",
+    "draft_summary": "Vote to elect a mayor for the Santa Rosa City Council, as recommended by the City Clerk.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17852&GUID=2E3DEF31-15EF-4776-833D-81EA188DBD81",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-12-15-item-18-4",
+    "meeting_id": "ca-santa-rosa-council-2026-12-15",
+    "item_number": "18.4",
+    "official_title": "ELECTION OF VICE MAYOR The City Clerk recommends that the Council elect a Vice Mayor in accordance with Section 15 of the Santa Rosa City Charter and Section XII of the City Council Manual of Procedures and Protocols. This item has no impact on current fiscal year budget.",
+    "draft_summary": "Vote to elect a vice mayor for the Santa Rosa City Council, as recommended by the City Clerk.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17853&GUID=7BBEC067-E461-4C27-8342-C1241276E4E8",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

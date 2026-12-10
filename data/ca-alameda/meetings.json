@@ -75,5 +75,27 @@
     "agenda_source_id": "src-agenda-ca-hayward-council-2026-11-17",
     "fetched": true,
     "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-alameda-council-2026-12-15",
+    "body_id": "ca-alameda-city-council",
+    "date": "2026-12-15",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "City Hall, 2263 Santa Clara Avenue, Council Chambers, 3rd Floor, Alameda CA 94501",
+    "agenda_source_id": "src-agenda-ca-alameda-council-2026-12-15",
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-hayward-council-2026-12-08",
+    "body_id": "ca-hayward-city-council",
+    "date": "2026-12-08",
+    "time": "6:00 PM",
+    "kind": "regular",
+    "location": "City Hall, Council Chambers, 777 B Street, Hayward",
+    "agenda_source_id": "src-agenda-ca-hayward-council-2026-12-08",
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

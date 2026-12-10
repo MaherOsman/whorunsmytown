@@ -70,5 +70,252 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-burlingame-council-2026-12-07-item-a",
+    "meeting_id": "ca-burlingame-council-2026-12-07",
+    "item_number": "a",
+    "official_title": "Adoption of an Urgency Ordinance of the City Council of the City of Burlingame to Repeal and Replace Burlingame Municipal Code Section 25.48.030 Related to Accessory Dwelling Units; CEQA Determination: Exempt Pursuant to Public Resources Code Section 21080.17",
+    "draft_summary": "Vote on adopting an urgency ordinance to repeal and replace the city's rules on accessory dwelling units in Municipal Code Section 25.48.030.",
+    "topics": [
+      "housing",
+      "governance"
+    ],
+    "detail_url": "https://burlingameca.legistar.com/LegislationDetail.aspx?ID=11638&GUID=4EEF7302-AF49-4B21-99D0-FA97E173CC32",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-burlingame-council-2026-12-07"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-6",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "6",
+    "official_title": "Adopt a resolution: A) Authorizing and directing the President of the Board of Supervisors to execute an agreement with Axon Enterprise, Inc. to provide integration hardware, software, and professional services to establish a Real-Time Information Center (RTIC) and Drone as First Responder (DFR) program, in addition to renewal of Sheriff’s Office body-worn cameras, in-car cameras, Taser 10, interview rooms, and a digital evidence management system for a seven-year term from December 15, 2026, through December 14, 2033, for a total not to exceed $44,420,100.10, and granting a waiver of the comp",
+    "draft_summary": "Vote on a seven-year Axon contract, up to $44,420,100.10, for a Real-Time Information Center, drone first responders, and Sheriff's body and in-car cameras.",
+    "topics": [
+      "public-safety",
+      "budget"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95427&GUID=2F16C9C6-A45F-4E35-8359-1963DD538CAA",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-7",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "7",
+    "official_title": "Public hearing to consider adoption of an ordinance to extend an Interim Urgency Ordinance of the County of San Mateo making findings and extending a temporary moratorium on the siting, construction, conversion, and/or operation of new or expanded data centers within the unincorporated area of San Mateo County, to the full extent authorized under State and Federal law: A) Open public hearing B) Close public hearing C) Adopt an ordinance to extend the Interim Urgency Ordinance of the County of San Mateo making findings and extending a temporary moratorium on the siting, construction, conversion",
+    "draft_summary": "Public hearing on extending the temporary ban on new or expanded data centers in unincorporated San Mateo County, then vote on an ordinance to extend it.",
+    "topics": [
+      "governance",
+      "environment"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95528&GUID=D8457FFC-9284-4BDB-A8E0-CEB67B8A5004",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-8",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "8",
+    "official_title": "Adopt a resolution approving the San Mateo County Exposition and Fair Association 2027 budget presented by the San Mateo County Event Center.",
+    "draft_summary": "Vote on approving the 2027 budget for the San Mateo County Exposition and Fair Association, as presented by the County Event Center.",
+    "topics": [
+      "budget",
+      "parks-and-recreation"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95183&GUID=517D660B-ED9F-45E4-89B8-71F9719D6231",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-9",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "9",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $15,000, to NAMI San Mateo County, for Deepening Mental Health Education and Resource Access for Elementary, Middle, and High School Youth in District 2, and authorizing the County Executive, or designee, to execute the grant agreement.",
+    "draft_summary": "Vote on a one-time grant of up to $15,000 in Measure K funds to NAMI San Mateo County for youth mental health education in District 2.",
+    "topics": [
+      "public-health",
+      "schools"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95425&GUID=20CDDAAF-2F1D-473D-B2B6-A08FA4A6B20D",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-10",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "10",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $15,000, to Casa Circulo Cultural for free arts, cultural, educational, wellness, and recreational activities for youth and families in the North Central area of the City of San Mateo, and authorizing the County Executive, or designee, to execute the grant agreement.",
+    "draft_summary": "Vote on a one-time grant of up to $15,000 in Measure K funds to Casa Circulo Cultural for free arts and family activities in North Central San Mateo.",
+    "topics": [
+      "parks-and-recreation"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95460&GUID=4F269CE1-75B5-491D-9F82-7066F6992404",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-11",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "11",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $35,000, to Housing Choices for emergency rental assistance and housing stabilization for individuals with intellectual and developmental disabilities and their families, and authorize the County Executive, or designee, to execute the grant agreement.",
+    "draft_summary": "Vote on up to $35,000 in one-time Measure K funds for Housing Choices to provide emergency rent help for people with developmental disabilities.",
+    "topics": [
+      "housing",
+      "public-health"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95448&GUID=3D18AD84-B343-4ECE-8EB5-AF25784E1D38",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-12",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "12",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $15,000, to the Peninsula Health Care District for its youth access and care navigation initiative, and authorizing the County Executive, or designee, to execute the grant agreement. [pending signed agreement]",
+    "draft_summary": "Vote on up to $15,000 in one-time Measure K funds for the Peninsula Health Care District's youth access and care navigation initiative.",
+    "topics": [
+      "public-health"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95449&GUID=28836775-DE84-4332-AE7B-EDF5B2D58713",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-13",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "13",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $15,000, to Youth Leadership Institute for Vibrant Opportunities for Involvement, Community, and Empowerment: Expanding civic engagement opportunities for youth in District 2, and authorizing the County Executive, or designee, to execute the grant agreement.",
+    "draft_summary": "Vote on up to $15,000 in one-time Measure K funds for Youth Leadership Institute to expand youth civic engagement in District 2.",
+    "topics": [
+      "governance",
+      "schools"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95450&GUID=7FE8ECBA-93FF-48E2-83DA-1799D2DAF84D",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-14",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "14",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $45,000, to Faith in Action Bay Area for its “San Mateo County Mutual Aid Fund for Impacted Families,” and authorizing the County Executive, or designee, to execute the grant agreement.",
+    "draft_summary": "Vote on up to $45,000 in one-time Measure K funds for Faith in Action Bay Area's San Mateo County Mutual Aid Fund for Impacted Families.",
+    "topics": [
+      "public-health"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95468&GUID=DD17D632-52B8-4940-85BD-20004DC80E77",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-15",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "15",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $24,500, to Community Overcoming Relationship Abuse (CORA), for its Pathways to Safety: Safe & Supported on the Coast, and authorize the County Executive, or designee, to execute the grant agreement.",
+    "draft_summary": "Vote on up to $24,500 in one-time Measure K funds for Community Overcoming Relationship Abuse (CORA)'s Pathways to Safety program on the Coast.",
+    "topics": [
+      "public-safety"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95416&GUID=C267680F-9368-46DC-A71A-AEA34B486AF2",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-16",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "16",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $10,000, to Filoli for field trips and community family memberships for underserved local youth, and authorizing the County Executive or designee, to execute the grant agreement.",
+    "draft_summary": "Vote on a one-time grant of up to $10,000 in Measure K funds to Filoli for field trips and family memberships for underserved local youth.",
+    "topics": [
+      "schools",
+      "parks-and-recreation"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95418&GUID=935E85E1-D3E2-4743-B1AA-92F36D607331",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-17",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "17",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $50,000, to Catholic Charities CYO of the Archdiocese of San Francisco for adult day services in the City of San Carlos, and authorize the County Executive, or designee, to execute the grant agreement.",
+    "draft_summary": "Vote on a one-time grant of up to $50,000 in Measure K funds to Catholic Charities CYO for adult day services in San Carlos.",
+    "topics": [
+      "public-health"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95430&GUID=9C7DA4FF-6365-452E-A6E4-634758C30A45",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08-item-18",
+    "meeting_id": "ca-san-mateo-bos-2026-12-08",
+    "item_number": "18",
+    "official_title": "Measure K: Adopt a resolution authorizing a one-time grant of district-discretionary Measure K funds, not to exceed $100,000, to the Ariana Mae Hatami Foundation for the purpose of establishing scholarship funds to benefit survivors of domestic violence and human trafficking, and authorizing the County Executive, or designee, to execute the grant agreement.",
+    "draft_summary": "Vote on a grant of up to $100,000 in Measure K funds to the Ariana Mae Hatami Foundation for scholarships for survivors of domestic violence and trafficking.",
+    "topics": [
+      "budget",
+      "other"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95385&GUID=71F1D035-511E-4130-926F-0308AAC7862F",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

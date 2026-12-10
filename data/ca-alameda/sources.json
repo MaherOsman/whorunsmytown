@@ -1118,5 +1118,21 @@
     "publisher": "City of Hayward",
     "url": "https://hayward.legistar.com/MeetingDetail.aspx?LEGID=4636&GID=606&G=8BD172FB-745A-490A-8888-40A9A73ADBF6",
     "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-alameda-council-2026-12-15",
+    "kind": "agenda",
+    "title": "Alameda City Council meeting, December 15, 2026",
+    "publisher": "City of Alameda",
+    "url": "https://alameda.legistar.com/MeetingDetail.aspx?LEGID=6400&GID=305&G=A0EEFE15-EEAF-45E1-AF17-DD3757E89FDA",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-agenda-ca-hayward-council-2026-12-08",
+    "kind": "agenda",
+    "title": "Hayward City Council meeting, December 8, 2026",
+    "publisher": "City of Hayward",
+    "url": "https://hayward.legistar.com/MeetingDetail.aspx?LEGID=4655&GID=606&G=8BD172FB-745A-490A-8888-40A9A73ADBF6",
+    "retrieved": "2026-12-04"
   }
 ]

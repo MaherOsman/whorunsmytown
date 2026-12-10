@@ -502,5 +502,21 @@
     "publisher": "City of Burlingame",
     "url": "https://burlingameca.legistar.com/MeetingDetail.aspx?LEGID=2539&GID=451&G=5D73FA28-DE43-495F-B7C9-D5A72AD13DDD",
     "retrieved": "2026-11-15"
+  },
+  {
+    "id": "src-agenda-ca-burlingame-council-2026-12-07",
+    "kind": "agenda",
+    "title": "Burlingame City Council meeting, December 7, 2026",
+    "publisher": "City of Burlingame",
+    "url": "https://burlingameca.legistar.com/MeetingDetail.aspx?LEGID=2540&GID=451&G=5D73FA28-DE43-495F-B7C9-D5A72AD13DDD",
+    "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-agenda-ca-san-mateo-bos-2026-12-08",
+    "kind": "agenda",
+    "title": "San Mateo County Board of Supervisors meeting, December 8, 2026",
+    "publisher": "County of San Mateo",
+    "url": "https://sanmateocounty.legistar.com/MeetingDetail.aspx?LEGID=1719&GID=659&G=1088EC25-A43A-408F-A57C-73C0A70269AB",
+    "retrieved": "2026-12-04"
   }
 ]
