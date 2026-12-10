@@ -16,7 +16,7 @@ const info = list.map((e) => {
 const years = [...new Set(info.map((i) => i.e.date.slice(0, 4)))];
 ---
 
-<Base title="Elections" description="Every election on record: who ran, who won, and how each ballot measure turned out.">
+<Base title="Elections" description="Past and upcoming local elections: who ran, who won, and how each ballot measure turned out.">
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href="/">Home</a> / Elections
   </nav>
@@ -42,7 +42,7 @@ const years = [...new Set(info.map((i) => i.e.date.slice(0, 4)))];
                     {[
                       i.seats ? `${i.seats} seat${i.seats === 1 ? "" : "s"} we track` : "",
                       i.measures ? `${i.measures} ballot measures` : "",
-                      i.upcoming ? "Upcoming" : i.won || i.decided ? "Results recorded" : "Results not yet recorded",
+                      i.upcoming ? "Upcoming" : i.won || i.decided ? "Results in" : "Results not added yet",
                     ]
                       .filter(Boolean)
                       .join(" · ")}

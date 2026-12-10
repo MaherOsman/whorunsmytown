@@ -154,10 +154,8 @@
 }
 .here-band .up {
   margin: 0 0 2px;
-  font-size: 0.8rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.9rem;
+  font-weight: 700;
   opacity: 0.9;
 }
 .here-band h2 {
@@ -221,10 +219,8 @@
   min-width: 0;
 }
 .rep-role {
-  font-size: 0.82rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 0.9rem;
+  font-weight: 700;
   color: var(--muted);
 }
 .rep-name {
@@ -297,8 +293,6 @@
 .elec-when .up {
   font-size: 0.78rem;
   font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   background: var(--signal);
   color: var(--on-signal);
   padding: 3px 8px 1px;
@@ -572,8 +566,6 @@
 .help-level {
   font-size: 0.75rem;
   font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   padding: 3px 8px 1px;
   border-radius: 3px;
 }
@@ -782,11 +774,8 @@
 }
 .council-h {
   margin: 0 0 8px;
-  font-size: 0.82rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 700;
 }
 .council-list {
   list-style: none;
@@ -834,16 +823,8 @@
   color: var(--muted);
 }
 .council-soon {
-  display: flex;
-  gap: 10px;
-  align-items: baseline;
   margin: 10px 0 0;
-  padding: 10px 12px 8px;
-  border: 1px dashed var(--line-strong);
-  border-radius: var(--radius-sm);
-}
-.council-soon .chip {
-  flex: none;
+  color: var(--muted);
 }
 
 /* Coming up: the next meeting of each body. One full-width card per meeting: when and where on the
@@ -858,7 +839,6 @@
   gap: 8px 24px;
   padding: 12px 16px;
   border: 1px solid var(--line);
-  border-left: 5px solid var(--county);
   border-radius: var(--radius);
 }
 @media (min-width: 760px) {
@@ -875,10 +855,8 @@
   gap: 2px;
 }
 .meeting-when .up {
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 0.88rem;
+  font-weight: 700;
   color: var(--muted);
 }
 .meeting-when strong {

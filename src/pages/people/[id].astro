@@ -157,7 +157,7 @@ const kindLabel = { pushing: "Pushing for", deciding: "Up for a vote", voted: "V
     (supports.length > 0 || groups.length > 0 || actions.length > 0) && (
       <section id="supports">
         <h2>What they support</h2>
-        <p class="muted small">From their own campaign materials, public statements and official record.</p>
+        <p class="muted small">From their campaign materials, public statements and official actions.</p>
         {
           supports.length > 0 && (
             <ul class="topic-list">
@@ -357,6 +357,13 @@ const kindLabel = { pushing: "Pushing for", deciding: "Up for a vote", voted: "V
     --pw: clamp(240px, 30vw, 340px);
     border-radius: var(--radius);
   }
+  /* No photo yet: a small initials block, so the name and facts sit near the top of the page. */
+  .person :global(.hero-portrait:not(.has-photo)) {
+    --pw: 120px;
+  }
+  .person:has(.hero-portrait:not(.has-photo)) {
+    align-items: center;
+  }
   .person h1 {
     font-size: clamp(2.4rem, 5vw, 4rem);
   }
@@ -366,10 +373,16 @@ const kindLabel = { pushing: "Pushing for", deciding: "Up for a vote", voted: "V
       align-items: stretch;
       gap: 18px;
     }
-    .person :global(.hero-portrait) {
+    .person :global(.hero-portrait.has-photo) {
       width: 100%;
       max-width: 420px;
-      font-size: 5rem;
+    }
+    .person:has(.hero-portrait:not(.has-photo)) {
+      flex-direction: row;
+      align-items: center;
+    }
+    .person :global(.hero-portrait:not(.has-photo)) {
+      --pw: 84px;
     }
   }
   :global(.avatar.xl) {

@@ -1,5 +1,5 @@
 ---
-// "Have a concern in this area?" A short guided flow: pick what it's about, pick what fits best, and
+// "Report a problem or ask for help": a short guided flow: pick what it's about, pick what fits best, and
 // see who is most likely to hear it and act, in the order to try them, with a message ready to send.
 // Every place has at least its city hall or county office here, with a phone or a mailing address.
 // Used under the home page lookup and on place pages. Styles live in styles/here.css and the behavior
@@ -45,8 +45,8 @@ const tel = (p: string) => (p === "311" ? "tel:311" : `tel:${p.replace(/[^\d+]/g
 
 <section class="concerns" data-concerns data-place-name={place.name} aria-labelledby={`${uid}-h`}>
   <header class="concerns-head">
-    <h2 id={`${uid}-h`}>Have a concern in this area?</h2>
-    <p class="concerns-sub">Let us help direct you to the person who could best help.</p>
+    <h2 id={`${uid}-h`}>Report a problem or ask for help</h2>
+    <p class="concerns-sub">Pick a topic to see which office handles it and who to contact first.</p>
   </header>
 
   <div class="cstep" data-cstep="1">

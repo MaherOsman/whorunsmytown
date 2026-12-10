@@ -41,7 +41,7 @@ const how =
           : `Elected to the ${bodyName}`;
 const words = ["", "one", "two", "three", "four", "five", "six"];
 const length = seat.term_years ? `(${words[seat.term_years] ?? seat.term_years}-year term)` : "";
-const noEnd = seat.selection === "appointed" ? "No fixed term" : "Not yet recorded";
+const noEnd = seat.selection === "appointed" ? "No fixed term" : null;
 const party = seat.partisan ? (term.party ?? "Not recorded") : "Nonpartisan office";
 
 const { year: asgYear, list: asg } = assignmentsOf(person);
@@ -100,12 +100,16 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
       <dt>{term.start_date_estimated ? "Serving as of" : "Current term began"}</dt>
       <dd>{formatStart(term)}</dd>
     </div>
-    <div>
-      <dt>Current term ends</dt>
-      <dd>
-        {end?.date ? formatDate(end.date) : end?.month ? <>{end.month} <span class="muted">{length}</span></> : noEnd}
-      </dd>
-    </div>
+    {
+      (end?.date || end?.month || noEnd) && (
+        <div>
+          <dt>Current term ends</dt>
+          <dd>
+            {end?.date ? formatDate(end.date) : end?.month ? <>{end.month} <span class="muted">{length}</span></> : noEnd}
+          </dd>
+        </div>
+      )
+    }
     {
       next && (
         <div>
@@ -126,7 +130,7 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
       )
     }
     {
-      seat.selection === "elected" && (
+      seat.selection === "elected" && seat.partisan && (
         <div>
           <dt>Party</dt>
           <dd>{party}</dd>
@@ -178,7 +182,7 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
     {
       sourceList.length > 0 && (
         <span class="muted">
-          Term sources:{" "}
+          Sources:{" "}
           {sourceList.map((s, i) => (
             <>
               {i > 0 && ", "}
@@ -201,9 +205,6 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
     border: 1px solid var(--line);
     border-radius: var(--radius);
     scroll-margin-top: 80px;
-  }
-  .presiding {
-    border: 2px solid var(--accent);
   }
   .head {
     display: flex;
@@ -285,13 +286,10 @@ const sourceList = term.source_ids.map((id) => getSource(id)).filter(Boolean);
     margin: 2px 0 0;
     font-size: 0.95rem;
   }
+  /* The chip already flags the change; this line gives the detail in plain text. */
   .status-line {
     margin: 0;
-    padding: 10px 12px;
-    border-radius: var(--radius-sm);
-    background: var(--notice);
-    color: var(--notice-text);
-    font-size: 0.9rem;
+    font-size: 0.95rem;
   }
   .affil h4 {
     margin: 0 0 6px;

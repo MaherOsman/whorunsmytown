@@ -98,7 +98,7 @@ const showElection = Boolean(election);
       <div class="menu-body">
         <ul class="menu-main">
           <li><a href="/"><strong>Find your officials</strong><span>Enter your ZIP code or city</span></a></li>
-          <li><a href="/map/"><strong>Map</strong><span>Explore every county and city</span></a></li>
+          <li><a href="/map/"><strong>Map</strong><span>Every county and city on the site</span></a></li>
           {election && <li><a href={`/elections/${election.id}/`}><strong>The {formatMonthDay(election.date)} election</strong><span>Races and what's on the ballot</span></a></li>}
           <li><a href="/elections/"><strong>Past elections</strong><span>Results from earlier elections</span></a></li>
         </ul>

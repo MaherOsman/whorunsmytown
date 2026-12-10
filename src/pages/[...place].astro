@@ -96,8 +96,9 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
       <section>
         <h2>Who runs {place.name}</h2>
         <p class="muted">
-          {mainGov.body.name}. {mainGov.body.description} Members are elected separately and answer to voters, not to
-          each other.
+          The {mainGov.body.name} {mainGov.body.description.charAt(0).toLowerCase() + mainGov.body.description.slice(1)}{" "}
+          Each member is elected by voters{mainGov.members.every((m) => !m.seat.partisan) ? " in a nonpartisan race" : ""}, and no
+          member reports to another.
         </p>
         {mainGov.body.partial && (
           <p class="empty small">
