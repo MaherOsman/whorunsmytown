@@ -109,3 +109,14 @@ jobs:
           else
             gh pr create --base main --head "$BRANCH" --title "Data updates (automatic)" --body-file fetch/report.md
           fi
+
+      # Runs last, after the pull request is updated, so one broken source no longer holds back
+      # everything else. The run still shows as failed (and emails you) until the source is fixed or paused.
+      - name: Flag sources that keep failing
+        if: always()
+        run: |
+          if [ -s fetch/stuck.txt ]; then
+            echo "::error::Sources that failed 3 or more runs in a row (fix or pause them in fetch/watchlist.json):"
+            cat fetch/stuck.txt
+            exit 1
+          fi

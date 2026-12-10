@@ -5,13 +5,13 @@
     "seat_id": "ca-sacramento-county-supervisor-seat-d1",
     "start_date": "2026-01-13",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2027-01-04",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-sac-elected-index-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "term-ca-sacramento-county-supervisor-seat-d2-2026-patrick-kennedy",
@@ -152,5 +152,20 @@
       "src-sac-elected-index-2026"
     ],
     "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-sacramento-county-supervisor-seat-d1-2027-flojaune-cofer",
+    "person_id": "flojaune-cofer",
+    "seat_id": "ca-sacramento-county-supervisor-seat-d1",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-sac-results-nov-2026",
+      "src-abridged-cofer-wins-2026"
+    ],
+    "last_verified": "2026-12-06"
   }
 ]

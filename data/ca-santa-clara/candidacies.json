@@ -341,149 +341,175 @@
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-santa-clara-mayor",
     "person_id": "karen-hardy",
-    "result": "pending",
-    "votes": 5210,
-    "vote_percent": 23.05,
+    "result": "won",
+    "votes": 7536,
+    "vote_percent": 22.84,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-santaclaranews-hardy-wins-2026",
+      "src-chronicle-hardy-mayor-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-kathy-watanabe",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-santa-clara-mayor",
     "person_id": "kathy-watanabe",
-    "result": "pending",
-    "votes": 4744,
-    "vote_percent": 20.99,
+    "result": "lost",
+    "votes": 6933,
+    "vote_percent": 21.02,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-santaclaranews-hardy-wins-2026",
+      "src-chronicle-hardy-mayor-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-david-kertes",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-santa-clara-mayor",
     "person_id": "david-kertes",
-    "result": "pending",
-    "votes": 4407,
-    "vote_percent": 19.5,
+    "result": "lost",
+    "votes": 6442,
+    "vote_percent": 19.53,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-santaclaranews-hardy-wins-2026",
+      "src-chronicle-hardy-mayor-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-kevin-park",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-santa-clara-mayor",
     "person_id": "kevin-park",
-    "result": "pending",
-    "votes": 4060,
-    "vote_percent": 17.96,
+    "result": "lost",
+    "votes": 6199,
+    "vote_percent": 18.79,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-santaclaranews-hardy-wins-2026",
+      "src-chronicle-hardy-mayor-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-armando-ferraris",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-santa-clara-mayor",
     "person_id": "armando-ferraris",
-    "result": "pending",
-    "votes": 2541,
-    "vote_percent": 11.24,
+    "result": "lost",
+    "votes": 3573,
+    "vote_percent": 10.83,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-santaclaranews-hardy-wins-2026",
+      "src-chronicle-hardy-mayor-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-mike-wiltberger",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-santa-clara-mayor",
     "person_id": "mike-wiltberger",
-    "result": "pending",
-    "votes": 1452,
-    "vote_percent": 7.28,
+    "result": "lost",
+    "votes": 2305,
+    "vote_percent": 6.99,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-santaclaranews-hardy-wins-2026",
+      "src-chronicle-hardy-mayor-2026",
       "src-ddhq-scc-nov-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-milpitas-mayor-carmen-montano",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-milpitas-mayor",
     "person_id": "carmen-montano",
-    "result": "pending",
-    "votes": 5529,
-    "vote_percent": 41.17,
+    "result": "won",
+    "votes": 8212,
+    "vote_percent": 42.24,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-milpitasbeat-nov15-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-milpitas-mayor-hon-lien",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-milpitas-mayor",
     "person_id": "hon-lien",
-    "result": "pending",
-    "votes": 5471,
-    "vote_percent": 40.73,
+    "result": "lost",
+    "votes": 7805,
+    "vote_percent": 40.15,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-milpitasbeat-nov15-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-milpitas-mayor-santosh-sahoo",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-milpitas-mayor",
     "person_id": "santosh-sahoo",
-    "result": "pending",
-    "votes": 1306,
-    "vote_percent": 9.72,
+    "result": "lost",
+    "votes": 1885,
+    "vote_percent": 9.7,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-milpitasbeat-nov15-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-milpitas-mayor-voltaire-montemayor",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-milpitas-mayor",
     "person_id": "voltaire-montemayor",
-    "result": "pending",
-    "votes": 1125,
-    "vote_percent": 8.38,
+    "result": "lost",
+    "votes": 1538,
+    "vote_percent": 7.91,
     "source_ids": [
+      "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
+      "src-milpitasbeat-nov15-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-morgan-hill-mayor-mark-turner",

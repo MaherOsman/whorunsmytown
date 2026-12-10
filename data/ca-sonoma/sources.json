@@ -253,7 +253,7 @@
     "title": "2026 Sonoma County election results",
     "publisher": "KQED",
     "url": "https://www.kqed.org/elections/results/sonoma",
-    "retrieved": "2026-11-07"
+    "retrieved": "2026-12-06"
   },
   {
     "id": "src-nbc-sonoma-nov-2026-results",
@@ -382,5 +382,13 @@
     "publisher": "City of Santa Rosa",
     "url": "https://santa-rosa.legistar.com/MeetingDetail.aspx?LEGID=5423&GID=217&G=B50F27F7-D674-4B6A-B219-1F40792100B6",
     "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-pressdemocrat-bagby-wins-2026",
+    "kind": "news",
+    "title": "Election results: Melanie Bagby wins Sonoma County's 4th District supervisor race",
+    "publisher": "The Press Democrat",
+    "url": "https://www.pressdemocrat.com/2026/11/17/election-results-melanie-bagby-wins-sonoma-countys-4th-district-supervisor-race/",
+    "retrieved": "2026-12-06"
   }
 ]

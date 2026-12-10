@@ -334,5 +334,21 @@
     "publisher": "The Valley Citizen",
     "url": "https://thevalleycitizen.com/?p=2845",
     "retrieved": "2026-11-09"
+  },
+  {
+    "id": "src-westside-newman-dec-2026",
+    "kind": "news",
+    "title": "Lead voter-getters hold firm lead in Westside election races in recent vote count",
+    "publisher": "Westside Connect",
+    "url": "https://www.westsideconnect.com/news/government/lead-voter-getters-hold-firm-lead-in-westside-election-races-in-recent-vote-count/",
+    "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-localturlock-official-nov25-2026",
+    "kind": "news",
+    "title": "Ryan Taylor Wins Turlock District 3 by Eight Votes",
+    "publisher": "LocalTurlock",
+    "url": "https://www.localturlock.com/ryan-taylor-turlock-district-3-eight-votes-2026/",
+    "retrieved": "2026-12-06"
   }
 ]

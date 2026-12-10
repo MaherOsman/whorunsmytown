@@ -144,40 +144,6 @@
     "last_verified": "2026-11-13"
   },
   {
-    "id": "ca-merced-council-2026-11-16-item-k-1",
-    "meeting_id": "ca-merced-council-2026-11-16",
-    "item_number": "K.1",
-    "official_title": "SUBJECT: Request to Add Item to Future Agenda REPORT IN BRIEF Provides members of the City Council to request that an item be placed on a future City Council agenda for initial consideration by the City Council.",
-    "draft_summary": "Council members can ask that an item be placed on a future council agenda for first consideration.",
-    "topics": [
-      "governance"
-    ],
-    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12423&GUID=8176FD93-6B6D-41EE-99D9-EF51C2F67995",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-merced-council-2026-11-16"
-    ],
-    "fetched": true,
-    "last_verified": "2026-11-13"
-  },
-  {
-    "id": "ca-merced-council-2026-11-16-item-k-2",
-    "meeting_id": "ca-merced-council-2026-11-16",
-    "item_number": "K.2",
-    "official_title": "SUBJECT: City Council Comments REPORT IN BRIEF Provides an opportunity for the Mayor and/or Council Member(s) to make a brief announcement on any activity(ies) she/he has attended on behalf of the City and to make a brief announcement on future community events and/or activities. The Brown Act does not allow discussion or action by the legislative body under this section.",
-    "draft_summary": "Mayor and council members share brief updates on their recent activities and upcoming community events; the state open meetings law bars discussion or action.",
-    "topics": [
-      "governance"
-    ],
-    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12424&GUID=9BD3FBE3-863B-4CE0-BAD2-AB275FE73D84",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-merced-council-2026-11-16"
-    ],
-    "fetched": true,
-    "last_verified": "2026-11-13"
-  },
-  {
     "id": "ca-merced-council-2026-12-07-item-l-1",
     "meeting_id": "ca-merced-council-2026-12-07",
     "item_number": "L.1",
@@ -278,40 +244,6 @@
       "budget"
     ],
     "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12513&GUID=627BBC38-8EE6-4F48-911A-772E790F122D",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-merced-council-2026-12-07"
-    ],
-    "fetched": true,
-    "last_verified": "2026-12-04"
-  },
-  {
-    "id": "ca-merced-council-2026-12-07-item-m-1",
-    "meeting_id": "ca-merced-council-2026-12-07",
-    "item_number": "M.1",
-    "official_title": "SUBJECT: Request to Add Item to Future Agenda REPORT IN BRIEF Provides members of the City Council to request that an item be placed on a future City Council agenda for initial consideration by the City Council.",
-    "draft_summary": "Council members may request that an item be placed on a future council agenda for the council's first consideration.",
-    "topics": [
-      "governance"
-    ],
-    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12471&GUID=795F3BB8-9FDA-4F6B-91C5-7637AC657203",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-merced-council-2026-12-07"
-    ],
-    "fetched": true,
-    "last_verified": "2026-12-04"
-  },
-  {
-    "id": "ca-merced-council-2026-12-07-item-m-2",
-    "meeting_id": "ca-merced-council-2026-12-07",
-    "item_number": "M.2",
-    "official_title": "SUBJECT: City Council Comments REPORT IN BRIEF Provides an opportunity for the Mayor and/or Council Member(s) to make a brief announcement on any activity(ies) she/he has attended on behalf of the City and to make a brief announcement on future community events and/or activities. The Brown Act does not allow discussion or action by the legislative body under this section.",
-    "draft_summary": "Mayor and council members give brief updates on recent city events they attended and announce upcoming community events; no discussion or action is allowed.",
-    "topics": [
-      "governance"
-    ],
-    "detail_url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12472&GUID=AF90BDF7-F31D-424F-AC72-EFD2B0D35DAF",
     "result": "upcoming",
     "source_ids": [
       "src-agenda-ca-merced-council-2026-12-07"

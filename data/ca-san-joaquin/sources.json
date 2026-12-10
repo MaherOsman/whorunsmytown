@@ -61,7 +61,7 @@
     "title": "Election Results",
     "publisher": "City of Manteca",
     "url": "https://www.manteca.gov/333/Election-Results",
-    "retrieved": "2026-11-09"
+    "retrieved": "2026-12-06"
   },
   {
     "id": "src-bio4-ballotready-fugazi",
@@ -326,5 +326,13 @@
     "publisher": "City of Lodi",
     "url": "https://lodica.legistar.com/MeetingDetail.aspx?LEGID=1095&GID=960&G=7B9C67FB-D42A-492B-A7D6-8A36F67E4904",
     "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-stocktonia-sj-final-count-2026",
+    "kind": "news",
+    "title": "San Joaquin County reports no unprocessed ballots as Stockton election results hold",
+    "publisher": "Stocktonia",
+    "url": "https://stocktonia.org/news/politics/2026/11/17/san-joaquin-county-reports-no-unprocessed-ballots-as-stockton-election-results-hold/",
+    "retrieved": "2026-12-06"
   }
 ]

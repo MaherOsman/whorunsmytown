@@ -390,5 +390,21 @@
     "publisher": "KION",
     "url": "https://kioncentralcoast.com/?p=1091425",
     "retrieved": "2026-11-07"
+  },
+  {
+    "id": "src-benitolink-d5-final-2026",
+    "kind": "news",
+    "title": "Former supervisor Velazquez edged out by challenger, fails in bid to regain seat",
+    "publisher": "BenitoLink",
+    "url": "https://benitolink.com/former-supervisor-velazquez-edged-out-by-challenger-fails-in-bid-to-regain-seat/",
+    "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-sanbenito-certified-nov-2026",
+    "kind": "news",
+    "title": "San Benito County Registrar certifies Nov. 3 election results",
+    "publisher": "SanBenito.com",
+    "url": "https://sanbenito.com/san-benito-county-registrar-certifies-nov-3-election-results/",
+    "retrieved": "2026-12-06"
   }
 ]

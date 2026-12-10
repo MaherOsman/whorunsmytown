@@ -268,23 +268,6 @@
     "last_verified": "2026-11-11"
   },
   {
-    "id": "ca-san-jose-council-2026-11-16-item-1",
-    "meeting_id": "ca-san-jose-council-2026-11-16",
-    "official_title": "Language Access Instructions / Instrucciones de interpretación / Hướng dẫn diễn giải",
-    "draft_summary": "Council will consider an item titled Language Access Instructions; the staff report details are not yet available.",
-    "topics": [
-      "governance",
-      "other"
-    ],
-    "detail_url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=15915&GUID=615F2E10-BDB6-4332-9319-F40D57363982",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-san-jose-council-2026-11-16"
-    ],
-    "fetched": true,
-    "last_verified": "2026-11-15"
-  },
-  {
     "id": "ca-san-jose-council-2026-11-16-item-2",
     "meeting_id": "ca-san-jose-council-2026-11-16",
     "official_title": "Improving Affordability for San José Residents Study Session",
@@ -297,23 +280,6 @@
     "result": "upcoming",
     "source_ids": [
       "src-agenda-ca-san-jose-council-2026-11-16"
-    ],
-    "fetched": true,
-    "last_verified": "2026-11-15"
-  },
-  {
-    "id": "ca-san-jose-council-2026-11-17-item-1",
-    "meeting_id": "ca-san-jose-council-2026-11-17",
-    "official_title": "Language Access Instructions / Instrucciones de interpretación / Hướng dẫn diễn giải",
-    "draft_summary": "Item on language access instructions, titled in English, Spanish and Vietnamese; the staff report text is missing, so what the council will do is unclear.",
-    "topics": [
-      "governance",
-      "other"
-    ],
-    "detail_url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=15915&GUID=615F2E10-BDB6-4332-9319-F40D57363982",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-san-jose-council-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-15"
@@ -447,40 +413,6 @@
     "last_verified": "2026-11-15"
   },
   {
-    "id": "ca-sunnyvale-council-2026-11-17-item-4",
-    "meeting_id": "ca-sunnyvale-council-2026-11-17",
-    "official_title": "Tentative Council Meeting Agenda Calendar",
-    "draft_summary": "Consider RV permit parking on Caribbean Drive, direct a study of a safe parking pilot at 241 Commercial Street, and approve $122,000 in budget changes.",
-    "topics": [
-      "budget",
-      "housing"
-    ],
-    "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17010&GUID=C407A6C1-4B3D-4F29-90DB-2376EA3AA60B",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-sunnyvale-council-2026-11-17"
-    ],
-    "fetched": true,
-    "last_verified": "2026-11-15"
-  },
-  {
-    "id": "ca-sunnyvale-council-2026-11-17-item-5",
-    "meeting_id": "ca-sunnyvale-council-2026-11-17",
-    "official_title": "Board/Commission Meeting Minutes",
-    "draft_summary": "Vote on changes to City Attorney Rebecca Moon's salary and benefits and increase the salary range for the city attorney job.",
-    "topics": [
-      "governance",
-      "budget"
-    ],
-    "detail_url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17020&GUID=C9DA1AF8-30F9-47B7-8044-FF268B10CE2C",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-sunnyvale-council-2026-11-17"
-    ],
-    "fetched": true,
-    "last_verified": "2026-11-15"
-  },
-  {
     "id": "ca-sunnyvale-council-2026-11-17-item-6",
     "meeting_id": "ca-sunnyvale-council-2026-11-17",
     "official_title": "Climate Action Playbook FY 2025/26 Update (Information Only)",
@@ -511,23 +443,6 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-15"
-  },
-  {
-    "id": "ca-san-jose-council-2026-12-08-item-1",
-    "meeting_id": "ca-san-jose-council-2026-12-08",
-    "official_title": "Language Access Instructions / Instrucciones de interpretación / Hướng dẫn diễn giải",
-    "draft_summary": "Council will consider language access instructions, with the title also given in Spanish and Vietnamese. The staff report text was unavailable.",
-    "topics": [
-      "governance",
-      "other"
-    ],
-    "detail_url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=15915&GUID=615F2E10-BDB6-4332-9319-F40D57363982",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-san-jose-council-2026-12-08"
-    ],
-    "fetched": true,
-    "last_verified": "2026-12-04"
   },
   {
     "id": "ca-san-jose-council-2026-12-08-item-10-2",

@@ -102,13 +102,13 @@
     "seat_id": "ca-manteca-mayor",
     "start_date": "2022-12-06",
     "start_date_estimated": true,
-    "end_date": null,
+    "end_date": "2026-12-15",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-sjcog-officials"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "term-ca-mountain-house-council-seat-andy-su-2024-andy-su",
@@ -151,5 +151,20 @@
       "src-sjcog-officials"
     ],
     "last_verified": "2026-11-07"
+  },
+  {
+    "id": "term-ca-manteca-mayor-2026-jacob-naven",
+    "person_id": "jacob-naven",
+    "seat_id": "ca-manteca-mayor",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-manteca-results-2026",
+      "src-stocktonia-sj-final-count-2026"
+    ],
+    "last_verified": "2026-12-06"
   }
 ]

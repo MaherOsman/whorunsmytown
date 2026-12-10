@@ -56,26 +56,24 @@
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-vacaville-mayor",
     "person_id": "roy-stockton",
-    "result": "pending",
-    "votes": 12751,
-    "vote_percent": 50.3,
+    "result": "lost",
     "source_ids": [
+      "src-dailyrepublic-chapman-mayor-2026",
       "src-ballotbook-solano-nov-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-vacaville-mayor-sarah-chapman",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-vacaville-mayor",
     "person_id": "sarah-chapman",
-    "result": "pending",
-    "votes": 12595,
-    "vote_percent": 49.7,
+    "result": "won",
     "source_ids": [
+      "src-dailyrepublic-chapman-mayor-2026",
       "src-ballotbook-solano-nov-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-suisun-city-mayor-alma-hernandez",

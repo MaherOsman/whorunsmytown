@@ -19,6 +19,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { DataStore, todayIso, addDays, seatedOn, matchPerson, slug } from "./lib/data.mjs";
 import { makeHttp, stats } from "./lib/http.mjs";
 import { guessTopics } from "./lib/topics.mjs";
+import { isProcedural } from "./lib/sections.mjs";
 import { draftSummaries, draftsEnabled, draftStats } from "./lib/draft.mjs";
 import * as iqm2 from "./adapters/iqm2.mjs";
 import * as legistar from "./adapters/legistar.mjs";
@@ -66,6 +67,19 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
   const items = store.list(watch.region, "agenda-items.json");
   const ours = meetings.filter((m) => m.body_id === watch.body_id);
   const itemsOf = (mid) => items.filter((a) => a.meeting_id === mid);
+  // Item ids must be unique. Agendas reuse letters across sections (two "A" items) and some rows
+  // have no number at all, so a plain position could land on another item's number. Fall back to
+  // the Legistar file id, then a counter.
+  const itemId = (mid, number, position, url) => {
+    const taken = new Set(items.map((a) => a.id));
+    const matter = url?.match(/[?&]ID=(\d+)/i)?.[1];
+    const base = `${mid}-item-${slug(number ?? (matter ? `m${matter}` : String(position)))}`;
+    if (!taken.has(base)) return base;
+    if (matter && !taken.has(`${base}-m${matter}`)) return `${base}-m${matter}`;
+    let n = 2;
+    while (taken.has(`${base}-${n}`)) n++;
+    return `${base}-${n}`;
+  };
 
   // ---- Is anything due? If not, this body costs nothing today.
   const calendarDue = daysSince(bs.calendar) >= (watch.calendar_every_days ?? 7);
@@ -123,11 +137,11 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
         }
         // ---- Agenda posted: add the items the body will discuss (not the consent calendar).
         if (lm.agendaPosted && !itemsOf(m.id).length && lm.date <= addDays(today, 14)) {
-          const found = await adapter.agendaItems(watch, http, lm);
+          const found = (await adapter.agendaItems(watch, http, lm)).filter((it) => !isProcedural(it.title));
           st.agenda_done = true;
           for (const it of found) {
             const rec = {
-              id: `${m.id}-item-${slug(it.number ?? String(found.indexOf(it) + 1))}`,
+              id: itemId(m.id, it.number, found.indexOf(it) + 1, it.detailUrl),
               meeting_id: m.id,
               ...(it.number ? { item_number: it.number } : {}),
               official_title: it.title,
@@ -217,7 +231,7 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
           let a = itemsOf(m.id).find((x) => c.number && x.item_number === c.number);
           if (!a) {
             a = {
-              id: `${m.id}-item-${slug(c.number ?? String(calls.indexOf(c) + 1))}`,
+              id: itemId(m.id, c.number, calls.indexOf(c) + 1, c.detailUrl),
               meeting_id: m.id,
               ...(c.number ? { item_number: c.number } : {}),
               official_title: c.title || `Item ${c.number}`,
@@ -351,6 +365,8 @@ if (draftsEnabled() && toDraft.length) {
 const written = DRY ? [] : store.save();
 if (!DRY) writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
 
+const stuck = watchlist.filter((w) => !w.paused && (state.bodies[w.body_id]?.failures ?? 0) >= 3);
+const stuckLines = stuck.map((w) => `- \`${w.body_id}\`: ${state.bodies[w.body_id].last_error}`);
 const md = [
   `## Data updates, ${pretty(today)}`,
   "",
@@ -364,6 +380,16 @@ for (const e of report) {
   if (e.problems.length) md.push("", "**Problems**", "", ...e.problems.map((l) => `- ⚠️ ${l}`));
   md.push("");
 }
+if (stuckLines.length) {
+  md.push(
+    "### ⚠️ Sources that keep failing",
+    "",
+    `These have failed 3 or more runs in a row. Everything else above was still checked. Fix the entry in \`fetch/watchlist.json\`, or add \`"paused": true\` to it.`,
+    "",
+    ...stuckLines,
+    "",
+  );
+}
 if (!report.length) md.push("Nothing new today.", "");
 if (draftNote) md.push(draftNote, "");
 md.push(
@@ -371,11 +397,10 @@ md.push(
 );
 writeFileSync(here("report.md"), md.join("\n") + "\n");
 console.log(md.join("\n"));
-const stuck = watchlist.filter((w) => !w.paused && (state.bodies[w.body_id]?.failures ?? 0) >= 3);
+// A source that keeps failing used to stop the whole run, so nothing reached the pull request
+// until it was fixed. Now the run finishes, the pull request says which sources need a look, and
+// the workflow's last step marks the run failed so the alert still arrives.
 if (stuck.length) {
-  console.error(
-    `\nThese have failed 3 or more runs in a row and need a look (fix the entry in fetch/watchlist.json, or add "paused" to it):\n` +
-      stuck.map((w) => `- ${w.body_id}: ${state.bodies[w.body_id].last_error}`).join("\n"),
-  );
+  console.error("\nThese have failed 3 or more runs in a row and need a look:\n" + stuckLines.join("\n"));
 }
-process.exitCode = stuck.length ? 1 : 0;
+if (!DRY) writeFileSync(here("stuck.txt"), stuckLines.join("\n") + (stuckLines.length ? "\n" : ""));

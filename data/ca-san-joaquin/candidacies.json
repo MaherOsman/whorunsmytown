@@ -30,28 +30,30 @@
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-manteca-mayor",
     "person_id": "jacob-naven",
-    "result": "pending",
-    "votes": 8560,
-    "vote_percent": 52.7,
+    "result": "won",
+    "votes": 14798,
+    "vote_percent": 51.82,
     "source_ids": [
-      "src-ballotbook-sj-nov-2026",
-      "src-manteca-results-2026"
+      "src-manteca-results-2026",
+      "src-stocktonia-sj-final-count-2026",
+      "src-ballotbook-sj-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-manteca-mayor-gary-singh-san-joaquin",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-manteca-mayor",
     "person_id": "gary-singh-san-joaquin",
-    "result": "pending",
-    "votes": 7684,
-    "vote_percent": 47.3,
+    "result": "lost",
+    "votes": 13761,
+    "vote_percent": 48.18,
     "source_ids": [
-      "src-ballotbook-sj-nov-2026",
-      "src-manteca-results-2026"
+      "src-manteca-results-2026",
+      "src-stocktonia-sj-final-count-2026",
+      "src-ballotbook-sj-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-06-02-primary-san-joaquin-county-supervisor-seat-d2-paul-canepa",

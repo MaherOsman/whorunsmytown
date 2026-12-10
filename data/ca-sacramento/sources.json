@@ -53,7 +53,7 @@
     "title": "Election results, November 3, 2026 (semi-final)",
     "publisher": "Sacramento County Voter Registration and Elections",
     "url": "https://eresults.saccounty.net/",
-    "retrieved": "2026-11-09"
+    "retrieved": "2026-12-06"
   },
   {
     "id": "src-abridged-sac-nov-2026",
@@ -374,5 +374,13 @@
     "publisher": "City of Sacramento",
     "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=4185&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
     "retrieved": "2026-12-03"
+  },
+  {
+    "id": "src-abridged-cofer-wins-2026",
+    "kind": "news",
+    "title": "Flojaune Cofer to win Sacramento County Board of Supervisors race as Guerra concedes",
+    "publisher": "The Sacramento Bee / The Abridged",
+    "url": "https://www.abridged.org/news/cofer-wins-sacramento-county-supervisor/",
+    "retrieved": "2026-12-06"
   }
 ]

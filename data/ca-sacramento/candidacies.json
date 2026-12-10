@@ -4,28 +4,30 @@
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-sacramento-county-supervisor-seat-d1",
     "person_id": "flojaune-cofer",
-    "result": "pending",
-    "votes": 32350,
-    "vote_percent": 54.53,
+    "result": "won",
+    "votes": 56174,
+    "vote_percent": 57.25,
     "source_ids": [
       "src-sac-results-nov-2026",
+      "src-abridged-cofer-wins-2026",
       "src-abridged-sac-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-11-03-general-sacramento-county-supervisor-seat-d1-eric-guerra",
     "election_id": "ca-2026-11-03-general",
     "seat_id": "ca-sacramento-county-supervisor-seat-d1",
     "person_id": "eric-guerra",
-    "result": "pending",
-    "votes": 26975,
-    "vote_percent": 45.47,
+    "result": "lost",
+    "votes": 41938,
+    "vote_percent": 42.75,
     "source_ids": [
       "src-sac-results-nov-2026",
+      "src-abridged-cofer-wins-2026",
       "src-abridged-sac-nov-2026"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-06"
   },
   {
     "id": "cand-ca-2026-06-02-primary-sacramento-county-supervisor-seat-d2-patrick-kennedy",
