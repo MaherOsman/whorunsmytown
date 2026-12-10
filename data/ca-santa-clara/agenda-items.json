@@ -514,5 +514,234 @@
     ],
     "fetched": true,
     "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-8-a",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "8.a",
+    "official_title": "Public hearing to consider recommendations relating to the County of Santa Clara draft Prohousing Designation Program application.",
+    "draft_summary": "Public hearing on the county's draft application for the state Prohousing Designation Program, where residents can give testimony.",
+    "topics": [
+      "housing",
+      "governance"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131201",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-8-b",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "8.b",
+    "official_title": "Consider recommendations relating to the Prohousing Designation Program.",
+    "draft_summary": "Vote on letting the county executive submit and manage the state Prohousing Designation application through December 31, 2027.",
+    "topics": [
+      "housing",
+      "governance"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131202",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-10",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "10",
+    "official_title": "Approve referral to Administration to establish a data workgroup in collaboration with relevant County departments and system partners, building on existing data collection and system improvement efforts, and to report to the Board by April 2027 with findings and recommendations to inform the development of a strategic plan, informed by constituent case reviews, supporting evidence, established practices, and stakeholder and expert input, that addresses opportunities to strengthen the County’s behavioral health crisis response system and continuum of care, including responsible departments and partners, implementation timelines, anticipated resource needs, and measurable outcomes, as appropriate. (Ellenberg/Abe-Koga)",
+    "draft_summary": "Vote to have county staff form a data workgroup on the behavioral health crisis response system and report back by April 2027.",
+    "topics": [
+      "public-health",
+      "governance"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=130915",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-12",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "12",
+    "official_title": "Consider recommendations relating to Automated License Plate Readers. (Office of the Sheriff)",
+    "draft_summary": "Vote on a revised policy for the Sheriff's automated license plate readers in unincorporated areas, including audits every four months.",
+    "topics": [
+      "public-safety",
+      "governance"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131306",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-13",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "13",
+    "official_title": "Consider recommendations relating to Jail Facility Cameras. (Office of the Sheriff)",
+    "draft_summary": "Vote on an updated policy for the Sheriff's jail facility security cameras, which are already in use and not being newly purchased.",
+    "topics": [
+      "public-safety",
+      "governance"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131302",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-17",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "17",
+    "official_title": "Approve operational report from Health Resources and Services Administration Project Director, relating to the Homeless Quality Improvement program and Uniform Data System metrics and Budget Period Progress Report Non-Competing Continuation. (Santa Clara Valley Healthcare)",
+    "draft_summary": "Approve an operational report on the Valley Homeless Healthcare Program's quality measures and federal grant progress, with no budget change.",
+    "topics": [
+      "public-health"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131289",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-18",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "18",
+    "official_title": "Receive report from the Office of Supportive Housing relating to the Heading Home campaign.",
+    "draft_summary": "Receive the final Heading Home report on ending family homelessness, showing 3,050 families moved into permanent housing since 2021.",
+    "topics": [
+      "housing"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131219",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-19",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "19",
+    "official_title": "Under advisement from January 27, 2026 (Item No. 15): Receive report from the Office of Supportive Housing and the Behavioral Health Services Department relating to progress of collaboration with the City of San Jose, including expansion and alignment of services across various temporary housing programs and services for unhoused populations and the status of homelessness prevention efforts.",
+    "draft_summary": "Receive update on county work with San Jose on temporary housing, services for unhoused people, and homelessness prevention, continued from January.",
+    "topics": [
+      "housing",
+      "governance"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131233",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-20",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "20",
+    "official_title": "Under advisement from September 15, 2026 (Item No. 14): Consider recommendations relating to the Santa Clara County Healthy Hydration Initiative. (Public Health Department)",
+    "draft_summary": "Vote on directing Public Health to launch the Healthy Hydration Initiative with Valley Water to improve safe drinking water at public schools.",
+    "topics": [
+      "public-health",
+      "schools"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131256",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-21",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "21",
+    "official_title": "Under advisement from September 15, 2026 (Item No. 15): Receive report from the Public Health Department and Behavioral Health Services Department relating to youth mental health programs.",
+    "draft_summary": "Receive report on youth mental health programs, school campaigns, training and suicide trends, with a total budget of $953,733.",
+    "topics": [
+      "public-health",
+      "schools"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131196",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-22",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "22",
+    "official_title": "Receive monthly legislative report from the Office of Intergovernmental Relations.",
+    "draft_summary": "Receive a monthly report on the county's work with state and federal lawmakers, including new state legislators and key bill deadlines.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131284",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-23",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "23",
+    "official_title": "Held from November 17, 2026 (Item No. 16): Consider recommendations relating to the Blue Ribbon Commission on Child Welfare.",
+    "draft_summary": "Give direction on who can serve on a proposed Blue Ribbon Commission on Child Welfare, including membership categories and the applicant process.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131093",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
+  },
+  {
+    "id": "ca-santa-clara-bos-2026-12-15-item-24",
+    "meeting_id": "ca-santa-clara-bos-2026-12-15",
+    "item_number": "24",
+    "official_title": "Adopt Resolution certifying the critical need for the interim appointment of Lance Sposito, retired County Risk Management Director, prior to the completion of the 180-day waiting period to fill a critically needed position. (Office of the County Executive)",
+    "draft_summary": "Vote on a resolution to let retired Risk Management Director Lance Sposito serve as interim director before his 180-day waiting period ends.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://sccgov.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=131308",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-clara-bos-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-09"
   }
 ]
