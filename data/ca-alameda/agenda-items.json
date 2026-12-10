@@ -120,5 +120,57 @@
     ],
     "fetched": true,
     "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-alameda-council-2026-12-15-item-4-a",
+    "meeting_id": "ca-alameda-council-2026-12-15",
+    "item_number": "4-A",
+    "official_title": "Adoption of Resolutions Appointing Aparna Kota to the Commission on Persons with Disabilities; and Appointing Sampriti Bhattacharyya, Elissa Glickman, Qudus Lawal, David Mik, Ashley Rogers, David Parrot, and Kathy Weber to the Mayor’s Economic Development Advisory Panel.",
+    "draft_summary": "Vote to appoint Aparna Kota to the Commission on Persons with Disabilities and seven people to the Mayor's Economic Development Advisory Panel.",
+    "topics": [
+      "governance",
+      "economic-development"
+    ],
+    "detail_url": "https://alameda.legistar.com/LegislationDetail.aspx?ID=16307&GUID=6FE2BAB9-82AE-4DA2-88D6-759D77B95BA7",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-alameda-council-2026-12-15"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-hayward-council-2026-12-08-item-1",
+    "meeting_id": "ca-hayward-council-2026-12-08",
+    "item_number": "1",
+    "official_title": "General Municipal Election: Adopt a Resolution Acknowledging Receipt of the Certified Election Results and Official Canvass of the November 3, 2026, General Municipal Election and Declaring the Results Thereof (Report from City Clerk Lens)",
+    "draft_summary": "Vote to accept the certified results and official count of the November 3, 2026 city election.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=11148&GUID=B4B99200-270D-4A2B-83E3-41E111B25B45",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-hayward-council-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-hayward-council-2026-12-08-item-2",
+    "meeting_id": "ca-hayward-council-2026-12-08",
+    "item_number": "2",
+    "official_title": "Mayor Pro Tempore Election: Adopt a Resolution Authorizing the Election of Mayor Pro Tempore of the City of Hayward for 2027 (Report from City Clerk Lens)",
+    "draft_summary": "Vote to elect a Mayor Pro Tempore for 2027, the council member who fills in for the mayor when the mayor is absent.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=11147&GUID=AEC31E67-3DD9-4E62-A358-FC40924DAF15",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-hayward-council-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

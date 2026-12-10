@@ -51,5 +51,27 @@
     "agenda_source_id": "src-agenda-ca-burlingame-council-2026-11-16",
     "fetched": true,
     "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-burlingame-council-2026-12-07",
+    "body_id": "ca-burlingame-city-council",
+    "date": "2026-12-07",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "COUNCIL CHAMBERS, OLD BURLINGAME CITY HALL, 501 PRIMROSE ROAD",
+    "agenda_source_id": "src-agenda-ca-burlingame-council-2026-12-07",
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2026-12-08",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "date": "2026-12-08",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "500 County Center, Chambers, 1st Fl.",
+    "agenda_source_id": "src-agenda-ca-san-mateo-bos-2026-12-08",
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

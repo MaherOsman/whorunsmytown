@@ -27,9 +27,10 @@
       "public-safety"
     ],
     "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22288&GUID=596A7ABF-0AF9-4AFC-9D11-AA8C630DBD1B",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-cc-bos-2026-11-17"
+      "src-agenda-cc-bos-2026-11-17",
+      "src-minutes-ca-contra-costa-bos-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-13"
@@ -44,9 +45,10 @@
       "public-safety"
     ],
     "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=21547&GUID=ED13AF9D-371E-4842-B30D-DE037D0CE1AD",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-cc-bos-2026-11-17"
+      "src-agenda-cc-bos-2026-11-17",
+      "src-minutes-ca-contra-costa-bos-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-13"
@@ -61,9 +63,10 @@
       "schools"
     ],
     "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=16767&GUID=5FC97955-94EA-42E9-9ABB-031848924298",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-cc-bos-2026-11-17"
+      "src-agenda-cc-bos-2026-11-17",
+      "src-minutes-ca-contra-costa-bos-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-13"
@@ -78,9 +81,10 @@
       "budget"
     ],
     "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=20198&GUID=410F1514-8AE1-4089-B893-C4CABEB4F227",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-cc-bos-2026-11-17"
+      "src-agenda-cc-bos-2026-11-17",
+      "src-minutes-ca-contra-costa-bos-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-13"
@@ -96,11 +100,48 @@
       "budget"
     ],
     "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22353&GUID=C163008B-1CA0-4175-814A-B30FDA9ED509",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-cc-bos-2026-11-17"
+      "src-agenda-cc-bos-2026-11-17",
+      "src-minutes-ca-contra-costa-bos-2026-11-17"
     ],
     "fetched": true,
     "last_verified": "2026-11-13"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-12-08-item-d-1",
+    "meeting_id": "ca-contra-costa-bos-2026-12-08",
+    "item_number": "D.1",
+    "official_title": "RECEIVE the Measure X Needs Assessment and Program Evaluation Report prepared by Raimi + Associates; PROVIDE feedback to staff on the assessment and evaluation process and methodology; and PROVIDE direction to staff on FY27–28 Measure X cost of living adjustments. (Adam Nguyen, County Finance Director; Kym Dorman, Principal, Raimi + Associates; Paige Kruza, Intermediate Associate, Raimi + Associates; Dr. Richard Bernard, Partner, FM3 Research; Lucia Del Puppo, Senior Vice President, FM3 Research)",
+    "draft_summary": "Receive the Measure X needs assessment and program evaluation report, and give staff feedback and direction on cost of living adjustments for fiscal years 2027-28.",
+    "topics": [
+      "budget",
+      "governance"
+    ],
+    "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22077&GUID=B33D2CDF-8B62-42E2-A63A-5C8788294CD8",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-contra-costa-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-contra-costa-bos-2026-12-08-item-d-2",
+    "meeting_id": "ca-contra-costa-bos-2026-12-08",
+    "item_number": "D.2",
+    "official_title": "RECEIVE report on implementation of the Federal D. Glover Community Wellness Network, and AUTHORIZE the Co-Directors of the Office of Racial Equity and Social Justice (ORESJ), or designee, to execute contracts with Jeweld Legacy Group LLC as Implementation Lead Entity (three years, not to exceed $2,150,000) and 13 community-based organizations as the initial Service Provider Cohort (two years, total not to exceed $3,750,000), as recommended by the Equity Committee, (Kendra Carr and Peter Kim, ORESJ Co-Directors).",
+    "draft_summary": "Authorize contracts for the Federal D. Glover Community Wellness Network, up to $2,150,000 to Jeweld Legacy Group and $3,750,000 to 13 community groups.",
+    "topics": [
+      "public-health",
+      "budget"
+    ],
+    "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22571&GUID=41174C81-F8EE-4F5E-B004-38E5722F469C",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-contra-costa-bos-2026-12-08"
+    ],
+    "fetched": true,
+    "last_verified": "2026-12-04"
   }
 ]

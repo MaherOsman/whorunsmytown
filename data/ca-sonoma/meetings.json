@@ -29,7 +29,8 @@
     "location": "City Hall, Council Chamber,, 100 Santa Rosa Avenue, Santa Rosa, CA 95404",
     "agenda_source_id": "src-agenda-ca-santa-rosa-council-2026-11-17",
     "fetched": true,
-    "last_verified": "2026-11-11"
+    "last_verified": "2026-12-02",
+    "minutes_source_id": "src-minutes-ca-santa-rosa-council-2026-11-17"
   },
   {
     "id": "ca-santa-rosa-council-2026-12-01",
@@ -63,5 +64,16 @@
     "agenda_source_id": "src-agenda-ca-sonoma-bos-2026-12-15",
     "fetched": true,
     "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ca-santa-rosa-council-2026-12-15",
+    "body_id": "ca-santa-rosa-city-council",
+    "date": "2026-12-15",
+    "time": "4:00 PM",
+    "kind": "regular",
+    "location": "City Hall, Council Chamber,, 100 Santa Rosa Avenue, Santa Rosa, CA 95404",
+    "agenda_source_id": "src-agenda-ca-santa-rosa-council-2026-12-15",
+    "fetched": true,
+    "last_verified": "2026-12-02"
   }
 ]
