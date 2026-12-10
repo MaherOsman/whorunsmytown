@@ -365,6 +365,8 @@ if (draftsEnabled() && toDraft.length) {
 const written = DRY ? [] : store.save();
 if (!DRY) writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
 
+const stuck = watchlist.filter((w) => !w.paused && (state.bodies[w.body_id]?.failures ?? 0) >= 3);
+const stuckLines = stuck.map((w) => `- \`${w.body_id}\`: ${state.bodies[w.body_id].last_error}`);
 const md = [
   `## Data updates, ${pretty(today)}`,
   "",
@@ -378,6 +380,16 @@ for (const e of report) {
   if (e.problems.length) md.push("", "**Problems**", "", ...e.problems.map((l) => `- ⚠️ ${l}`));
   md.push("");
 }
+if (stuckLines.length) {
+  md.push(
+    "### ⚠️ Sources that keep failing",
+    "",
+    `These have failed 3 or more runs in a row. Everything else above was still checked. Fix the entry in \`fetch/watchlist.json\`, or add \`"paused": true\` to it.`,
+    "",
+    ...stuckLines,
+    "",
+  );
+}
 if (!report.length) md.push("Nothing new today.", "");
 if (draftNote) md.push(draftNote, "");
 md.push(
@@ -385,11 +397,10 @@ md.push(
 );
 writeFileSync(here("report.md"), md.join("\n") + "\n");
 console.log(md.join("\n"));
-const stuck = watchlist.filter((w) => !w.paused && (state.bodies[w.body_id]?.failures ?? 0) >= 3);
+// A source that keeps failing used to stop the whole run, so nothing reached the pull request
+// until it was fixed. Now the run finishes, the pull request says which sources need a look, and
+// the workflow's last step marks the run failed so the alert still arrives.
 if (stuck.length) {
-  console.error(
-    `\nThese have failed 3 or more runs in a row and need a look (fix the entry in fetch/watchlist.json, or add "paused" to it):\n` +
-      stuck.map((w) => `- ${w.body_id}: ${state.bodies[w.body_id].last_error}`).join("\n"),
-  );
+  console.error("\nThese have failed 3 or more runs in a row and need a look:\n" + stuckLines.join("\n"));
 }
-process.exitCode = stuck.length ? 1 : 0;
+if (!DRY) writeFileSync(here("stuck.txt"), stuckLines.join("\n") + (stuckLines.length ? "\n" : ""));
