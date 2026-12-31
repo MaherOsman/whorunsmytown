@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ca-glenn-county",
+    "name": "Glenn County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06021",
+    "description": "Willows is the county seat, and the county has 2 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-glenn-county-board-of-supervisors",
+    "boundary_file": "ca-glenn/boundaries/ca-glenn-county.geojson",
+    "website": "https://www.countyofglenn.net/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-orland",
+    "name": "Orland",
+    "type": "city",
+    "parent_id": "ca-glenn-county",
+    "state_code": "CA",
+    "geoid": "0654274",
+    "boundary_file": "ca-glenn/boundaries/cities/ca-orland.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-orland-council",
+    "website": "https://www.cityoforland.com/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-willows",
+    "name": "Willows",
+    "type": "city",
+    "parent_id": "ca-glenn-county",
+    "state_code": "CA",
+    "geoid": "0685684",
+    "boundary_file": "ca-glenn/boundaries/cities/ca-willows.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-willows-council",
+    "website": "https://cityofwillows.org/",
+    "last_verified": "2026-12-31"
+  }
+]

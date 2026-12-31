@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ca-butte-county-supervisor-seat-d1",
+    "body_id": "ca-butte-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-butte-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-butte-county-supervisor-seat-d2",
+    "body_id": "ca-butte-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-butte-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-butte-county-supervisor-seat-d3",
+    "body_id": "ca-butte-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-butte-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-butte-county-supervisor-seat-d4",
+    "body_id": "ca-butte-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-butte-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-butte-county-supervisor-seat-d5",
+    "body_id": "ca-butte-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-butte-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-biggs-council-seat-bo-sheppard",
+    "body_id": "ca-biggs-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-chico-council-seat-addison-winslow",
+    "body_id": "ca-chico-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-gridley-council-seat-mike-farr",
+    "body_id": "ca-gridley-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-oroville-mayor",
+    "body_id": "ca-oroville-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-paradise-council-seat-steve-crowder",
+    "body_id": "ca-paradise-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  }
+]

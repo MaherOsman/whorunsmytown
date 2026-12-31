@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-tehama-county-supervisor-seat-d3-steve-zane",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-tehama-county-supervisor-seat-d3",
+    "person_id": "steve-zane",
+    "result": "won",
+    "votes": 2470,
+    "vote_percent": 66.61,
+    "source_ids": [
+      "src-b7-te-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-tehama-county-supervisor-seat-d3-melani-kain",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-tehama-county-supervisor-seat-d3",
+    "person_id": "melani-kain",
+    "result": "lost",
+    "votes": 1238,
+    "vote_percent": 33.39,
+    "source_ids": [
+      "src-b7-te-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-tehama-county-supervisor-seat-d4-matt-hansen-tehama",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-tehama-county-supervisor-seat-d4",
+    "person_id": "matt-hansen-tehama",
+    "result": "won",
+    "votes": 1261,
+    "vote_percent": 59.45,
+    "source_ids": [
+      "src-b7-te-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-tehama-county-supervisor-seat-d4-susan-price",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-tehama-county-supervisor-seat-d4",
+    "person_id": "susan-price",
+    "result": "lost",
+    "votes": 860,
+    "vote_percent": 40.55,
+    "source_ids": [
+      "src-b7-te-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-corning-mayor-chuy-valerio",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-corning-mayor",
+    "person_id": "chuy-valerio",
+    "result": "won",
+    "votes": 840,
+    "vote_percent": 54.58,
+    "source_ids": [
+      "src-b7-te-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-corning-mayor-robert-snow-corning",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-corning-mayor",
+    "person_id": "robert-snow-corning",
+    "result": "lost",
+    "votes": 699,
+    "vote_percent": 45.42,
+    "source_ids": [
+      "src-b7-te-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "ca-butte-county-board-of-supervisors",
+    "name": "Butte County Board of Supervisors",
+    "place_id": "ca-butte-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.buttecounty.net/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-biggs-council",
+    "name": "Biggs City Council",
+    "place_id": "ca-biggs",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.biggs-ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-chico-council",
+    "name": "Chico City Council",
+    "place_id": "ca-chico",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://chico.ca.us/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-gridley-council",
+    "name": "Gridley City Council",
+    "place_id": "ca-gridley",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://gridleyca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-oroville-council",
+    "name": "Oroville City Council",
+    "place_id": "ca-oroville",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.orovilleca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-paradise-council",
+    "name": "Paradise Town Council",
+    "place_id": "ca-paradise",
+    "level": "city",
+    "description": "Sets town policy and the budget, passes local laws, and appoints the town manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.paradiseca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

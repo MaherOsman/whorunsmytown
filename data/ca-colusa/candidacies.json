@@ -1,0 +1,41 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-colusa-county-supervisor-seat-d1-tony-lytal",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-colusa-county-supervisor-seat-d1",
+    "person_id": "tony-lytal",
+    "result": "won",
+    "votes": 436,
+    "vote_percent": 52.03,
+    "source_ids": [
+      "src-b7-co-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-colusa-county-supervisor-seat-d1-merced-corona",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-colusa-county-supervisor-seat-d1",
+    "person_id": "merced-corona",
+    "result": "lost",
+    "votes": 402,
+    "vote_percent": 47.97,
+    "source_ids": [
+      "src-b7-co-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-colusa-county-supervisor-seat-d5-janice-bell",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-colusa-county-supervisor-seat-d5",
+    "person_id": "janice-bell",
+    "result": "won",
+    "votes": 746,
+    "unopposed": true,
+    "source_ids": [
+      "src-b7-co-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "role-ca-butte-county-board-of-supervisors-chair-2026-bill-connelly",
+    "person_id": "bill-connelly",
+    "body_id": "ca-butte-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-gh-butte-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-butte-county-board-of-supervisors-vice-chair-2026-tami-ritter",
+    "person_id": "tami-ritter",
+    "body_id": "ca-butte-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-gh-butte-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-biggs-council-mayor-2024-bo-sheppard",
+    "person_id": "bo-sheppard",
+    "body_id": "ca-biggs-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2024-12-10",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-gh-biggs-2024"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-chico-council-mayor-2026-addison-winslow",
+    "person_id": "addison-winslow",
+    "body_id": "ca-chico-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-01",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-chico-winslow-er",
+      "src-b7-chico-winslow-nspr"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-gridley-council-mayor-2026-mike-farr",
+    "person_id": "mike-farr",
+    "body_id": "ca-gridley-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-07",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-gh-gridley-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-paradise-council-mayor-2026-steve-crowder",
+    "person_id": "steve-crowder",
+    "body_id": "ca-paradise-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-ann-crowder-2026",
+      "src-b7-paradise-agenda-dec8"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

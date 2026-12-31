@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-butte-county-supervisor-seat-d2-peter-durfee",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-butte-county-supervisor-seat-d2",
+    "person_id": "peter-durfee",
+    "result": "won",
+    "votes": 7508,
+    "vote_percent": 58.9,
+    "source_ids": [
+      "src-b7-bu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-butte-county-supervisor-seat-d2-marianne-paiva",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-butte-county-supervisor-seat-d2",
+    "person_id": "marianne-paiva",
+    "result": "lost",
+    "votes": 5248,
+    "vote_percent": 41.1,
+    "source_ids": [
+      "src-b7-bu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-butte-county-supervisor-seat-d3-tami-ritter",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-butte-county-supervisor-seat-d3",
+    "person_id": "tami-ritter",
+    "result": "won",
+    "votes": 6779,
+    "unopposed": true,
+    "source_ids": [
+      "src-b7-bu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-oroville-mayor-shawn-webber",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oroville-mayor",
+    "person_id": "shawn-webber",
+    "result": "won",
+    "votes": 1962,
+    "vote_percent": 42.7,
+    "source_ids": [
+      "src-b7-oroville-mayor-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-oroville-mayor-david-pittman",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oroville-mayor",
+    "person_id": "david-pittman",
+    "result": "lost",
+    "votes": 1352,
+    "vote_percent": 29.4,
+    "source_ids": [
+      "src-b7-oroville-mayor-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-oroville-mayor-charles-reynolds-oroville",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-oroville-mayor",
+    "person_id": "charles-reynolds-oroville",
+    "result": "lost",
+    "votes": 1284,
+    "vote_percent": 27.9,
+    "source_ids": [
+      "src-b7-oroville-mayor-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

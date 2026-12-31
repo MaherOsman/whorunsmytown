@@ -1,0 +1,55 @@
+[
+  {
+    "id": "ca-shasta-county",
+    "name": "Shasta County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06089",
+    "description": "Redding is the county seat, and the county has 3 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-shasta-county-board-of-supervisors",
+    "boundary_file": "ca-shasta/boundaries/ca-shasta-county.geojson",
+    "website": "https://www.shastacounty.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-anderson",
+    "name": "Anderson",
+    "type": "city",
+    "parent_id": "ca-shasta-county",
+    "state_code": "CA",
+    "geoid": "0602042",
+    "boundary_file": "ca-shasta/boundaries/cities/ca-anderson.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-anderson-council",
+    "website": "https://www.ci.anderson.ca.us/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-redding",
+    "name": "Redding",
+    "type": "city",
+    "parent_id": "ca-shasta-county",
+    "state_code": "CA",
+    "geoid": "0659920",
+    "boundary_file": "ca-shasta/boundaries/cities/ca-redding.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-redding-council",
+    "website": "https://www.cityofredding.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-shasta-lake",
+    "name": "Shasta Lake",
+    "type": "city",
+    "parent_id": "ca-shasta-county",
+    "state_code": "CA",
+    "geoid": "0671225",
+    "boundary_file": "ca-shasta/boundaries/cities/ca-shasta-lake.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-shasta-lake-council",
+    "website": "https://cityofshastalake.gov/",
+    "last_verified": "2026-12-31"
+  }
+]

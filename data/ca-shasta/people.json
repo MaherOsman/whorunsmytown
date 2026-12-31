@@ -1,0 +1,363 @@
+[
+  {
+    "id": "kevin-crye",
+    "name": "Kevin Crye",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://shastacounty.gov/board-supervisors/page/district-1-kevin-w-crye"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Shasta County resident, husband and father of three.",
+        "source_ids": [
+          "src-b7-sh-d1"
+        ]
+      },
+      "background": {
+        "text": "Runs a talent representation company, is chief executive of EndlessRope and owns a ninja gym.",
+        "source_ids": [
+          "src-b7-sh-d1"
+        ]
+      },
+      "path_to_office": {
+        "text": "Beat Erin Resner by 90 votes in November 2022 and took office in January 2023. He survived a 2024 recall by 50 votes but lost to Resner in the June 2026 primary, so his service ends in January 2027.",
+        "source_ids": [
+          "src-b7-ijpr-2022",
+          "src-b7-crye-recall",
+          "src-b7-sh-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "allen-long",
+    "name": "Allen Long",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://shastacounty.gov/board-supervisors/page/district-2-allen-long"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Shasta County for more than 30 years.",
+        "source_ids": [
+          "src-b7-long-soq"
+        ]
+      },
+      "background": {
+        "text": "Retired as a Redding Police lieutenant after about 25 years in law enforcement, including work as a homicide detective and sergeant.",
+        "source_ids": [
+          "src-b7-long-soq",
+          "src-b7-sh-d2"
+        ]
+      },
+      "path_to_office": {
+        "text": "Took office on January 6, 2025, for a term ending in January 2029.",
+        "source_ids": [
+          "src-b7-sh-d2"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Wants more sheriff's patrols, a modern jail and more wildfire prevention.",
+          "source_ids": [
+            "src-b7-sh-d2"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Wants better mental health services.",
+          "source_ids": [
+            "src-b7-sh-d2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "corkey-harmon",
+    "name": "Corkey Harmon",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.shastacounty.gov/board-supervisors/page/district-3-corkey-harmon"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Shasta County.",
+        "source_ids": [
+          "src-b7-sh-d3-dir"
+        ]
+      },
+      "background": {
+        "text": "Attended Shasta College and Oklahoma Baptist University. He owns Mountain Gate Quarry and an engineering firm and has managed infrastructure projects across the western United States.",
+        "source_ids": [
+          "src-b7-sh-d3-dir",
+          "src-b7-sh-d3"
+        ]
+      },
+      "path_to_office": {
+        "text": "Joined the board in January 2025 and is its vice chair for 2026.",
+        "source_ids": [
+          "src-b7-sh-d3",
+          "src-b7-scout-kelstrom-chair"
+        ]
+      }
+    }
+  },
+  {
+    "id": "matt-plummer",
+    "name": "Matt Plummer",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.shastacounty.gov/350/District-4---Matt-Plummer"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in a small town in New Jersey and moved to Redding with his family about eight years ago.",
+        "source_ids": [
+          "src-b7-plummer-meet",
+          "src-b7-sh-d4"
+        ]
+      },
+      "background": {
+        "text": "Holds a Yale degree in mechanical engineering and psychology. He founded a Redding consulting firm and has worked as a nonprofit consultant and interim chief operating officer for construction and manufacturing firms.",
+        "source_ids": [
+          "src-b7-sh-d4"
+        ]
+      },
+      "path_to_office": {
+        "text": "Joined the board in January 2025.",
+        "source_ids": [
+          "src-b7-sh-d4"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Aims to reduce homelessness and set measurable goals for county programs.",
+          "source_ids": [
+            "src-b7-sh-d4"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Wants to improve public safety and infrastructure.",
+          "source_ids": [
+            "src-b7-sh-d4"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "chris-kelstrom",
+    "name": "Chris Kelstrom",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://shastacounty.gov/"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Shasta County and went to Enterprise High, as his parents did.",
+        "source_ids": [
+          "src-b7-scout-kelstrom-2026"
+        ]
+      },
+      "background": {
+        "text": "Started as a newspaper carrier at 12 and was managing a grocery store in Anderson by 19.",
+        "source_ids": [
+          "src-b7-scout-kelstrom-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 5 seat in November 2022 by 445 votes and chairs the board in 2026. He lost to Mike Gallagher in November 2026, so his service ends in January 2027.",
+        "source_ids": [
+          "src-b7-anc-2022",
+          "src-b7-scout-kelstrom-chair",
+          "src-b7-sh-nov-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Campaigned for supervisor term limits, which voters approved as Measure C.",
+          "source_ids": [
+            "src-b7-scout-kelstrom-2026"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Lists public safety and stable county finances as priorities.",
+          "source_ids": [
+            "src-b7-scout-kelstrom-2026"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "erin-resner",
+    "name": "Erin Resner",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "hometown": {
+        "text": "Born in Yuba City and raised in Redding, where she graduated from Foothill High School.",
+        "source_ids": [
+          "src-b7-resner-city"
+        ]
+      },
+      "background": {
+        "text": "Earned a biology degree from St. Mary's College of California. She and her husband own Dutch Bros Coffee shops in Redding, Anderson and Palo Cedro, and they have four children.",
+        "source_ids": [
+          "src-b7-resner-city"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Redding City Council in 2018 and served as mayor in 2020. She lost the 2022 supervisor race to Kevin Crye by 90 votes, then beat him outright in June 2026 with about 54 percent of the vote. She takes office in January 2027.",
+        "source_ids": [
+          "src-b7-resner-city",
+          "src-b7-resner-site",
+          "src-b7-ijpr-2022",
+          "src-b7-sh-june-results",
+          "src-b7-scout-resner-wins"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Ran on mental health, public safety and fiscal responsibility.",
+          "source_ids": [
+            "src-b7-scout-gallagher-wins"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "richard-gallardo",
+    "name": "Richard Gallardo",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "mike-gallagher-shasta",
+    "name": "Mike Gallagher",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "hometown": {
+        "text": "Born in Corning, raised in Los Molinos, and a Shasta County resident for about 40 years.",
+        "source_ids": [
+          "src-b7-scout-gallagher-meet"
+        ]
+      },
+      "background": {
+        "text": "Worked as an HVAC technician for more than 13 years and has owned a metal roofing company since 2003. He helped found the Manter House, a neighborhood community center in Anderson.",
+        "source_ids": [
+          "src-b7-gallagher-site",
+          "src-b7-scout-gallagher-meet"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served Anderson as a planning commissioner and then council member for 11 years. He led the June 2026 primary and beat Supervisor Chris Kelstrom in November with about 58 percent of the vote. He takes office in January 2027.",
+        "source_ids": [
+          "src-b7-scout-gallagher-meet",
+          "src-b7-sh-june-results",
+          "src-b7-sh-nov-results",
+          "src-b7-scout-gallagher-wins"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Says he is running to bring dignity and collaboration back to the board.",
+          "source_ids": [
+            "src-b7-scout-gallagher-meet",
+            "src-b7-scout-gallagher-wins"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "gary-allen-oxley",
+    "name": "Gary Allen Oxley",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "paul-dhanuka",
+    "name": "Paul Dhanuka",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://cityofredding.gov/government/departments/city_council/dr_paul_dhanuka.php"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Redding for nearly two decades. He and his wife, also a local physician, raised three children who graduated from Redding high schools.",
+        "source_ids": [
+          "src-b7-redding-dhanuka-city"
+        ]
+      },
+      "background": {
+        "text": "A physician who has practiced in the North State for nearly 20 years. He is a former chief of medical staff at Mercy Medical Center and medical director of the Redding Endoscopy Center.",
+        "source_ids": [
+          "src-b7-redding-dhanuka-city",
+          "src-b7-krcr-dhanuka-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the council in November 2024 with the most votes and served as vice mayor in 2026. The council chose him as mayor on December 9, 2026.",
+        "source_ids": [
+          "src-b7-redding-dhanuka-city",
+          "src-b7-redding-dhanuka-scout",
+          "src-b7-redding-dhanuka-kqms"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Says his priorities are transparency, collaboration and consistent council decisions.",
+          "source_ids": [
+            "src-b7-redding-dhanuka-scout"
+          ]
+        },
+        {
+          "topic": "public-health",
+          "summary": "Has named homelessness and the doctor shortage among the city's biggest challenges.",
+          "source_ids": [
+            "src-b7-krcr-dhanuka-2024"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "greg-watkins",
+    "name": "Greg Watkins",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://cityofshastalake.gov/319/City-Council"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Served as vice mayor in 2026 and became mayor in December 2026. His council term runs to December 2028.",
+        "source_ids": [
+          "src-b7-ca-roster-2026",
+          "src-b7-hoodline-shastalake",
+          "src-b7-shastalake-council"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dan-gallier",
+    "name": "Dan Gallier",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Listed as mayor of Anderson in the state's 2026 roster of city officials.",
+        "source_ids": [
+          "src-b7-ca-roster-2026"
+        ]
+      }
+    }
+  }
+]

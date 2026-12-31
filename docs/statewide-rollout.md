@@ -6,12 +6,12 @@ Goal: every California county on the site, with its board of supervisors (distri
 
 - Bay Area, Central Coast, Sacramento and northern San Joaquin valleys (17 counties, before December 2026)
 - **Batch 1, North State and Sierra (Dec 31, 2026):** Placer, El Dorado, Nevada, Sutter, Yuba. 25 supervisors, 15 mayors, plus the 2026 supervisor races.
+- **Batch 2, Upper Sacramento Valley (Dec 31, 2026):** Butte, Colusa, Glenn, Tehama, Shasta. 25 supervisors (plus three who take office in January 2027), 15 mayors, the 2026 supervisor races, and the Oroville and Corning mayor races.
 
 ## Next
 
 | Batch | Region | Counties |
 | --- | --- | --- |
-| 2 | Upper Sacramento Valley | Butte, Colusa, Glenn, Tehama, Shasta |
 | 3 | North Coast and far north | Del Norte, Humboldt, Mendocino, Lake, Trinity, Siskiyou, Modoc, Lassen, Plumas, Sierra |
 | 4 | Gold Country and Eastern Sierra | Amador, Calaveras, Tuolumne, Alpine, Mariposa, Mono, Inyo |
 | 5 | Southern Central Valley | Fresno, Madera, Kings, Tulare, Kern |
@@ -33,3 +33,12 @@ Goal: every California county on the site, with its board of supervisors (distri
 - Marysville's 2024 mayoral term is recorded from the city's current roster. Confirm the 2024 result against the Yuba County statement of vote.
 - Sutter's district map comes from the Sutter County Superintendent of Schools, the only public layer found. Swap in a county layer if one appears.
 - Nevada County 2026 vote counts are left off (both races were unopposed, and only unofficial counts were found).
+
+## Things to know about batch 2
+
+- Glenn and Tehama boards: their 2026 chairs could not be confirmed, so no chair is recorded. Glenn's site calls Grant Carmon chairman without a date.
+- Mayors not yet confirmed from December 2026 records: Biggs (Bo Sheppard, chosen December 2024), Tehama (Robert Mitchell, from the city's roster page) and Anderson (Dan Gallier, from the state's 2026 roster). Check each city's December minutes.
+- Thin bios: the Glenn supervisors, Tehama Districts 1, 2 and 4, Colusa's Daurice Kalfsbeek Smith and Janice Bell, incoming Colusa supervisor Tony Lytal, and several mayors. Their records say only what the sources support.
+- Some vote counts come from The Ballot Book or Presidio's results page, which copy county reports, rather than from the county directly: Butte, Glenn and Shasta 2026 supervisor races and the Oroville mayor race. Colusa and Tehama counts come from the counties' official reports.
+- Colusa's district map is from the county Public Works layer, whose adoption year isn't stated. Tehama's layer is named for 2016 but is the one the county updated in October 2025 with current supervisors.
+- Incoming supervisors Erin Resner and Mike Gallagher (Shasta) and Tony Lytal (Colusa) start January 4, 2027 (estimated); confirm from the swearing-in.

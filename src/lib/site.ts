@@ -37,6 +37,11 @@ export const COUNTY_COLORS: Record<string, string> = {
   "06057": "#35607A", // Nevada: Sierra slate
   "06101": "#806218", // Sutter: Buttes gold
   "06115": "#7A3F4F", // Yuba: river wine
+  "06007": "#5B6A2C", // Butte: orchard olive
+  "06011": "#8A5536", // Colusa: valley clay
+  "06021": "#3D6460", // Glenn: wetland teal
+  "06103": "#7A5C3A", // Tehama: ranch brown
+  "06089": "#4A5E6E", // Shasta: lake slate
 };
 export const NEUTRAL_COLOR = "#4A4F56";
 
@@ -64,4 +69,9 @@ export const REGISTRARS: Record<string, { name: string; url: string }> = {
   "06057": { name: "Nevada County Elections Office", url: "https://www.nevadacountyca.gov/3490/Current-Elections" },
   "06101": { name: "Sutter County Elections", url: "https://www.sutter.gov/government/county-departments/clerk-recorder/elections" },
   "06115": { name: "Yuba County Elections", url: "https://www.yuba.gov/departments/elections/index.php" },
+  "06007": { name: "Butte County Clerk-Recorder/Registrar of Voters", url: "https://clerk-recorder.buttecounty.net/elections/electhome.html" },
+  "06011": { name: "Colusa County Elections", url: "https://www.countyofcolusaca.gov/197/Elections" },
+  "06021": { name: "Glenn County Elections", url: "https://www.countyofglenn.net/government/departments/elections" },
+  "06103": { name: "Tehama County Elections", url: "https://tehama.gov/elections" },
+  "06089": { name: "Shasta County Elections", url: "https://elections.shastacounty.gov/" },
 };

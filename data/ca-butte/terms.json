@@ -1,0 +1,204 @@
+[
+  {
+    "id": "term-ca-butte-county-supervisor-seat-d1-2025-bill-connelly",
+    "person_id": "bill-connelly",
+    "seat_id": "ca-butte-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-bu-d1",
+      "src-b7-er-2024-certified"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-butte-county-supervisor-seat-d2-2023-peter-durfee",
+    "person_id": "peter-durfee",
+    "seat_id": "ca-butte-county-supervisor-seat-d2",
+    "start_date": "2023-01-03",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-er-2022-durfee",
+      "src-b7-durfee-li"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-butte-county-supervisor-seat-d2-2027-peter-durfee",
+    "person_id": "peter-durfee",
+    "seat_id": "ca-butte-county-supervisor-seat-d2",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-bu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-butte-county-supervisor-seat-d3-2023-tami-ritter",
+    "person_id": "tami-ritter",
+    "seat_id": "ca-butte-county-supervisor-seat-d3",
+    "start_date": "2023-01-03",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-bu-d3",
+      "src-b7-er-2022-durfee"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-butte-county-supervisor-seat-d3-2027-tami-ritter",
+    "person_id": "tami-ritter",
+    "seat_id": "ca-butte-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-bu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-butte-county-supervisor-seat-d4-2025-tod-kimmelshue",
+    "person_id": "tod-kimmelshue",
+    "seat_id": "ca-butte-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-er-2024-certified"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-butte-county-supervisor-seat-d5-2025-doug-teeter",
+    "person_id": "doug-teeter",
+    "seat_id": "ca-butte-county-supervisor-seat-d5",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-bu-d5",
+      "src-b7-er-2024-certified"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-biggs-council-seat-bo-sheppard-2022-bo-sheppard",
+    "person_id": "bo-sheppard",
+    "seat_id": "ca-biggs-council-seat-bo-sheppard",
+    "start_date": "2022-12-13",
+    "start_date_estimated": true,
+    "end_date": "2026-12-08",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-gh-biggs-2024"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-biggs-council-seat-bo-sheppard-2026-bo-sheppard",
+    "person_id": "bo-sheppard",
+    "seat_id": "ca-biggs-council-seat-bo-sheppard",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-b7-gh-biggs-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-chico-council-seat-addison-winslow-2022-addison-winslow",
+    "person_id": "addison-winslow",
+    "seat_id": "ca-chico-council-seat-addison-winslow",
+    "start_date": "2022-12-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-cnr-winslow-2023",
+      "src-b7-er-top10-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-gridley-council-seat-mike-farr-2024-mike-farr",
+    "person_id": "mike-farr",
+    "seat_id": "ca-gridley-council-seat-mike-farr",
+    "start_date": "2024-12-02",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-gridley-council"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-oroville-mayor-2026-shawn-webber",
+    "person_id": "shawn-webber",
+    "seat_id": "ca-oroville-mayor",
+    "start_date": "2026-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-oroville-mayor-results",
+      "src-b7-er-top10-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-paradise-council-seat-steve-crowder-2018-steve-crowder",
+    "person_id": "steve-crowder",
+    "seat_id": "ca-paradise-council-seat-steve-crowder",
+    "start_date": "2018-12-11",
+    "start_date_estimated": true,
+    "end_date": "2026-12-08",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-paradise-crowder"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-paradise-council-seat-steve-crowder-2026-steve-crowder",
+    "person_id": "steve-crowder",
+    "seat_id": "ca-paradise-council-seat-steve-crowder",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-paradise-agenda-dec8",
+      "src-b7-ann-crowder-2026"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

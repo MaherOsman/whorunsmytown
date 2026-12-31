@@ -1,0 +1,213 @@
+[
+  {
+    "id": "robert-burroughs",
+    "name": "Robert Burroughs",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.tehama.gov/board-of-supervisors/district-1/",
+      "email": "rburroughs@tehama.gov",
+      "phone": "(530) 527-4655 ext. 3015"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Won the District 1 race in 2024 against Kris Deiters and took office on January 6, 2025. His term runs to January 2029.",
+        "source_ids": [
+          "src-b7-te-2024-sov",
+          "src-b7-te-d1",
+          "src-b7-te-2025-seated"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tom-walker-tehama",
+    "name": "Tom Walker",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.tehama.gov/board-of-supervisors/district-2/",
+      "email": "twalker@tehama.gov",
+      "phone": "(530) 527-4655 x 3014"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Elected in 2024 and took office on January 6, 2025. His term runs to January 2029.",
+        "source_ids": [
+          "src-b7-te-d2",
+          "src-b7-te-2025-seated"
+        ]
+      }
+    }
+  },
+  {
+    "id": "steve-zane",
+    "name": "Steve Zane",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.tehama.gov/board-of-supervisors/district-3/",
+      "email": "szane@tehama.gov"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Paynes Creek for 35 years, where he and his wife raised their family and run a cow and calf operation.",
+        "source_ids": [
+          "src-b7-te-zane-statement"
+        ]
+      },
+      "background": {
+        "text": "Has served as a fire chief for 30 years and was named Tehama County Firefighter of the Year in 2016. He is a Farm Bureau member.",
+        "source_ids": [
+          "src-b7-te-zane-statement"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed to the District 3 seat in December 2025 to finish the term. He won a full four-year term in June 2026 with about 67 percent of the vote over Melani Kain.",
+        "source_ids": [
+          "src-b7-te-zane-statement",
+          "src-b7-te-june-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Promised straightforward decisions and responsible use of county resources.",
+          "source_ids": [
+            "src-b7-te-zane-statement"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "matt-hansen-tehama",
+    "name": "Matt Hansen",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.tehama.gov/board-of-supervisors/district-4/",
+      "email": "mhansen@tehama.gov",
+      "phone": "(530) 527-4655 ext 3018"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Took office in January 2023 and chaired the board in 2025. He was re-elected in June 2026 with about 59 percent of the vote over Susan Price.",
+        "source_ids": [
+          "src-b7-te-d4",
+          "src-b7-te-2025-seated",
+          "src-b7-te-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "greg-jones-tehama",
+    "name": "Greg Jones",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.tehama.gov/board-of-supervisors/district-5/",
+      "email": "gjones@tehama.gov",
+      "phone": "(530) 527-4655 ext 3016"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Lives in Los Molinos with his wife, Jenn.",
+        "source_ids": [
+          "src-b7-jones-about"
+        ]
+      },
+      "background": {
+        "text": "A fourth-generation farmer and huller operator who has taught economics and agriculture at Chico State and Butte College for nearly two decades. He is a Navy veteran who served as a cryptologic linguist and studied Near Eastern studies and economics at Indiana University.",
+        "source_ids": [
+          "src-b7-jones-about"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in 2024 and took office on January 6, 2025. His term runs to January 2029.",
+        "source_ids": [
+          "src-b7-te-d5",
+          "src-b7-te-2025-seated"
+        ]
+      }
+    }
+  },
+  {
+    "id": "melani-kain",
+    "name": "Melani Kain",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "susan-price",
+    "name": "Susan Price",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "kris-deiters",
+    "name": "Kris Deiters",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Ran for county supervisor in 2024. He was re-elected to the Red Bluff City Council in November 2026, and the council chose him as mayor for 2027 on December 15, 2026, returning him to a role he has held before.",
+        "source_ids": [
+          "src-b7-te-2024-sov",
+          "src-b7-redbluff-sworn",
+          "src-b7-redbluff-mayor-rbdn",
+          "src-b7-redbluff-mayor-ann"
+        ]
+      }
+    }
+  },
+  {
+    "id": "chuy-valerio",
+    "name": "Jose \"Chuy\" Valerio",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "background": {
+        "text": "A real estate agent and parent of four.",
+        "source_ids": [
+          "src-b7-chicosol-valerio"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Corning City Council for 11 years. He defeated Mayor Robert Snow 840 to 699 in November 2026 and was sworn in as mayor on December 8, 2026. He is Corning's first Latino mayor in recent memory.",
+        "source_ids": [
+          "src-b7-chicosol-valerio",
+          "src-b7-corning-sworn",
+          "src-b7-te-nov-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Wants to improve public safety, address homelessness and add youth activities.",
+          "source_ids": [
+            "src-b7-chicosol-valerio"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Hopes to revitalize Solano Street downtown.",
+          "source_ids": [
+            "src-b7-chicosol-valerio"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "robert-snow-corning",
+    "name": "Robert Snow",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "robert-mitchell-tehama",
+    "name": "Robert Mitchell",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Listed by the city as mayor. The Tehama City Council chooses its mayor each year, and he ran for re-election to the council in November 2026.",
+        "source_ids": [
+          "src-b7-tehama-city-council",
+          "src-b7-te-nov-results"
+        ]
+      }
+    }
+  }
+]

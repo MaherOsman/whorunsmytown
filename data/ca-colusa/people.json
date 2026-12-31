@@ -1,0 +1,256 @@
+[
+  {
+    "id": "merced-corona",
+    "name": "Jose Merced Corona",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://countyofcolusaca.gov/377/District-1"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Arbuckle.",
+        "source_ids": [
+          "src-b7-co-d1"
+        ]
+      },
+      "background": {
+        "text": "Earned an associate's degree in criminal justice from Yuba College and served in leadership roles in the military and the Knights of Columbus before retiring as a sergeant with the Colusa County Sheriff's Department. He started a free boxing club for local kids and has coached basketball, track and cross country at Pierce High and Johnson Junior High for more than 20 years.",
+        "source_ids": [
+          "src-b7-co-d1"
+        ]
+      },
+      "path_to_office": {
+        "text": "Took office in January 2019 and chairs the board in 2026. He lost the June 2026 primary to Tony Lytal, and his service ends in January 2027.",
+        "source_ids": [
+          "src-b7-co-corona-honor",
+          "src-b7-pceo-colusa-chair",
+          "src-b7-co-june-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Describes himself as fiscally conservative and focused on public safety.",
+          "source_ids": [
+            "src-b7-co-d1",
+            "src-b7-co-corona-honor"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "daurice-kalfsbeek-smith",
+    "name": "Daurice Kalfsbeek Smith",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://countyofcolusaca.gov/378/District-2"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "On the board since January 2021. She was re-elected in 2024 and chaired the board in 2025.",
+        "source_ids": [
+          "src-b7-co-smith-legistorm",
+          "src-b7-co-d2",
+          "src-b7-co-2025-chair"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Sites Reservoir Committee",
+          "source_ids": [
+            "src-b7-co-d2"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "Rural County Representatives of California",
+          "source_ids": [
+            "src-b7-co-d2"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kent-boes",
+    "name": "Kent S. Boes",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://countyofcolusaca.gov/379/District-3"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Vacaville and moved to Williams in 2008.",
+        "source_ids": [
+          "src-b7-co-d3"
+        ]
+      },
+      "background": {
+        "text": "Holds a math degree from UC Davis and has spent his career in public transit, most recently as transit manager for the Colusa County Transit Agency. He has volunteered with the Williams Volunteer Fire Department since 2012 and serves as a captain.",
+        "source_ids": [
+          "src-b7-co-d3"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Williams City Council from 2013 through 2016. His county term runs from January 2025 to January 2029.",
+        "source_ids": [
+          "src-b7-co-d3",
+          "src-b7-co-board"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Williams Volunteer Fire Department",
+          "source_ids": [
+            "src-b7-co-d3"
+          ],
+          "role": "Captain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "randy-wilson-colusa",
+    "name": "Randy Wilson",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.countyofcolusaca.gov/380/District-4"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Lives in Maxwell and has been a Colusa County resident for 54 years.",
+        "source_ids": [
+          "src-b7-co-d4"
+        ]
+      },
+      "background": {
+        "text": "Spent 31 years in the county's agribusiness sector and now works in sales for a lubricant company.",
+        "source_ids": [
+          "src-b7-co-d4"
+        ]
+      },
+      "path_to_office": {
+        "text": "His term runs from January 2025 to January 2029.",
+        "source_ids": [
+          "src-b7-co-board"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Names water use and farming costs as key issues and notes his district is home to the proposed Sites Reservoir.",
+          "source_ids": [
+            "src-b7-co-d4"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "janice-bell",
+    "name": "Janice A. Bell",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://countyofcolusaca.gov/381/District-5"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Took office in January 2023 and is the board's vice chair for 2026. She was re-elected without an opponent in June 2026.",
+        "source_ids": [
+          "src-b7-co-board",
+          "src-b7-pceo-colusa-chair",
+          "src-b7-co-june-results"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Colusa Groundwater Authority",
+          "source_ids": [
+            "src-b7-co-d5"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "Rural County Representatives of California",
+          "source_ids": [
+            "src-b7-co-d5"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tony-lytal",
+    "name": "Virgil \"Tony\" Lytal",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Won the District 1 race in June 2026 with 436 votes to 402 for Supervisor Merced Corona, and takes office in January 2027.",
+        "source_ids": [
+          "src-b7-co-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dave-markss",
+    "name": "Dave Markss",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://cityofcolusa.com/council-clerk-treasurer"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Served as mayor pro tem in 2026 and was re-elected to the council in November 2026 for a term through 2030. The council made him mayor on December 15, 2026.",
+        "source_ids": [
+          "src-b7-colusa-dec15-packet",
+          "src-b7-colusa-reorg"
+        ]
+      }
+    }
+  },
+  {
+    "id": "john-troughton",
+    "name": "John J. Troughton Jr.",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://cityofwilliams.org/government/city_council",
+      "email": "wccjtroughton@cityofwilliams.org"
+    },
+    "bio": {
+      "background": {
+        "text": "Was first elected to public office as Colusa County sheriff in 1974. He later ran a trucking company and worked as a private investigator.",
+        "source_ids": [
+          "src-b7-ccn-troughton-gj"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served as the city's elected treasurer while off the council, then returned to it. The council chose him as mayor on December 9, 2026. His council term ends in November 2028.",
+        "source_ids": [
+          "src-b7-ccn-troughton-gj",
+          "src-b7-williams-watch-dec9",
+          "src-b7-williams-council"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Voted against a raise for the city manager in October 2026, arguing Williams should base pay on its own finances.",
+          "source_ids": [
+            "src-b7-ccn-williams-pay"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Filed his own response supporting several grand jury recommendations on governance and ethics training.",
+          "source_ids": [
+            "src-b7-ccn-troughton-gj"
+          ]
+        }
+      ]
+    }
+  }
+]

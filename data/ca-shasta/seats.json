@@ -1,0 +1,87 @@
+[
+  {
+    "id": "ca-shasta-county-supervisor-seat-d1",
+    "body_id": "ca-shasta-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-shasta-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-shasta-county-supervisor-seat-d2",
+    "body_id": "ca-shasta-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-shasta-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-shasta-county-supervisor-seat-d3",
+    "body_id": "ca-shasta-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-shasta-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-shasta-county-supervisor-seat-d4",
+    "body_id": "ca-shasta-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-shasta-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-shasta-county-supervisor-seat-d5",
+    "body_id": "ca-shasta-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-shasta-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-anderson-council-seat-dan-gallier",
+    "body_id": "ca-anderson-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-redding-council-seat-paul-dhanuka",
+    "body_id": "ca-redding-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-shasta-lake-council-seat-greg-watkins",
+    "body_id": "ca-shasta-lake-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  }
+]

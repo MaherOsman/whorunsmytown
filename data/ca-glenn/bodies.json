@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ca-glenn-county-board-of-supervisors",
+    "name": "Glenn County Board of Supervisors",
+    "place_id": "ca-glenn-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.countyofglenn.net/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-orland-council",
+    "name": "Orland City Council",
+    "place_id": "ca-orland",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityoforland.com/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-willows-council",
+    "name": "Willows City Council",
+    "place_id": "ca-willows",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://cityofwillows.org/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

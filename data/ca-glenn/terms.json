@@ -1,0 +1,143 @@
+[
+  {
+    "id": "term-ca-glenn-county-supervisor-seat-d1-2025-grant-carmon",
+    "person_id": "grant-carmon",
+    "seat_id": "ca-glenn-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-gl-about"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-glenn-county-supervisor-seat-d2-2023-monica-rossman",
+    "person_id": "monica-rossman",
+    "seat_id": "ca-glenn-county-supervisor-seat-d2",
+    "start_date": "2023-01-03",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-gl-sworn-2023"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-glenn-county-supervisor-seat-d2-2027-monica-rossman",
+    "person_id": "monica-rossman",
+    "seat_id": "ca-glenn-county-supervisor-seat-d2",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-gl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-glenn-county-supervisor-seat-d3-2025-tony-arendt",
+    "person_id": "tony-arendt",
+    "seat_id": "ca-glenn-county-supervisor-seat-d3",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-gl-about",
+      "src-b7-gl-march-2024"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-glenn-county-supervisor-seat-d4-2023-jim-yoder",
+    "person_id": "jim-yoder",
+    "seat_id": "ca-glenn-county-supervisor-seat-d4",
+    "start_date": "2023-01-03",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-gl-sworn-2023"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-glenn-county-supervisor-seat-d4-2027-jim-yoder",
+    "person_id": "jim-yoder",
+    "seat_id": "ca-glenn-county-supervisor-seat-d4",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-gl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-glenn-county-supervisor-seat-d5-2025-jake-withrow",
+    "person_id": "jake-withrow",
+    "seat_id": "ca-glenn-county-supervisor-seat-d5",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-gl-about",
+      "src-b7-gl-march-2024"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-orland-council-seat-wade-elliott-2024-wade-elliott",
+    "person_id": "wade-elliott",
+    "seat_id": "ca-orland-council-seat-wade-elliott",
+    "start_date": "2024-06-03",
+    "start_date_estimated": true,
+    "end_date": "2026-12-02",
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-b7-orland-elliott-2024"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-orland-council-seat-wade-elliott-2026-wade-elliott",
+    "person_id": "wade-elliott",
+    "seat_id": "ca-orland-council-seat-wade-elliott",
+    "start_date": "2026-12-02",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-orland-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-willows-council-seat-gary-hansen-willows-2024-gary-hansen-willows",
+    "person_id": "gary-hansen-willows",
+    "seat_id": "ca-willows-council-seat-gary-hansen-willows",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-willows-council",
+      "src-b7-willows-2024-minutes"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

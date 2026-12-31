@@ -1,0 +1,143 @@
+[
+  {
+    "id": "term-ca-tehama-county-supervisor-seat-d1-2025-robert-burroughs",
+    "person_id": "robert-burroughs",
+    "seat_id": "ca-tehama-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-te-d1",
+      "src-b7-te-2025-seated"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-tehama-county-supervisor-seat-d2-2025-tom-walker-tehama",
+    "person_id": "tom-walker-tehama",
+    "seat_id": "ca-tehama-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-te-d2",
+      "src-b7-te-2025-seated"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-tehama-county-supervisor-seat-d3-2025-steve-zane",
+    "person_id": "steve-zane",
+    "seat_id": "ca-tehama-county-supervisor-seat-d3",
+    "start_date": "2025-12-16",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-b7-te-zane-statement",
+      "src-b7-te-d3"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-tehama-county-supervisor-seat-d3-2027-steve-zane",
+    "person_id": "steve-zane",
+    "seat_id": "ca-tehama-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-te-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-tehama-county-supervisor-seat-d4-2023-matt-hansen-tehama",
+    "person_id": "matt-hansen-tehama",
+    "seat_id": "ca-tehama-county-supervisor-seat-d4",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-te-d4"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-tehama-county-supervisor-seat-d4-2027-matt-hansen-tehama",
+    "person_id": "matt-hansen-tehama",
+    "seat_id": "ca-tehama-county-supervisor-seat-d4",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-te-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-tehama-county-supervisor-seat-d5-2025-greg-jones-tehama",
+    "person_id": "greg-jones-tehama",
+    "seat_id": "ca-tehama-county-supervisor-seat-d5",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-te-d5",
+      "src-b7-te-2025-seated"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-corning-mayor-2026-chuy-valerio",
+    "person_id": "chuy-valerio",
+    "seat_id": "ca-corning-mayor",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-corning-sworn",
+      "src-b7-te-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-red-bluff-council-seat-kris-deiters-2026-kris-deiters",
+    "person_id": "kris-deiters",
+    "seat_id": "ca-red-bluff-council-seat-kris-deiters",
+    "start_date": "2026-12-02",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-redbluff-sworn"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-tehama-city-council-seat-robert-mitchell-tehama-2024-robert-mitchell-tehama",
+    "person_id": "robert-mitchell-tehama",
+    "seat_id": "ca-tehama-city-council-seat-robert-mitchell-tehama",
+    "start_date": "2024-12-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-tehama-city-council"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

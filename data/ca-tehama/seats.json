@@ -1,0 +1,89 @@
+[
+  {
+    "id": "ca-tehama-county-supervisor-seat-d1",
+    "body_id": "ca-tehama-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-tehama-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-tehama-county-supervisor-seat-d2",
+    "body_id": "ca-tehama-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-tehama-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-tehama-county-supervisor-seat-d3",
+    "body_id": "ca-tehama-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-tehama-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-tehama-county-supervisor-seat-d4",
+    "body_id": "ca-tehama-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-tehama-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-tehama-county-supervisor-seat-d5",
+    "body_id": "ca-tehama-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-tehama-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-corning-mayor",
+    "body_id": "ca-corning-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 2,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-red-bluff-council-seat-kris-deiters",
+    "body_id": "ca-red-bluff-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-tehama-city-council-seat-robert-mitchell-tehama",
+    "body_id": "ca-tehama-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  }
+]

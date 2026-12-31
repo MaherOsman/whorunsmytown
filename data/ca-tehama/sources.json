@@ -1,0 +1,154 @@
+[
+  {
+    "id": "src-b7-te-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Tehama",
+    "url": "https://www.tehama.gov/board-of-supervisors/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-d1",
+    "kind": "official-website",
+    "title": "Robert Burroughs",
+    "publisher": "County of Tehama",
+    "url": "https://www.tehama.gov/board-of-supervisors/district-1/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-d2",
+    "kind": "official-website",
+    "title": "Tom Walker",
+    "publisher": "County of Tehama",
+    "url": "https://www.tehama.gov/board-of-supervisors/district-2/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-d3",
+    "kind": "official-website",
+    "title": "Steven Zane",
+    "publisher": "County of Tehama",
+    "url": "https://www.tehama.gov/board-of-supervisors/district-3/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-d4",
+    "kind": "official-website",
+    "title": "Matt Hansen",
+    "publisher": "County of Tehama",
+    "url": "https://www.tehama.gov/board-of-supervisors/district-4/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-d5",
+    "kind": "official-website",
+    "title": "Greg Jones",
+    "publisher": "County of Tehama",
+    "url": "https://www.tehama.gov/board-of-supervisors/district-5/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-june-results",
+    "kind": "election-results",
+    "title": "Statewide Direct Primary Election, June 2, 2026: Final Official Report",
+    "publisher": "Tehama County Elections",
+    "url": "https://www.tehama.gov/wp-content/uploads/2026/06/Final-Official-Report.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-nov-results",
+    "kind": "election-results",
+    "title": "November 3, 2026 General Election: Final Official Report",
+    "publisher": "Tehama County Elections",
+    "url": "https://tehama.gov/wp-content/uploads/2026/12/Certified-Results.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-2024-sov",
+    "kind": "election-results",
+    "title": "Statement of Votes Cast by District, March 5, 2024",
+    "publisher": "Tehama County Elections",
+    "url": "https://www.tehama.gov/wp-content/uploads/2024/12/Statement-of-Votes-Cast-By-District.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-zane-statement",
+    "kind": "voter-guide",
+    "title": "Steve Zane candidate statement, District 3",
+    "publisher": "Tehama County Elections",
+    "url": "https://www.tehama.gov/wp-content/uploads/2026/03/Steve-Zane-Candidate-Statement.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-2025-seated",
+    "kind": "news",
+    "title": "New TC supervisors takes their seats on the board",
+    "publisher": "Red Bluff Daily News",
+    "url": "https://www.yahoo.com/news/tc-supervisors-takes-seats-board-232200625.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-jones-about",
+    "kind": "other",
+    "title": "About Greg Jones",
+    "publisher": "Greg Jones (Substack)",
+    "url": "https://gregjoneswrites.substack.com/about",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-te-gis-districts",
+    "kind": "dataset",
+    "title": "Supervisors 2025 (GIS layer)",
+    "publisher": "County of Tehama",
+    "url": "https://services2.arcgis.com/3iNbxbY9zhyxPvde/arcgis/rest/services/Supervisors_2016/FeatureServer/0",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-redbluff-mayor-ann",
+    "kind": "news",
+    "title": "Red Bluff council makes leadership changes, takes steps to limit spending",
+    "publisher": "Action News Now",
+    "url": "https://actionnewsnow.com/news/top-stories/red-bluff-council-makes-leadership-changes-takes-steps-to-limit-spending/article_6a4e3b28-d552-41c0-aa61-ed968c7af4a0.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-redbluff-mayor-rbdn",
+    "kind": "news",
+    "title": "Deiters returns to Red Bluff mayor role, Pope to serve as mayor pro tem",
+    "publisher": "Red Bluff Daily News",
+    "url": "https://redbluffdailynews.com/2026/12/17/deiters-returns-to-red-bluff-mayor-role-pope-to-serve-as-mayor-pro-tem",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-redbluff-sworn",
+    "kind": "news",
+    "title": "Tehama election results certified, Red Bluff Council sworn in",
+    "publisher": "Red Bluff Daily News",
+    "url": "https://redbluffdailynews.com/2026/12/03/tehama-election-results-certified-red-bluff-council-sworn-in",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-corning-sworn",
+    "kind": "news",
+    "title": "Corning councilmembers, mayor to be sworn in",
+    "publisher": "Red Bluff Daily News",
+    "url": "https://redbluffdailynews.com/2026/12/08/corning-councilmembers-mayor-to-be-sworn-in",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-chicosol-valerio",
+    "kind": "news",
+    "title": "Corning's new mayor commits to protecting residents",
+    "publisher": "ChicoSol",
+    "url": "https://chicosol.org/2026/12/19/cornings-new-mayor-commits-to-protecting-residents",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-tehama-city-council",
+    "kind": "official-website",
+    "title": "Mayor and Council",
+    "publisher": "City of Tehama",
+    "url": "https://cityoftehama.gov/mayor-and-council",
+    "retrieved": "2026-12-31"
+  }
+]

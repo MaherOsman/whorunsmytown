@@ -1,0 +1,57 @@
+[
+  {
+    "id": "role-ca-colusa-county-board-of-supervisors-chair-2026-merced-corona",
+    "person_id": "merced-corona",
+    "body_id": "ca-colusa-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b7-pceo-colusa-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-colusa-county-board-of-supervisors-vice-chair-2026-janice-bell",
+    "person_id": "janice-bell",
+    "body_id": "ca-colusa-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b7-pceo-colusa-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-colusa-city-council-mayor-2026-dave-markss",
+    "person_id": "dave-markss",
+    "body_id": "ca-colusa-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-15",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-colusa-reorg"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-williams-council-mayor-2026-john-troughton",
+    "person_id": "john-troughton",
+    "body_id": "ca-williams-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-09",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-williams-watch-dec9",
+      "src-b7-williams-council"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

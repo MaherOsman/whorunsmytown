@@ -1,0 +1,107 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-shasta-county-supervisor-seat-d1-erin-resner",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-shasta-county-supervisor-seat-d1",
+    "person_id": "erin-resner",
+    "result": "won",
+    "votes": 4952,
+    "vote_percent": 54.4,
+    "source_ids": [
+      "src-b7-sh-june-results",
+      "src-b7-scout-resner-wins"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-shasta-county-supervisor-seat-d1-kevin-crye",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-shasta-county-supervisor-seat-d1",
+    "person_id": "kevin-crye",
+    "result": "lost",
+    "votes": 3488,
+    "vote_percent": 38.3,
+    "source_ids": [
+      "src-b7-sh-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-shasta-county-supervisor-seat-d1-richard-gallardo",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-shasta-county-supervisor-seat-d1",
+    "person_id": "richard-gallardo",
+    "result": "lost",
+    "votes": 663,
+    "vote_percent": 7.3,
+    "source_ids": [
+      "src-b7-sh-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-shasta-county-supervisor-seat-d5-mike-gallagher-shasta",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-shasta-county-supervisor-seat-d5",
+    "person_id": "mike-gallagher-shasta",
+    "result": "advanced",
+    "votes": 4643,
+    "vote_percent": 49.0,
+    "source_ids": [
+      "src-b7-sh-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-shasta-county-supervisor-seat-d5-chris-kelstrom",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-shasta-county-supervisor-seat-d5",
+    "person_id": "chris-kelstrom",
+    "result": "advanced",
+    "votes": 3890,
+    "vote_percent": 41.0,
+    "source_ids": [
+      "src-b7-sh-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-shasta-county-supervisor-seat-d5-gary-allen-oxley",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-shasta-county-supervisor-seat-d5",
+    "person_id": "gary-allen-oxley",
+    "result": "lost",
+    "votes": 947,
+    "vote_percent": 10.0,
+    "source_ids": [
+      "src-b7-sh-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-shasta-county-supervisor-seat-d5-mike-gallagher-shasta",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-shasta-county-supervisor-seat-d5",
+    "person_id": "mike-gallagher-shasta",
+    "result": "won",
+    "votes": 6886,
+    "vote_percent": 57.9,
+    "source_ids": [
+      "src-b7-sh-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-shasta-county-supervisor-seat-d5-chris-kelstrom",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-shasta-county-supervisor-seat-d5",
+    "person_id": "chris-kelstrom",
+    "result": "lost",
+    "votes": 5010,
+    "vote_percent": 42.1,
+    "source_ids": [
+      "src-b7-sh-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

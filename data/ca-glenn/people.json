@@ -1,0 +1,128 @@
+[
+  {
+    "id": "grant-carmon",
+    "name": "Grant Carmon",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.countyofglenn.net/government/departments/board-supervisors/about-board",
+      "email": "grant.carmon@countyofglenn.net"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 1. The county lists him as board chairman.",
+        "source_ids": [
+          "src-b7-gl-board",
+          "src-b7-gl-about"
+        ]
+      }
+    }
+  },
+  {
+    "id": "monica-rossman",
+    "name": "Monica Rossman",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.countyofglenn.net/government/departments/board-supervisors/about-board",
+      "email": "mrossman@countyofglenn.net"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Glenn County resident.",
+        "source_ids": [
+          "src-b7-gl-sworn-2023"
+        ]
+      },
+      "path_to_office": {
+        "text": "Sworn in on January 3, 2023. She was the only candidate for District 2 in June 2026 and won a second term.",
+        "source_ids": [
+          "src-b7-gl-sworn-2023",
+          "src-b7-gl-candidates-2026",
+          "src-b7-gl-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tony-arendt",
+    "name": "Tony Arendt",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.countyofglenn.net/government/departments/board-supervisors/about-board",
+      "email": "tarendt@countyofglenn.net"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Ran for District 3 in 2024 in a three-way race with Supervisor Thomas Arnold and Mary Viegas, and now holds the seat.",
+        "source_ids": [
+          "src-b7-gl-march-2024",
+          "src-b7-gl-about"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jim-yoder",
+    "name": "Jim Yoder",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.countyofglenn.net/government/departments/board-supervisors/about-board",
+      "email": "jyoder@countyofglenn.net"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Sworn in on January 3, 2023. He was the only candidate for District 4 in June 2026 and won a second term.",
+        "source_ids": [
+          "src-b7-gl-sworn-2023",
+          "src-b7-gl-candidates-2026",
+          "src-b7-gl-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jake-withrow",
+    "name": "Jacob \"Jake\" Withrow",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.countyofglenn.net/government/departments/board-supervisors/about-board",
+      "email": "jwithrow@countyofglenn.net"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Won the District 5 seat in March 2024 with about 56 percent of the vote over Gee Singh.",
+        "source_ids": [
+          "src-b7-gl-march-2024"
+        ]
+      }
+    }
+  },
+  {
+    "id": "wade-elliott",
+    "name": "Wade Elliott",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Served on the Orland City Council from 2008 to 2012, including two terms as mayor, and was appointed back to the council in 2024. He won the two-year seat without an opponent in November 2026, and the council chose him as mayor in December 2026.",
+        "source_ids": [
+          "src-b7-orland-elliott-2024",
+          "src-b7-orland-results",
+          "src-b7-orland-mayor"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gary-hansen-willows",
+    "name": "Gary Hansen",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Served as mayor in 2024. The council chose him as mayor again on December 8, 2026, for a two-year term covering 2027 and 2028.",
+        "source_ids": [
+          "src-b7-willows-2024-minutes",
+          "src-b7-willows-newsletter"
+        ]
+      }
+    }
+  }
+]

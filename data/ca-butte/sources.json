@@ -1,0 +1,234 @@
+[
+  {
+    "id": "src-b7-bu-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Butte",
+    "url": "https://buttecounty.net/324/Board-of-Supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-bu-d1",
+    "kind": "official-website",
+    "title": "Bill Connelly, District 1 Supervisor, Chair",
+    "publisher": "County of Butte",
+    "url": "https://www.buttecounty.net/m/directory/employee?eid=37",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-bu-d3",
+    "kind": "official-website",
+    "title": "Tami Ritter, District 3 Supervisor",
+    "publisher": "County of Butte",
+    "url": "https://www.buttecounty.net/m/directory/employee?eid=39",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-bu-d5",
+    "kind": "official-website",
+    "title": "Doug Teeter, District 5 Supervisor",
+    "publisher": "County of Butte",
+    "url": "https://www.buttecounty.net/m/directory/employee?eid=41",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gh-butte-chair",
+    "kind": "news",
+    "title": "Butte Supervisors Tap Connelly, Ritter to Lead Roles",
+    "publisher": "Gridley Herald",
+    "url": "https://www.gridleyherald.com/2026/01/20/560971/butte-supervisors-tap-connelly-ritter-to-lead-roles",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-er-2024-certified",
+    "kind": "news",
+    "title": "Butte County primary results certified",
+    "publisher": "Chico Enterprise-Record",
+    "url": "https://www.pressreader.com/usa/enterprise-record-chico/20240328/281651080112362",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-bu-june-results",
+    "kind": "election-results",
+    "title": "Butte County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/44/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-durfee-li",
+    "kind": "other",
+    "title": "Peter Durfee, professional profile",
+    "publisher": "LinkedIn",
+    "url": "https://linkedin.com/in/peter-durfee-85669a112",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-durfee-site",
+    "kind": "campaign-site",
+    "title": "Meet Peter Durfee",
+    "publisher": "Peter Durfee for Supervisor",
+    "url": "https://durfeeforsupervisor.com/about",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-er-2022-durfee",
+    "kind": "news",
+    "title": "Durfee wins District 2 supervisor election",
+    "publisher": "Chico Enterprise-Record",
+    "url": "https://www.pressreader.com/usa/enterprise-record-chico/20220625/281505049900706",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-ritter-site",
+    "kind": "campaign-site",
+    "title": "Tami Ritter for Supervisor",
+    "publisher": "Tami Ritter for Supervisor",
+    "url": "https://www.ritterforsupervisor.com/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-ritter-iirp",
+    "kind": "other",
+    "title": "Alumni: Tami Ritter",
+    "publisher": "International Institute for Restorative Practices",
+    "url": "https://www.iirp.edu/alumni/tami-ritter",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-kimmelshue-meet",
+    "kind": "campaign-site",
+    "title": "Meet Tod",
+    "publisher": "Tod Kimmelshue for Supervisor",
+    "url": "https://nutsfortod.com/meet-tod",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-teeter-gsnr",
+    "kind": "other",
+    "title": "Doug Teeter",
+    "publisher": "Golden State Natural Resources",
+    "url": "https://goldenstatenaturalresources.com/team/doug-teeter/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-nspr-teeter-2024",
+    "kind": "news",
+    "title": "Meet Doug Teeter for Butte County supervisor",
+    "publisher": "North State Public Radio",
+    "url": "https://www.mynspr.org/news/2024-03-04/meet-doug-teeter-for-butte-county-supervisor",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-bu-gis-districts",
+    "kind": "dataset",
+    "title": "Supervisor Districts (GIS layer)",
+    "publisher": "Butte County GIS",
+    "url": "https://gisportal.buttecounty.net/arcgis/rest/services/Base_Layers_2/FeatureServer/4",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-chico-winslow-nspr",
+    "kind": "news",
+    "title": "Chico names Addison Winslow mayor as city council shifts left",
+    "publisher": "North State Public Radio",
+    "url": "https://www.mynspr.org/news/2026-12-02/chico-names-addison-winslow-mayor-as-city-council-shifts-left-heres-what-to-know",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-chico-winslow-er",
+    "kind": "news",
+    "title": "Addison Winslow elected mayor of Chico as new councilors are seated",
+    "publisher": "Chico Enterprise-Record",
+    "url": "https://www.chicoer.com/2026/12/01/addison-winslow-elected-mayor-of-chico-as-new-councilors-are-seated/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-cnr-winslow-2023",
+    "kind": "news",
+    "title": "Whom to watch in 2023",
+    "publisher": "Chico News & Review",
+    "url": "https://chico.newsreview.com/?p=24577",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-cnr-winslow-homeless",
+    "kind": "news",
+    "title": "Chico's lone dissenter: Addison Winslow wants a new approach to homelessness",
+    "publisher": "Chico News & Review",
+    "url": "https://chico.newsreview.com/?p=37054",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-oroville-mayor-results",
+    "kind": "election-results",
+    "title": "Oroville Mayor: 2026 election results",
+    "publisher": "Presidio Public Affairs (from Butte County Registrar of Voters)",
+    "url": "https://stillcounting.presidiopublicaffairs.com/race/oroville-mayor",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-er-top10-2026",
+    "kind": "news",
+    "title": "Chico, Oroville and Butte County's top 10 stories of 2026",
+    "publisher": "Chico Enterprise-Record",
+    "url": "https://msn.com/en-us/news/other/chico-oroville-and-butte-county-s-top-10-stories-of-2026/ar-AA2kpQRh",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-paradise-crowder",
+    "kind": "official-website",
+    "title": "Steve Crowder, Mayor",
+    "publisher": "Town of Paradise",
+    "url": "https://www.paradiseca.gov/node/31831",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-paradise-agenda-dec8",
+    "kind": "official-website",
+    "title": "Town Council Meeting Agenda, December 8, 2026",
+    "publisher": "Town of Paradise",
+    "url": "https://paradiseca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4292,plainText=false)",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-ann-crowder-2026",
+    "kind": "news",
+    "title": "Paradise Mayor Steve Crowder begins third term, says it will be his last",
+    "publisher": "Action News Now",
+    "url": "https://www.actionnewsnow.com/news/butte-county/paradise-mayor-steve-crowder-begins-third-term-says-it-will-be-his-last/article_10cde3fc-0df6-4ffd-9fa1-67b493cadb8b.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gh-gridley-2026",
+    "kind": "news",
+    "title": "Council Challenged to Step Up Its Game",
+    "publisher": "Gridley Herald",
+    "url": "https://gridleyherald.com/2026/12/15/594640/council-challenged-to-step-up-its-game",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gridley-council",
+    "kind": "official-website",
+    "title": "Gridley Mayor and City Council",
+    "publisher": "City of Gridley",
+    "url": "https://gridleyca.gov/m/directory/department?did=7",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gh-biggs-2024",
+    "kind": "news",
+    "title": "A New Mayor for Biggs",
+    "publisher": "Gridley Herald",
+    "url": "https://gridleyherald.com/2024/12/12/516639/a-new-mayor-for-biggs",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gh-biggs-2026",
+    "kind": "news",
+    "title": "Biggs Council Welcomes New Member",
+    "publisher": "Gridley Herald",
+    "url": "https://gridleyherald.com/2026/09/11/583729/biggs-council-welcomes-new-member",
+    "retrieved": "2026-12-31"
+  }
+]

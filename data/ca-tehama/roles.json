@@ -1,0 +1,30 @@
+[
+  {
+    "id": "role-ca-red-bluff-council-mayor-2026-kris-deiters",
+    "person_id": "kris-deiters",
+    "body_id": "ca-red-bluff-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-15",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-redbluff-mayor-rbdn",
+      "src-b7-redbluff-mayor-ann"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-tehama-city-council-mayor-2025-robert-mitchell-tehama",
+    "person_id": "robert-mitchell-tehama",
+    "body_id": "ca-tehama-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b7-tehama-city-council"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

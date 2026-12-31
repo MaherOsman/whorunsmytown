@@ -1,0 +1,366 @@
+[
+  {
+    "id": "bill-connelly",
+    "name": "Bill Connelly",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.buttecounty.net/m/directory/employee?eid=37",
+      "email": "BConnelly@ButteCounty.ca.gov",
+      "phone": "530-538-6834"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Butte County resident.",
+        "source_ids": [
+          "src-b7-gh-butte-chair"
+        ]
+      },
+      "background": {
+        "text": "Served in the U.S. Air Force, then came home to run small businesses before entering public office.",
+        "source_ids": [
+          "src-b7-gh-butte-chair"
+        ]
+      },
+      "path_to_office": {
+        "text": "First elected in 2004 and in office since January 2005, making him one of the longest serving supervisors in county history. He was re-elected without an opponent in 2024 and chairs the board in 2026.",
+        "source_ids": [
+          "src-b7-bu-d1",
+          "src-b7-gh-butte-chair",
+          "src-b7-er-2024-certified"
+        ]
+      }
+    }
+  },
+  {
+    "id": "peter-durfee",
+    "name": "Peter Durfee",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.buttecounty.net/m/directory/employee?eid=38",
+      "email": "PDurfee@buttecounty.ca.gov"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Chico.",
+        "source_ids": [
+          "src-b7-durfee-site"
+        ]
+      },
+      "background": {
+        "text": "Joined the Chico Police Department in 2008 and worked as a patrol officer, detective and school resource officer, later rising to sergeant and lieutenant. He was named Chico's police officer of the year, led the Chico Police Officers' Association from 2013 to 2017, and teaches at the Butte College law enforcement academy.",
+        "source_ids": [
+          "src-b7-durfee-li",
+          "src-b7-durfee-site"
+        ]
+      },
+      "path_to_office": {
+        "text": "Unseated incumbent Debra Lucero in the June 2022 primary with about 51 percent of the vote and took office in January 2023. He won a second term in June 2026 with about 59 percent over Marianne Paiva.",
+        "source_ids": [
+          "src-b7-er-2022-durfee",
+          "src-b7-durfee-li",
+          "src-b7-bu-june-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Campaigned on increasing public safety and protecting agriculture.",
+          "source_ids": [
+            "src-b7-durfee-site"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Points to flood risk work in north Chico and cleanup along Five Mile after the Park Fire.",
+          "source_ids": [
+            "src-b7-durfee-site"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tami-ritter",
+    "name": "Tami Ritter",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.buttecounty.net/m/directory/employee?eid=39",
+      "email": "TRitter@ButteCounty.ca.gov",
+      "phone": "530-891-2800"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Chose Butte County as her home more than 20 years ago and is raising her son there.",
+        "source_ids": [
+          "src-b7-ritter-site"
+        ]
+      },
+      "background": {
+        "text": "Works as a counselor, mediator and executive focused on housing, homelessness, substance use and justice reform. She holds master's degrees in psychology and restorative practices.",
+        "source_ids": [
+          "src-b7-ritter-site",
+          "src-b7-ritter-iirp"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Chico City Council in 2012 and to the Board of Supervisors in 2018, taking office in January 2019. She was re-elected in 2022 and again without an opponent in June 2026, and is the board's vice chair for 2026.",
+        "source_ids": [
+          "src-b7-ritter-site",
+          "src-b7-bu-d3",
+          "src-b7-er-2022-durfee",
+          "src-b7-bu-june-results",
+          "src-b7-gh-butte-chair"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Has made homelessness policy and behavioral health a focus of her work on the board.",
+          "source_ids": [
+            "src-b7-gh-butte-chair",
+            "src-b7-ritter-site"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tod-kimmelshue",
+    "name": "Tod Kimmelshue",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.buttecounty.net/m/directory/employee?eid=40",
+      "email": "TKimmelshue@buttecounty.ca.gov"
+    },
+    "bio": {
+      "background": {
+        "text": "A fifth-generation family farmer with 35 years in finance and banking. He has served on the Butte County Farm Bureau board, as vice chair of the county Water Commission, and as past president of the local chamber of commerce and Rotary club.",
+        "source_ids": [
+          "src-b7-kimmelshue-meet"
+        ]
+      },
+      "path_to_office": {
+        "text": "Chaired the board in 2024 and was re-elected in March 2024 with about 67 percent of the vote over Joanna Warrens.",
+        "source_ids": [
+          "src-b7-er-2024-certified"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Describes agriculture as Butte County's biggest economic engine and wants a farmer with financial experience representing District 4.",
+          "source_ids": [
+            "src-b7-kimmelshue-meet"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Butte County Farm Bureau",
+          "source_ids": [
+            "src-b7-kimmelshue-meet"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "Butte County Water Commission",
+          "source_ids": [
+            "src-b7-kimmelshue-meet"
+          ],
+          "role": "Vice chair"
+        }
+      ]
+    }
+  },
+  {
+    "id": "doug-teeter",
+    "name": "Doug Teeter",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.buttecounty.net/m/directory/employee?eid=41",
+      "email": "DTeeter@ButteCounty.ca.gov",
+      "phone": "530-762-2186"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A longtime Paradise resident and Paradise High School graduate. His family lost their home in the 2018 Camp Fire.",
+        "source_ids": [
+          "src-b7-teeter-gsnr"
+        ]
+      },
+      "background": {
+        "text": "Worked as a seasonal firefighter while earning a degree from San Diego State, then spent a decade designing optical scientific products in the Bay Area. He has also worked as a paralegal and rental property manager and is a licensed professional fiduciary.",
+        "source_ids": [
+          "src-b7-teeter-gsnr"
+        ]
+      },
+      "path_to_office": {
+        "text": "Took office in January 2013 and was re-elected in March 2024 with about 72 percent of the vote over Julie Threet.",
+        "source_ids": [
+          "src-b7-bu-d5",
+          "src-b7-er-2024-certified"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Has pointed to the county's reserves as key to protecting public safety budgets paid from the general fund.",
+          "source_ids": [
+            "src-b7-nspr-teeter-2024"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Golden State Natural Resources",
+          "source_ids": [
+            "src-b7-teeter-gsnr"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "marianne-paiva",
+    "name": "Marianne Paiva",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "addison-winslow",
+    "name": "Addison Winslow",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://chico.ca.us/Your-Government/Template-COUNCIL/index.html"
+    },
+    "bio": {
+      "background": {
+        "text": "Worked as a housing consultant and was active as an organizer before joining the council.",
+        "source_ids": [
+          "src-b7-cnr-winslow-2023"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 4 council seat in 2022 at age 27 and is in his second term. The council elected him mayor 7 to 0 on December 1, 2026, for a two-year term.",
+        "source_ids": [
+          "src-b7-cnr-winslow-2023",
+          "src-b7-er-top10-2026",
+          "src-b7-chico-winslow-er",
+          "src-b7-chico-winslow-nspr"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Has pushed for a different approach to homelessness than the council majority took in recent years.",
+          "source_ids": [
+            "src-b7-cnr-winslow-homeless"
+          ]
+        },
+        {
+          "topic": "transportation",
+          "summary": "Wants to make Chico more walkable.",
+          "source_ids": [
+            "src-b7-cnr-winslow-2023"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "shawn-webber",
+    "name": "Shawn Webber",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Represented District F on the Oroville City Council before running for mayor. He won the three-way mayoral race in November 2026 with about 43 percent of the vote over Mayor David Pittman and council member Charles Reynolds.",
+        "source_ids": [
+          "src-b7-er-top10-2026",
+          "src-b7-oroville-mayor-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "david-pittman",
+    "name": "David Pittman",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "charles-reynolds-oroville",
+    "name": "Charles Reynolds",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "steve-crowder",
+    "name": "Steve Crowder",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.paradiseca.gov/node/31831",
+      "phone": "(530) 559-4365"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Paradise since 2013. He and his wife Lori have three children and four grandchildren.",
+        "source_ids": [
+          "src-b7-paradise-crowder"
+        ]
+      },
+      "background": {
+        "text": "Served on several town stakeholder committees and on the board of the Paradise Ridge Chamber of Commerce before running for council.",
+        "source_ids": [
+          "src-b7-paradise-crowder"
+        ]
+      },
+      "path_to_office": {
+        "text": "First elected in November 2018, two days before the Camp Fire, and re-elected in 2022 and 2026. He served as mayor from 2020 to 2022 and again from 2024, and the council named him mayor unanimously as his third term began in December 2026. He says it will be his last term.",
+        "source_ids": [
+          "src-b7-paradise-crowder",
+          "src-b7-paradise-agenda-dec8",
+          "src-b7-ann-crowder-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Lists attracting and keeping businesses, health care and a town sewer as priorities.",
+          "source_ids": [
+            "src-b7-ann-crowder-2026"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mike-farr",
+    "name": "Mike Farr",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://gridleyca.gov/m/directory/department?did=7",
+      "phone": "530-846-3631"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "The council kept him as mayor on December 7, 2026.",
+        "source_ids": [
+          "src-b7-gh-gridley-2026",
+          "src-b7-gridley-council"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-sheppard",
+    "name": "James \"Bo\" Sheppard",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Has served on the Biggs City Council for a number of years and as mayor before. The council chose him as mayor in December 2024. In 2026 he was appointed to a new four-year term through 2030 because no one ran against the incumbents.",
+        "source_ids": [
+          "src-b7-gh-biggs-2024",
+          "src-b7-gh-biggs-2026"
+        ]
+      }
+    }
+  }
+]

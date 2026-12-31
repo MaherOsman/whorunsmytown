@@ -1,0 +1,81 @@
+[
+  {
+    "id": "ca-butte-county",
+    "name": "Butte County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06007",
+    "description": "Oroville is the county seat, and the county has 5 incorporated cities and towns.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-butte-county-board-of-supervisors",
+    "boundary_file": "ca-butte/boundaries/ca-butte-county.geojson",
+    "website": "https://www.buttecounty.net/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-biggs",
+    "name": "Biggs",
+    "type": "city",
+    "parent_id": "ca-butte-county",
+    "state_code": "CA",
+    "geoid": "0606560",
+    "boundary_file": "ca-butte/boundaries/cities/ca-biggs.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-biggs-council",
+    "website": "https://www.biggs-ca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-chico",
+    "name": "Chico",
+    "type": "city",
+    "parent_id": "ca-butte-county",
+    "state_code": "CA",
+    "geoid": "0613014",
+    "boundary_file": "ca-butte/boundaries/cities/ca-chico.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-chico-council",
+    "website": "https://chico.ca.us/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-gridley",
+    "name": "Gridley",
+    "type": "city",
+    "parent_id": "ca-butte-county",
+    "state_code": "CA",
+    "geoid": "0631260",
+    "boundary_file": "ca-butte/boundaries/cities/ca-gridley.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-gridley-council",
+    "website": "https://gridleyca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-oroville",
+    "name": "Oroville",
+    "type": "city",
+    "parent_id": "ca-butte-county",
+    "state_code": "CA",
+    "geoid": "0654386",
+    "boundary_file": "ca-butte/boundaries/cities/ca-oroville.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-oroville-council",
+    "website": "https://www.orovilleca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-paradise",
+    "name": "Paradise",
+    "type": "town",
+    "parent_id": "ca-butte-county",
+    "state_code": "CA",
+    "geoid": "0655520",
+    "boundary_file": "ca-butte/boundaries/cities/ca-paradise.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-paradise-council",
+    "website": "https://www.paradiseca.gov/",
+    "last_verified": "2026-12-31"
+  }
+]

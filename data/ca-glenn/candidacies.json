@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-glenn-county-supervisor-seat-d2-monica-rossman",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-glenn-county-supervisor-seat-d2",
+    "person_id": "monica-rossman",
+    "result": "won",
+    "votes": 924,
+    "unopposed": true,
+    "source_ids": [
+      "src-b7-gl-june-results",
+      "src-b7-gl-candidates-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-glenn-county-supervisor-seat-d4-jim-yoder",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-glenn-county-supervisor-seat-d4",
+    "person_id": "jim-yoder",
+    "result": "won",
+    "votes": 849,
+    "unopposed": true,
+    "source_ids": [
+      "src-b7-gl-june-results",
+      "src-b7-gl-candidates-2026"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

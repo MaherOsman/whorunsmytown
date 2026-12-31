@@ -1,0 +1,28 @@
+[
+  {
+    "id": "role-ca-orland-council-mayor-2026-wade-elliott",
+    "person_id": "wade-elliott",
+    "body_id": "ca-orland-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-03",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-orland-mayor"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-willows-council-mayor-2026-gary-hansen-willows",
+    "person_id": "gary-hansen-willows",
+    "body_id": "ca-willows-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-willows-newsletter"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

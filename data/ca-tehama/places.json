@@ -1,0 +1,55 @@
+[
+  {
+    "id": "ca-tehama-county",
+    "name": "Tehama County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06103",
+    "description": "Red Bluff is the county seat, and the county has 3 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-tehama-county-board-of-supervisors",
+    "boundary_file": "ca-tehama/boundaries/ca-tehama-county.geojson",
+    "website": "https://www.tehama.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-corning",
+    "name": "Corning",
+    "type": "city",
+    "parent_id": "ca-tehama-county",
+    "state_code": "CA",
+    "geoid": "0616322",
+    "boundary_file": "ca-tehama/boundaries/cities/ca-corning.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-corning-council",
+    "website": "https://www.corning.org/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-red-bluff",
+    "name": "Red Bluff",
+    "type": "city",
+    "parent_id": "ca-tehama-county",
+    "state_code": "CA",
+    "geoid": "0659892",
+    "boundary_file": "ca-tehama/boundaries/cities/ca-red-bluff.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-red-bluff-council",
+    "website": "https://www.cityofredbluff.org/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-tehama-city",
+    "name": "Tehama",
+    "type": "city",
+    "parent_id": "ca-tehama-county",
+    "state_code": "CA",
+    "geoid": "0678106",
+    "boundary_file": "ca-tehama/boundaries/cities/ca-tehama-city.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-tehama-city-council",
+    "website": "https://cityoftehama.gov/",
+    "last_verified": "2026-12-31"
+  }
+]

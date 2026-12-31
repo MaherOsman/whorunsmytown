@@ -1,0 +1,146 @@
+[
+  {
+    "id": "src-b7-co-board",
+    "kind": "official-website",
+    "title": "Member & District Information",
+    "publisher": "County of Colusa",
+    "url": "https://countyofcolusaca.gov/207/Member-District-Information",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-d1",
+    "kind": "official-website",
+    "title": "District 1",
+    "publisher": "County of Colusa",
+    "url": "https://countyofcolusaca.gov/377/District-1",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-d2",
+    "kind": "official-website",
+    "title": "District 2",
+    "publisher": "County of Colusa",
+    "url": "https://countyofcolusaca.gov/378/District-2",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-d3",
+    "kind": "official-website",
+    "title": "District 3",
+    "publisher": "County of Colusa",
+    "url": "https://countyofcolusaca.gov/379/District-3",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-d4",
+    "kind": "official-website",
+    "title": "District 4",
+    "publisher": "County of Colusa",
+    "url": "https://www.countyofcolusaca.gov/380/District-4",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-d5",
+    "kind": "official-website",
+    "title": "District 5",
+    "publisher": "County of Colusa",
+    "url": "https://countyofcolusaca.gov/381/District-5",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-pceo-colusa-chair",
+    "kind": "news",
+    "title": "Colusa County Board of Supervisors announces 2026 leadership transition",
+    "publisher": "PublicCEO",
+    "url": "https://www.publicceo.com/2026/01/colusa-county-board-of-supervisors-announces-2026-leadership-transition/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-corona-honor",
+    "kind": "official-website",
+    "title": "Colusa County Board of Supervisors Honors Outgoing District 1 Supervisor and Chair",
+    "publisher": "County of Colusa",
+    "url": "https://countyofcolusaca.gov/m/newsflash/Home/Detail/705",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-june-results",
+    "kind": "election-results",
+    "title": "Statewide Direct Primary, June 2, 2026: Official Results",
+    "publisher": "Colusa County Elections",
+    "url": "https://countyofcolusaca.gov/DocumentCenter/View/20340/ElectionSummaryReportRPT-election-night-6226",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-smith-legistorm",
+    "kind": "other",
+    "title": "Daurice Kalfsbeek Smith",
+    "publisher": "LegiStorm",
+    "url": "https://www.legistorm.com/person/bio/512981/Daurice_Kalfsbeek_Smith.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-2025-chair",
+    "kind": "official-website",
+    "title": "New Chair and Vice-Chair appointed (January 27, 2025)",
+    "publisher": "County of Colusa",
+    "url": "https://www.countyofcolusaca.gov/CivicAlerts.asp?AID=633",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-co-gis-districts",
+    "kind": "dataset",
+    "title": "Colusa County Supervisorial District (GIS layer)",
+    "publisher": "Colusa County Department of Public Works",
+    "url": "https://services5.arcgis.com/RHVBVx0fVmUtvfJV/arcgis/rest/services/Colusa_County_Supervisorial_District/FeatureServer/0",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-colusa-reorg",
+    "kind": "official-website",
+    "title": "Notice: City Council Reorganization (December 15, 2026)",
+    "publisher": "City of Colusa",
+    "url": "https://cityofcolusa.com/wp-content/uploads/2026/12/2027-Council-Reorganization.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-colusa-dec15-packet",
+    "kind": "official-website",
+    "title": "City Council Meeting packet, December 15, 2026",
+    "publisher": "City of Colusa",
+    "url": "https://mccmeetings.blob.core.usgovcloudapi.net/colusaca-pubu/MEET-Packet-d943f0ae1a9a499394e1ffd11d3f24e4.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-williams-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Williams",
+    "url": "https://cityofwilliams.org/government/city_council",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-williams-watch-dec9",
+    "kind": "news",
+    "title": "Council meeting, December 9, 2026",
+    "publisher": "Williams Civic Watch",
+    "url": "https://williamscivicwatch.com/agenda-watch/2026-12-09",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-ccn-troughton-gj",
+    "kind": "news",
+    "title": "Councilman Files Independent Grand Jury Response",
+    "publisher": "Colusa County News",
+    "url": "https://colusacountynews.com/government/2026/132404",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-ccn-williams-pay",
+    "kind": "news",
+    "title": "Outgoing Council Majority Increases City Manager Pay",
+    "publisher": "Colusa County News",
+    "url": "https://colusacountynews.com/government/2026/133281",
+    "retrieved": "2026-12-31"
+  }
+]

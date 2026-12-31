@@ -1,0 +1,106 @@
+[
+  {
+    "id": "src-b7-gl-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Glenn",
+    "url": "https://www.countyofglenn.net/government/departments/board-supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gl-about",
+    "kind": "official-website",
+    "title": "About the Board of Supervisors",
+    "publisher": "County of Glenn",
+    "url": "https://www.countyofglenn.net/government/departments/board-supervisors/about-board",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gl-sworn-2023",
+    "kind": "official-website",
+    "title": "Elected officials sworn into office (January 3, 2023)",
+    "publisher": "County of Glenn",
+    "url": "https://countyofglenn.net/node/15926",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gl-candidates-2026",
+    "kind": "election-results",
+    "title": "Glenn County local contests: candidate filing status, June 2, 2026",
+    "publisher": "Glenn County Elections",
+    "url": "https://countyofglenn.net/sites/default/files/2026-03/Candidate%20Watch.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gl-june-results",
+    "kind": "election-results",
+    "title": "Glenn County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/57/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gl-march-2024",
+    "kind": "election-results",
+    "title": "March 5, 2024 Presidential Primary: Final Results",
+    "publisher": "Glenn County Elections",
+    "url": "https://www.countyofglenn.net/sites/default/files/resources/March%205%202024%20Final%20Results.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-gl-gis-districts",
+    "kind": "dataset",
+    "title": "Board of Supervisor Districts 2022 (GIS layer)",
+    "publisher": "County of Glenn",
+    "url": "https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Board_of_Supervisor_Districts_2022_WFL1/FeatureServer/2",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-orland-mayor",
+    "kind": "news",
+    "title": "Orland City Council appoints a new mayor",
+    "publisher": "Glenn County Transcript",
+    "url": "https://yahoo.com/news/politics/articles/orland-city-council-appoints-mayor-045900013.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-orland-elliott-2024",
+    "kind": "news",
+    "title": "Former Orland mayor Wade Elliott returns to city council",
+    "publisher": "Action News Now",
+    "url": "https://www.youtube.com/watch?v=5tX-PcYpw0c",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-orland-results",
+    "kind": "news",
+    "title": "Election Results..So Far",
+    "publisher": "Corning Observer",
+    "url": "https://yahoo.com/news/politics/articles/election-results-far-045900063.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-willows-newsletter",
+    "kind": "official-website",
+    "title": "City of Willows December 2026 Newsletter",
+    "publisher": "City of Willows",
+    "url": "https://cityofwillows.org/wp-content/uploads/2026/12/City-of-Willows-December-2026-Newsletter.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-willows-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Willows",
+    "url": "https://cityofwillows.org/government/city-council",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b7-willows-2024-minutes",
+    "kind": "official-website",
+    "title": "City Council minutes, August 13, 2024",
+    "publisher": "City of Willows",
+    "url": "https://cityofwillows.org/wp-content/uploads/2025/11/8-13-2024-Minutes.pdf",
+    "retrieved": "2026-12-31"
+  }
+]

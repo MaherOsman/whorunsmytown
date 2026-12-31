@@ -1,0 +1,73 @@
+[
+  {
+    "id": "role-ca-shasta-county-board-of-supervisors-chair-2026-chris-kelstrom",
+    "person_id": "chris-kelstrom",
+    "body_id": "ca-shasta-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b7-scout-kelstrom-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-shasta-county-board-of-supervisors-vice-chair-2026-corkey-harmon",
+    "person_id": "corkey-harmon",
+    "body_id": "ca-shasta-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b7-scout-kelstrom-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-anderson-council-mayor-2025-dan-gallier",
+    "person_id": "dan-gallier",
+    "body_id": "ca-anderson-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-16",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b7-ca-roster-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-redding-council-mayor-2026-paul-dhanuka",
+    "person_id": "paul-dhanuka",
+    "body_id": "ca-redding-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-09",
+    "end_date": null,
+    "source_ids": [
+      "src-b7-redding-dhanuka-kqms",
+      "src-b7-redding-dhanuka-scout"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-shasta-lake-council-mayor-2026-greg-watkins",
+    "person_id": "greg-watkins",
+    "body_id": "ca-shasta-lake-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b7-hoodline-shastalake",
+      "src-b7-ca-roster-2026"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

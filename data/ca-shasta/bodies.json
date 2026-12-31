@@ -1,0 +1,49 @@
+[
+  {
+    "id": "ca-shasta-county-board-of-supervisors",
+    "name": "Shasta County Board of Supervisors",
+    "place_id": "ca-shasta-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.shastacounty.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-anderson-council",
+    "name": "Anderson City Council",
+    "place_id": "ca-anderson",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.ci.anderson.ca.us/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-redding-council",
+    "name": "Redding City Council",
+    "place_id": "ca-redding",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "at-large",
+    "website": "https://www.cityofredding.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-shasta-lake-council",
+    "name": "Shasta Lake City Council",
+    "place_id": "ca-shasta-lake",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://cityofshastalake.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

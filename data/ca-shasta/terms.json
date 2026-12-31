@@ -1,0 +1,145 @@
+[
+  {
+    "id": "term-ca-shasta-county-supervisor-seat-d1-2023-kevin-crye",
+    "person_id": "kevin-crye",
+    "seat_id": "ca-shasta-county-supervisor-seat-d1",
+    "start_date": "2023-01-03",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-sh-d1",
+      "src-b7-ijpr-2022"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-shasta-county-supervisor-seat-d1-2027-erin-resner",
+    "person_id": "erin-resner",
+    "seat_id": "ca-shasta-county-supervisor-seat-d1",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-sh-june-results",
+      "src-b7-rs-dec15"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-shasta-county-supervisor-seat-d2-2025-allen-long",
+    "person_id": "allen-long",
+    "seat_id": "ca-shasta-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-sh-d2"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-shasta-county-supervisor-seat-d3-2025-corkey-harmon",
+    "person_id": "corkey-harmon",
+    "seat_id": "ca-shasta-county-supervisor-seat-d3",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-sh-d3"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-shasta-county-supervisor-seat-d4-2025-matt-plummer",
+    "person_id": "matt-plummer",
+    "seat_id": "ca-shasta-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-sh-d4"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-shasta-county-supervisor-seat-d5-2023-chris-kelstrom",
+    "person_id": "chris-kelstrom",
+    "seat_id": "ca-shasta-county-supervisor-seat-d5",
+    "start_date": "2023-01-03",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-anc-2022"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-shasta-county-supervisor-seat-d5-2027-mike-gallagher-shasta",
+    "person_id": "mike-gallagher-shasta",
+    "seat_id": "ca-shasta-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-sh-nov-results",
+      "src-b7-rs-dec15"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-anderson-council-seat-dan-gallier-2024-dan-gallier",
+    "person_id": "dan-gallier",
+    "seat_id": "ca-anderson-council-seat-dan-gallier",
+    "start_date": "2024-12-17",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-ca-roster-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-redding-council-seat-paul-dhanuka-2024-paul-dhanuka",
+    "person_id": "paul-dhanuka",
+    "seat_id": "ca-redding-council-seat-paul-dhanuka",
+    "start_date": "2024-12-17",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-redding-dhanuka-city",
+      "src-b7-krcr-dhanuka-2024"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-shasta-lake-council-seat-greg-watkins-2024-greg-watkins",
+    "person_id": "greg-watkins",
+    "seat_id": "ca-shasta-lake-council-seat-greg-watkins",
+    "start_date": "2024-12-03",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-shastalake-council"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

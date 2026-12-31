@@ -1,0 +1,139 @@
+[
+  {
+    "id": "term-ca-colusa-county-supervisor-seat-d1-2023-merced-corona",
+    "person_id": "merced-corona",
+    "seat_id": "ca-colusa-county-supervisor-seat-d1",
+    "start_date": "2023-01-03",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-co-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-colusa-county-supervisor-seat-d1-2027-tony-lytal",
+    "person_id": "tony-lytal",
+    "seat_id": "ca-colusa-county-supervisor-seat-d1",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-co-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-colusa-county-supervisor-seat-d2-2025-daurice-kalfsbeek-smith",
+    "person_id": "daurice-kalfsbeek-smith",
+    "seat_id": "ca-colusa-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-co-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-colusa-county-supervisor-seat-d3-2025-kent-boes",
+    "person_id": "kent-boes",
+    "seat_id": "ca-colusa-county-supervisor-seat-d3",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-co-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-colusa-county-supervisor-seat-d4-2025-randy-wilson-colusa",
+    "person_id": "randy-wilson-colusa",
+    "seat_id": "ca-colusa-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-co-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-colusa-county-supervisor-seat-d5-2023-janice-bell",
+    "person_id": "janice-bell",
+    "seat_id": "ca-colusa-county-supervisor-seat-d5",
+    "start_date": "2023-01-03",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-co-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-colusa-county-supervisor-seat-d5-2027-janice-bell",
+    "person_id": "janice-bell",
+    "seat_id": "ca-colusa-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-co-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-colusa-city-council-seat-dave-markss-2022-dave-markss",
+    "person_id": "dave-markss",
+    "seat_id": "ca-colusa-city-council-seat-dave-markss",
+    "start_date": "2022-12-06",
+    "start_date_estimated": true,
+    "end_date": "2026-12-15",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-colusa-dec15-packet"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-colusa-city-council-seat-dave-markss-2026-dave-markss",
+    "person_id": "dave-markss",
+    "seat_id": "ca-colusa-city-council-seat-dave-markss",
+    "start_date": "2026-12-15",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-colusa-reorg",
+      "src-b7-colusa-dec15-packet"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-williams-council-seat-john-troughton-2024-john-troughton",
+    "person_id": "john-troughton",
+    "seat_id": "ca-williams-council-seat-john-troughton",
+    "start_date": "2024-12-11",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b7-williams-council"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

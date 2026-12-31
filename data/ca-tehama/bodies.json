@@ -1,0 +1,49 @@
+[
+  {
+    "id": "ca-tehama-county-board-of-supervisors",
+    "name": "Tehama County Board of Supervisors",
+    "place_id": "ca-tehama-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.tehama.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-corning-council",
+    "name": "Corning City Council",
+    "place_id": "ca-corning",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.corning.org/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-red-bluff-council",
+    "name": "Red Bluff City Council",
+    "place_id": "ca-red-bluff",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofredbluff.org/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-tehama-city-council",
+    "name": "Tehama City Council",
+    "place_id": "ca-tehama-city",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://cityoftehama.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

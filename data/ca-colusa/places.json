@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ca-colusa-county",
+    "name": "Colusa County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06011",
+    "description": "Colusa is the county seat, and the county has 2 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-colusa-county-board-of-supervisors",
+    "boundary_file": "ca-colusa/boundaries/ca-colusa-county.geojson",
+    "website": "https://www.countyofcolusaca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-colusa-city",
+    "name": "Colusa",
+    "type": "city",
+    "parent_id": "ca-colusa-county",
+    "state_code": "CA",
+    "geoid": "0614946",
+    "boundary_file": "ca-colusa/boundaries/cities/ca-colusa-city.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-colusa-city-council",
+    "website": "https://cityofcolusa.com/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-williams",
+    "name": "Williams",
+    "type": "city",
+    "parent_id": "ca-colusa-county",
+    "state_code": "CA",
+    "geoid": "0685586",
+    "boundary_file": "ca-colusa/boundaries/cities/ca-williams.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-williams-council",
+    "website": "https://cityofwilliams.org/",
+    "last_verified": "2026-12-31"
+  }
+]
