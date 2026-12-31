@@ -95,7 +95,7 @@
     "source_ids": [
       "src-ca-roster-2026-cities"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-albany-council-seat-peggy-mcquaid-2026-peggy-mcquaid",
@@ -286,15 +286,15 @@
     "person_id": "malia-vella",
     "seat_id": "ca-alameda-mayor",
     "start_date": "2026-12-15",
-    "start_date_estimated": true,
     "end_date": null,
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-abc7-local-results-nov-2026",
-      "src-ddhq-alameda-nov-2026"
+      "src-ddhq-alameda-nov-2026",
+      "src-bcn-alameda-sworn-dec-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-oakland-council-seat-d1-2025-zac-unger",
@@ -481,58 +481,58 @@
     "person_id": "desrie-campbell",
     "seat_id": "ca-fremont-council-seat-d2",
     "start_date": "2022-12-13",
-    "end_date": "2026-12-08",
+    "end_date": "2026-12-15",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-fremont-election-info",
       "src-fremont-districts-map-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-fremont-council-seat-d2-2026-desrie-campbell",
     "person_id": "desrie-campbell",
     "seat_id": "ca-fremont-council-seat-d2",
-    "start_date": "2026-12-08",
-    "start_date_estimated": true,
+    "start_date": "2026-12-15",
     "end_date": null,
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-nbc-alameda-nov-2026-results",
-      "src-kqed-alameda-nov-2026"
+      "src-kqed-alameda-nov-2026",
+      "src-fremont-council-sworn-dec-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-fremont-council-seat-d3-2024-kathy-kimberlin",
     "person_id": "kathy-kimberlin",
     "seat_id": "ca-fremont-council-seat-d3",
     "start_date": "2024-09-10",
-    "end_date": "2026-12-08",
+    "end_date": "2026-12-15",
     "how": "appointed",
     "party": null,
     "source_ids": [
       "src-fremont-election-info",
       "src-fremont-districts-map-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-fremont-council-seat-d3-2026-kathy-kimberlin",
     "person_id": "kathy-kimberlin",
     "seat_id": "ca-fremont-council-seat-d3",
-    "start_date": "2026-12-08",
-    "start_date_estimated": true,
+    "start_date": "2026-12-15",
     "end_date": null,
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-nbc-alameda-nov-2026-results",
-      "src-kqed-alameda-nov-2026"
+      "src-kqed-alameda-nov-2026",
+      "src-fremont-council-sworn-dec-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-fremont-council-seat-d4-2022-yang-shao",
@@ -540,29 +540,29 @@
     "seat_id": "ca-fremont-council-seat-d4",
     "start_date": "2022-12-13",
     "start_date_estimated": true,
-    "end_date": "2026-12-08",
+    "end_date": "2026-12-15",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-fremont-election-info",
       "src-fremont-districts-map-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-fremont-council-seat-d4-2026-ying-min-li",
     "person_id": "ying-min-li",
     "seat_id": "ca-fremont-council-seat-d4",
-    "start_date": "2026-12-08",
-    "start_date_estimated": true,
+    "start_date": "2026-12-15",
     "end_date": null,
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-nbc-alameda-nov-2026-results",
-      "src-kqed-alameda-nov-2026"
+      "src-kqed-alameda-nov-2026",
+      "src-fremont-council-sworn-dec-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-fremont-council-seat-d5-2024-yajing-zhang",

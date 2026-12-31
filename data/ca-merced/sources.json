@@ -254,5 +254,13 @@
     "publisher": "City of Merced",
     "url": "https://cityofmerced.legistar.com/MeetingDetail.aspx?LEGID=2022&GID=566&G=1C29E361-3F48-437F-B491-D2C9C6BE4513",
     "retrieved": "2026-12-02"
+  },
+  {
+    "id": "src-ca-gov-code-24200",
+    "kind": "official-website",
+    "title": "California Government Code section 24200: county officers take office at noon on the first Monday after January 1",
+    "publisher": "California Legislative Information",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=24200",
+    "retrieved": "2026-12-31"
   }
 ]

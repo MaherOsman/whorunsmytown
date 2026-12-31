@@ -42,7 +42,7 @@
       "src-merced-org-chart",
       "src-merced-board-members"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-merced-county-supervisor-seat-d4-2026-lloyd-pareira-jr",
@@ -182,13 +182,13 @@
     "person_id": "luis-lara",
     "seat_id": "ca-merced-county-supervisor-seat-d3",
     "start_date": "2027-01-04",
-    "start_date_estimated": true,
     "end_date": null,
     "how": "elected",
     "party": null,
     "source_ids": [
-      "src-mfocus-d3-2026"
+      "src-mfocus-d3-2026",
+      "src-ca-gov-code-24200"
     ],
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-31"
   }
 ]

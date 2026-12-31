@@ -81,6 +81,7 @@ test("housekeeping rows are left out", async () => {
     "Board/Commission Meeting Minutes",
     "SUBJECT: City Council Comments REPORT IN BRIEF Provides an opportunity for the Mayor",
     "SUBJECT: Request to Add Item to Future Agenda REPORT IN BRIEF Provides members",
+    "Presentation of the Pet of the Week. (No Fiscal Impact)",
   ]) assert.ok(isProcedural(t), t);
   for (const t of [
     "Approval of Minutes Retention Policy Update",

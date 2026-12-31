@@ -108,28 +108,28 @@
     "seat_id": "ca-santa-cruz-mayor",
     "start_date": "2024-12-10",
     "start_date_estimated": true,
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-08",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-lookout-keeley-elected-2024",
       "src-lookout-keeley-final-year"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-santa-cruz-mayor-2026-ryan-coonerty",
     "person_id": "ryan-coonerty",
     "seat_id": "ca-santa-cruz-mayor",
-    "start_date": "2026-12-15",
-    "start_date_estimated": true,
+    "start_date": "2026-12-08",
     "end_date": null,
     "how": "elected",
     "party": null,
     "source_ids": [
-      "src-sclocal-mayor-nov-2026"
+      "src-sclocal-mayor-nov-2026",
+      "src-bcn-santa-cruz-mayor-dec-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-watsonville-council-seat-kristal-salcido-2025-kristal-salcido",

@@ -52,28 +52,11 @@
     "last_verified": "2026-12-04"
   },
   {
-    "id": "ca-napa-bos-2026-12-08-item-a",
-    "meeting_id": "ca-napa-bos-2026-12-08",
-    "item_number": "A",
-    "official_title": "Presentation of the Pet of the Week. (No Fiscal Impact)",
-    "draft_summary": "Hear a presentation honoring the Pet of the Week.",
-    "topics": [
-      "other"
-    ],
-    "detail_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=13450&GUID=5035E496-A7AD-4676-977D-99DEBAEF6EE3",
-    "result": "upcoming",
-    "source_ids": [
-      "src-agenda-ca-napa-bos-2026-12-08"
-    ],
-    "fetched": true,
-    "last_verified": "2026-12-04"
-  },
-  {
     "id": "ca-napa-bos-2026-12-08-item-a-m15245",
     "meeting_id": "ca-napa-bos-2026-12-08",
     "item_number": "A",
     "official_title": "Receive a presentation on the status of Napa County vacancies, recruitment, and retention efforts for 2026. (No Fiscal Impact)",
-    "draft_summary": "Hear a presentation honoring the Pet of the Week.",
+    "draft_summary": "Hear a staff report on how many county jobs are vacant and what the county is doing to hire and keep employees.",
     "topics": [
       "other"
     ],

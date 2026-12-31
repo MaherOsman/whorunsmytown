@@ -10,7 +10,7 @@ export const RESUME = /regular (agenda|calendar)|items for discussion|discussion
 
 // Rows that sit outside a skipped section but are housekeeping, not business: interpretation
 // notices, the council's own calendar, minutes of other boards, members' comments.
-export const PROCEDURAL = /^(subject:\s*)?(language access instructions|tentative (council )?meeting agenda calendar|(board\/commission )?meeting minutes\b|(city )?council comments\b|request to add (an )?item to (a )?future agenda)/i;
+export const PROCEDURAL = /^(subject:\s*)?(language access instructions|tentative (council )?meeting agenda calendar|(board\/commission )?meeting minutes\b|(city )?council comments\b|request to add (an )?item to (a )?future agenda|presentation of the pet of the week)/i;
 
 export const isProcedural = (title = "") => PROCEDURAL.test(title.replace(/\s+/g, " ").trim());
 

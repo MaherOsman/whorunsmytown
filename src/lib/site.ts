@@ -21,14 +21,14 @@ export const COUNTY_COLORS: Record<string, string> = {
   "06055": "#7B3B5E", // Napa
   "06075": "#A54A23", // San Francisco
   "06081": "#4D6073", // San Mateo
-  "06085": "#4A4E9A", // Santa Clara
+  "06085": "#8E3B3B", // Santa Clara: orchard red (Valley of Heart's Delight)
   "06095": "#6F6216", // Solano
   "06097": "#6E4B3A", // Sonoma
   "06087": "#2E6577", // Santa Cruz
   "06069": "#5C5470", // San Benito
   "06053": "#2F6B3A", // Monterey
   "06077": "#8C4A2F", // San Joaquin
-  "06067": "#5A4E8C", // Sacramento
+  "06067": "#2F6656", // Sacramento: river green
   "06113": "#3B6E8F", // Yolo
   "06099": "#7A4A6E", // Stanislaus
   "06047": "#5F6B1E", // Merced

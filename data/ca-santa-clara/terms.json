@@ -446,14 +446,14 @@
     "seat_id": "ca-morgan-hill-mayor",
     "start_date": "2024-12-01",
     "start_date_estimated": true,
-    "end_date": "2026-12-01",
+    "end_date": "2026-12-09",
     "how": "elected",
     "party": null,
     "source_ids": [
       "src-morganhill-council",
       "src-cascc-city-selection-2026"
     ],
-    "last_verified": "2026-11-07",
+    "last_verified": "2026-12-31",
     "scheduled_end": "2026-12"
   },
   {
@@ -496,7 +496,7 @@
     "source_ids": [
       "src-santaclara-gillmor"
     ],
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-31",
     "scheduled_end": "2026-12"
   },
   {
@@ -575,22 +575,21 @@
     "id": "term-ca-morgan-hill-mayor-2026-mark-turner",
     "person_id": "mark-turner",
     "seat_id": "ca-morgan-hill-mayor",
-    "start_date": "2026-12-01",
-    "start_date_estimated": true,
+    "start_date": "2026-12-09",
     "end_date": null,
     "how": "elected",
     "party": null,
     "source_ids": [
-      "src-nbc-scc-nov-2026-results"
+      "src-nbc-scc-nov-2026-results",
+      "src-sjspotlight-morgan-hill-sworn-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-santa-clara-mayor-2026-karen-hardy",
     "person_id": "karen-hardy",
     "seat_id": "ca-santa-clara-mayor",
     "start_date": "2026-12-08",
-    "start_date_estimated": true,
     "end_date": null,
     "how": "elected",
     "party": null,
@@ -598,9 +597,10 @@
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-santaclaranews-hardy-wins-2026",
-      "src-chronicle-hardy-mayor-2026"
+      "src-chronicle-hardy-mayor-2026",
+      "src-santaclara-swearing-in-dec-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "term-ca-milpitas-mayor-2026-carmen-montano",

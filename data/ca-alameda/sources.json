@@ -1134,5 +1134,21 @@
     "publisher": "City of Hayward",
     "url": "https://hayward.legistar.com/MeetingDetail.aspx?LEGID=4655&GID=606&G=8BD172FB-745A-490A-8888-40A9A73ADBF6",
     "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-bcn-alameda-sworn-dec-2026",
+    "kind": "news",
+    "title": "Alameda new mayor, councilmembers to be sworn in at Tuesday's meeting",
+    "publisher": "Bay City News / Local News Matters",
+    "url": "https://localnewsmatters.org/2026/12/13/alameda-new-mayor-councilmembers-to-be-sworn-in-at-tuesdays-meeting",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-fremont-council-sworn-dec-2026",
+    "kind": "official-website",
+    "title": "Council members sworn in at the December 15 City Council Special Meeting",
+    "publisher": "City of Fremont",
+    "url": "https://content.govdelivery.com/accounts/CAFREMONT/bulletins/436de57",
+    "retrieved": "2026-12-31"
   }
 ]

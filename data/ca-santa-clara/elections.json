@@ -21,10 +21,14 @@
     "source_ids": [
       "src-ca-sos-results-nov-2026",
       "src-calmatters-props-nov-2026",
-      "src-scc-registrar-board"
+      "src-scc-registrar-board",
+      "src-ca-sos-certified-nov-2026",
+      "src-ca-sos-sov-nov-2026"
     ],
-    "last_verified": "2026-11-07",
-    "results_url": "https://electionresults.sos.ca.gov/",
-    "summary": "Californians elected a governor and other statewide officers, settled top-two races for Congress and the Legislature, voted on 14 statewide propositions, and decided local runoffs and measures."
+    "last_verified": "2026-12-31",
+    "results_url": "https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote",
+    "summary": "Californians elected a governor and other statewide officers, settled top-two races for Congress and the Legislature, voted on 14 statewide propositions, and decided local runoffs and measures.",
+    "certified_date": "2026-12-11",
+    "turnout_percent": 58.15
   }
 ]

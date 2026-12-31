@@ -1494,5 +1494,53 @@
     "publisher": "CaliforniaCityFinance.com",
     "url": "https://www.californiacityfinance.com/Votes2611final.pdf",
     "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-agenda-ca-santa-clara-bos-2027-02-09",
+    "kind": "agenda",
+    "title": "Santa Clara County Board of Supervisors meeting, February 9, 2027",
+    "publisher": "County of Santa Clara",
+    "url": "https://sccgov.iqm2.com/Citizens/Detail_Meeting.aspx?ID=18571",
+    "retrieved": "2026-12-11"
+  },
+  {
+    "id": "src-ca-sos-sov-nov-2026",
+    "kind": "election-results",
+    "title": "Official Declaration of the Vote Results on State Ballot Measures, November 3, 2026 General Election",
+    "publisher": "California Secretary of State",
+    "url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/92-official-dec-vote-results-bm.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-ca-sos-certified-nov-2026",
+    "kind": "official-website",
+    "title": "Secretary of State has certified the results of the November 3, 2026 General Election",
+    "publisher": "California Secretary of State",
+    "url": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-scc-rov-official-nov-2026",
+    "kind": "election-results",
+    "title": "November 3, 2026 General Election, Official Election Results",
+    "publisher": "Santa Clara County Registrar of Voters",
+    "url": "https://results.enr.clarityelections.com/CA/Santa_Clara/127570/web.345435/#/summary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-santaclara-swearing-in-dec-2026",
+    "kind": "official-website",
+    "title": "Swearing-In Ceremony & Recognition of Outgoing Elected Officials",
+    "publisher": "City of Santa Clara",
+    "url": "https://content.govdelivery.com/accounts/CASANTACLARA/bulletins/4352991",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-sjspotlight-morgan-hill-sworn-2026",
+    "kind": "news",
+    "title": "Morgan Hill's newest councilmembers outline priorities for city's future",
+    "publisher": "San Jose Spotlight / Local News Matters",
+    "url": "https://localnewsmatters.org/2026/12/15/morgan-hill-city-council-new-members/",
+    "retrieved": "2026-12-31"
   }
 ]

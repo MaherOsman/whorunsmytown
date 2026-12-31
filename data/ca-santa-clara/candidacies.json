@@ -259,12 +259,13 @@
     "person_id": "peter-ortiz",
     "result": "won",
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-11-07",
-    "votes": 7415,
-    "vote_percent": 54.65
+    "last_verified": "2026-12-31",
+    "votes": 11766,
+    "vote_percent": 52.9
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d5-nora-campos",
@@ -273,12 +274,13 @@
     "person_id": "nora-campos",
     "result": "lost",
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-11-07",
-    "votes": 6152,
-    "vote_percent": 45.35
+    "last_verified": "2026-12-31",
+    "votes": 10474,
+    "vote_percent": 47.1
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d7-bien-doan",
@@ -287,12 +289,13 @@
     "person_id": "bien-doan",
     "result": "won",
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-11-07",
-    "votes": 8173,
-    "vote_percent": 61.02
+    "last_verified": "2026-12-31",
+    "votes": 12732,
+    "vote_percent": 60.71
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d7-van-le",
@@ -301,12 +304,13 @@
     "person_id": "van-le",
     "result": "lost",
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-11-07",
-    "votes": 5222,
-    "vote_percent": 38.98
+    "last_verified": "2026-12-31",
+    "votes": 8239,
+    "vote_percent": 39.29
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d9-genny-altwer",
@@ -315,12 +319,13 @@
     "person_id": "genny-altwer",
     "result": "won",
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-11-07",
-    "votes": 10907,
-    "vote_percent": 53.93
+    "last_verified": "2026-12-31",
+    "votes": 17148,
+    "vote_percent": 53.51
   },
   {
     "id": "cand-ca-2026-11-03-general-sj-d9-gordon-chester",
@@ -329,12 +334,13 @@
     "person_id": "gordon-chester",
     "result": "lost",
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-kqed-bayarea-nov-2026"
     ],
-    "last_verified": "2026-11-07",
-    "votes": 9318,
-    "vote_percent": 46.07
+    "last_verified": "2026-12-31",
+    "votes": 14897,
+    "vote_percent": 46.49
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-karen-hardy",
@@ -345,6 +351,7 @@
     "votes": 7536,
     "vote_percent": 22.84,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-santaclaranews-hardy-wins-2026",
@@ -352,7 +359,7 @@
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-kathy-watanabe",
@@ -363,6 +370,7 @@
     "votes": 6933,
     "vote_percent": 21.02,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-santaclaranews-hardy-wins-2026",
@@ -370,7 +378,7 @@
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-david-kertes",
@@ -381,6 +389,7 @@
     "votes": 6442,
     "vote_percent": 19.53,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-santaclaranews-hardy-wins-2026",
@@ -388,7 +397,7 @@
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-kevin-park",
@@ -399,6 +408,7 @@
     "votes": 6199,
     "vote_percent": 18.79,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-santaclaranews-hardy-wins-2026",
@@ -406,7 +416,7 @@
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-armando-ferraris",
@@ -417,6 +427,7 @@
     "votes": 3573,
     "vote_percent": 10.83,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-santaclaranews-hardy-wins-2026",
@@ -424,7 +435,7 @@
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-santa-clara-mayor-mike-wiltberger",
@@ -435,13 +446,14 @@
     "votes": 2305,
     "vote_percent": 6.99,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-santaclaranews-hardy-wins-2026",
       "src-chronicle-hardy-mayor-2026",
       "src-ddhq-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-milpitas-mayor-carmen-montano",
@@ -452,13 +464,14 @@
     "votes": 8212,
     "vote_percent": 42.24,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-milpitasbeat-nov15-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-milpitas-mayor-hon-lien",
@@ -469,13 +482,14 @@
     "votes": 7805,
     "vote_percent": 40.15,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-milpitasbeat-nov15-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-milpitas-mayor-santosh-sahoo",
@@ -486,13 +500,14 @@
     "votes": 1885,
     "vote_percent": 9.7,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-milpitasbeat-nov15-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-milpitas-mayor-voltaire-montemayor",
@@ -503,13 +518,14 @@
     "votes": 1538,
     "vote_percent": 7.91,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-kqed-scc-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-milpitasbeat-nov15-2026",
       "src-ddhq-scc-nov-2026",
       "src-nbcbay-scc-nov-2026"
     ],
-    "last_verified": "2026-12-06"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-morgan-hill-mayor-mark-turner",
@@ -517,13 +533,14 @@
     "seat_id": "ca-morgan-hill-mayor",
     "person_id": "mark-turner",
     "result": "won",
-    "votes": 5923,
-    "vote_percent": 50.59,
+    "votes": 8829,
+    "vote_percent": 49.08,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-ddhq-scc-nov-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-morgan-hill-mayor-deborah-africa",
@@ -531,13 +548,14 @@
     "seat_id": "ca-morgan-hill-mayor",
     "person_id": "deborah-africa",
     "result": "lost",
-    "votes": 4433,
-    "vote_percent": 37.86,
+    "votes": 7054,
+    "vote_percent": 39.21,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-ddhq-scc-nov-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   },
   {
     "id": "cand-ca-2026-11-03-general-morgan-hill-mayor-kristopher-clayton",
@@ -545,12 +563,13 @@
     "seat_id": "ca-morgan-hill-mayor",
     "person_id": "kristopher-clayton",
     "result": "lost",
-    "votes": 1352,
-    "vote_percent": 11.55,
+    "votes": 2106,
+    "vote_percent": 11.71,
     "source_ids": [
+      "src-scc-rov-official-nov-2026",
       "src-nbc-scc-nov-2026-results",
       "src-ddhq-scc-nov-2026"
     ],
-    "last_verified": "2026-11-07"
+    "last_verified": "2026-12-31"
   }
 ]
