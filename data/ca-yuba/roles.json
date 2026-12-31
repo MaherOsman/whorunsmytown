@@ -1,0 +1,44 @@
+[
+  {
+    "id": "role-ca-yuba-county-board-of-supervisors-chair-2026-seth-fuhrer",
+    "person_id": "seth-fuhrer",
+    "body_id": "ca-yuba-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b6-yu-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-yuba-county-board-of-supervisors-vice-chair-2026-jon-messick",
+    "person_id": "jon-messick",
+    "body_id": "ca-yuba-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b6-yu-d5"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-wheatland-city-council-mayor-2026-lisa-mcintosh",
+    "person_id": "lisa-mcintosh",
+    "body_id": "ca-wheatland-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-08",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b6-wheatland-council"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

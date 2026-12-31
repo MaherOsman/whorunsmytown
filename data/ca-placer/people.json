@@ -1,0 +1,494 @@
+[
+  {
+    "id": "bonnie-gore",
+    "name": "Bonnie Gore",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.placer.ca.gov/District1",
+      "phone": "530-889-4020"
+    },
+    "bio": {
+      "background": {
+        "text": "Earned a bachelor's degree in business management from Santa Clara University. She served on the Roseville City Council from 2012 to 2018, including terms as vice mayor and mayor.",
+        "source_ids": [
+          "src-b6-pl-d1"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the District 1 seat in June 2018 and took office in January 2019. Re-elected without an opponent in June 2026, with 98 percent of the vote.",
+        "source_ids": [
+          "src-b6-pl-d1",
+          "src-b6-pl-june-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Lists economic development and fiscal sustainability as her focus on the board.",
+          "source_ids": [
+            "src-b6-pl-d1"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Names public safety as a priority, along with cooperation between local governments.",
+          "source_ids": [
+            "src-b6-pl-d1"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Female Leadership And Mentor Exchange (FLAME)",
+          "source_ids": [
+            "src-b6-pl-d1"
+          ],
+          "role": "Founder"
+        },
+        {
+          "name": "William Jessup University",
+          "source_ids": [
+            "src-b6-pl-d1"
+          ],
+          "role": "Trustee"
+        },
+        {
+          "name": "Lighthouse Counseling and Family Resource Center",
+          "source_ids": [
+            "src-b6-pl-d1"
+          ],
+          "role": "Founding chair"
+        },
+        {
+          "name": "California State Association of Counties",
+          "source_ids": [
+            "src-b6-pl-d1"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shanti-landon",
+    "name": "Shanti Landon",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.placer.ca.gov/District2",
+      "phone": "530-889-4020"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Raised in the foothill town of Jackson, and has lived in Placer County since 2005.",
+        "source_ids": [
+          "src-b6-pl-d2"
+        ]
+      },
+      "background": {
+        "text": "Earned a journalism degree from Sacramento State and worked in the executive office of the California Commission on Teacher Credentialing, then as a freelance writer. She spent more than five years as district director for Supervisor Robert Weygandt.",
+        "source_ids": [
+          "src-b6-pl-d2"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in November 2022 and took office in January 2023. Re-elected in June 2026 with about 71 percent of the vote over Holly Andreatta. She chairs the board in 2026.",
+        "source_ids": [
+          "src-b6-pl-d2",
+          "src-b6-pl-june-results",
+          "src-b6-pl-board"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "other",
+          "summary": "As an adoptive mother of four children from foster care, she speaks up for foster youth and the families who adopt them.",
+          "source_ids": [
+            "src-b6-pl-d2"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Rotary",
+          "source_ids": [
+            "src-b6-pl-d2"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "anthony-demattei",
+    "name": "Anthony M. DeMattei",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.placer.ca.gov/District3",
+      "phone": "530-889-4020"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Placer County since 1996. His family owns Highland Orchard, a mandarin ranch in Penryn.",
+        "source_ids": [
+          "src-b6-pl-d3"
+        ]
+      },
+      "background": {
+        "text": "Earned a degree in agribusiness from Cal Poly San Luis Obispo and has run the family ranch since 2017. He served on the Placer County Planning Commission.",
+        "source_ids": [
+          "src-b6-pl-d3"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Says running a business taught him the value of a balanced budget and following through on commitments.",
+          "source_ids": [
+            "src-b6-pl-d3"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "suzanne-jones",
+    "name": "Suzanne Jones",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.placer.ca.gov/District4",
+      "phone": "530-889-4020"
+    },
+    "bio": {
+      "background": {
+        "text": "Earned a degree in human biology from Sacramento State. She served three terms on the Placer County Board of Education starting in 2010, including a year as board president, and has worked as a trained appellate mediator.",
+        "source_ids": [
+          "src-b6-pl-d4"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the District 4 seat in March 2020. Before that she chaired the Granite Bay Municipal Advisory Council.",
+        "source_ids": [
+          "src-b6-pl-d4"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "schools",
+          "summary": "On the county Board of Education she worked on early childhood, special education and alternative education programs.",
+          "source_ids": [
+            "src-b6-pl-d4"
+          ]
+        },
+        {
+          "topic": "housing",
+          "summary": "Served on the housing committee of the county Older Adult Advisory Commission.",
+          "source_ids": [
+            "src-b6-pl-d4"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "cindy-gustafson",
+    "name": "Cindy Gustafson",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.placer.ca.gov/District5",
+      "phone": "530-889-4020"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Moved to North Lake Tahoe in 1983 and has lived in Placer County for about 40 years.",
+        "source_ids": [
+          "src-b6-pl-d5"
+        ]
+      },
+      "background": {
+        "text": "Worked 26 years at the Tahoe City Public Utility District, the last eight as general manager, then led the North Lake Tahoe Resort Association. She has served on the California Fish and Game Commission and the Tahoe Truckee Unified school board.",
+        "source_ids": [
+          "src-b6-pl-d5"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed to the District 5 seat in April 2019, elected in March 2020 and re-elected in March 2024. She is vice chair in 2026.",
+        "source_ids": [
+          "src-b6-pl-d5",
+          "src-b6-pl-board"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "At the utility district she secured about $30 million in grants for trails, sidewalks, water and sewer upgrades, parks and beaches.",
+          "source_ids": [
+            "src-b6-pl-d5"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Tahoe Fund",
+          "source_ids": [
+            "src-b6-pl-d5"
+          ],
+          "role": "Co-founder"
+        },
+        {
+          "name": "Tahoe Truckee Excellence in Education Foundation",
+          "source_ids": [
+            "src-b6-pl-d5"
+          ],
+          "role": "Co-founder"
+        }
+      ]
+    }
+  },
+  {
+    "id": "holly-andreatta",
+    "name": "Holly Andreatta",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "karen-alvord",
+    "name": "Karen Alvord",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.roseville.ca.gov/administration/city_council/index.php",
+      "phone": "916-784-0240"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A Northern California native, she and her husband Scott have lived in Roseville since 1988 and raised seven children there.",
+        "source_ids": [
+          "src-b6-roseville-alvord"
+        ]
+      },
+      "background": {
+        "text": "Holds master's degrees in social work and business and works as a director at PRIDE Industries, a Roseville nonprofit that employs people with disabilities and veterans. She and her husband ran the downtown business A Dash of Panache for more than a decade. Her candidate statement says she also worked as a police officer.",
+        "source_ids": [
+          "src-b6-roseville-alvord",
+          "src-b6-alvord-csq-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the District 5 seat in November 2024 and served as vice mayor. Under the city's rotation she became mayor at the end of 2026, for a term through 2028.",
+        "source_ids": [
+          "src-b6-roseville-sworn-2024",
+          "src-b6-roseville-alvord",
+          "src-b6-roseville-council"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bill-halldin",
+    "name": "Bill Halldin",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.rocklin.ca.gov/Directory.aspx",
+      "phone": "916-718-1251"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Moved to Rocklin in 1999 with his wife Susan to raise their family.",
+        "source_ids": [
+          "src-b6-rocklin-2026-mayor"
+        ]
+      },
+      "background": {
+        "text": "Founded Halldin Public Relations. He holds degrees from Northwestern University and Yale University.",
+        "source_ids": [
+          "src-b6-rocklin-2026-mayor",
+          "src-b6-calocal-halldin"
+        ]
+      },
+      "path_to_office": {
+        "text": "First elected to the council in November 2018, re-elected in 2022, and served as mayor in 2022. The council chose him as mayor again in December 2026.",
+        "source_ids": [
+          "src-b6-rocklin-halldin",
+          "src-b6-rocklin-directory"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Western Placer Waste Management Authority",
+          "source_ids": [
+            "src-b6-rocklin-halldin"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "Placer County Economic Development Commission",
+          "source_ids": [
+            "src-b6-rocklin-halldin"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "whitney-eklund",
+    "name": "Whitney Eklund",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lincolnca.gov/our-government/citycouncil-city_council/"
+    },
+    "bio": {
+      "hometown": {
+        "text": "She and her husband chose Lincoln to raise their children.",
+        "source_ids": [
+          "src-b6-eklund-csq-2024"
+        ]
+      },
+      "background": {
+        "text": "Served on the Lincoln Planning Commission and Economic Development Committee, and on the board of the Lincoln Area Chamber of Commerce. She has volunteered with the Lincoln Library and the YMCA.",
+        "source_ids": [
+          "src-b6-eklund-csq-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the District 5 seat in November 2024. Under Lincoln's rotation she is now mayor.",
+        "source_ids": [
+          "src-b6-eklund-csq-2024",
+          "src-b6-lincoln-council"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Ran on supporting local small businesses.",
+          "source_ids": [
+            "src-b6-eklund-csq-2024"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Wants to protect Lincoln's safe neighborhoods and good schools.",
+          "source_ids": [
+            "src-b6-eklund-csq-2024"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "rachel-radell-harris",
+    "name": "Rachel Radell-Harris",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.auburn.ca.gov/directory.aspx?EID=99",
+      "phone": "(530) 823-4211 x383"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in the Auburn area and moved back with her husband to raise their family.",
+        "source_ids": [
+          "src-b6-auburn-radell-harris"
+        ]
+      },
+      "background": {
+        "text": "Earned a civil and environmental engineering degree from UC Berkeley and an MBA from Sacramento State. In 2007 she was a science and technology policy fellow working for Senator Dianne Feinstein, and she has spent years in public power running energy conservation programs. She is a Certified Energy Manager.",
+        "source_ids": [
+          "src-b6-auburn-radell-harris"
+        ]
+      },
+      "path_to_office": {
+        "text": "Serves on the Auburn City Council, which picks its mayor each year. She is mayor after the December 2026 reorganization.",
+        "source_ids": [
+          "src-b6-auburn-radell-harris",
+          "src-b6-auburn-council"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Her career focus is energy efficiency, electric vehicles, solar and battery storage.",
+          "source_ids": [
+            "src-b6-auburn-radell-harris"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "danny-cartwright",
+    "name": "Danny Cartwright",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://loomis.ca.gov/town-council-members"
+    },
+    "bio": {
+      "background": {
+        "text": "Works in the building trades and describes himself as a blue collar guy rather than a politician.",
+        "source_ids": [
+          "src-b6-cartwright-csq-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served as mayor in 2023 and was re-elected to the Town Council in 2024. Loomis rotates the mayor's seat by election results, and he became mayor for 2027.",
+        "source_ids": [
+          "src-b6-cartwright-csq-2024",
+          "src-b6-loomis-elections",
+          "src-b6-loomis-council"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Supports rebuilding the town's finance department and keeping a balanced budget.",
+          "source_ids": [
+            "src-b6-cartwright-csq-2024"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Voted to ban drug needle distribution in Loomis.",
+          "source_ids": [
+            "src-b6-cartwright-csq-2024"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "caroline-mccully",
+    "name": "Caroline McCully",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://colfax-ca.gov/government/city-council/city-council-members/caroline-mccully-councilmember/",
+      "phone": "(530) 346-2313"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Moved to Colfax in 2015 with her husband and their first son; their second son was born in their new home two days later.",
+        "source_ids": [
+          "src-b6-colfax-mccully"
+        ]
+      },
+      "background": {
+        "text": "Worked in restaurant and facility management and in sales before staying home with her children for more than a decade. She shares local news and events through community social media groups.",
+        "source_ids": [
+          "src-b6-colfax-mccully"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed to a council vacancy in June 2023. The council chose her as mayor.",
+        "source_ids": [
+          "src-b6-calocal-mccully",
+          "src-b6-colfax-council"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "other",
+          "summary": "Wants to plan for Colfax's growth while protecting its history and hometown feel, within the city's means.",
+          "source_ids": [
+            "src-b6-calocal-mccully"
+          ]
+        }
+      ]
+    }
+  }
+]

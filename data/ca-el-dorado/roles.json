@@ -1,0 +1,43 @@
+[
+  {
+    "id": "role-ca-el-dorado-county-board-of-supervisors-chair-2026-brooke-laine",
+    "person_id": "brooke-laine",
+    "body_id": "ca-el-dorado-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b6-stn-laine-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-placerville-city-council-mayor-2026-jackie-neau",
+    "person_id": "jackie-neau",
+    "body_id": "ca-placerville-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "source_ids": [
+      "src-b6-placerville-mayor-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-south-lake-tahoe-city-council-mayor-2026-keith-roberts-slt",
+    "person_id": "keith-roberts-slt",
+    "body_id": "ca-south-lake-tahoe-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-01",
+    "end_date": null,
+    "source_ids": [
+      "src-b6-kunr-roberts",
+      "src-b6-kolo-slt"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "ca-placer-county-board-of-supervisors",
+    "name": "Placer County Board of Supervisors",
+    "place_id": "ca-placer-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.placer.ca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-auburn-city-council",
+    "name": "Auburn City Council",
+    "place_id": "ca-auburn",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.auburn.ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-colfax-city-council",
+    "name": "Colfax City Council",
+    "place_id": "ca-colfax",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://colfax-ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-lincoln-city-council",
+    "name": "Lincoln City Council",
+    "place_id": "ca-lincoln",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.lincolnca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-loomis-town-council",
+    "name": "Loomis Town Council",
+    "place_id": "ca-loomis",
+    "level": "city",
+    "description": "Sets town policy and the budget, passes local laws, and appoints the town manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://loomis.ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-rocklin-city-council",
+    "name": "Rocklin City Council",
+    "place_id": "ca-rocklin",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "at-large",
+    "website": "https://www.rocklin.ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-roseville-city-council",
+    "name": "Roseville City Council",
+    "place_id": "ca-roseville",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.roseville.ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

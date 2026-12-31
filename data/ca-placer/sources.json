@@ -1,0 +1,210 @@
+[
+  {
+    "id": "src-b6-pl-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Placer",
+    "url": "https://www.placer.ca.gov/10420/Board-of-Supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-pl-d1",
+    "kind": "official-website",
+    "title": "Bonnie Gore, District 1",
+    "publisher": "County of Placer",
+    "url": "https://www.placer.ca.gov/District1",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-pl-d2",
+    "kind": "official-website",
+    "title": "Shanti Landon, District 2",
+    "publisher": "County of Placer",
+    "url": "https://www.placer.ca.gov/District2",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-pl-d3",
+    "kind": "official-website",
+    "title": "Anthony M. DeMattei, District 3",
+    "publisher": "County of Placer",
+    "url": "https://www.placer.ca.gov/District3",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-pl-d4",
+    "kind": "official-website",
+    "title": "District 4 - Suzanne Jones",
+    "publisher": "County of Placer",
+    "url": "https://www.placer.ca.gov/District4",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-pl-d5",
+    "kind": "official-website",
+    "title": "Cindy Gustafson, District 5",
+    "publisher": "County of Placer",
+    "url": "https://www.placer.ca.gov/District5",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-pl-june-results",
+    "kind": "election-results",
+    "title": "June 2, 2026 Statewide Primary Election Results (staff report and official final results)",
+    "publisher": "Placer County Elections Office",
+    "url": "https://www.placer.ca.gov/DocumentCenter/View/115112/15A",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-pl-gis-districts",
+    "kind": "dataset",
+    "title": "Supervisory Districts (GIS layer)",
+    "publisher": "Placer County GIS",
+    "url": "https://services9.arcgis.com/NENkjkswKTzMfG3A/arcgis/rest/services/BoardOfSupervisors/FeatureServer/0",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-roseville-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Roseville",
+    "url": "https://www.roseville.ca.gov/administration/city_council/index.php",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-roseville-alvord",
+    "kind": "official-website",
+    "title": "Vice Mayor Karen Alvord",
+    "publisher": "City of Roseville",
+    "url": "https://www.roseville.ca.us/government/city_council/meet_council/vice_mayor_karen_alvord",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-roseville-sworn-2024",
+    "kind": "official-website",
+    "title": "Roseville Mayor, Vice Mayor, and City Councilmembers sworn in",
+    "publisher": "City of Roseville",
+    "url": "https://www.roseville.ca.us/news/what_s_happening_in_roseville/rosevillemayorvicemayorccouncilmembersswornin",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-alvord-csq-2024",
+    "kind": "voter-guide",
+    "title": "Candidate statements, Roseville City Council District 5",
+    "publisher": "Placer County Elections",
+    "url": "https://placercountyelections.gov/Uploads/documents/11052024/CSQs/RCC51A.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-rocklin-directory",
+    "kind": "official-website",
+    "title": "Staff and Council Directory",
+    "publisher": "City of Rocklin",
+    "url": "https://www.rocklin.ca.gov/Directory.aspx",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-rocklin-halldin",
+    "kind": "official-website",
+    "title": "Bill Halldin",
+    "publisher": "City of Rocklin",
+    "url": "https://www.rocklin.ca.us/post/bill-halldin",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-rocklin-2026-mayor",
+    "kind": "official-website",
+    "title": "City Council Selects New Mayor and Vice Mayor",
+    "publisher": "City of Rocklin",
+    "url": "https://www.rocklin.ca.us/news/city-council-selects-new-mayor-and-vice-mayor",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-calocal-halldin",
+    "kind": "news",
+    "title": "Bill Halldin",
+    "publisher": "California Local",
+    "url": "https://californialocal.com/localnews/placer/ca/government/show/111-city-of-rocklin/representative/344-bill-halldin",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-lincoln-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Lincoln",
+    "url": "https://www.lincolnca.gov/our-government/citycouncil-city_council/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-eklund-csq-2024",
+    "kind": "voter-guide",
+    "title": "Candidate statement, Lincoln City Council District 5",
+    "publisher": "Placer County Elections",
+    "url": "https://placercountyelections.gov/Uploads/documents/11052024/CSQs/LCC5.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-auburn-radell-harris",
+    "kind": "official-website",
+    "title": "Rachel Radell-Harris, Mayor",
+    "publisher": "City of Auburn",
+    "url": "https://www.auburn.ca.gov/directory.aspx?EID=99",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-auburn-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Auburn",
+    "url": "https://www.auburn.ca.gov/221/City-Council",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-loomis-council",
+    "kind": "official-website",
+    "title": "Town Council Members",
+    "publisher": "Town of Loomis",
+    "url": "https://loomis.ca.gov/town-council-members",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-loomis-elections",
+    "kind": "official-website",
+    "title": "Elections / Disclosure Filings",
+    "publisher": "Town of Loomis",
+    "url": "https://loomis.ca.gov/elections/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-cartwright-csq-2024",
+    "kind": "voter-guide",
+    "title": "Candidate statements, Loomis Town Council",
+    "publisher": "Placer County Elections",
+    "url": "https://placercountyelections.gov/Uploads/documents/11052024/CSQs/LTC.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-colfax-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Colfax",
+    "url": "https://colfax-ca.gov/government/city-council/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-colfax-mccully",
+    "kind": "official-website",
+    "title": "Caroline McCully, Mayor",
+    "publisher": "City of Colfax",
+    "url": "https://colfax-ca.gov/government/city-council/city-council-members/caroline-mccully-councilmember/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-calocal-mccully",
+    "kind": "news",
+    "title": "Caroline McCully",
+    "publisher": "California Local",
+    "url": "https://californialocal.com/localnews/placer/ca/government/show/124-city-of-colfax/representative/1221-caroline-mccully",
+    "retrieved": "2026-12-31"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "role-ca-nevada-county-board-of-supervisors-chair-2026-lisa-swarthout",
+    "person_id": "lisa-swarthout",
+    "body_id": "ca-nevada-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b6-nv-d3"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-nevada-county-board-of-supervisors-vice-chair-2026-sue-hoek",
+    "person_id": "sue-hoek",
+    "body_id": "ca-nevada-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b6-nv-d4"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-grass-valley-city-council-mayor-2026-bob-branstrom",
+    "person_id": "bob-branstrom",
+    "body_id": "ca-grass-valley-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "source_ids": [
+      "src-b6-yubanet-branstrom-mayor"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-nevada-city-city-council-mayor-2026-daniela-fernandez",
+    "person_id": "daniela-fernandez",
+    "body_id": "ca-nevada-city-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-11-12",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b6-nc-agenda-nov-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-truckee-town-council-mayor-2026-courtney-henderson",
+    "person_id": "courtney-henderson",
+    "body_id": "ca-truckee-town-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-07",
+    "end_date": null,
+    "source_ids": [
+      "src-b6-wisevoter-truckee"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

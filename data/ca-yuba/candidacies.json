@@ -1,0 +1,43 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-yuba-county-d1-rich-webb",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-yuba-county-supervisor-seat-d1",
+    "person_id": "rich-webb",
+    "result": "won",
+    "votes": 1420,
+    "vote_percent": 59.14,
+    "source_ids": [
+      "src-b6-yu-june-results",
+      "src-b6-yu-results-page"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-yuba-county-d1-marie-vue",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-yuba-county-supervisor-seat-d1",
+    "person_id": "marie-vue",
+    "result": "lost",
+    "votes": 981,
+    "vote_percent": 40.86,
+    "source_ids": [
+      "src-b6-yu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-yuba-county-d5-jon-messick",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-yuba-county-supervisor-seat-d5",
+    "person_id": "jon-messick",
+    "result": "won",
+    "votes": 3483,
+    "vote_percent": 100.0,
+    "unopposed": true,
+    "source_ids": [
+      "src-b6-yu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

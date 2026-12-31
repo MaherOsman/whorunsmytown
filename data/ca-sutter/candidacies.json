@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-sutter-county-d2-dan-flores",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sutter-county-supervisor-seat-d2",
+    "person_id": "dan-flores",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-b6-su-d2",
+      "src-b6-su-candidates-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-sutter-county-d3-mike-ziegenmeyer",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sutter-county-supervisor-seat-d3",
+    "person_id": "mike-ziegenmeyer",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-b6-su-candidates-2026"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

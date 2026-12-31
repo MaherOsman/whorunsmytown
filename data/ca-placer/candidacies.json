@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-placer-county-d1-bonnie-gore",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-placer-county-supervisor-seat-d1",
+    "person_id": "bonnie-gore",
+    "result": "won",
+    "votes": 20654,
+    "vote_percent": 98.2,
+    "unopposed": true,
+    "source_ids": [
+      "src-b6-pl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-placer-county-d2-shanti-landon",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-placer-county-supervisor-seat-d2",
+    "person_id": "shanti-landon",
+    "result": "won",
+    "votes": 22759,
+    "vote_percent": 70.51,
+    "source_ids": [
+      "src-b6-pl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-placer-county-d2-holly-andreatta",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-placer-county-supervisor-seat-d2",
+    "person_id": "holly-andreatta",
+    "result": "lost",
+    "votes": 9294,
+    "vote_percent": 28.79,
+    "source_ids": [
+      "src-b6-pl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

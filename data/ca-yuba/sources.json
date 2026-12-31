@@ -1,0 +1,146 @@
+[
+  {
+    "id": "src-b6-yu-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Yuba",
+    "url": "https://www.yuba.gov/departments/board_of_supervisors/index.php",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yu-d1",
+    "kind": "official-website",
+    "title": "Supervisor Andy Vasquez",
+    "publisher": "County of Yuba",
+    "url": "https://www.yuba.gov/departments/board_of_supervisors/district_1.php",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yu-d2",
+    "kind": "official-website",
+    "title": "Supervisor Renick House",
+    "publisher": "County of Yuba",
+    "url": "https://www.yuba.gov/departments/board_of_supervisors/district_2.php",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yu-d3",
+    "kind": "official-website",
+    "title": "Supervisor Seth Fuhrer",
+    "publisher": "County of Yuba",
+    "url": "https://www.yuba.gov/departments/board_of_supervisors/district_3.php",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yu-d4",
+    "kind": "official-website",
+    "title": "Supervisor Gary Bradford",
+    "publisher": "County of Yuba",
+    "url": "https://www.yuba.gov/departments/board_of_supervisors/district_4.php",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yu-d5",
+    "kind": "official-website",
+    "title": "Supervisor Jon Messick",
+    "publisher": "County of Yuba",
+    "url": "https://www.yuba.gov/departments/board_of_supervisors/district_5.php",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yu-june-results",
+    "kind": "election-results",
+    "title": "Statement of Vote, June 2, 2026 Direct Primary",
+    "publisher": "Yuba County Elections",
+    "url": "https://www.yuba.gov/Documents/Departments/Departments%20E%20to%20K/Elections/Previous%20Election%20Results/26_06DP_SOV.xlsx",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yu-results-page",
+    "kind": "election-results",
+    "title": "Previous Election Results",
+    "publisher": "Yuba County Elections",
+    "url": "https://www.yuba.gov/departments/elections/previous_election_results.php",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-ad-webb",
+    "kind": "news",
+    "title": "Former Linda fire chief seeks seat on Yuba board",
+    "publisher": "Appeal-Democrat",
+    "url": "https://www.yahoo.com/news/former-linda-fire-chief-seeks-021800787.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-td-messick-2022",
+    "kind": "news",
+    "title": "Messick announces candidacy for Yuba County Supervisor District 5",
+    "publisher": "Territorial Dispatch",
+    "url": "https://locable-assets-production.s3.amazonaws.com/uploads/resource/file/1055623/2022-04-08-Territorial-Dispatch.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-rcrc-board",
+    "kind": "official-website",
+    "title": "Our Board",
+    "publisher": "Rural County Representatives of California",
+    "url": "https://www.rcrcnet.org/about/our-board/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-sacog-2026",
+    "kind": "official-website",
+    "title": "SACOG Board of Directors Elects New Leadership for 2026",
+    "publisher": "Sacramento Area Council of Governments",
+    "url": "https://www.sacog.ca.gov/Home/Components/News/News/243/16",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yu-gis-districts",
+    "kind": "dataset",
+    "title": "Yuba County Supervisor 2021 (GIS layer)",
+    "publisher": "Yuba County",
+    "url": "https://services5.arcgis.com/THtdW72WxYCCmIVL/arcgis/rest/services/Yuba_County_2021_Supervisor_Districts_WFL1/FeatureServer/15",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-marysville-council",
+    "kind": "official-website",
+    "title": "Meet the Mayor and Council",
+    "publisher": "City of Marysville",
+    "url": "https://www.marysville.ca.us/meet-the-mayor-council",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-ad-branscum-2020",
+    "kind": "news",
+    "title": "Newly-elected Marysville mayor, council members to be sworn in",
+    "publisher": "Appeal-Democrat",
+    "url": "https://www.pressreader.com/usa/marysville-appeal-democrat/20201201/281543703489217",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-marysville-boarddocs",
+    "kind": "official-website",
+    "title": "Marysville City Council meetings (BoardDocs)",
+    "publisher": "City of Marysville",
+    "url": "https://go.boarddocs.com/ca/com/Board.nsf/goto?open=&id=C7STPM785A35",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-wheatland-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Wheatland",
+    "url": "https://www.wheatland.ca.gov/1196/City-Council",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-wheatland-jan-2026",
+    "kind": "official-website",
+    "title": "Regular City Council Meeting Agenda, January 13, 2026",
+    "publisher": "City of Wheatland",
+    "url": "https://mccmeetings.blob.core.usgovcloudapi.net/wheatlndca-pubu/MEET-Packet-803960c19671474db413235c3ea143f1.pdf",
+    "retrieved": "2026-12-31"
+  }
+]

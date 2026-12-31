@@ -1,0 +1,77 @@
+[
+  {
+    "id": "ca-sutter-county-supervisor-seat-d1",
+    "body_id": "ca-sutter-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-sutter-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-sutter-county-supervisor-seat-d2",
+    "body_id": "ca-sutter-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-sutter-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-sutter-county-supervisor-seat-d3",
+    "body_id": "ca-sutter-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-sutter-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-sutter-county-supervisor-seat-d4",
+    "body_id": "ca-sutter-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-sutter-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-sutter-county-supervisor-seat-d5",
+    "body_id": "ca-sutter-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-sutter-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-live-oak-sutter-council-seat-jeramy-chapdelaine",
+    "body_id": "ca-live-oak-sutter-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-yuba-city-council-seat-michael-pasquale",
+    "body_id": "ca-yuba-city-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  }
+]

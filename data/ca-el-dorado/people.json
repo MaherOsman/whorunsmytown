@@ -1,0 +1,387 @@
+[
+  {
+    "id": "greg-ferrero",
+    "name": "Greg Ferrero",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.eldoradocounty.ca.gov/County-Government/Board-of-Supervisors/Greg-Ferrero-District-I",
+      "phone": "(530) 621-5390"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Moved to El Dorado Hills in 2007 with his wife and three children.",
+        "source_ids": [
+          "src-b6-ed-d1"
+        ]
+      },
+      "background": {
+        "text": "Spent 28 years with the California Highway Patrol and retired as a captain, after commanding the East Sacramento office and coordinating the state's Amber Alert program. Since 2013 he and his wife have run a small business in El Dorado Hills and Cameron Park.",
+        "source_ids": [
+          "src-b6-ed-d1"
+        ]
+      },
+      "path_to_office": {
+        "text": "Joined the board in January 2025.",
+        "source_ids": [
+          "src-b6-ed-d2-news-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Draws on his CHP career assessing local safety needs with schools and homeowner groups.",
+          "source_ids": [
+            "src-b6-ed-d1"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "george-turnboo",
+    "name": "George Turnboo",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.eldoradocounty.ca.gov/County-Government/Board-of-Supervisors/George-Turnboo-District-II",
+      "phone": "(530) 621-5651"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Calls himself an El Dorado County original.",
+        "source_ids": [
+          "src-b6-ed-d2"
+        ]
+      },
+      "background": {
+        "text": "Known in local racing as one of the Placerville Speedway legends.",
+        "source_ids": [
+          "src-b6-ed-d2-news-speedway"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the District 2 seat in 2020 and re-elected in 2024. He chaired the board in 2025.",
+        "source_ids": [
+          "src-b6-ed-d2-news-2021",
+          "src-b6-ed-d2-news-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Backs the Title 25 program, which offers ready plans for Caldor Fire survivors rebuilding small homes.",
+          "source_ids": [
+            "src-b6-ed-d2"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Has lobbied in Washington with the El Dorado Water Agency on forest management.",
+          "source_ids": [
+            "src-b6-ed-d2-news-dc"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "El Dorado County Transit Authority",
+          "source_ids": [
+            "src-b6-edct-turnboo"
+          ],
+          "role": "Chair (2024)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "brian-veerkamp",
+    "name": "Brian Veerkamp",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.eldoradocounty.ca.gov/County-Government/Board-of-Supervisors/Brian-Veerkamp-District-III"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A fifth-generation El Dorado County resident who grew up locally and graduated from El Dorado High School. He lives in Placerville with his wife Lori.",
+        "source_ids": [
+          "src-b6-ed-d3",
+          "src-b6-ed-d3-more"
+        ]
+      },
+      "background": {
+        "text": "Retired in 2011 after more than 30 years in fire service, ending as chief of the El Dorado Hills Fire Department. He holds a business administration degree and teaches as an adjunct professor for Los Rios Community College.",
+        "source_ids": [
+          "src-b6-ed-d3",
+          "src-b6-ed-d3-more"
+        ]
+      },
+      "path_to_office": {
+        "text": "Represented District 3 from 2012 to 2020, then served on the El Dorado Irrigation District board, including as president in 2023. He returned to the board in January 2025.",
+        "source_ids": [
+          "src-b6-ed-d3-more",
+          "src-b6-ed-d2-news-2025"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Has testified to Congress on catastrophic wildfire and emergency preparedness.",
+          "source_ids": [
+            "src-b6-ed-d3-more"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "El Dorado County Transit Authority",
+          "source_ids": [
+            "src-b6-edct-veerkamp"
+          ],
+          "role": "Chair (2026)"
+        },
+        {
+          "name": "Marshall Medical",
+          "source_ids": [
+            "src-b6-ed-d3-more"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "Camino Union School District",
+          "source_ids": [
+            "src-b6-ed-d3-more"
+          ],
+          "role": "Former board member, 14 years"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lori-parlin",
+    "name": "Lori Parlin",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.eldoradocounty.ca.gov/County-Government/Board-of-Supervisors/Lori-Parlin-District-IV",
+      "phone": "(530) 621-6513"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Moved to El Dorado County at age four and grew up in Camino and Pollock Pines. After college she and her husband settled in Shingle Springs.",
+        "source_ids": [
+          "src-b6-ed-parlin-bio"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in 2018 and sworn in on January 7, 2019. She did not run in 2026, and her service ends in January 2027 when Ted Gaines takes the seat.",
+        "source_ids": [
+          "src-b6-ed-parlin-bio",
+          "src-b6-ed-june-results",
+          "src-b6-ed-nov-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Founded the Shingle Springs Community Alliance to keep the area rural and opposed high-density projects there.",
+          "source_ids": [
+            "src-b6-ed-d4-more"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Shingle Springs Community Alliance",
+          "source_ids": [
+            "src-b6-ed-d4-more"
+          ],
+          "role": "Founder"
+        }
+      ]
+    }
+  },
+  {
+    "id": "brooke-laine",
+    "name": "Brooke Laine",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.eldoradocounty.ca.gov/County-Government/Board-of-Supervisors/Brooke-Laine-District-V"
+    },
+    "bio": {
+      "hometown": {
+        "text": "An El Dorado County native who raised two sons with her husband in the community.",
+        "source_ids": [
+          "src-b6-ed-d5"
+        ]
+      },
+      "background": {
+        "text": "Earned an economics degree from UC Santa Cruz, ran a photography business for years and later worked in bank management. She served on the South Lake Tahoe City Council, including as mayor.",
+        "source_ids": [
+          "src-b6-ed-d5"
+        ]
+      },
+      "path_to_office": {
+        "text": "Re-elected without an opponent in June 2026. She chairs the board in 2026.",
+        "source_ids": [
+          "src-b6-ed-june-results",
+          "src-b6-stn-laine-chair"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Set up a District V Advisory Council with members from all 11 communities in her district.",
+          "source_ids": [
+            "src-b6-ed-d5"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Tahoe Regional Planning Agency",
+          "source_ids": [
+            "src-b6-ed-d5"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "California Tahoe Conservancy",
+          "source_ids": [
+            "src-b6-ed-d5"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "Soroptimist International of South Lake Tahoe",
+          "source_ids": [
+            "src-b6-ed-d5"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ted-gaines",
+    "name": "Ted Gaines",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "hometown": {
+        "text": "A fifth-generation Californian.",
+        "source_ids": [
+          "src-b6-gaines-meet"
+        ]
+      },
+      "background": {
+        "text": "Has run a family insurance business for more than 30 years. He served in the state Legislature and was elected to the Board of Equalization's First District in 2018.",
+        "source_ids": [
+          "src-b6-gaines-meet"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 4 runoff in November 2026 with about 57 percent of the vote over Gina Posey, and takes office in January 2027.",
+        "source_ids": [
+          "src-b6-ed-june-results",
+          "src-b6-ed-nov-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Promised to say no to urban development in District 4 to protect its country feel.",
+          "source_ids": [
+            "src-b6-gaines-statement"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "gina-posey",
+    "name": "Gina Posey",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "greg-clark-ed",
+    "name": "Greg Clark",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "robert-j-deitz-ii",
+    "name": "Robert J. Deitz II",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "jackie-neau",
+    "name": "Jackie Neau",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.cityofplacerville.org/vicemayorneau"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Moved to Placerville with her husband Steve in 1999 to be closer to family.",
+        "source_ids": [
+          "src-b6-placerville-neau"
+        ]
+      },
+      "background": {
+        "text": "Graduated from San Jose State with a degree in English literature and served 10 years on the Placerville Recreation and Parks Commission. She volunteers at National Night Out and Walk to School Day.",
+        "source_ids": [
+          "src-b6-placerville-neau"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served as mayor in 2024. After the November 2026 election the council chose her as mayor again.",
+        "source_ids": [
+          "src-b6-placerville-mayors",
+          "src-b6-placerville-mayor-2026"
+        ]
+      },
+      "groups": [
+        {
+          "name": "El Dorado County Transportation Commission",
+          "source_ids": [
+            "src-b6-edctc-commissioners"
+          ],
+          "role": "Chair"
+        }
+      ]
+    }
+  },
+  {
+    "id": "keith-roberts-slt",
+    "name": "Keith Roberts",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "hometown": {
+        "text": "Moved to South Lake Tahoe for the skiing and the trees and has lived there since about 2010.",
+        "source_ids": [
+          "src-b6-stn-roberts-qa"
+        ]
+      },
+      "background": {
+        "text": "Chief operating officer of Tahoe Investment Capital and Stewardship. He served on the city Planning Commission and the Police Advisory Commission.",
+        "source_ids": [
+          "src-b6-stn-roberts-qa",
+          "src-b6-stn-chamber-2024"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the council in November 2024 and served as mayor pro tem in 2026. The council chose him unanimously as mayor on December 1, 2026.",
+        "source_ids": [
+          "src-b6-tdt-roberts",
+          "src-b6-kunr-roberts",
+          "src-b6-kolo-slt"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Lists the local economy, the environment and quality of life as his priorities as mayor.",
+          "source_ids": [
+            "src-b6-kunr-roberts"
+          ]
+        }
+      ]
+    }
+  }
+]

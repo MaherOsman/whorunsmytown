@@ -1,0 +1,140 @@
+[
+  {
+    "id": "term-ca-yuba-county-supervisor-seat-d1-2023-andy-vasquez-jr",
+    "person_id": "andy-vasquez-jr",
+    "seat_id": "ca-yuba-county-supervisor-seat-d1",
+    "start_date": "2023-01-03",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yu-d1"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-yuba-county-supervisor-seat-d1-2027-rich-webb",
+    "person_id": "rich-webb",
+    "seat_id": "ca-yuba-county-supervisor-seat-d1",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-yuba-county-supervisor-seat-d2-2025-renick-house",
+    "person_id": "renick-house",
+    "seat_id": "ca-yuba-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yu-d2"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-yuba-county-supervisor-seat-d3-2025-seth-fuhrer",
+    "person_id": "seth-fuhrer",
+    "seat_id": "ca-yuba-county-supervisor-seat-d3",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yu-d3"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-yuba-county-supervisor-seat-d4-2025-gary-bradford",
+    "person_id": "gary-bradford",
+    "seat_id": "ca-yuba-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yu-d4"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-yuba-county-supervisor-seat-d5-2023-jon-messick",
+    "person_id": "jon-messick",
+    "seat_id": "ca-yuba-county-supervisor-seat-d5",
+    "start_date": "2023-01-03",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yu-d5"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-yuba-county-supervisor-seat-d5-2027-jon-messick",
+    "person_id": "jon-messick",
+    "seat_id": "ca-yuba-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-marysville-mayor-2020-chris-branscum",
+    "person_id": "chris-branscum",
+    "seat_id": "ca-marysville-mayor",
+    "start_date": "2020-12-01",
+    "end_date": "2024-12-03",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ad-branscum-2020"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-marysville-mayor-2024-chris-branscum",
+    "person_id": "chris-branscum",
+    "seat_id": "ca-marysville-mayor",
+    "start_date": "2024-12-03",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-marysville-council",
+      "src-b6-marysville-boarddocs"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-wheatland-council-seat-lisa-mcintosh-2024-lisa-mcintosh",
+    "person_id": "lisa-mcintosh",
+    "seat_id": "ca-wheatland-council-seat-lisa-mcintosh",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-wheatland-council"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

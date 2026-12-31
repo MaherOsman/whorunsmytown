@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-nevada-county-d3-lisa-swarthout",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-nevada-county-supervisor-seat-d3",
+    "person_id": "lisa-swarthout",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-b6-yubanet-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-nevada-county-d4-sue-hoek",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-nevada-county-supervisor-seat-d4",
+    "person_id": "sue-hoek",
+    "result": "won",
+    "unopposed": true,
+    "source_ids": [
+      "src-b6-yubanet-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

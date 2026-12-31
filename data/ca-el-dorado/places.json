@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ca-el-dorado-county",
+    "name": "El Dorado County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06017",
+    "description": "Placerville is the county seat, and the county has 2 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-el-dorado-county-board-of-supervisors",
+    "boundary_file": "ca-el-dorado/boundaries/ca-el-dorado-county.geojson",
+    "website": "https://www.eldoradocounty.ca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-placerville",
+    "name": "Placerville",
+    "type": "city",
+    "parent_id": "ca-el-dorado-county",
+    "state_code": "CA",
+    "geoid": "0657540",
+    "boundary_file": "ca-el-dorado/boundaries/cities/ca-placerville.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-placerville-city-council",
+    "website": "https://www.cityofplacerville.org/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-south-lake-tahoe",
+    "name": "South Lake Tahoe",
+    "type": "city",
+    "parent_id": "ca-el-dorado-county",
+    "state_code": "CA",
+    "geoid": "0673108",
+    "boundary_file": "ca-el-dorado/boundaries/cities/ca-south-lake-tahoe.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-south-lake-tahoe-city-council",
+    "website": "https://www.cityofslt.gov/",
+    "last_verified": "2026-12-31"
+  }
+]

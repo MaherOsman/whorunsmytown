@@ -1,0 +1,55 @@
+[
+  {
+    "id": "ca-nevada-county",
+    "name": "Nevada County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06057",
+    "description": "Nevada City is the county seat, and the county has 3 incorporated cities and towns.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-nevada-county-board-of-supervisors",
+    "boundary_file": "ca-nevada/boundaries/ca-nevada-county.geojson",
+    "website": "https://www.nevadacountyca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-grass-valley",
+    "name": "Grass Valley",
+    "type": "city",
+    "parent_id": "ca-nevada-county",
+    "state_code": "CA",
+    "geoid": "0630798",
+    "boundary_file": "ca-nevada/boundaries/cities/ca-grass-valley.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-grass-valley-city-council",
+    "website": "https://www.grassvalleyca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-nevada-city",
+    "name": "Nevada City",
+    "type": "city",
+    "parent_id": "ca-nevada-county",
+    "state_code": "CA",
+    "geoid": "0650874",
+    "boundary_file": "ca-nevada/boundaries/cities/ca-nevada-city.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-nevada-city-city-council",
+    "website": "https://www.nevadacityca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-truckee",
+    "name": "Truckee",
+    "type": "town",
+    "parent_id": "ca-nevada-county",
+    "state_code": "CA",
+    "geoid": "0680588",
+    "boundary_file": "ca-nevada/boundaries/cities/ca-truckee.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-truckee-town-council",
+    "website": "https://www.townoftruckee.gov/",
+    "last_verified": "2026-12-31"
+  }
+]

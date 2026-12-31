@@ -1,0 +1,318 @@
+[
+  {
+    "id": "jeff-boone",
+    "name": "Jeff Boone",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/140/190",
+      "phone": "(530) 822-7106"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A lifelong District 1 resident.",
+        "source_ids": [
+          "src-b6-su-d1"
+        ]
+      },
+      "background": {
+        "text": "A third-generation farmer who grows peaches and walnuts between Live Oak and Yuba City and works as a nut broker. He is a fellow of the California Agricultural Leadership Foundation.",
+        "source_ids": [
+          "src-b6-su-d1"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in 2024 and took office in 2025.",
+        "source_ids": [
+          "src-b6-su-d1"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Lists accountability and transparency as his main priorities.",
+          "source_ids": [
+            "src-b6-su-d1"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Wants to strengthen local infrastructure and find funding for the county's budget gaps.",
+          "source_ids": [
+            "src-b6-su-d1"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Live Oak Lions Club",
+          "source_ids": [
+            "src-b6-su-d1"
+          ],
+          "role": "Former president"
+        },
+        {
+          "name": "Live Oak Little League",
+          "source_ids": [
+            "src-b6-su-d1"
+          ],
+          "role": "Former president"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dan-flores",
+    "name": "Dan Flores",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/142/190",
+      "phone": "(530) 822-7106"
+    },
+    "bio": {
+      "background": {
+        "text": "Founded and led Cambridge Junior College for more than two decades and now works as assistant city manager for Marysville. He holds a computer information systems degree from the University of San Francisco and a master's in public administration.",
+        "source_ids": [
+          "src-b6-su-d2"
+        ]
+      },
+      "path_to_office": {
+        "text": "First elected in 2014 and took office in January 2015. Re-elected in 2026 to a term starting in January 2027.",
+        "source_ids": [
+          "src-b6-su-d2"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Lists public safety, fiscal responsibility, infrastructure and economic opportunity as his focus.",
+          "source_ids": [
+            "src-b6-su-d2"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Yuba-Sutter Economic Development Corporation",
+          "source_ids": [
+            "src-b6-su-d2"
+          ],
+          "role": "Leadership role"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mike-ziegenmeyer",
+    "name": "Mike Ziegenmeyer",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/144/190",
+      "phone": "(530) 822-7106"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Raising four children in Sutter County with his wife Robin.",
+        "source_ids": [
+          "src-b6-su-d3"
+        ]
+      },
+      "background": {
+        "text": "A business executive and farmer who served on the Brittan School Board from 2015 to 2018.",
+        "source_ids": [
+          "src-b6-su-d3"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in 2018. He was the only candidate for District 3 in 2026 and starts a new term in January 2027. He chairs the board in 2026.",
+        "source_ids": [
+          "src-b6-su-d3",
+          "src-b6-su-candidates-2026",
+          "src-b6-su-roster-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Pledges a fiscally responsible county government.",
+          "source_ids": [
+            "src-b6-su-d3"
+          ]
+        },
+        {
+          "topic": "public-safety",
+          "summary": "Names improving public safety and building the economy as priorities.",
+          "source_ids": [
+            "src-b6-su-d3"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "karm-bains",
+    "name": "Karm Bains",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/146/190",
+      "phone": "(530) 822-7106"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Sutter County resident who graduated from Sutter Union High School.",
+        "source_ids": [
+          "src-b6-su-d4"
+        ]
+      },
+      "background": {
+        "text": "A fourth-generation farmer and part owner of Coldwell Banker Commercial in Yuba City. He served on the Sutter County Board of Education.",
+        "source_ids": [
+          "src-b6-su-d4"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in November 2020; the county says he was the first Sikh American elected to a county board of supervisors in the United States.",
+        "source_ids": [
+          "src-b6-su-d4"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Focuses on public safety and reducing homelessness.",
+          "source_ids": [
+            "src-b6-su-d4"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Supports agriculture and what he calls smart growth.",
+          "source_ids": [
+            "src-b6-su-d4"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "jeff-stephens",
+    "name": "Jeff Stephens",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/148/190",
+      "phone": "(530) 822-7106"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Sutter County resident.",
+        "source_ids": [
+          "src-b6-su-d5"
+        ]
+      },
+      "background": {
+        "text": "Earned an agricultural business degree from Chico State and farmed peaches, prunes, walnuts and melons for more than 40 years before retiring in 2021. He and his wife Cherie ran Stephens Farmhouse.",
+        "source_ids": [
+          "src-b6-su-d5"
+        ]
+      },
+      "path_to_office": {
+        "text": "Serves a term that runs through December 2028.",
+        "source_ids": [
+          "src-b6-su-d5"
+        ]
+      },
+      "groups": [
+        {
+          "name": "SAYLOVE",
+          "source_ids": [
+            "src-b6-su-d5"
+          ],
+          "role": "Founder"
+        },
+        {
+          "name": "Sunsweet Growers",
+          "source_ids": [
+            "src-b6-su-d5"
+          ],
+          "role": "Former board member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "michael-pasquale",
+    "name": "Michael Pasquale",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://yubacity.hosted.civiclive.com/city_hall/city_council/mike_pasquale",
+      "phone": "(530) 789-4848"
+    },
+    "bio": {
+      "hometown": {
+        "text": "His family has lived in Yuba City for five generations.",
+        "source_ids": [
+          "src-b6-yc-pasquale"
+        ]
+      },
+      "background": {
+        "text": "He and his wife Stephanie have owned New Adventures Preschool since 1999. He served eight years as an elected Yuba College trustee.",
+        "source_ids": [
+          "src-b6-ad-pasquale-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 3 council seat in November 2022. The council named him mayor on December 1, 2026, under its district rotation.",
+        "source_ids": [
+          "src-b6-ad-yc-2022-sworn",
+          "src-b6-ad-pasquale-mayor"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Wants to manage the city's growth responsibly using his experience as a business owner.",
+          "source_ids": [
+            "src-b6-yc-pasquale"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "jeramy-chapdelaine",
+    "name": "Jeramy Chapdelaine",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Live Oak since about 2006 with his wife and their six children.",
+        "source_ids": [
+          "src-b6-ad-liveoak-2020"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won a December 2021 special election for a vacant council seat and was re-elected in 2022 and 2026. He has been mayor since December 2024, and the council kept him in the role for a third year in December 2026.",
+        "source_ids": [
+          "src-b6-gh-liveoak-2021",
+          "src-b6-ad-mora-2022",
+          "src-b6-gh-liveoak-2024",
+          "src-b6-gh-liveoak-2026"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Warned of a possible bankruptcy without a fix for the city's water fund deficit.",
+          "source_ids": [
+            "src-b6-cbs-liveoak-water"
+          ]
+        },
+        {
+          "topic": "governance",
+          "summary": "Proposed ending city-paid health benefits for council members.",
+          "source_ids": [
+            "src-b6-gh-liveoak-benefits"
+          ]
+        }
+      ]
+    }
+  }
+]

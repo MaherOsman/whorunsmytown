@@ -1,0 +1,141 @@
+[
+  {
+    "id": "term-ca-sutter-county-supervisor-seat-d1-2025-jeff-boone",
+    "person_id": "jeff-boone",
+    "seat_id": "ca-sutter-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-su-d1"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sutter-county-supervisor-seat-d2-2023-dan-flores",
+    "person_id": "dan-flores",
+    "seat_id": "ca-sutter-county-supervisor-seat-d2",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-su-d2"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sutter-county-supervisor-seat-d2-2027-dan-flores",
+    "person_id": "dan-flores",
+    "seat_id": "ca-sutter-county-supervisor-seat-d2",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-su-d2"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sutter-county-supervisor-seat-d3-2023-mike-ziegenmeyer",
+    "person_id": "mike-ziegenmeyer",
+    "seat_id": "ca-sutter-county-supervisor-seat-d3",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-su-d3"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sutter-county-supervisor-seat-d3-2027-mike-ziegenmeyer",
+    "person_id": "mike-ziegenmeyer",
+    "seat_id": "ca-sutter-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-su-candidates-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sutter-county-supervisor-seat-d4-2025-karm-bains",
+    "person_id": "karm-bains",
+    "seat_id": "ca-sutter-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-su-d4"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sutter-county-supervisor-seat-d5-2025-jeff-stephens",
+    "person_id": "jeff-stephens",
+    "seat_id": "ca-sutter-county-supervisor-seat-d5",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-su-d5"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-live-oak-sutter-council-seat-jeramy-chapdelaine-2022-jeramy-chapdelaine",
+    "person_id": "jeramy-chapdelaine",
+    "seat_id": "ca-live-oak-sutter-council-seat-jeramy-chapdelaine",
+    "start_date": "2022-12-07",
+    "start_date_estimated": true,
+    "end_date": "2026-12-16",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ad-mora-2022",
+      "src-b6-gh-liveoak-2024"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-live-oak-sutter-council-seat-jeramy-chapdelaine-2026-jeramy-chapdelaine",
+    "person_id": "jeramy-chapdelaine",
+    "seat_id": "ca-live-oak-sutter-council-seat-jeramy-chapdelaine",
+    "start_date": "2026-12-16",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-gh-liveoak-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-yuba-city-council-seat-michael-pasquale-2022-michael-pasquale",
+    "person_id": "michael-pasquale",
+    "seat_id": "ca-yuba-city-council-seat-michael-pasquale",
+    "start_date": "2022-12-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ad-yc-2022-sworn"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

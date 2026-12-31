@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ca-yuba-county",
+    "name": "Yuba County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06115",
+    "description": "Marysville is the county seat, and the county has 2 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-yuba-county-board-of-supervisors",
+    "boundary_file": "ca-yuba/boundaries/ca-yuba-county.geojson",
+    "website": "https://www.yuba.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-marysville",
+    "name": "Marysville",
+    "type": "city",
+    "parent_id": "ca-yuba-county",
+    "state_code": "CA",
+    "geoid": "0646170",
+    "boundary_file": "ca-yuba/boundaries/cities/ca-marysville.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-marysville-city-council",
+    "website": "https://www.marysville.ca.us/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-wheatland",
+    "name": "Wheatland",
+    "type": "city",
+    "parent_id": "ca-yuba-county",
+    "state_code": "CA",
+    "geoid": "0685012",
+    "boundary_file": "ca-yuba/boundaries/cities/ca-wheatland.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-wheatland-city-council",
+    "website": "https://www.wheatland.ca.gov/",
+    "last_verified": "2026-12-31"
+  }
+]

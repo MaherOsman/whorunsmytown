@@ -1,0 +1,130 @@
+[
+  {
+    "id": "term-ca-el-dorado-county-supervisor-seat-d1-2025-greg-ferrero",
+    "person_id": "greg-ferrero",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ed-d1",
+      "src-b6-ed-d2-news-2025"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-el-dorado-county-supervisor-seat-d2-2025-george-turnboo",
+    "person_id": "george-turnboo",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ed-d2",
+      "src-b6-ed-d2-news-2025"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-el-dorado-county-supervisor-seat-d3-2025-brian-veerkamp",
+    "person_id": "brian-veerkamp",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d3",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ed-d3",
+      "src-b6-ed-d2-news-2025"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-el-dorado-county-supervisor-seat-d4-2023-lori-parlin",
+    "person_id": "lori-parlin",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d4",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ed-d4"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-el-dorado-county-supervisor-seat-d4-2027-ted-gaines",
+    "person_id": "ted-gaines",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d4",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ed-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-el-dorado-county-supervisor-seat-d5-2023-brooke-laine",
+    "person_id": "brooke-laine",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d5",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ed-d5"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-el-dorado-county-supervisor-seat-d5-2027-brooke-laine",
+    "person_id": "brooke-laine",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-ed-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-placerville-council-seat-jackie-neau-2024-jackie-neau",
+    "person_id": "jackie-neau",
+    "seat_id": "ca-placerville-council-seat-jackie-neau",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-placerville-neau"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-south-lake-tahoe-council-seat-keith-roberts-slt-2024-keith-roberts-slt",
+    "person_id": "keith-roberts-slt",
+    "seat_id": "ca-south-lake-tahoe-council-seat-keith-roberts-slt",
+    "start_date": "2024-12-10",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-tdt-roberts"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

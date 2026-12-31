@@ -1,0 +1,178 @@
+[
+  {
+    "id": "src-b6-nv-d1",
+    "kind": "official-website",
+    "title": "Supervisor District 1 - Heidi Hall",
+    "publisher": "County of Nevada",
+    "url": "https://www.nevadacountyca.gov/763/Supervisor-District-1",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nv-hall",
+    "kind": "official-website",
+    "title": "About Heidi Hall",
+    "publisher": "County of Nevada",
+    "url": "https://www.nevadacountyca.gov/1971/About-Heidi-Hall",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nv-d2",
+    "kind": "official-website",
+    "title": "Supervisor District 2 - Robb Tucker",
+    "publisher": "County of Nevada",
+    "url": "https://www.nevadacountyca.gov/774/Supervisor-District-2",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nv-d3",
+    "kind": "official-website",
+    "title": "Supervisor District 3 - Lisa Swarthout",
+    "publisher": "County of Nevada",
+    "url": "https://www.nevadacountyca.gov/801/Supervisor-District-3",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nv-swarthout",
+    "kind": "official-website",
+    "title": "About Lisa Swarthout",
+    "publisher": "County of Nevada",
+    "url": "https://www.nevadacountyca.gov/1973/About-Lisa-Swarthout",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nv-d4",
+    "kind": "official-website",
+    "title": "Supervisor District 4",
+    "publisher": "County of Nevada",
+    "url": "https://www.nevadacountyca.gov/807/Supervisor-District-4",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nv-hoek",
+    "kind": "official-website",
+    "title": "About Susan Hoek",
+    "publisher": "County of Nevada",
+    "url": "https://www.nevadacountyca.gov/2638/About-Susan-Hoek",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nv-d5",
+    "kind": "official-website",
+    "title": "Supervisor District 5 - Hardy Bullock",
+    "publisher": "County of Nevada",
+    "url": "https://www.nevadacountyca.gov/814/Supervisor-District-5",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nv-bullock",
+    "kind": "official-website",
+    "title": "About Hardy Bullock",
+    "publisher": "County of Nevada",
+    "url": "https://www.nevadacountyca.gov/1975/About-Hardy-Bullock",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yubanet-june-results",
+    "kind": "news",
+    "title": "Nevada County Primary Election Results, June 19 update",
+    "publisher": "YubaNet",
+    "url": "https://yubanet.com/?p=268751",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-newsnation-ca3",
+    "kind": "news",
+    "title": "California midterm election results 2026",
+    "publisher": "NewsNation",
+    "url": "https://www.newsnationnow.com/politics/2026-midterm-elections/california-midterm-election-results-2026/amp",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-tucker-about",
+    "kind": "other",
+    "title": "About Robb Tucker",
+    "publisher": "LocalCandidates",
+    "url": "https://www.localcandidates.org/politicians/robb-tucker/about",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nv-gis-districts",
+    "kind": "dataset",
+    "title": "County Supervisor Districts (GIS layer)",
+    "publisher": "Nevada County GIS",
+    "url": "https://maps.nevadacountyca.gov/arcgis/rest/services/web_public/Open_Data_Layers_Nevada_County_2/FeatureServer/1300",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yubanet-branstrom-mayor",
+    "kind": "news",
+    "title": "Hodge and Caravelli bow out, Branstrom elected mayor in Grass Valley",
+    "publisher": "YubaNet",
+    "url": "https://yubanet.com/regional/hodge-and-caravelli-bow-out-branstrom-elected-mayor-in-grass-valley/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-gv-branstrom",
+    "kind": "official-website",
+    "title": "Bob Branstrom",
+    "publisher": "City of Grass Valley",
+    "url": "https://cityofgrassvalley.com/post/bob-branstrom",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yubanet-branstrom-2026",
+    "kind": "news",
+    "title": "Bob Branstrom announces run for Grass Valley City Council",
+    "publisher": "YubaNet",
+    "url": "https://yubanet.com/?p=258385",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yubanet-branstrom-2020",
+    "kind": "news",
+    "title": "Bob Branstrom announces run for Grass Valley City Council (2020)",
+    "publisher": "YubaNet",
+    "url": "https://yubanet.com/regional/bob-branstrom-announces-run-for-grass-valley-city-council",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-nc-agenda-nov-2026",
+    "kind": "official-website",
+    "title": "City Council Regular Meeting Agenda, November 12, 2026",
+    "publisher": "City of Nevada City",
+    "url": "https://nevadacityca.gov/DocumentCenter/View/3005/CC-Final-Agenda-Packet-11-12-26-Reduced-Size?bidId=",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-calocal-fernandez",
+    "kind": "news",
+    "title": "Daniela Fernandez",
+    "publisher": "California Local",
+    "url": "https://californialocal.com/localnews/nevada/ca/government/show/122-city-of-nevada-city/representative/425-daniela-fernndez",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-truckee-henderson",
+    "kind": "official-website",
+    "title": "Courtney Henderson",
+    "publisher": "Town of Truckee",
+    "url": "https://townoftruckee.gov/directory.aspx?eid=73",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-truckee-elections",
+    "kind": "official-website",
+    "title": "Elections",
+    "publisher": "Town of Truckee",
+    "url": "https://www.townoftruckee.gov/388/Elections",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-wisevoter-truckee",
+    "kind": "news",
+    "title": "Truckee Council Names Courtney Henderson Mayor",
+    "publisher": "Wisevoter",
+    "url": "https://wisevoter.com/world/us/ca/truckee/2026/12/08/truckee-council-names-henderson-mayor",
+    "retrieved": "2026-12-31"
+  }
+]

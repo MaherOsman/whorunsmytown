@@ -1,0 +1,338 @@
+[
+  {
+    "id": "heidi-hall",
+    "name": "Heidi Hall",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.nevadacountyca.gov/763/Supervisor-District-1",
+      "phone": "530-265-1480"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in the Bay Area spending summers in Nevada County, and moved to the family cabin in 2005 to raise her two sons.",
+        "source_ids": [
+          "src-b6-nv-hall"
+        ]
+      },
+      "background": {
+        "text": "Has 25 years as an environmental professional with the U.S. EPA, the State Water Resources Control Board and the Department of Water Resources, where she is a program manager.",
+        "source_ids": [
+          "src-b6-nv-hall"
+        ]
+      },
+      "path_to_office": {
+        "text": "First took office in January 2017; her current term began in January 2025. She chaired the board in 2020 and 2025.",
+        "source_ids": [
+          "src-b6-nv-hall"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "environment",
+          "summary": "Focuses on forest health and rural resilience.",
+          "source_ids": [
+            "src-b6-nv-hall"
+          ]
+        },
+        {
+          "topic": "infrastructure",
+          "summary": "Has pushed to expand broadband in rural areas.",
+          "source_ids": [
+            "src-b6-nv-hall"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Sierra Nevada Conservancy",
+          "source_ids": [
+            "src-b6-nv-d1"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "CivicWell",
+          "source_ids": [
+            "src-b6-nv-d1"
+          ],
+          "role": "Treasurer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "robb-tucker",
+    "name": "Robb Tucker",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.nevadacountyca.gov/774/Supervisor-District-2",
+      "phone": "530-265-1480"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Attended local schools, including Pleasant Ridge Elementary and Magnolia Intermediate.",
+        "source_ids": [
+          "src-b6-tucker-about"
+        ]
+      },
+      "background": {
+        "text": "Ran his family's business before entering public office.",
+        "source_ids": [
+          "src-b6-tucker-about"
+        ]
+      },
+      "path_to_office": {
+        "text": "Began his first term in January 2025. He ran for Congress in 2026 and lost to Rep. Ami Bera, so he remains on the board.",
+        "source_ids": [
+          "src-b6-nv-d2",
+          "src-b6-newsnation-ca3"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Describes himself as a voice for public safety and small businesses.",
+          "source_ids": [
+            "src-b6-tucker-about"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "lisa-swarthout",
+    "name": "Lisa Swarthout",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.nevadacountyca.gov/801/Supervisor-District-3",
+      "phone": "530-265-1480"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Lives in Grass Valley with her husband Chris Therrien.",
+        "source_ids": [
+          "src-b6-nv-swarthout"
+        ]
+      },
+      "background": {
+        "text": "Ran a retail store in downtown Grass Valley for 30 years. She earned a communications degree from Chico State.",
+        "source_ids": [
+          "src-b6-nv-swarthout"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the Grass Valley City Council from 2004, including terms as mayor, after nine years on the Planning Commission. She joined the board in January 2023, was re-elected without an opponent in 2026, and chairs the board in 2026.",
+        "source_ids": [
+          "src-b6-nv-swarthout",
+          "src-b6-nv-d3",
+          "src-b6-yubanet-june-results"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Center for the Arts",
+          "source_ids": [
+            "src-b6-nv-swarthout"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "Sierra Nevada Memorial Hospital Foundation",
+          "source_ids": [
+            "src-b6-nv-swarthout"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sue-hoek",
+    "name": "Sue Hoek",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.nevadacountyca.gov/807/Supervisor-District-4",
+      "phone": "530-265-1480"
+    },
+    "bio": {
+      "background": {
+        "text": "Served as president of the Nevada County Farm Bureau, chair of the county Agricultural Advisory Commission and president of the Resource Conservation District.",
+        "source_ids": [
+          "src-b6-nv-hoek"
+        ]
+      },
+      "path_to_office": {
+        "text": "First took office in 2019 and chaired the board in 2022. Re-elected without an opponent in 2026; she is vice chair.",
+        "source_ids": [
+          "src-b6-nv-hoek",
+          "src-b6-yubanet-june-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Has worked to protect copper phone lines for rural residents with weak cell coverage.",
+          "source_ids": [
+            "src-b6-nv-hoek"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Promotes agriculture, open space and buying local.",
+          "source_ids": [
+            "src-b6-nv-hoek"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Rural County Representatives of California",
+          "source_ids": [
+            "src-b6-nv-hoek"
+          ],
+          "role": "Board and executive committee"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hardy-bullock",
+    "name": "Hardy Bullock",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.nevadacountyca.gov/814/Supervisor-District-5",
+      "phone": "530-265-1480"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A lifelong Nevada County resident who graduated from Nevada Union High School and the University of Nevada, Reno.",
+        "source_ids": [
+          "src-b6-nv-bullock"
+        ]
+      },
+      "background": {
+        "text": "An aviation consultant and pilot who was director of aviation and community services at the Truckee Tahoe Airport District. He served on the Nevada County and Truckee planning commissions.",
+        "source_ids": [
+          "src-b6-nv-bullock"
+        ]
+      },
+      "path_to_office": {
+        "text": "First took office in 2021; his current term began in January 2025. He chaired the board in 2024.",
+        "source_ids": [
+          "src-b6-nv-bullock"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-health",
+          "summary": "Founded the Heart of Gold gravel bike race to raise money for teen mental wellness.",
+          "source_ids": [
+            "src-b6-nv-d5"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Truckee Trails Foundation",
+          "source_ids": [
+            "src-b6-nv-bullock"
+          ],
+          "role": "Founding member"
+        },
+        {
+          "name": "Rotary Club of Truckee",
+          "source_ids": [
+            "src-b6-nv-bullock"
+          ],
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bob-branstrom",
+    "name": "Bob Branstrom",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "hometown": {
+        "text": "First visited Grass Valley around 1975 and moved there in 2013 after retiring. He lives in the Wolf Creek Lodge cohousing community.",
+        "source_ids": [
+          "src-b6-gv-branstrom",
+          "src-b6-yubanet-branstrom-2020"
+        ]
+      },
+      "background": {
+        "text": "Worked in state government, banking and health care. He is a social scientist with graduate degrees in economics and cognitive psychology.",
+        "source_ids": [
+          "src-b6-gv-branstrom"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served on the council from 2020 to 2024 and won a seat again in November 2026. The council elected him mayor on December 8, 2026, for a two-year term.",
+        "source_ids": [
+          "src-b6-yubanet-branstrom-2026",
+          "src-b6-yubanet-branstrom-mayor"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Calls local businesses the economic driver of Grass Valley.",
+          "source_ids": [
+            "src-b6-yubanet-branstrom-2026"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "daniela-fernandez",
+    "name": "Daniela Fernández",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "background": {
+        "text": "Has about 15 years of experience in social services and describes herself as a community advocate.",
+        "source_ids": [
+          "src-b6-calocal-fernandez"
+        ]
+      },
+      "path_to_office": {
+        "text": "Serves on the Nevada City City Council and was presiding as mayor in November 2026.",
+        "source_ids": [
+          "src-b6-nc-agenda-nov-2026"
+        ]
+      }
+    }
+  },
+  {
+    "id": "courtney-henderson",
+    "name": "Courtney Henderson",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://townoftruckee.gov/directory.aspx?eid=73",
+      "phone": "(530) 582-7700"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in a rural farming town of fewer than 2,000 people before settling in Truckee and starting a family.",
+        "source_ids": [
+          "src-b6-truckee-henderson"
+        ]
+      },
+      "background": {
+        "text": "An energy, climate and health strategist with 20 years in those fields, including work in Western Africa and Northern India. She has taught public health students at UC Berkeley.",
+        "source_ids": [
+          "src-b6-truckee-henderson"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in 2020 and served as mayor in 2022; re-elected in 2024. The council chose her unanimously as mayor again on December 7, 2026.",
+        "source_ids": [
+          "src-b6-truckee-henderson",
+          "src-b6-truckee-elections",
+          "src-b6-wisevoter-truckee"
+        ]
+      }
+    }
+  }
+]

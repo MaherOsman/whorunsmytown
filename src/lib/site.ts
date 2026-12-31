@@ -32,6 +32,11 @@ export const COUNTY_COLORS: Record<string, string> = {
   "06113": "#3B6E8F", // Yolo
   "06099": "#7A4A6E", // Stanislaus
   "06047": "#5F6B1E", // Merced
+  "06061": "#7A5230", // Placer: foothill brown
+  "06017": "#4C6A2E", // El Dorado: olive
+  "06057": "#35607A", // Nevada: Sierra slate
+  "06101": "#806218", // Sutter: Buttes gold
+  "06115": "#7A3F4F", // Yuba: river wine
 };
 export const NEUTRAL_COLOR = "#4A4F56";
 
@@ -54,4 +59,9 @@ export const REGISTRARS: Record<string, { name: string; url: string }> = {
   "06113": { name: "Yolo County Elections Office", url: "https://www.yoloelections.org/" },
   "06099": { name: "Stanislaus County Elections", url: "https://www.stanvote.gov/" },
   "06047": { name: "Merced County Elections", url: "https://www.countyofmerced.com/elections" },
+  "06061": { name: "Placer County Elections", url: "https://www.placercountyelections.gov/" },
+  "06017": { name: "El Dorado County Elections", url: "https://www.eldoradocounty.ca.gov/County-Government/Elections" },
+  "06057": { name: "Nevada County Elections Office", url: "https://www.nevadacountyca.gov/3490/Current-Elections" },
+  "06101": { name: "Sutter County Elections", url: "https://www.sutter.gov/government/county-departments/clerk-recorder/elections" },
+  "06115": { name: "Yuba County Elections", url: "https://www.yuba.gov/departments/elections/index.php" },
 };

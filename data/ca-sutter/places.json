@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ca-sutter-county",
+    "name": "Sutter County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06101",
+    "description": "Yuba City is the county seat, and the county has 2 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-sutter-county-board-of-supervisors",
+    "boundary_file": "ca-sutter/boundaries/ca-sutter-county.geojson",
+    "website": "https://www.sutter.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-live-oak-sutter",
+    "name": "Live Oak",
+    "type": "city",
+    "parent_id": "ca-sutter-county",
+    "state_code": "CA",
+    "geoid": "0641936",
+    "boundary_file": "ca-sutter/boundaries/cities/ca-live-oak-sutter.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-live-oak-sutter-city-council",
+    "website": "https://www.liveoakcity.org/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-yuba-city",
+    "name": "Yuba City",
+    "type": "city",
+    "parent_id": "ca-sutter-county",
+    "state_code": "CA",
+    "geoid": "0686972",
+    "boundary_file": "ca-sutter/boundaries/cities/ca-yuba-city.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-yuba-city-city-council",
+    "website": "https://www.yubacity.net/",
+    "last_verified": "2026-12-31"
+  }
+]

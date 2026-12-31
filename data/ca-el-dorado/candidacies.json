@@ -1,0 +1,94 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-el-dorado-county-d5-brooke-laine",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d5",
+    "person_id": "brooke-laine",
+    "result": "won",
+    "votes": 7873,
+    "vote_percent": 97.23,
+    "unopposed": true,
+    "source_ids": [
+      "src-b6-ed-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-el-dorado-county-d4-ted-gaines",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d4",
+    "person_id": "ted-gaines",
+    "result": "advanced",
+    "votes": 7159,
+    "vote_percent": 47.04,
+    "source_ids": [
+      "src-b6-ed-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-el-dorado-county-d4-gina-posey",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d4",
+    "person_id": "gina-posey",
+    "result": "advanced",
+    "votes": 3761,
+    "vote_percent": 24.71,
+    "source_ids": [
+      "src-b6-ed-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-el-dorado-county-d4-greg-clark-ed",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d4",
+    "person_id": "greg-clark-ed",
+    "result": "lost",
+    "votes": 2917,
+    "vote_percent": 19.17,
+    "source_ids": [
+      "src-b6-ed-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-el-dorado-county-d4-robert-j-deitz-ii",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d4",
+    "person_id": "robert-j-deitz-ii",
+    "result": "lost",
+    "votes": 1362,
+    "vote_percent": 8.95,
+    "source_ids": [
+      "src-b6-ed-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-el-dorado-county-d4-ted-gaines",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d4",
+    "person_id": "ted-gaines",
+    "result": "won",
+    "votes": 10719,
+    "vote_percent": 56.85,
+    "source_ids": [
+      "src-b6-ed-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-el-dorado-county-d4-gina-posey",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-el-dorado-county-supervisor-seat-d4",
+    "person_id": "gina-posey",
+    "result": "lost",
+    "votes": 8068,
+    "vote_percent": 42.79,
+    "source_ids": [
+      "src-b6-ed-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

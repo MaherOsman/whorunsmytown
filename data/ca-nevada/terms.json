@@ -1,0 +1,143 @@
+[
+  {
+    "id": "term-ca-nevada-county-supervisor-seat-d1-2025-heidi-hall",
+    "person_id": "heidi-hall",
+    "seat_id": "ca-nevada-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-nv-d1",
+      "src-b6-nv-hall"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-nevada-county-supervisor-seat-d2-2025-robb-tucker",
+    "person_id": "robb-tucker",
+    "seat_id": "ca-nevada-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-nv-d2"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-nevada-county-supervisor-seat-d3-2023-lisa-swarthout",
+    "person_id": "lisa-swarthout",
+    "seat_id": "ca-nevada-county-supervisor-seat-d3",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-nv-d3"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-nevada-county-supervisor-seat-d3-2027-lisa-swarthout",
+    "person_id": "lisa-swarthout",
+    "seat_id": "ca-nevada-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yubanet-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-nevada-county-supervisor-seat-d4-2023-sue-hoek",
+    "person_id": "sue-hoek",
+    "seat_id": "ca-nevada-county-supervisor-seat-d4",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-nv-d4"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-nevada-county-supervisor-seat-d4-2027-sue-hoek",
+    "person_id": "sue-hoek",
+    "seat_id": "ca-nevada-county-supervisor-seat-d4",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yubanet-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-nevada-county-supervisor-seat-d5-2025-hardy-bullock",
+    "person_id": "hardy-bullock",
+    "seat_id": "ca-nevada-county-supervisor-seat-d5",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-nv-d5",
+      "src-b6-nv-bullock"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-grass-valley-council-seat-bob-branstrom-2026-bob-branstrom",
+    "person_id": "bob-branstrom",
+    "seat_id": "ca-grass-valley-council-seat-bob-branstrom",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-yubanet-branstrom-mayor"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-nevada-city-council-seat-daniela-fernandez-2022-daniela-fernandez",
+    "person_id": "daniela-fernandez",
+    "seat_id": "ca-nevada-city-council-seat-daniela-fernandez",
+    "start_date": "2022-12-14",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-calocal-fernandez"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-truckee-council-seat-courtney-henderson-2024-courtney-henderson",
+    "person_id": "courtney-henderson",
+    "seat_id": "ca-truckee-council-seat-courtney-henderson",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b6-truckee-elections"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

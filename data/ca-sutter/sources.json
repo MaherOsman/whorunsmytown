@@ -1,0 +1,162 @@
+[
+  {
+    "id": "src-b6-su-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Sutter",
+    "url": "https://www.sutter.gov/government/board-of-supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-su-d1",
+    "kind": "official-website",
+    "title": "Jeff Boone, District 1 Supervisor",
+    "publisher": "County of Sutter",
+    "url": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/140/190",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-su-d2",
+    "kind": "official-website",
+    "title": "Dan Flores, District 2 Supervisor",
+    "publisher": "County of Sutter",
+    "url": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/142/190",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-su-d3",
+    "kind": "official-website",
+    "title": "Mike Ziegenmeyer, District 3 Supervisor",
+    "publisher": "County of Sutter",
+    "url": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/144/190",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-su-d4",
+    "kind": "official-website",
+    "title": "Karm Bains, District 4 Supervisor",
+    "publisher": "County of Sutter",
+    "url": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/146/190",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-su-d5",
+    "kind": "official-website",
+    "title": "Jeff Stephens, District 5 Supervisor",
+    "publisher": "County of Sutter",
+    "url": "https://www.sutter.gov/Home/Components/StaffDirectory/StaffDirectory/148/190",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-su-roster-2026",
+    "kind": "official-website",
+    "title": "Board of Supervisors 2026 roster and assignments",
+    "publisher": "County of Sutter",
+    "url": "https://www.sutter.gov/home/showpublisheddocument/9232/639058156792670000",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-su-candidates-2026",
+    "kind": "election-results",
+    "title": "Sutter County candidates for the June 2026 primary election",
+    "publisher": "Sutter County Elections",
+    "url": "https://www.sutter.gov/home/showpublisheddocument/9208/639062440291200000",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-su-gis-districts",
+    "kind": "dataset",
+    "title": "Sutter County Supervisor Districts (GIS layer)",
+    "publisher": "Sutter County Superintendent of Schools",
+    "url": "https://services6.arcgis.com/rHMUPKWdiOvdGXkw/arcgis/rest/services/Board_of_Supervisors/FeatureServer/0",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-ad-pasquale-mayor",
+    "kind": "news",
+    "title": "Yuba City swears in Michael Pasquale as mayor, Wade Kirchner as vice-mayor",
+    "publisher": "Appeal-Democrat",
+    "url": "https://www.appeal-democrat.com/news/yuba-city-swears-in-michael-pasquale-as-mayor-wade-kirchner-as-vice-mayor/article_1f6b33ca-21c0-4d1c-a3ec-ffa02614d30e.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-yc-pasquale",
+    "kind": "official-website",
+    "title": "Mike Pasquale",
+    "publisher": "City of Yuba City",
+    "url": "https://yubacity.hosted.civiclive.com/city_hall/city_council/mike_pasquale",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-ad-pasquale-2022",
+    "kind": "news",
+    "title": "Pasquale announces run for YC District 3 seat",
+    "publisher": "Appeal-Democrat",
+    "url": "https://www.yahoo.com/now/pasquale-announces-run-yc-district-040100707.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-ad-yc-2022-sworn",
+    "kind": "news",
+    "title": "A changing of the council guard: Kirchner takes over as Yuba City mayor",
+    "publisher": "Appeal-Democrat",
+    "url": "https://news.yahoo.com/changing-council-guard-kirchner-takes-050100001.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-gh-liveoak-2026",
+    "kind": "news",
+    "title": "New Faces, Familiar Tensions on Live Oak Council",
+    "publisher": "Gridley Herald",
+    "url": "https://www.gridleyherald.com/2026/12/21/595238/new-faces-familiar-tensions-on-live-oak-council",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-ad-liveoak-2020",
+    "kind": "news",
+    "title": "Seven candidates vie for two Live Oak council seats",
+    "publisher": "Appeal-Democrat",
+    "url": "https://www.pressreader.com/usa/marysville-appeal-democrat/20201017/281586653077988",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-gh-liveoak-2021",
+    "kind": "news",
+    "title": "It's Official: Live Oak Installs Its Newest Council Member",
+    "publisher": "Gridley Herald",
+    "url": "https://www.gridleyherald.com/2021/12/29/460888/its-official-live-oak-installs-its-newest-council-member",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-ad-mora-2022",
+    "kind": "news",
+    "title": "Mora announces intentions to run for Live Oak City Council",
+    "publisher": "Appeal-Democrat",
+    "url": "https://www.yahoo.com/news/mora-announces-intentions-run-live-021800206.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-gh-liveoak-2024",
+    "kind": "news",
+    "title": "Live Oak City Council Welcomes New Member",
+    "publisher": "Gridley Herald",
+    "url": "https://www.gridleyherald.com/2024/12/27/518010/live-oak-city-council-welcomes-new-member",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-cbs-liveoak-water",
+    "kind": "news",
+    "title": "Live Oak proposing 60% water rate hike to fund $3.5M deficit",
+    "publisher": "CBS Sacramento",
+    "url": "https://www.cbsnews.com/sacramento/news/city-of-live-oak-proposing-60-percent-water-rate-hike-to-tackle-water-fund-defecit/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b6-gh-liveoak-benefits",
+    "kind": "news",
+    "title": "Council Votes to End Future Health Benefits for Members",
+    "publisher": "Gridley Herald",
+    "url": "https://www.gridleyherald.com/article_tags/life-insurance",
+    "retrieved": "2026-12-31"
+  }
+]

@@ -1,0 +1,286 @@
+[
+  {
+    "id": "andy-vasquez-jr",
+    "name": "Andy Vasquez Jr.",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.yuba.gov/departments/board_of_supervisors/district_1.php",
+      "phone": "(530) 749-7510"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in District 1 with his wife Jeannie since 2005, after five years in Sutter County.",
+        "source_ids": [
+          "src-b6-yu-d1"
+        ]
+      },
+      "background": {
+        "text": "Has owned an equipment repair business since 1984, served seven years in the Marine Corps, and was a reserve deputy sheriff from 2004 to 2009.",
+        "source_ids": [
+          "src-b6-yu-d1"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed by Governor Schwarzenegger in April 2009 and elected in 2010. He did not run in 2026, and his service ends in January 2027.",
+        "source_ids": [
+          "src-b6-yu-d1",
+          "src-b6-ad-webb"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Veterans of Foreign Wars",
+          "source_ids": [
+            "src-b6-yu-d1"
+          ],
+          "role": "Life member"
+        },
+        {
+          "name": "Three Rivers Levee Improvement Authority",
+          "source_ids": [
+            "src-b6-yu-d1"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rich-webb",
+    "name": "Rich Webb",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "background": {
+        "text": "A retired Linda fire chief and U.S. Air Force veteran. He volunteers with the Yuba-Sutter Food Bank and has led the county's Community Services Commission.",
+        "source_ids": [
+          "src-b6-ad-webb"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 1 seat outright in June 2026 with about 59 percent of the vote over Marie Vue, and takes office in January 2027.",
+        "source_ids": [
+          "src-b6-yu-june-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Says he will keep supporting business development in the district.",
+          "source_ids": [
+            "src-b6-ad-webb"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "marie-vue",
+    "name": "Marie Vue",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "renick-house",
+    "name": "Renick House",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.yuba.gov/departments/board_of_supervisors/district_2.php",
+      "phone": "(530) 749-7510"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Elected in March 2024 and took office on January 6, 2025. His district covers Marysville and part of West Linda.",
+        "source_ids": [
+          "src-b6-yu-d2"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Rural County Representatives of California",
+          "source_ids": [
+            "src-b6-rcrc-board"
+          ],
+          "role": "Board member"
+        },
+        {
+          "name": "Yuba Water Agency",
+          "source_ids": [
+            "src-b6-yu-d2"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "seth-fuhrer",
+    "name": "Seth Fuhrer",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.yuba.gov/departments/board_of_supervisors/district_3.php",
+      "phone": "(530) 749-7510"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Lives in Olivehurst with his wife Stephani and their three children, and graduated from Lindhurst High School.",
+        "source_ids": [
+          "src-b6-yu-d3"
+        ]
+      },
+      "background": {
+        "text": "Graduated from UC Davis and McGeorge School of Law, and has run his own tax preparation firm since 2006 as an IRS enrolled agent.",
+        "source_ids": [
+          "src-b6-yu-d3"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in March 2020 and took office in January 2021. He chairs the board in 2026.",
+        "source_ids": [
+          "src-b6-yu-d3",
+          "src-b6-yu-board"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Habitat for Humanity Yuba/Sutter",
+          "source_ids": [
+            "src-b6-yu-d3"
+          ],
+          "role": "Past president"
+        },
+        {
+          "name": "Yuba Water Agency",
+          "source_ids": [
+            "src-b6-yu-d3"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gary-bradford",
+    "name": "Gary Bradford",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.yuba.gov/departments/board_of_supervisors/district_4.php",
+      "phone": "(530) 749-7510"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Lives in Plumas Lake with his wife Jennifer and their two children.",
+        "source_ids": [
+          "src-b6-yu-d4"
+        ]
+      },
+      "background": {
+        "text": "Earned a computer science degree from UC Davis in 1996 and has worked on public sector technology projects for more than 20 years. He served on the Olivehurst Public Utility District board from 2010 to 2016.",
+        "source_ids": [
+          "src-b6-yu-d4"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in November 2016 and took office in January 2017. He chaired the board in 2021 and 2025.",
+        "source_ids": [
+          "src-b6-yu-d4"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Sacramento Area Council of Governments",
+          "source_ids": [
+            "src-b6-sacog-2026"
+          ],
+          "role": "Vice chair (2026)"
+        },
+        {
+          "name": "Yuba Water Agency",
+          "source_ids": [
+            "src-b6-yu-d4"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jon-messick",
+    "name": "Jon Messick",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.yuba.gov/departments/board_of_supervisors/district_5.php",
+      "phone": "(530) 749-7510"
+    },
+    "bio": {
+      "hometown": {
+        "text": "A lifelong District 5 resident from a fifth-generation Yuba-Sutter farming family.",
+        "source_ids": [
+          "src-b6-td-messick-2022"
+        ]
+      },
+      "background": {
+        "text": "A farmer, businessman and commercial pilot who served 13 years on the Yuba County Planning Commission.",
+        "source_ids": [
+          "src-b6-td-messick-2022"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected in 2022 and took office in January 2023. Re-elected without an opponent in June 2026; he is vice chair in 2026.",
+        "source_ids": [
+          "src-b6-yu-d5",
+          "src-b6-yu-june-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Supports protecting local water rights and improving water infrastructure.",
+          "source_ids": [
+            "src-b6-td-messick-2022"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "chris-branscum",
+    "name": "Chris Branscum",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.marysville.ca.us/meet-the-mayor-council",
+      "phone": "530-749-3901"
+    },
+    "bio": {
+      "background": {
+        "text": "Listed his occupation as retired businessperson when he first ran.",
+        "source_ids": [
+          "src-b6-ad-branscum-2020"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected mayor in November 2020 by four votes over Stephanie McKenzie, with incumbent Ricky Samayoa third, and sworn in on December 1, 2020. Marysville's mayor is elected citywide.",
+        "source_ids": [
+          "src-b6-ad-branscum-2020",
+          "src-b6-marysville-council"
+        ]
+      }
+    }
+  },
+  {
+    "id": "lisa-mcintosh",
+    "name": "Lisa McIntosh",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.wheatland.ca.gov/1196/City-Council",
+      "phone": "530-633-2761"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Served as vice mayor in 2026 and is now mayor of Wheatland.",
+        "source_ids": [
+          "src-b6-wheatland-jan-2026",
+          "src-b6-wheatland-council"
+        ]
+      }
+    }
+  }
+]
