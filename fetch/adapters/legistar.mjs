@@ -7,6 +7,17 @@
 import { sectionFilter } from "../lib/sections.mjs";
 
 const API = "https://webapi.legistar.com/v1";
+
+// Some cities now require a read-only Web API token, which their clerk issues. Store them as one
+// GitHub secret, LEGISTAR_TOKENS, holding JSON like {"sanjose": "abc123", "santaclara": "def456"}.
+let TOKENS = {};
+try {
+  TOKENS = JSON.parse(process.env.LEGISTAR_TOKENS || "{}");
+} catch {
+  console.error("LEGISTAR_TOKENS isn't valid JSON, so no Legistar tokens are used this run.");
+}
+const withToken = (url, client) =>
+  TOKENS[client] ? `${url}${url.includes("?") ? "&" : "?"}token=${encodeURIComponent(TOKENS[client])}` : url;
 const q = (s) => s.replace(/'/g, "''");
 // "board" is one name, or a list when a city splits its meetings across names ("City Council - 2PM", "City Council - 5PM").
 const boardFilter = (board, field) => {
@@ -32,7 +43,7 @@ export async function listMeetings(watch, http, { from, to }) {
     `${API}/${watch.client}/events?$filter=` +
     encodeURIComponent(`${boardFilter(watch.board, "EventBodyName")} and EventDate ge datetime'${from}' and EventDate le datetime'${to}'`) +
     `&$orderby=EventDate`;
-  const { json } = await http.get(url, { as: "json" });
+  const { json } = await http.get(withToken(url, watch.client), { as: "json" });
   return json.map((e) => ({
     ref: e.EventId,
     date: e.EventDate.slice(0, 10),
@@ -49,7 +60,7 @@ export async function listMeetings(watch, http, { from, to }) {
 
 // Items in agenda order; headings (rows without a legislative file) decide which sections count.
 async function items(watch, http, meeting) {
-  const { json } = await http.get(`${API}/${watch.client}/events/${meeting.ref}/eventitems`, { as: "json" });
+  const { json } = await http.get(withToken(`${API}/${watch.client}/events/${meeting.ref}/eventitems`, watch.client), { as: "json" });
   const filter = sectionFilter(watch.skip_sections ? { skip: new RegExp(watch.skip_sections, "i") } : undefined);
   const out = [];
   const seen = new Set(); // some agendas list the same item twice (e.g. a preview block at the top)
@@ -100,7 +111,7 @@ export async function rollCalls(watch, http, meeting) {
   const out = [];
   for (const i of await items(watch, http, meeting)) {
     if (i.EventItemPassedFlag === null && !i.EventItemActionName) continue;
-    const { json: votes } = await http.get(`${API}/${watch.client}/eventitems/${i.EventItemId}/votes`, { as: "json" });
+    const { json: votes } = await http.get(withToken(`${API}/${watch.client}/eventitems/${i.EventItemId}/votes`, watch.client), { as: "json" });
     if (!votes.length) continue;
     const byValue = {};
     for (const v of votes) {
@@ -131,6 +142,6 @@ export async function roster(watch, http, today) {
   const url =
     `${API}/${watch.client}/officerecords?$filter=` +
     encodeURIComponent(`${boardFilter(watch.board, "OfficeRecordBodyName")} and OfficeRecordEndDate ge datetime'${today}' and OfficeRecordStartDate le datetime'${today}'`);
-  const { json } = await http.get(url, { as: "json" });
+  const { json } = await http.get(withToken(url, watch.client), { as: "json" });
   return [...new Set(json.map((r) => r.OfficeRecordFullName).filter(Boolean))];
 }

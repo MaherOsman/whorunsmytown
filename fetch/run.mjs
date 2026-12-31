@@ -292,12 +292,23 @@ for (const watch of watchlist.filter((w) => !ONLY || w.body_id === ONLY)) {
       if (extra.length && listedNames.length && !body.partial) entry.review.push(`Roster: our data seats **${extra.map((p) => p.name).join(", ")}**, who the portal doesn't list.`);
     }
     bs.failures = 0;
+    bs.blocked = false;
+    delete bs.blocked_since;
   } catch (e) {
-    // One bad day (a site down, a busy server) isn't worth an alarm: it's retried tomorrow. Only a
-    // body that keeps failing makes the run itself fail, which the admin page then shows.
-    bs.failures = (bs.failures ?? 0) + 1;
-    bs.last_error = e.message;
-    entry.problems.push(`Check failed${bs.failures > 1 ? ` (${bs.failures} runs in a row)` : ""}: ${e.message}. It will be tried again next run.`);
+    // Legistar refusing us (HTTP 403) isn't a broken source: it needs a token or a change on their
+    // side, so it's listed once under "Waiting for access" and doesn't fail the run.
+    if (watch.platform === "legistar" && /HTTP 403/.test(e.message)) {
+      bs.blocked = true;
+      bs.blocked_since ??= today;
+      bs.failures = 0;
+      bs.last_error = e.message;
+    } else {
+      // One bad day (a site down, a busy server) isn't worth an alarm: it's retried tomorrow. Only a
+      // body that keeps failing makes the run itself fail, which the admin page then shows.
+      bs.failures = (bs.failures ?? 0) + 1;
+      bs.last_error = e.message;
+      entry.problems.push(`Check failed${bs.failures > 1 ? ` (${bs.failures} runs in a row)` : ""}: ${e.message}. It will be tried again next run.`);
+    }
   }
   if (entry.lines.length || entry.review.length || entry.problems.length) report.push(entry);
 }
@@ -366,6 +377,7 @@ const written = DRY ? [] : store.save();
 if (!DRY) writeFileSync(statePath, JSON.stringify(state, null, 2) + "\n");
 
 const stuck = watchlist.filter((w) => !w.paused && (state.bodies[w.body_id]?.failures ?? 0) >= 3);
+const blocked = watchlist.filter((w) => !w.paused && state.bodies[w.body_id]?.blocked);
 const stuckLines = stuck.map((w) => `- \`${w.body_id}\`: ${state.bodies[w.body_id].last_error}`);
 const md = [
   `## Data updates, ${pretty(today)}`,
@@ -387,6 +399,17 @@ if (stuckLines.length) {
     `These have failed 3 or more runs in a row. Everything else above was still checked. Fix the entry in \`fetch/watchlist.json\`, or add \`"paused": true\` to it.`,
     "",
     ...stuckLines,
+    "",
+  );
+}
+if (blocked.length) {
+  const since = blocked.map((w) => state.bodies[w.body_id].blocked_since).sort()[0];
+  md.push(
+    "### Waiting for access to Legistar",
+    "",
+    `Legistar has refused automated requests for ${blocked.length} of our sources since ${pretty(since)} (HTTP 403). This isn't something to fix in \`watchlist.json\`, and it doesn't fail the run. They're tried again each day. A city's meetings come back once it issues a read-only Legistar Web API token, saved in the \`LEGISTAR_TOKENS\` secret.`,
+    "",
+    blocked.map((w) => `\`${w.client}\``).filter((v, i, a) => a.indexOf(v) === i).join(", "),
     "",
   );
 }

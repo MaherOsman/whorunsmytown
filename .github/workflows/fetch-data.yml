@@ -33,7 +33,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       BRANCH: auto/data-updates
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
@@ -55,7 +55,7 @@ jobs:
           fi
           echo "OPEN_PR=$open" >> "$GITHUB_ENV"
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
           cache: npm
@@ -63,7 +63,7 @@ jobs:
       - run: npm ci
 
       - name: Restore what earlier runs already checked
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v5
         with:
           path: fetch/state.json
           key: fetch-state-${{ github.run_id }}
@@ -74,11 +74,13 @@ jobs:
           # Optional: draft summaries for the reviewer (fetch/lib/draft.mjs). Add it under
           # Settings > Secrets and variables > Actions. Without it, the boxes on the admin page start empty.
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Optional: read-only Legistar Web API tokens from city clerks, as JSON: {"sanjose": "…"}.
+          LEGISTAR_TOKENS: ${{ secrets.LEGISTAR_TOKENS }}
         run: node fetch/run.mjs ${{ inputs.force && '--force' || '' }}
 
       - name: Save what this run checked
         if: always()
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v5
         with:
           path: fetch/state.json
           key: fetch-state-${{ github.run_id }}

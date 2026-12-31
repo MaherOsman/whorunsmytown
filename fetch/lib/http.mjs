@@ -8,6 +8,10 @@
 // - Counts requests and bytes so every run reports what it cost.
 
 const UA = "WhoRunsMyTownBot/1.0 (+https://whorunsmytown.org; public meeting data)";
+// Since Dec. 2026 Legistar's Web API turns away clients that don't send this User-Agent.
+const UA_BY_HOST = { "webapi.legistar.com": "GovMeetingsLegistarAPI" };
+// Error messages end up in the public pull request, so access tokens never appear in them.
+const shown = (url) => url.replace(/([?&]token=)[^&]+/gi, "$1(hidden)");
 const PAUSE_MS = Number(process.env.FETCH_PAUSE_MS ?? 1200);
 const lastHit = new Map();
 
@@ -31,7 +35,7 @@ export function makeHttp(state) {
   async function get(url, { as = "text", conditional = false, headers = {} } = {}) {
     await politeWait(url);
     const memo = state.http[url];
-    const h = { "User-Agent": UA, ...headers };
+    const h = { "User-Agent": UA_BY_HOST[new URL(url).host] ?? UA, ...headers };
     if (conditional && memo?.etag) h["If-None-Match"] = memo.etag;
     if (conditional && memo?.lastModified) h["If-Modified-Since"] = memo.lastModified;
     if (as === "json") h.Accept = "application/json";
@@ -52,7 +56,7 @@ export function makeHttp(state) {
       } catch (e) {
         if (attempt >= 3) {
           stats.errors++;
-          throw new Error(`${url}: ${e.message}`);
+          throw new Error(`${shown(url)}: ${e.message}`);
         }
         await new Promise((r) => setTimeout(r, 2000 * attempt));
       }
@@ -63,7 +67,7 @@ export function makeHttp(state) {
     }
     if (!res.ok) {
       stats.errors++;
-      throw new Error(`${url}: HTTP ${res.status}`);
+      throw new Error(`${shown(url)}: HTTP ${res.status}`);
     }
     const etag = res.headers.get("etag");
     const lastModified = res.headers.get("last-modified");

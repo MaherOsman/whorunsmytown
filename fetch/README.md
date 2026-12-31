@@ -114,3 +114,9 @@ and plain city websites) that need their own adapter.
 
 A new platform is a new file in `adapters/` exporting `listMeetings`, `agendaItems` and
 `rollCalls` (and optionally `roster`).
+
+## Legistar access (since December 2026)
+
+Legistar's Web API started refusing automated requests (HTTP 403) after Granicus's security incident in December 2026. The fetcher now sends the User-Agent Granicus asks for (`GovMeetingsLegistarAPI`). Cities that still refuse are listed under "Waiting for access to Legistar" in the pull request. That doesn't fail the run.
+
+To bring a city back, ask its city clerk for a read-only Legistar Web API token. Then add or update the `LEGISTAR_TOKENS` secret (Settings > Secrets and variables > Actions) as JSON keyed by the Legistar client name shown in the pull request, for example `{"sanjose": "abc123", "santaclara": "def456"}`. Tokens are never printed in the pull request.
