@@ -1,0 +1,82 @@
+[
+  {
+    "id": "src-b8-dn-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Del Norte",
+    "url": "https://www.co.del-norte.ca.us/departments/boardofsupervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-dn-june-results",
+    "kind": "election-results",
+    "title": "Del Norte County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/35/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-dn-2022-howard",
+    "kind": "news",
+    "title": "Howard wins new term as District 3 supervisor",
+    "publisher": "Del Norte Triplicate",
+    "url": "https://triplicate.com/news/856b5d3e-e766-11ec-86f5-a34423340897",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-dn-2022-wilson",
+    "kind": "news",
+    "title": "With election certified, Wilson takes oath of office",
+    "publisher": "Del Norte Triplicate",
+    "url": "https://triplicate.com/news/with-election-certified-wilson-take-oath-of-office/article_7b34f494-7a3a-11ed-ab5e-2bff45a9fed9.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-dn-wilson-chair",
+    "kind": "news",
+    "title": "Wilson elected Chairman",
+    "publisher": "Del Norte Triplicate",
+    "url": "https://triplicate.com/news/81ae70f6-af3c-11ee-ad66-ebe2b010cb23",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-dn-2020-runoff",
+    "kind": "news",
+    "title": "Candidates seek closure in runoff election for County Supervisor",
+    "publisher": "Del Norte Triplicate",
+    "url": "https://triplicate.com/news/e738d032-0a45-11eb-98ac-e35edbb88247",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-dn-2020-primary",
+    "kind": "news",
+    "title": "Election: Berkowitz, Short have commanding leads in District 5 and 1 races",
+    "publisher": "Del Norte Triplicate",
+    "url": "https://triplicate.com/news/election-berkowitz-short-have-commanding-leads-in-district-and-races/article_15a248f0-5e42-11ea-9b52-23bdf852b16a.html",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-dn-gis-districts",
+    "kind": "dataset",
+    "title": "Official Supervisorial Boundary Map, adopted December 14, 2021 (GIS layer)",
+    "publisher": "Del Norte County",
+    "url": "https://services3.arcgis.com/IkUDY1vRIUWiVvcz/arcgis/rest/services/OfficialSDMap2021/FeatureServer/3",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-cc-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Crescent City",
+    "url": "https://crescentcity.org/departments/CityCouncil",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-cc-agenda-dec21",
+    "kind": "official-website",
+    "title": "City Council agenda, December 21, 2026",
+    "publisher": "City of Crescent City",
+    "url": "https://crescentcity.org/meetingfiles/103644/agendas/650e0bb351c34eef960c388db8313ae1.pdf",
+    "retrieved": "2026-12-31"
+  }
+]

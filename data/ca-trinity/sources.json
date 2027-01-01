@@ -1,0 +1,66 @@
+[
+  {
+    "id": "src-b8-tr-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Trinity",
+    "url": "https://www.trinitycounty.org/198/Board-of-Supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-tr-leadership",
+    "kind": "official-website",
+    "title": "Trinity County announces 2026 board leadership",
+    "publisher": "County of Trinity",
+    "url": "http://www.trinitycounty.org/m/newsflash/Home/Detail/101",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-tr-carpenter",
+    "kind": "official-website",
+    "title": "District 4 - Heidi Carpenter-Harris",
+    "publisher": "County of Trinity",
+    "url": "https://trinitycounty.org/589/District-4---Heidi-Carpenter-Harris",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-tr-june-results",
+    "kind": "election-results",
+    "title": "Statewide Direct Primary Election, June 2, 2026: Official Cumulative Results",
+    "publisher": "Trinity County Elections",
+    "url": "https://trinitycounty.org/DocumentCenter/View/4065/2026-06-02-Final-Official-Cumulative-Results-PDF",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-tr-june-bb",
+    "kind": "election-results",
+    "title": "Trinity County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/18/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-tr-vig",
+    "kind": "voter-guide",
+    "title": "Voter Information Guide, June 2, 2026",
+    "publisher": "Trinity County Elections",
+    "url": "https://trinitycounty.org/DocumentCenter/View/3920/2026-06-02-Voter-Information-Guide-PDF",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-tr-white-site",
+    "kind": "campaign-site",
+    "title": "About me",
+    "publisher": "Scott White for District 1 Supervisor",
+    "url": "https://foryoudist1.com/about-me",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-tr-gis-districts",
+    "kind": "dataset",
+    "title": "Trinity County Board of Supervisors Districts (2020) (GIS layer)",
+    "publisher": "Trinity County",
+    "url": "https://services1.arcgis.com/DjfAyvUwdiY6gnFC/ArcGIS/rest/services/TrinityCounty_Redistricting_2020_Districts/FeatureServer/0",
+    "retrieved": "2026-12-31"
+  }
+]

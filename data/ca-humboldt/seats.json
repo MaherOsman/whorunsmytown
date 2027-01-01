@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ca-humboldt-county-supervisor-seat-d1",
+    "body_id": "ca-humboldt-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-humboldt-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-humboldt-county-supervisor-seat-d2",
+    "body_id": "ca-humboldt-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-humboldt-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-humboldt-county-supervisor-seat-d3",
+    "body_id": "ca-humboldt-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-humboldt-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-humboldt-county-supervisor-seat-d4",
+    "body_id": "ca-humboldt-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-humboldt-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-humboldt-county-supervisor-seat-d5",
+    "body_id": "ca-humboldt-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-humboldt-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-arcata-council-seat-stacy-atkins-salazar",
+    "body_id": "ca-arcata-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-blue-lake-council-seat-elise-scafani",
+    "body_id": "ca-blue-lake-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-eureka-mayor",
+    "body_id": "ca-eureka-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-ferndale-mayor",
+    "body_id": "ca-ferndale-council",
+    "title": "Mayor",
+    "kind": "member",
+    "presides": true,
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 2,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-rio-dell-council-seat-debra-garnes",
+    "body_id": "ca-rio-dell-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-trinidad-council-seat-bryce-kenny",
+    "body_id": "ca-trinidad-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  }
+]

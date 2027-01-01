@@ -42,6 +42,16 @@ export const COUNTY_COLORS: Record<string, string> = {
   "06021": "#3D6460", // Glenn: wetland teal
   "06103": "#7A5C3A", // Tehama: ranch brown
   "06089": "#4A5E6E", // Shasta: lake slate
+  "06015": "#5A6B3C", // Del Norte: redwood moss
+  "06023": "#7B4A3E", // Humboldt: barn brick
+  "06045": "#8A6420", // Mendocino: coast ochre
+  "06033": "#4E6B4A", // Lake: tule sage
+  "06105": "#2F5E4E", // Trinity: deep pine
+  "06093": "#8F5A2C", // Siskiyou: volcanic rust
+  "06049": "#7C5A48", // Modoc: high-desert taupe
+  "06035": "#6E6232", // Lassen: sagebrush khaki
+  "06063": "#3D6152", // Plumas: feather river green
+  "06091": "#5E5A4A", // Sierra: granite
 };
 export const NEUTRAL_COLOR = "#4A4F56";
 
@@ -74,4 +84,14 @@ export const REGISTRARS: Record<string, { name: string; url: string }> = {
   "06021": { name: "Glenn County Elections", url: "https://www.countyofglenn.net/government/departments/elections" },
   "06103": { name: "Tehama County Elections", url: "https://tehama.gov/elections" },
   "06089": { name: "Shasta County Elections", url: "https://elections.shastacounty.gov/" },
+  "06015": { name: "Del Norte County Elections Office", url: "https://www.co.del-norte.ca.us/departments/elections" },
+  "06023": { name: "Humboldt County Elections Office", url: "https://humboldtgov.org/890/Elections-Voter-Registration" },
+  "06045": { name: "Mendocino County Elections", url: "https://www.mendocinocounty.gov/government/assessor-county-clerk-recorder-elections/elections" },
+  "06033": { name: "Lake County Registrar of Voters", url: "https://www.lakecountyca.gov/818/Registrar-of-Voters" },
+  "06105": { name: "Trinity County Elections", url: "https://www.trinitycounty.org/214/Elections" },
+  "06093": { name: "Siskiyou County Elections", url: "https://www.siskiyoucounty.gov/elections" },
+  "06049": { name: "Modoc County Elections", url: "https://www.countyofmodoc.gov/554/Elections" },
+  "06035": { name: "Lassen County Elections", url: "https://www.lassencounty.gov/194/Elections" },
+  "06063": { name: "Plumas County Elections", url: "https://www.plumascounty.us/142/Elections-Division-Home" },
+  "06091": { name: "Sierra County Elections", url: "https://sierracounty.ca.gov/214/Elections" },
 };

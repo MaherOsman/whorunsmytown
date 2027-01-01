@@ -1,0 +1,94 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-sierra-county-supervisor-seat-d2-bryan-davey",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sierra-county-supervisor-seat-d2",
+    "person_id": "bryan-davey",
+    "result": "advanced",
+    "votes": 114,
+    "vote_percent": 47.7,
+    "source_ids": [
+      "src-b8-sr-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-sierra-county-supervisor-seat-d2-sonya-meline",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sierra-county-supervisor-seat-d2",
+    "person_id": "sonya-meline",
+    "result": "advanced",
+    "votes": 102,
+    "vote_percent": 42.7,
+    "source_ids": [
+      "src-b8-sr-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-sierra-county-supervisor-seat-d2-michael-ostrom",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sierra-county-supervisor-seat-d2",
+    "person_id": "michael-ostrom",
+    "result": "lost",
+    "votes": 23,
+    "vote_percent": 9.6,
+    "source_ids": [
+      "src-b8-sr-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-sierra-county-supervisor-seat-d5-sharon-dryden",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sierra-county-supervisor-seat-d5",
+    "person_id": "sharon-dryden",
+    "result": "won",
+    "votes": 169,
+    "vote_percent": 59.7,
+    "source_ids": [
+      "src-b8-sr-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-sierra-county-supervisor-seat-d5-ossi-korkeila",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-sierra-county-supervisor-seat-d5",
+    "person_id": "ossi-korkeila",
+    "result": "lost",
+    "votes": 114,
+    "vote_percent": 40.3,
+    "source_ids": [
+      "src-b8-sr-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-sierra-county-supervisor-seat-d2-bryan-davey",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-sierra-county-supervisor-seat-d2",
+    "person_id": "bryan-davey",
+    "result": "won",
+    "votes": 156,
+    "vote_percent": 54.36,
+    "source_ids": [
+      "src-b8-sr-nov-canvass",
+      "src-b8-mm-davey"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-sierra-county-supervisor-seat-d2-sonya-meline",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-sierra-county-supervisor-seat-d2",
+    "person_id": "sonya-meline",
+    "result": "lost",
+    "votes": 131,
+    "vote_percent": 45.64,
+    "source_ids": [
+      "src-b8-sr-nov-canvass"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

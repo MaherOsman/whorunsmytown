@@ -1,0 +1,28 @@
+[
+  {
+    "id": "role-ca-trinity-county-board-of-supervisors-chair-2026-heidi-carpenter-harris",
+    "person_id": "heidi-carpenter-harris",
+    "body_id": "ca-trinity-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-tr-leadership"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-trinity-county-board-of-supervisors-vice-chair-2026-julia-brownfield",
+    "person_id": "julia-brownfield",
+    "body_id": "ca-trinity-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-tr-leadership"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

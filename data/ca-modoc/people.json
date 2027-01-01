@@ -1,0 +1,186 @@
+[
+  {
+    "id": "ned-coe",
+    "name": "Ned Coe",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.countyofmodoc.gov/867/District-I",
+      "email": "nedcoe@countyofmodoc.gov",
+      "phone": "530-949-7018"
+    },
+    "bio": {
+      "background": {
+        "text": "A lifelong cattle rancher and partner in the Ned and Valerie Coe Ranch in Alturas. He worked more than 25 years as a field representative for the California Farm Bureau Federation and holds an animal science degree from Cal Poly San Luis Obispo.",
+        "source_ids": [
+          "src-b8-mo-coe"
+        ]
+      },
+      "path_to_office": {
+        "text": "Appointed to the board in 2018. He won another term in June 2026 with about 51 percent of the vote in a three-way race.",
+        "source_ids": [
+          "src-b8-mo-coe",
+          "src-b8-mo-june-bb"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Advocates in Washington for rural funding programs such as Payment In Lieu of Taxes and Secure Rural Schools.",
+          "source_ids": [
+            "src-b8-mo-coe"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Western Interstate Region board",
+          "source_ids": [
+            "src-b8-mo-coe"
+          ],
+          "role": "2nd Vice President"
+        },
+        {
+          "name": "California State Association of Counties",
+          "source_ids": [
+            "src-b8-mo-coe"
+          ],
+          "role": "Board member"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shane-starr",
+    "name": "Shane Starr",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.countyofmodoc.gov/868/District-II",
+      "email": "shanestarr@countyofmodoc.gov"
+    },
+    "bio": {
+      "background": {
+        "text": "Spent seven years as a district representative for Congressman Doug LaMalfa, focused on public lands. He earlier worked in state government under Governors Schwarzenegger and Brown and holds a history degree from Chico State.",
+        "source_ids": [
+          "src-b8-mo-starr"
+        ]
+      },
+      "path_to_office": {
+        "text": "Represents District 2, which covers northeast Alturas and the area north to the Oregon border.",
+        "source_ids": [
+          "src-b8-mo-starr"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Focuses on economic and workforce development, housing, broadband and downtown revitalization.",
+          "source_ids": [
+            "src-b8-mo-starr"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Superior California Economic Development",
+          "source_ids": [
+            "src-b8-mo-starr"
+          ],
+          "role": "Chair"
+        },
+        {
+          "name": "Nevada-California-Oregon Railway historical society",
+          "source_ids": [
+            "src-b8-mo-starr"
+          ],
+          "role": "President"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kathie-rhoads",
+    "name": "Kathie Rhoads",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "email": "kathierhoads@countyofmodoc.gov"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 3 and is the board's vice chair for 2026.",
+        "source_ids": [
+          "src-b8-mo-directory",
+          "src-b8-mo-chair"
+        ]
+      }
+    }
+  },
+  {
+    "id": "casey-cockrell",
+    "name": "Casey Cockrell",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "email": "caseycockrell@countyofmodoc.gov"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 4.",
+        "source_ids": [
+          "src-b8-mo-directory"
+        ]
+      }
+    }
+  },
+  {
+    "id": "geri-byrne",
+    "name": "Geri Byrne",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.countyofmodoc.gov/871/District-V",
+      "email": "geribyrne@countyofmodoc.gov",
+      "phone": "541-891-7518"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 5 and chairs the board in 2026. She was re-elected without an opponent in June 2026.",
+        "source_ids": [
+          "src-b8-mo-byrne",
+          "src-b8-mo-chair",
+          "src-b8-mo-june-bb"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Rural County Representatives of California",
+          "source_ids": [
+            "src-b8-rcrc-byrne"
+          ],
+          "role": "Chair (2025), Immediate Past Chair (2026)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tanja-ramming",
+    "name": "Tanja Ramming",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "edwin-allert",
+    "name": "Edwin Allert",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "jennifer-engel-alturas",
+    "name": "Jennifer Engel",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Served as mayor pro tem of Alturas, with a council term through 2028. The council appointed her mayor in July 2026.",
+        "source_ids": [
+          "src-b8-alturas-council",
+          "src-b8-alturas-mayor-2026"
+        ]
+      }
+    }
+  }
+]

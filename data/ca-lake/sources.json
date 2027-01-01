@@ -1,0 +1,98 @@
+[
+  {
+    "id": "src-b8-la-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Lake",
+    "url": "https://www.lakecountyca.gov/1116/Board-of-Supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-la-owen",
+    "kind": "official-website",
+    "title": "Helen Owen, District 1 Supervisor",
+    "publisher": "County of Lake",
+    "url": "https://www.lakecountyca.gov/m/directory/employee?eid=159",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-la-sabatier",
+    "kind": "official-website",
+    "title": "Bruno Sabatier, District 2 Supervisor",
+    "publisher": "County of Lake",
+    "url": "https://www.lakecountyca.gov/m/directory/employee?eid=160",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-la-crandell",
+    "kind": "official-website",
+    "title": "Eddie Crandell, District 3 Supervisor",
+    "publisher": "County of Lake",
+    "url": "https://www.lakecountyca.gov/m/directory/employee?eid=161",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-la-rasmussen",
+    "kind": "official-website",
+    "title": "Brad Rasmussen, District 4 Supervisor",
+    "publisher": "County of Lake",
+    "url": "https://www.lakecountyca.gov/m/directory/employee?eid=163",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-la-pyska",
+    "kind": "official-website",
+    "title": "Jessica Pyska, District 5 Supervisor",
+    "publisher": "County of Lake",
+    "url": "https://www.lakecountyca.gov/m/directory/employee?eid=162",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-la-june-results",
+    "kind": "election-results",
+    "title": "Lake County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/52/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-la-gis-districts",
+    "kind": "dataset",
+    "title": "Supervisorial Districts 2020 (GIS layer)",
+    "publisher": "County of Lake GIS",
+    "url": "https://gis.lakecountyca.gov/server/rest/services/Elections/SupDist2020/MapServer/0",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-clearlake-downey",
+    "kind": "official-website",
+    "title": "Mayor Tara Downey",
+    "publisher": "City of Clearlake",
+    "url": "https://clearlake.ca.us/515/Councilmember-Tara-Downey",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-kwine-clearlake",
+    "kind": "news",
+    "title": "Clearlake starts the week with a new mayor",
+    "publisher": "KWINE",
+    "url": "https://www.kwine.com/2026/12/07/clearlake-starts-the-week-with-a-new-mayor/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-lakeport-mayor",
+    "kind": "news",
+    "title": "Lakeport council sworn in",
+    "publisher": "Lake County Record-Bee",
+    "url": "https://www.record-bee.com/2026/12/17/lakeport-council-sworn-in/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-lakeport-elections",
+    "kind": "official-website",
+    "title": "Elections",
+    "publisher": "City of Lakeport",
+    "url": "https://www.cityoflakeport.com/elections/index.php",
+    "retrieved": "2026-12-31"
+  }
+]

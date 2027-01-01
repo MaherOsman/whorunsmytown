@@ -1,0 +1,144 @@
+[
+  {
+    "id": "ric-leutwyler",
+    "name": "Ric Leutwyler",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.trinitycounty.org/586/District-1---Ric-Leutwyler"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 1. He did not appear on the 2026 ballot, and Scott White takes the seat in January 2027.",
+        "source_ids": [
+          "src-b8-tr-board",
+          "src-b8-tr-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jill-cox",
+    "name": "Jill Cox",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.trinitycounty.org/587/District-2---Jill-Cox"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 2.",
+        "source_ids": [
+          "src-b8-tr-board"
+        ]
+      }
+    }
+  },
+  {
+    "id": "liam-gogan",
+    "name": "Liam Gogan",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 3 and chaired the board in 2025.",
+        "source_ids": [
+          "src-b8-tr-board",
+          "src-b8-tr-leadership"
+        ]
+      }
+    }
+  },
+  {
+    "id": "heidi-carpenter-harris",
+    "name": "Heidi Carpenter-Harris",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://trinitycounty.org/589/District-4---Heidi-Carpenter-Harris",
+      "email": "hcharris@trinitycounty.org",
+      "phone": "530-623-1217"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Lives in Salyer with her husband Gary on land her great-great-grandmother settled in 1906.",
+        "source_ids": [
+          "src-b8-tr-carpenter"
+        ]
+      },
+      "path_to_office": {
+        "text": "Represents District 4 and chairs the board in 2026. Duncan McIntosh was the only candidate for the seat in 2026 and takes it in January 2027.",
+        "source_ids": [
+          "src-b8-tr-leadership",
+          "src-b8-tr-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "julia-brownfield",
+    "name": "Julia Brownfield",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 5 and is vice chair for 2026.",
+        "source_ids": [
+          "src-b8-tr-board",
+          "src-b8-tr-leadership"
+        ]
+      }
+    }
+  },
+  {
+    "id": "scott-white-tr",
+    "name": "Scott White",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "hometown": {
+        "text": "Moved to Trinity County in 1994 and lives on a five-acre homestead bought after the 1999 Lowden Fire.",
+        "source_ids": [
+          "src-b8-tr-white-site",
+          "src-b8-tr-vig"
+        ]
+      },
+      "background": {
+        "text": "Spent more than 26 years working as a land use and transportation planner for Trinity County and Caltrans District 2.",
+        "source_ids": [
+          "src-b8-tr-vig",
+          "src-b8-tr-white-site"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 1 race in June 2026, 634 votes to 441 over Zachery Sullivan, and takes office in January 2027.",
+        "source_ids": [
+          "src-b8-tr-june-results",
+          "src-b8-tr-june-bb"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Points to chronic budget problems and high staff turnover as issues to fix inside county government.",
+          "source_ids": [
+            "src-b8-tr-white-site"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "zachery-sullivan",
+    "name": "Zachery Sullivan",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "duncan-mcintosh",
+    "name": "Duncan McIntosh",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Was the only candidate for District 4 in June 2026 and takes office in January 2027.",
+        "source_ids": [
+          "src-b8-tr-june-results",
+          "src-b8-tr-june-bb"
+        ]
+      }
+    }
+  }
+]

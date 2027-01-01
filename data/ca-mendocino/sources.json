@@ -1,0 +1,154 @@
+[
+  {
+    "id": "src-b8-me-officials",
+    "kind": "official-website",
+    "title": "Elected officials",
+    "publisher": "County of Mendocino",
+    "url": "https://www.mendocinocounty.gov/Elected-officials",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-cline",
+    "kind": "official-website",
+    "title": "Madeline Cline, District 1 Supervisor",
+    "publisher": "County of Mendocino",
+    "url": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/Madeline-Cline",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-mulheren",
+    "kind": "official-website",
+    "title": "Maureen Mulheren, District 2 Supervisor",
+    "publisher": "County of Mendocino",
+    "url": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/Maureen-Mulheren",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-haschak",
+    "kind": "official-website",
+    "title": "John Haschak, District 3 Supervisor",
+    "publisher": "County of Mendocino",
+    "url": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/John-Haschak",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-norvell",
+    "kind": "official-website",
+    "title": "Bernie Norvell, District 4 Supervisor",
+    "publisher": "County of Mendocino",
+    "url": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/Bernie-Norvell",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-williams",
+    "kind": "official-website",
+    "title": "Ted Williams, District 5 Supervisor",
+    "publisher": "County of Mendocino",
+    "url": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/Ted-Williams",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-chair",
+    "kind": "news",
+    "title": "Mendocino County supervisors select Norvell as chair, Williams as vice chair",
+    "publisher": "The Mendocino Voice",
+    "url": "https://mendovoice.com/2026/01/mendocino-county-board-of-supervisors-nominates-norvell-as-chair-williams-as-vice-chair/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-june-results",
+    "kind": "election-results",
+    "title": "Mendocino County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/19/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-beacon-williams",
+    "kind": "news",
+    "title": "Final election results: Williams wins another term, Measure A fails",
+    "publisher": "Mendocino Beacon",
+    "url": "https://mendocinobeacon.com/2026/07/09/final-election-results-williams-wins-another-term-measure-a-fails",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-nov-results",
+    "kind": "news",
+    "title": "Mendocino County certifies Nov. 3 election results",
+    "publisher": "Ukiah Daily Journal",
+    "url": "https://ukiahdailyjournal.com/2026/12/02/mendocino-county-certifies-nov-3-election-results",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-hart-won",
+    "kind": "news",
+    "title": "Eric Hart has won 3rd District supervisor seat, pending certification",
+    "publisher": "Mendo Local News",
+    "url": "https://mendolocal.news/eric-hart-has-won-3rd-district-supervisor-seat-pending-certification",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-sup3-statements",
+    "kind": "voter-guide",
+    "title": "Candidate statements, Supervisor, 3rd District",
+    "publisher": "Mendocino County Elections",
+    "url": "https://mendocinocounty.gov/files/assets/public/v/1/acre/elections/23sup3-sup-3-hart-bourassa-e-sp.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-me-gis-districts",
+    "kind": "dataset",
+    "title": "Supervisorial Districts (GIS layer)",
+    "publisher": "Mendocino County GIS",
+    "url": "https://services5.arcgis.com/8y4r60VTvWj2wnDH/arcgis/rest/services/Supervisorial_Districts/FeatureServer/0",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-fortbragg-mayor",
+    "kind": "official-website",
+    "title": "City of Fort Bragg thanks voters for approving Measure B and announces new Mayor and Vice Mayor",
+    "publisher": "City of Fort Bragg",
+    "url": "https://fortbraggca.gov",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-kwine-rafanan",
+    "kind": "news",
+    "title": "Fort Bragg has its first Native American mayor",
+    "publisher": "KWINE",
+    "url": "https://kwine.com/2026/12/16/fort-bragg-has-its-first-native-american-mayor",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-ukiah-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Ukiah",
+    "url": "https://cityofukiah.com/city-council/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-ukiah-reception",
+    "kind": "news",
+    "title": "Outgoing Ukiah mayor Sher and council member Rodin celebrated at Wednesday reception",
+    "publisher": "The Mendocino Voice",
+    "url": "https://mendovoice.com/2026/12/outgoing-ukiah-mayor-sher-and-council-member-rodin-celebrated-at-wednesday-reception/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-willits-mayor",
+    "kind": "news",
+    "title": "New Willits council members sworn in, then handed the garbage bill",
+    "publisher": "The Mendocino Voice",
+    "url": "https://mendovoice.com/2026/12/new-willits-council-members-sworn-in-then-handed-the-garbage-bill/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-willits-mayor-2",
+    "kind": "news",
+    "title": "Willits seats two new council members, raises garbage rates",
+    "publisher": "Mendo Local News",
+    "url": "https://mendolocal.news/willits-seats-two-new-council-members-raises-garbage-rates",
+    "retrieved": "2026-12-31"
+  }
+]

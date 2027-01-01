@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ca-del-norte-county-supervisor-seat-d1",
+    "body_id": "ca-del-norte-county-board-of-supervisors",
+    "title": "Supervisor, District 1",
+    "kind": "member",
+    "district_id": "ca-del-norte-county-supervisorial-d1",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-del-norte-county-supervisor-seat-d2",
+    "body_id": "ca-del-norte-county-board-of-supervisors",
+    "title": "Supervisor, District 2",
+    "kind": "member",
+    "district_id": "ca-del-norte-county-supervisorial-d2",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-del-norte-county-supervisor-seat-d3",
+    "body_id": "ca-del-norte-county-board-of-supervisors",
+    "title": "Supervisor, District 3",
+    "kind": "member",
+    "district_id": "ca-del-norte-county-supervisorial-d3",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-del-norte-county-supervisor-seat-d4",
+    "body_id": "ca-del-norte-county-board-of-supervisors",
+    "title": "Supervisor, District 4",
+    "kind": "member",
+    "district_id": "ca-del-norte-county-supervisorial-d4",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-del-norte-county-supervisor-seat-d5",
+    "body_id": "ca-del-norte-county-board-of-supervisors",
+    "title": "Supervisor, District 5",
+    "kind": "member",
+    "district_id": "ca-del-norte-county-supervisorial-d5",
+    "selection": "elected",
+    "partisan": false,
+    "term_years": 4,
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-crescent-city-council-seat-isaiah-wright-cc",
+    "body_id": "ca-crescent-city-council",
+    "title": "Council Member",
+    "kind": "member",
+    "district_id": null,
+    "selection": "elected",
+    "partisan": false,
+    "last_verified": "2026-12-31"
+  }
+]

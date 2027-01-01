@@ -1,0 +1,143 @@
+[
+  {
+    "id": "darrin-short",
+    "name": "Darrin Short",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.co.del-norte.ca.us/departments/boardofsupervisors",
+      "email": "darrin.short@co.del-norte.ca.us",
+      "phone": "(707) 464-0801"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Won the District 1 seat outright as a newcomer in the March 2020 primary. His current term began in January 2025, and he is the board's vice chair for 2026.",
+        "source_ids": [
+          "src-b8-dn-2020-primary",
+          "src-b8-dn-board"
+        ]
+      }
+    }
+  },
+  {
+    "id": "valerie-starkey",
+    "name": "Valerie Starkey",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.co.del-norte.ca.us/departments/boardofsupervisors",
+      "email": "valerie.starkey@co.del-norte.ca.us",
+      "phone": "(707) 464-0802"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Her family moved to Del Norte County in 1974 when her father, a California Highway Patrol officer, transferred there. She graduated from Del Norte High School in 1985.",
+        "source_ids": [
+          "src-b8-dn-2020-runoff"
+        ]
+      },
+      "background": {
+        "text": "Worked for about 30 years as a probation officer before returning home.",
+        "source_ids": [
+          "src-b8-dn-2020-runoff"
+        ]
+      },
+      "path_to_office": {
+        "text": "Unseated Supervisor Lori Cowan in the 2020 District 2 runoff. Her current term began in January 2025.",
+        "source_ids": [
+          "src-b8-dn-2020-runoff",
+          "src-b8-dn-board"
+        ]
+      }
+    }
+  },
+  {
+    "id": "chris-howard-dn",
+    "name": "Chris Howard",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.co.del-norte.ca.us/departments/boardofsupervisors",
+      "email": "choward@co.del-norte.ca.us",
+      "phone": "(707) 464-0803"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Re-elected to District 3 in June 2022 with about 57 percent of the vote in a three-way race. He won another term in June 2026, 959 votes to 639 over Lupe Gutierrez.",
+        "source_ids": [
+          "src-b8-dn-2022-howard",
+          "src-b8-dn-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "joey-borges",
+    "name": "Joey Borges",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.co.del-norte.ca.us/departments/boardofsupervisors",
+      "email": "joey.borges@co.del-norte.ca.us",
+      "phone": "(707) 464-0804"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Won the District 4 seat in 2022, defeating Patty Adams 55 to 45 percent. He chairs the board in 2026 and won a second term in June 2026 with about 72 percent of the vote.",
+        "source_ids": [
+          "src-b8-dn-2022-wilson",
+          "src-b8-dn-board",
+          "src-b8-dn-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dean-wilson-dn",
+    "name": "Dean Wilson",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.co.del-norte.ca.us/departments/boardofsupervisors",
+      "email": "dean.wilson@co.del-norte.ca.us",
+      "phone": "(707) 464-0805"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Won the District 5 seat in 2022 over Masten, 53.4 to 46.6 percent, and was sworn in that December. He chaired the board in 2024, and his current term began in January 2025.",
+        "source_ids": [
+          "src-b8-dn-2022-wilson",
+          "src-b8-dn-wilson-chair",
+          "src-b8-dn-board"
+        ]
+      }
+    }
+  },
+  {
+    "id": "lupe-gutierrez-dn",
+    "name": "Lupe Gutierrez",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "lisa-cundall",
+    "name": "Lisa Cundall",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "margaret-ann-sargent",
+    "name": "Margaret Ann Sargent",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "isaiah-wright-cc",
+    "name": "Isaiah Wright",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://crescentcity.org/departments/CityCouncil"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Serves as mayor of Crescent City and led the council through December 2026.",
+        "source_ids": [
+          "src-b8-cc-council",
+          "src-b8-cc-agenda-dec21"
+        ]
+      }
+    }
+  }
+]

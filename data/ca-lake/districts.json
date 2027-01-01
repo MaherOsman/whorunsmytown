@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ca-lake-county-supervisorial-d1",
+    "body_id": "ca-lake-county-board-of-supervisors",
+    "name": "Supervisorial District 1",
+    "number": 1,
+    "boundary_file": "ca-lake/boundaries/supervisorial-districts/d1.geojson",
+    "source_ids": [
+      "src-b8-la-board",
+      "src-b8-la-gis-districts"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-lake-county-supervisorial-d2",
+    "body_id": "ca-lake-county-board-of-supervisors",
+    "name": "Supervisorial District 2",
+    "number": 2,
+    "boundary_file": "ca-lake/boundaries/supervisorial-districts/d2.geojson",
+    "source_ids": [
+      "src-b8-la-board",
+      "src-b8-la-gis-districts"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-lake-county-supervisorial-d3",
+    "body_id": "ca-lake-county-board-of-supervisors",
+    "name": "Supervisorial District 3",
+    "number": 3,
+    "boundary_file": "ca-lake/boundaries/supervisorial-districts/d3.geojson",
+    "source_ids": [
+      "src-b8-la-board",
+      "src-b8-la-gis-districts"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-lake-county-supervisorial-d4",
+    "body_id": "ca-lake-county-board-of-supervisors",
+    "name": "Supervisorial District 4",
+    "number": 4,
+    "boundary_file": "ca-lake/boundaries/supervisorial-districts/d4.geojson",
+    "source_ids": [
+      "src-b8-la-board",
+      "src-b8-la-gis-districts"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-lake-county-supervisorial-d5",
+    "body_id": "ca-lake-county-board-of-supervisors",
+    "name": "Supervisorial District 5",
+    "number": 5,
+    "boundary_file": "ca-lake/boundaries/supervisorial-districts/d5.geojson",
+    "source_ids": [
+      "src-b8-la-board",
+      "src-b8-la-gis-districts"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

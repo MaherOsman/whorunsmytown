@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ca-modoc-county",
+    "name": "Modoc County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06049",
+    "description": "Alturas is the county seat, and the county has 1 incorporated city.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-modoc-county-board-of-supervisors",
+    "boundary_file": "ca-modoc/boundaries/ca-modoc-county.geojson",
+    "website": "https://www.countyofmodoc.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-alturas",
+    "name": "Alturas",
+    "type": "city",
+    "parent_id": "ca-modoc-county",
+    "state_code": "CA",
+    "geoid": "0601444",
+    "boundary_file": "ca-modoc/boundaries/cities/ca-alturas.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-alturas-council",
+    "website": "https://www.cityofalturas.us/",
+    "last_verified": "2026-12-31"
+  }
+]

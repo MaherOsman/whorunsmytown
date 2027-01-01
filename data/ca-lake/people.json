@@ -1,0 +1,223 @@
+[
+  {
+    "id": "helen-owen",
+    "name": "Helen Owen",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lakecountyca.gov/m/directory/employee?eid=159",
+      "email": "helen.owen@lakecountyca.gov",
+      "phone": "707-510-9266"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 1, which covers Middletown, Hidden Valley, Anderson Springs, Lower Lake and part of Clearlake.",
+        "source_ids": [
+          "src-b8-la-owen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bruno-sabatier",
+    "name": "Bruno Sabatier",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lakecountyca.gov/m/directory/employee?eid=160",
+      "email": "Bruno.Sabatier@lakecountyca.gov",
+      "phone": "707-695-0834"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in Senlis, France, in 1979. His family moved to California in 1985, and he and his wife Nicole settled in Clearlake in 2008, where they raised two children.",
+        "source_ids": [
+          "src-b8-la-sabatier"
+        ]
+      },
+      "background": {
+        "text": "Graduated from UC Davis with a political science degree in 2014.",
+        "source_ids": [
+          "src-b8-la-sabatier"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Clearlake City Council in 2014 and served as mayor. He was re-elected to District 2 without an opponent in June 2026.",
+        "source_ids": [
+          "src-b8-la-sabatier",
+          "src-b8-la-june-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Lists law enforcement and code enforcement among his priorities.",
+          "source_ids": [
+            "src-b8-la-sabatier"
+          ]
+        },
+        {
+          "topic": "environment",
+          "summary": "Wants to clean up Clear Lake.",
+          "source_ids": [
+            "src-b8-la-sabatier"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "eddie-crandell",
+    "name": "Eddie \"EJ\" Crandell",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lakecountyca.gov/m/directory/employee?eid=161",
+      "email": "Eddie.Crandell@lakecountyca.gov",
+      "phone": "707-513-6481"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 3 on the Northshore, from Clearlake Oaks and Lucerne to Upper Lake. He won another term outright in June 2026 with about 65 percent of the vote.",
+        "source_ids": [
+          "src-b8-la-crandell",
+          "src-b8-la-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "brad-rasmussen",
+    "name": "Brad Rasmussen",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lakecountyca.gov/m/directory/employee?eid=163",
+      "email": "brad.Rasmussen@lakecountyca.gov",
+      "phone": "707-510-7079"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 4, which includes Lakeport, Scotts Valley, Finley and most of Big Valley, the county's largest farming area. He chairs the board in 2026.",
+        "source_ids": [
+          "src-b8-la-rasmussen",
+          "src-b8-la-board"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jessica-pyska",
+    "name": "Jessica Pyska",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lakecountyca.gov/m/directory/employee?eid=162",
+      "email": "Jessica.Pyska@lakecountyca.gov",
+      "phone": "707-245-2187"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Raised on Cobb Mountain in a family with more than eight decades in Lake County. She graduated from Middletown High School in 1994.",
+        "source_ids": [
+          "src-b8-la-pyska"
+        ]
+      },
+      "background": {
+        "text": "Graduated from UC Santa Cruz and worked in commercial real estate in San Francisco. She and her husband Joel later ran a web and mobile app consulting business. The 2015 Valley Fire destroyed their home, and she co-founded the Cobb Area Council to help with recovery.",
+        "source_ids": [
+          "src-b8-la-pyska"
+        ]
+      },
+      "path_to_office": {
+        "text": "Represents District 5 and is the board's vice chair for 2026.",
+        "source_ids": [
+          "src-b8-la-pyska",
+          "src-b8-la-board"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Wants a high standard of disaster prevention and preparation.",
+          "source_ids": [
+            "src-b8-la-pyska"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Focuses on strengthening the county's economy.",
+          "source_ids": [
+            "src-b8-la-pyska"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "Cobb Area Council",
+          "source_ids": [
+            "src-b8-la-pyska"
+          ],
+          "role": "Co-founder"
+        }
+      ]
+    }
+  },
+  {
+    "id": "julia-carrera",
+    "name": "Julia Carrera",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "danielle-santopietro",
+    "name": "Danielle Santopietro",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "tara-downey",
+    "name": "Tara Downey",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://clearlake.ca.us/515/Councilmember-Tara-Downey"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in the Clearlake area, lived in the Bay Area for years, then returned with her husband Patrick.",
+        "source_ids": [
+          "src-b8-clearlake-downey"
+        ]
+      },
+      "path_to_office": {
+        "text": "Joined the Clearlake City Council in December 2024. The council chose her unanimously as mayor in December 2026.",
+        "source_ids": [
+          "src-b8-clearlake-downey",
+          "src-b8-kwine-clearlake"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Wants more and better jobs and new industries, including the airport redevelopment.",
+          "source_ids": [
+            "src-b8-clearlake-downey"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "stacey-mattina",
+    "name": "Stacey Mattina",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "background": {
+        "text": "A real estate agent with a business in Lakeport.",
+        "source_ids": [
+          "src-b8-lakeport-elections"
+        ]
+      },
+      "path_to_office": {
+        "text": "Re-elected to the Lakeport City Council in November 2026. The council chose her unanimously as mayor on December 15, 2026.",
+        "source_ids": [
+          "src-b8-lakeport-elections",
+          "src-b8-lakeport-mayor"
+        ]
+      }
+    }
+  }
+]

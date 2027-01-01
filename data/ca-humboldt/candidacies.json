@@ -1,0 +1,93 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-humboldt-county-supervisor-seat-d4-natalie-arroyo",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d4",
+    "person_id": "natalie-arroyo",
+    "result": "won",
+    "votes": 5142,
+    "unopposed": true,
+    "source_ids": [
+      "src-b8-hu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-humboldt-county-supervisor-seat-d5-mary-burke-hu",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d5",
+    "person_id": "mary-burke-hu",
+    "result": "won",
+    "votes": 6129,
+    "vote_percent": 77.1,
+    "source_ids": [
+      "src-b8-hu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-humboldt-county-supervisor-seat-d5-evan-schwartz",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d5",
+    "person_id": "evan-schwartz",
+    "result": "lost",
+    "votes": 1817,
+    "vote_percent": 22.9,
+    "source_ids": [
+      "src-b8-hu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-eureka-mayor-kim-bergel",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-eureka-mayor",
+    "person_id": "kim-bergel",
+    "result": "won",
+    "votes": 6307,
+    "vote_percent": 68.82,
+    "source_ids": [
+      "src-b8-hu-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-eureka-mayor-anil-dwivedi",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-eureka-mayor",
+    "person_id": "anil-dwivedi",
+    "result": "lost",
+    "votes": 1673,
+    "vote_percent": 18.26,
+    "source_ids": [
+      "src-b8-hu-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-eureka-mayor-casey-dresser",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-eureka-mayor",
+    "person_id": "casey-dresser",
+    "result": "lost",
+    "votes": 1184,
+    "vote_percent": 12.92,
+    "source_ids": [
+      "src-b8-hu-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-ferndale-mayor-randy-cady",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-ferndale-mayor",
+    "person_id": "randy-cady",
+    "result": "won",
+    "votes": 577,
+    "unopposed": true,
+    "source_ids": [
+      "src-b8-hu-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

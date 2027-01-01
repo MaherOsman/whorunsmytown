@@ -1,0 +1,87 @@
+[
+  {
+    "id": "role-ca-humboldt-county-board-of-supervisors-chair-2026-mike-wilson-hu",
+    "person_id": "mike-wilson-hu",
+    "body_id": "ca-humboldt-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-hu-chair",
+      "src-b8-hu-calendar"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-humboldt-county-board-of-supervisors-vice-chair-2026-natalie-arroyo",
+    "person_id": "natalie-arroyo",
+    "body_id": "ca-humboldt-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-hu-chair",
+      "src-b8-hu-calendar"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-arcata-council-mayor-2026-stacy-atkins-salazar",
+    "person_id": "stacy-atkins-salazar",
+    "body_id": "ca-arcata-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-arcata-mayor-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-blue-lake-council-mayor-2026-elise-scafani",
+    "person_id": "elise-scafani",
+    "body_id": "ca-blue-lake-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-15",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-bluelake-mayor-2026"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-rio-dell-council-mayor-2024-debra-garnes",
+    "person_id": "debra-garnes",
+    "body_id": "ca-rio-dell-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2024-12-17",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-riodell-council",
+      "src-b8-riodell-minutes-nov17"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-trinidad-council-mayor-2026-bryce-kenny",
+    "person_id": "bryce-kenny",
+    "body_id": "ca-trinidad-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-trinidad-mayor-2026"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "role-ca-sierra-county-board-of-supervisors-chair-2026-paul-roen",
+    "person_id": "paul-roen",
+    "body_id": "ca-sierra-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-sr-agenda-dec1"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-sierra-county-board-of-supervisors-vice-chair-2026-sharon-dryden",
+    "person_id": "sharon-dryden",
+    "body_id": "ca-sierra-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-sr-agenda-dec1"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-loyalton-council-mayor-2025-joy-markum",
+    "person_id": "joy-markum",
+    "body_id": "ca-loyalton-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-12-16",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-loyalton-packet",
+      "src-b8-ca-roster-2026"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

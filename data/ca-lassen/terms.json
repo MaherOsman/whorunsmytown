@@ -1,0 +1,129 @@
+[
+  {
+    "id": "term-ca-lassen-county-supervisor-seat-d1-2025-mike-scanlan",
+    "person_id": "mike-scanlan",
+    "seat_id": "ca-lassen-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ls-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lassen-county-supervisor-seat-d2-2025-gary-bridges",
+    "person_id": "gary-bridges",
+    "seat_id": "ca-lassen-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ls-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lassen-county-supervisor-seat-d3-2023-tom-neely",
+    "person_id": "tom-neely",
+    "seat_id": "ca-lassen-county-supervisor-seat-d3",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ls-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lassen-county-supervisor-seat-d3-2027-craig-hemphill",
+    "person_id": "craig-hemphill",
+    "seat_id": "ca-lassen-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ls-june-results",
+      "src-b8-ls-oath"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lassen-county-supervisor-seat-d4-2025-aaron-albaugh",
+    "person_id": "aaron-albaugh",
+    "seat_id": "ca-lassen-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ls-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lassen-county-supervisor-seat-d5-2023-jason-ingram",
+    "person_id": "jason-ingram",
+    "seat_id": "ca-lassen-county-supervisor-seat-d5",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ls-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lassen-county-supervisor-seat-d5-2027-jason-ingram",
+    "person_id": "jason-ingram",
+    "seat_id": "ca-lassen-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ls-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-susanville-council-seat-mendy-schuster-2022-mendy-schuster",
+    "person_id": "mendy-schuster",
+    "seat_id": "ca-susanville-council-seat-mendy-schuster",
+    "start_date": "2022-07-01",
+    "start_date_estimated": true,
+    "end_date": "2026-07-01",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-susanville-schuster"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-susanville-council-seat-mendy-schuster-2026-mendy-schuster",
+    "person_id": "mendy-schuster",
+    "seat_id": "ca-susanville-council-seat-mendy-schuster",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-susanville-schuster"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

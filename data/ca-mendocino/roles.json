@@ -1,0 +1,73 @@
+[
+  {
+    "id": "role-ca-mendocino-county-board-of-supervisors-chair-2026-bernie-norvell",
+    "person_id": "bernie-norvell",
+    "body_id": "ca-mendocino-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-me-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-mendocino-county-board-of-supervisors-vice-chair-2026-ted-williams-me",
+    "person_id": "ted-williams-me",
+    "body_id": "ca-mendocino-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-me-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-fort-bragg-council-mayor-2026-marcia-rafanan",
+    "person_id": "marcia-rafanan",
+    "body_id": "ca-fort-bragg-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-14",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-fortbragg-mayor",
+      "src-b8-kwine-rafanan"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-ukiah-council-mayor-2026-juan-orozco",
+    "person_id": "juan-orozco",
+    "body_id": "ca-ukiah-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-02",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-ukiah-council",
+      "src-b8-ukiah-reception"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-willits-council-mayor-2026-matthew-alaniz",
+    "person_id": "matthew-alaniz",
+    "body_id": "ca-willits-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-09",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-willits-mayor",
+      "src-b8-willits-mayor-2"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

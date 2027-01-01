@@ -1,0 +1,74 @@
+[
+  {
+    "id": "src-b8-sr-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Sierra",
+    "url": "https://sierracounty.ca.gov/182/Board-of-Supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-sr-agenda-dec1",
+    "kind": "official-website",
+    "title": "Board of Supervisors agenda, December 1, 2026",
+    "publisher": "County of Sierra",
+    "url": "https://sierracounty.ca.gov/AgendaCenter/ViewFile/Agenda/_12012026-1046?html=true",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-sr-june-results",
+    "kind": "election-results",
+    "title": "Sierra County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/1/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-sr-nov-canvass",
+    "kind": "election-results",
+    "title": "November 3, 2026 General Election: Official canvass results",
+    "publisher": "Sierra County Elections",
+    "url": "https://sierracounty.ca.gov/DocumentCenter/View/12399/November-3-2026-General-Election",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mm-davey",
+    "kind": "news",
+    "title": "Davey wins Sierra County's District 2 supervisor seat",
+    "publisher": "The Mountain Messenger",
+    "url": "https://themountainmessenger.org/article/election-day-in-sierra-plumas-and-nevada-counties",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-sr-davey-site",
+    "kind": "campaign-site",
+    "title": "Bryan Davey for District 2, Sierra County",
+    "publisher": "Bryan Davey for Supervisor",
+    "url": "http://district2bdavey.org",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-csm-adams",
+    "kind": "other",
+    "title": "Lee Adams III",
+    "publisher": "Commission on State Mandates",
+    "url": "https://csm.ca.gov/member-bio-lee-adams-iii.shtml",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-loyalton-packet",
+    "kind": "official-website",
+    "title": "Loyalton City Council meeting packet, February 2026",
+    "publisher": "City of Loyalton",
+    "url": "https://www.cityofloyalton.org/uploads/1/0/8/1/108187787/february_packet.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-ca-roster-2026",
+    "kind": "official-website",
+    "title": "California Roster 2026: Cities and Towns",
+    "publisher": "California Secretary of State",
+    "url": "https://admin.cdn.sos.ca.gov/ca-roster/2026/cities-towns.pdf",
+    "retrieved": "2026-12-31"
+  }
+]

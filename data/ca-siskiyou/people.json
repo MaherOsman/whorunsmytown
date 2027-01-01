@@ -1,0 +1,366 @@
+[
+  {
+    "id": "jess-harris",
+    "name": "Jess W. Harris",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.siskiyoucounty.gov/336/District-1---Jess-W-Harris",
+      "email": "jharris@co.siskiyou.ca.us",
+      "phone": "530-643-9084"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Yreka and a 2004 graduate of Yreka High School. He lives on a small ranch with his wife and four children.",
+        "source_ids": [
+          "src-b8-si-harris"
+        ]
+      },
+      "background": {
+        "text": "Worked in the oilfields of Bakersfield and Southern California, then for the county road department from 2012 to 2016. Since 2021 he has been the Northern California programs representative for the California Rifle and Pistol Association, and he owns a small business.",
+        "source_ids": [
+          "src-b8-si-harris"
+        ]
+      },
+      "path_to_office": {
+        "text": "Took office in January 2025 and is the board's vice chair for 2026.",
+        "source_ids": [
+          "src-b8-si-harris",
+          "src-b8-si-chair"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ed-valenzuela",
+    "name": "Ed Valenzuela",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.siskiyoucounty.gov/335/District-2---Ed-Valenzuela",
+      "email": "evalenzuela@co.siskiyou.ca.us",
+      "phone": "530-926-1733"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in the Bay Area. He moved his family to Mount Shasta in 1998.",
+        "source_ids": [
+          "src-b8-si-valenzuela"
+        ]
+      },
+      "background": {
+        "text": "Retired from AT&T in 2010 after 32 years.",
+        "source_ids": [
+          "src-b8-si-valenzuela"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served eight years on the Mount Shasta City Council from 2000 and was elected supervisor in 2008. He is in his fifth term and was president of the California State Association of Counties in 2022.",
+        "source_ids": [
+          "src-b8-si-valenzuela"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Says his main goals are fiscal responsibility, keeping vital services and supporting economic development.",
+          "source_ids": [
+            "src-b8-si-valenzuela"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "name": "California State Association of Counties",
+          "source_ids": [
+            "src-b8-si-valenzuela"
+          ],
+          "role": "President (2022)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "michael-kobseff",
+    "name": "Michael N. Kobseff",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.siskiyoucounty.gov/334/District-3---Michael-N-Kobseff",
+      "email": "mkobseff@co.siskiyou.ca.us"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Has represented District 3 since January 2007. His term ends in January 2027, when Mario Burch takes the seat.",
+        "source_ids": [
+          "src-b8-si-board",
+          "src-b8-si-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "nancy-ogren",
+    "name": "Nancy Ogren",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.siskiyoucounty.gov/333/District-4---Nancy-Ogren",
+      "email": "nogren@co.siskiyou.ca.us",
+      "phone": "530-643-3503"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Raised near Washington, D.C., she moved to Siskiyou County in 1985, ranched in Hornbrook for two decades and moved to Yreka in 2012.",
+        "source_ids": [
+          "src-b8-si-ogren"
+        ]
+      },
+      "background": {
+        "text": "Earned a zoology degree from San Diego State and worked as a zookeeper, horse trainer, U.S. Forest Service biologist and 32 years at Pacific Power. She is a past president of the Yreka Chamber of Commerce.",
+        "source_ids": [
+          "src-b8-si-ogren"
+        ]
+      },
+      "path_to_office": {
+        "text": "Has represented District 4 since January 2021.",
+        "source_ids": [
+          "src-b8-si-ogren"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Fire Safe Council of Siskiyou County",
+          "source_ids": [
+            "src-b8-si-ogren"
+          ],
+          "role": "County representative"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ray-haupt",
+    "name": "Ray A. Haupt",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.siskiyoucounty.gov/332/District-5---Ray-A-Haupt",
+      "email": "rhaupt@co.siskiyou.ca.us",
+      "phone": "530-925-0444"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Has lived in Etna with his wife Pat for more than two decades.",
+        "source_ids": [
+          "src-b8-si-haupt"
+        ]
+      },
+      "background": {
+        "text": "A registered professional forester with a forestry degree from Cal Poly San Luis Obispo. He retired in 2010 as a district ranger on the Klamath National Forest after 33 years of federal service and teaches forest science at College of the Siskiyous.",
+        "source_ids": [
+          "src-b8-si-haupt"
+        ]
+      },
+      "path_to_office": {
+        "text": "Has represented District 5 since January 2015 and chairs the board in 2026. His term ends in January 2027, when Benjamin Bishop takes the seat.",
+        "source_ids": [
+          "src-b8-si-haupt",
+          "src-b8-si-chair",
+          "src-b8-si-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mario-burch",
+    "name": "Mario Burch",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "background": {
+        "text": "A military veteran and heavy equipment mechanic who has worked for the county road department for more than 25 years.",
+        "source_ids": [
+          "src-b8-si-burch-bp",
+          "src-b8-si-candidates"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 3 race in June 2026, 1,540 votes to 1,099 over Bianca Garza, and takes office in January 2027.",
+        "source_ids": [
+          "src-b8-si-june-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Promises strong support for agriculture and forestry and for water and land rights.",
+          "source_ids": [
+            "src-b8-si-burch-bp"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "bianca-garza",
+    "name": "Bianca A. Garza",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "benjamin-bishop",
+    "name": "Benjamin L. Bishop",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "background": {
+        "text": "Works as a farrier, logger and outfitter.",
+        "source_ids": [
+          "src-b8-si-candidates"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the District 5 race in June 2026 by 18 votes, 1,356 to 1,338 over Carl Hammond, and takes office in January 2027.",
+        "source_ids": [
+          "src-b8-si-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "carl-hammond",
+    "name": "Carl S. Hammond",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "matthew-bryan-dunsmuir",
+    "name": "Matthew Bryan",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "http://dunsmuirca.gov/city-council",
+      "email": "matthewbryan@dunsmuirca.gov"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in south Siskiyou County, where he attended Golden Eagle Charter School.",
+        "source_ids": [
+          "src-b8-dunsmuir-council"
+        ]
+      },
+      "background": {
+        "text": "Represented Dunsmuir as a Rotary Youth Exchange ambassador in Switzerland after graduating.",
+        "source_ids": [
+          "src-b8-dunsmuir-council"
+        ]
+      },
+      "path_to_office": {
+        "text": "Re-elected to the Dunsmuir City Council in November 2026 for a term through 2030 and now serves as mayor.",
+        "source_ids": [
+          "src-b8-dunsmuir-council"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cliff-munson",
+    "name": "Cliff Munson",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://etnaca.com/city-council/",
+      "email": "c.munson@etnaca.gov"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Has served on the Etna City Council since 2020, with a term through 2028, and is mayor.",
+        "source_ids": [
+          "src-b8-etna-council"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Siskiyou County Local Transportation Commission",
+          "source_ids": [
+            "src-b8-sctc-munson"
+          ],
+          "role": "Commissioner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "madeleine-deandreis",
+    "name": "Madeleine DeAndreis",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://fortjonesca.org/town-council/",
+      "email": "mdeandreis@fortjonesca.com"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Serves as mayor of Fort Jones, a Scott Valley town of about 650 people.",
+        "source_ids": [
+          "src-b8-fortjones-council",
+          "src-b8-ijpr-fortjones"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "infrastructure",
+          "summary": "Wants to update the town's aging public systems while keeping its small-town character.",
+          "source_ids": [
+            "src-b8-ijpr-fortjones"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tessa-clure",
+    "name": "Tessa Clure",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://mtshastaca.gov/city-council/directory-listing/tessa-clure"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Has served as mayor of Mount Shasta before. The council elected her mayor again on December 14, 2026, and her council term runs to November 2028.",
+        "source_ids": [
+          "src-b8-mso-new-mayor",
+          "src-b8-mtshasta-clure"
+        ]
+      }
+    }
+  },
+  {
+    "id": "colleen-baker",
+    "name": "Colleen Baker",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://yrekaca.gov/331/Colleen-Baker-Councilmember",
+      "phone": "530-643-6445"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Yreka.",
+        "source_ids": [
+          "src-b8-yreka-baker"
+        ]
+      },
+      "background": {
+        "text": "Spent her working career in local government.",
+        "source_ids": [
+          "src-b8-yreka-baker"
+        ]
+      },
+      "path_to_office": {
+        "text": "Serves as mayor of Yreka.",
+        "source_ids": [
+          "src-b8-yreka-council",
+          "src-b8-yreka-baker"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "governance",
+          "summary": "Believes in open government and treating all people with respect.",
+          "source_ids": [
+            "src-b8-yreka-baker"
+          ]
+        }
+      ]
+    }
+  }
+]

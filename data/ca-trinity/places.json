@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ca-trinity-county",
+    "name": "Trinity County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06105",
+    "description": "Weaverville is the county seat, and the county has no incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-trinity-county-board-of-supervisors",
+    "boundary_file": "ca-trinity/boundaries/ca-trinity-county.geojson",
+    "website": "https://www.trinitycounty.org/",
+    "last_verified": "2026-12-31"
+  }
+]

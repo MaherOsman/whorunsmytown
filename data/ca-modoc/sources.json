@@ -1,0 +1,90 @@
+[
+  {
+    "id": "src-b8-mo-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Modoc",
+    "url": "https://www.countyofmodoc.gov/414/Board-of-Supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mo-directory",
+    "kind": "official-website",
+    "title": "Staff Directory: Board of Supervisors",
+    "publisher": "County of Modoc",
+    "url": "https://www.countyofmodoc.gov/m/directory/department?did=18",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mo-coe",
+    "kind": "official-website",
+    "title": "District I",
+    "publisher": "County of Modoc",
+    "url": "https://www.countyofmodoc.gov/867/District-I",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mo-starr",
+    "kind": "official-website",
+    "title": "District II",
+    "publisher": "County of Modoc",
+    "url": "https://www.countyofmodoc.gov/868/District-II",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mo-byrne",
+    "kind": "official-website",
+    "title": "District V",
+    "publisher": "County of Modoc",
+    "url": "https://www.countyofmodoc.gov/871/District-V",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mo-chair",
+    "kind": "news",
+    "title": "Modoc County Board of Supervisors meeting, January 13, 2026",
+    "publisher": "OpenPublica",
+    "url": "https://www.openpublica.com/meetings/modoccounty-california-board-of-supervisors-2026-01-13-6b17b688bca676c0662fd1c9",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-rcrc-byrne",
+    "kind": "other",
+    "title": "RCRC installs 2026 officers",
+    "publisher": "Rural County Representatives of California",
+    "url": "https://www.rcrcnet.org/press-release/rcrc-installs-2026-officers-and-recognizes-rural-leadership-award-recipients-2/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mo-june-results",
+    "kind": "election-results",
+    "title": "2026 Statewide Primary Election: Official Final Results",
+    "publisher": "Modoc County Elections",
+    "url": "https://countyofmodoc.gov/DocumentCenter/View/1577/Official-Final-Results---Election-Summary-Report-PDF",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mo-june-bb",
+    "kind": "election-results",
+    "title": "Modoc County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/36/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-alturas-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Alturas",
+    "url": "https://www.cityofalturas.us/nav/city_administration/city_council.php",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-alturas-mayor-2026",
+    "kind": "news",
+    "title": "Alturas council appoints Jennifer Engel as mayor",
+    "publisher": "Citizen Portal",
+    "url": "https://citizenportal.ai/articles/11705545/alturas-council-appoints-jennifer-engel-as-mayor-buie-named-mayor-protem-after-oaths",
+    "retrieved": "2026-12-31"
+  }
+]

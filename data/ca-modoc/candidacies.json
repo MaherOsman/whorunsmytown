@@ -1,0 +1,58 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-modoc-county-supervisor-seat-d1-ned-coe",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-modoc-county-supervisor-seat-d1",
+    "person_id": "ned-coe",
+    "result": "won",
+    "votes": 336,
+    "vote_percent": 50.9,
+    "source_ids": [
+      "src-b8-mo-june-results",
+      "src-b8-mo-june-bb"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-modoc-county-supervisor-seat-d1-tanja-ramming",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-modoc-county-supervisor-seat-d1",
+    "person_id": "tanja-ramming",
+    "result": "lost",
+    "votes": 268,
+    "vote_percent": 40.6,
+    "source_ids": [
+      "src-b8-mo-june-results",
+      "src-b8-mo-june-bb"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-modoc-county-supervisor-seat-d1-edwin-allert",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-modoc-county-supervisor-seat-d1",
+    "person_id": "edwin-allert",
+    "result": "lost",
+    "votes": 56,
+    "vote_percent": 8.5,
+    "source_ids": [
+      "src-b8-mo-june-results",
+      "src-b8-mo-june-bb"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-modoc-county-supervisor-seat-d5-geri-byrne",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-modoc-county-supervisor-seat-d5",
+    "person_id": "geri-byrne",
+    "result": "won",
+    "votes": 376,
+    "unopposed": true,
+    "source_ids": [
+      "src-b8-mo-june-results",
+      "src-b8-mo-june-bb"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

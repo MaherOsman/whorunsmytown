@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ca-lassen-county",
+    "name": "Lassen County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06035",
+    "description": "Susanville is the county seat, and the county has 1 incorporated city.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-lassen-county-board-of-supervisors",
+    "boundary_file": "ca-lassen/boundaries/ca-lassen-county.geojson",
+    "website": "https://www.lassencounty.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-susanville",
+    "name": "Susanville",
+    "type": "city",
+    "parent_id": "ca-lassen-county",
+    "state_code": "CA",
+    "geoid": "0677364",
+    "boundary_file": "ca-lassen/boundaries/cities/ca-susanville.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-susanville-council",
+    "website": "https://www.cityofsusanville.gov/",
+    "last_verified": "2026-12-31"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "src-b8-ls-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Lassen",
+    "url": "https://www.lassencounty.gov/168/Board-of-Supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-ls-chair",
+    "kind": "news",
+    "title": "Lassen County supervisors appointments for 2026",
+    "publisher": "Sierra Daily News",
+    "url": "https://www.sierradailynews.com/local/lassen-county-supervisors-appointments-for-2026/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-ls-june-results",
+    "kind": "election-results",
+    "title": "June 2, 2026 Consolidated Statewide Direct Primary: Final Official Results",
+    "publisher": "Lassen County Elections",
+    "url": "https://www.lassencounty.gov/DocumentCenter/View/3386",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-ls-june-bb",
+    "kind": "election-results",
+    "title": "Lassen County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/14/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-ls-oath",
+    "kind": "news",
+    "title": "Lassen County oath of office ceremony set for Jan. 4",
+    "publisher": "Sierra Daily News",
+    "url": "https://sierradailynews.com/local/lassen-county-oath-of-office-ceremony-set-for-jan-4",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-susanville-schuster",
+    "kind": "official-website",
+    "title": "Mendy Schuster, Mayor",
+    "publisher": "Susanville City Council",
+    "url": "https://www.lassenair.org/m/directory/employee?eid=8",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-susanville-mayor",
+    "kind": "news",
+    "title": "Susanville City Council keeps familiar leadership, reappoints Schuster as mayor",
+    "publisher": "Sierra Daily News",
+    "url": "https://www.sierradailynews.com/local/susanville-city-council-keeps-familiar-leadership-reappoints-schuster-as-mayor/",
+    "retrieved": "2026-12-31"
+  }
+]

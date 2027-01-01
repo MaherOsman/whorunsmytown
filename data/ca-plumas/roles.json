@@ -1,0 +1,44 @@
+[
+  {
+    "id": "role-ca-plumas-county-board-of-supervisors-chair-2026-mimi-hall",
+    "person_id": "mimi-hall",
+    "body_id": "ca-plumas-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-pl-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-plumas-county-board-of-supervisors-vice-chair-2026-kevin-goss",
+    "person_id": "kevin-goss",
+    "body_id": "ca-plumas-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-pl-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-portola-council-mayor-2025-bill-powers-portola",
+    "person_id": "bill-powers-portola",
+    "body_id": "ca-portola-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-03-26",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-portola-members"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

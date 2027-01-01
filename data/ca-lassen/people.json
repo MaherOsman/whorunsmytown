@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mike-scanlan",
+    "name": "Mike Scanlan",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lassencounty.gov/168/Board-of-Supervisors",
+      "email": "mscanlan@co.lassen.ca.us",
+      "phone": "530-251-8323"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 1.",
+        "source_ids": [
+          "src-b8-ls-board"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gary-bridges",
+    "name": "Gary Bridges",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lassencounty.gov/168/Board-of-Supervisors",
+      "email": "gbridges@co.lassen.ca.us",
+      "phone": "530-251-8295"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 2 and chairs the board in 2026.",
+        "source_ids": [
+          "src-b8-ls-board",
+          "src-b8-ls-chair"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tom-neely",
+    "name": "Tom Neely",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lassencounty.gov/168/Board-of-Supervisors",
+      "email": "tneely@co.lassen.ca.us"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 3. Craig Hemphill was the only candidate for the seat in 2026 and is sworn in on January 4, 2027.",
+        "source_ids": [
+          "src-b8-ls-board",
+          "src-b8-ls-june-bb",
+          "src-b8-ls-oath"
+        ]
+      }
+    }
+  },
+  {
+    "id": "aaron-albaugh",
+    "name": "Aaron Albaugh",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lassencounty.gov/168/Board-of-Supervisors",
+      "email": "aalbaugh@co.lassen.ca.us"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 4 and is the board's vice chair for 2026.",
+        "source_ids": [
+          "src-b8-ls-board",
+          "src-b8-ls-chair"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jason-ingram",
+    "name": "Jason Ingram",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.lassencounty.gov/168/Board-of-Supervisors",
+      "email": "jingram@co.lassen.ca.us"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 5 and was re-elected without an opponent in June 2026.",
+        "source_ids": [
+          "src-b8-ls-board",
+          "src-b8-ls-june-bb"
+        ]
+      }
+    }
+  },
+  {
+    "id": "craig-hemphill",
+    "name": "Craig Hemphill",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Was the only candidate for District 3 in June 2026 and takes the oath of office on January 4, 2027.",
+        "source_ids": [
+          "src-b8-ls-june-bb",
+          "src-b8-ls-oath"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mendy-schuster",
+    "name": "Mendy Schuster",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Re-elected to the Susanville City Council in June 2026 for a term ending in 2030. The council reappointed her as mayor for a two-year term ending in 2028.",
+        "source_ids": [
+          "src-b8-susanville-schuster",
+          "src-b8-susanville-mayor"
+        ]
+      }
+    }
+  }
+]

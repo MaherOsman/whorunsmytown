@@ -1,0 +1,45 @@
+[
+  {
+    "id": "role-ca-del-norte-county-board-of-supervisors-chair-2026-joey-borges",
+    "person_id": "joey-borges",
+    "body_id": "ca-del-norte-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-dn-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-del-norte-county-board-of-supervisors-vice-chair-2026-darrin-short",
+    "person_id": "darrin-short",
+    "body_id": "ca-del-norte-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-dn-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-crescent-city-council-mayor-2024-isaiah-wright-cc",
+    "person_id": "isaiah-wright-cc",
+    "body_id": "ca-crescent-city-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2024-12-16",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-cc-council",
+      "src-b8-cc-agenda-dec21"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

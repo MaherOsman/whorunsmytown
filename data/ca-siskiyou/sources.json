@@ -1,0 +1,154 @@
+[
+  {
+    "id": "src-b8-si-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Siskiyou",
+    "url": "https://www.siskiyoucounty.gov/208/Board-of-Supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-si-harris",
+    "kind": "official-website",
+    "title": "District 1 - Jess W. Harris",
+    "publisher": "County of Siskiyou",
+    "url": "https://www.siskiyoucounty.gov/336/District-1---Jess-W-Harris",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-si-valenzuela",
+    "kind": "official-website",
+    "title": "District 2 - Ed Valenzuela",
+    "publisher": "County of Siskiyou",
+    "url": "https://www.siskiyoucounty.gov/335/District-2---Ed-Valenzuela",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-si-ogren",
+    "kind": "official-website",
+    "title": "District 4 - Nancy Ogren",
+    "publisher": "County of Siskiyou",
+    "url": "https://www.siskiyoucounty.gov/333/District-4---Nancy-Ogren",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-si-haupt",
+    "kind": "official-website",
+    "title": "District 5 - Ray A. Haupt",
+    "publisher": "County of Siskiyou",
+    "url": "https://www.siskiyoucounty.gov/332/District-5---Ray-A-Haupt",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-si-chair",
+    "kind": "official-website",
+    "title": "Board of Supervisors announces annual chair and vice chair",
+    "publisher": "County of Siskiyou",
+    "url": "http://www.siskiyoucounty.gov/m/newsflash/Home/Detail/55",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-si-june-results",
+    "kind": "election-results",
+    "title": "Siskiyou County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/55/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-si-candidates",
+    "kind": "voter-guide",
+    "title": "Candidate list, local offices, June 2, 2026",
+    "publisher": "Siskiyou County Elections",
+    "url": "https://siskiyoucounty.gov/sites/default/files/fileattachments/elections/page/32158/ele_20250602_cadidatelist_03-11.pdf",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-si-burch-bp",
+    "kind": "other",
+    "title": "Mario C. Burch (Siskiyou County Board of Supervisors District 3, candidate 2026)",
+    "publisher": "Ballotpedia",
+    "url": "https://ballotpedia.org/Mario_C._Burch_(Siskiyou_County_Board_of_Supervisors_District_3,_California,_candidate_2026)",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-si-gis-districts",
+    "kind": "dataset",
+    "title": "Supervisorial Districts (GIS layer)",
+    "publisher": "Siskiyou County GIS",
+    "url": "https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Supervisor_Boundaries_2_Public/FeatureServer/0",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-dunsmuir-council",
+    "kind": "official-website",
+    "title": "Dunsmuir City Council",
+    "publisher": "City of Dunsmuir",
+    "url": "http://dunsmuirca.gov/city-council",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-etna-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Etna",
+    "url": "https://etnaca.com/city-council/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-sctc-munson",
+    "kind": "other",
+    "title": "Cliff Munson",
+    "publisher": "Siskiyou County Local Transportation Commission",
+    "url": "https://siskiyoucoltc.org/team/cliff-munson",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-fortjones-council",
+    "kind": "official-website",
+    "title": "Mayor & Council",
+    "publisher": "Town of Fort Jones",
+    "url": "https://fortjonesca.org/town-council/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-ijpr-fortjones",
+    "kind": "news",
+    "title": "Fort Jones looks to modernize while preserving small-town character",
+    "publisher": "Jefferson Public Radio",
+    "url": "https://ijpr.org/podcast/the-jefferson-exchange/2026-02-04/the-land-that-time-forgot-a-mayors-vision-for-fort-jones",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mtshasta-clure",
+    "kind": "official-website",
+    "title": "Tessa Clure",
+    "publisher": "City of Mount Shasta",
+    "url": "https://mtshastaca.gov/city-council/directory-listing/tessa-clure",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-mso-new-mayor",
+    "kind": "news",
+    "title": "New Council, New Mayor: Game On, 2027!",
+    "publisher": "Mount Shasta Observer",
+    "url": "https://mountshastaobserver.com/new-council-new-mayor-game-on-2027/",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-yreka-council",
+    "kind": "official-website",
+    "title": "City Council",
+    "publisher": "City of Yreka",
+    "url": "https://www.ci.yreka.ca.us/224/City-Council",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-yreka-baker",
+    "kind": "official-website",
+    "title": "Colleen Baker, Mayor",
+    "publisher": "City of Yreka",
+    "url": "https://yrekaca.gov/331/Colleen-Baker-Councilmember",
+    "retrieved": "2026-12-31"
+  }
+]

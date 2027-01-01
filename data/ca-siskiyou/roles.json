@@ -1,0 +1,101 @@
+[
+  {
+    "id": "role-ca-siskiyou-county-board-of-supervisors-chair-2026-ray-haupt",
+    "person_id": "ray-haupt",
+    "body_id": "ca-siskiyou-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-si-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-siskiyou-county-board-of-supervisors-vice-chair-2026-jess-harris",
+    "person_id": "jess-harris",
+    "body_id": "ca-siskiyou-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-si-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-dunsmuir-council-mayor-2026-matthew-bryan-dunsmuir",
+    "person_id": "matthew-bryan-dunsmuir",
+    "body_id": "ca-dunsmuir-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-17",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-dunsmuir-council"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-etna-council-mayor-2024-cliff-munson",
+    "person_id": "cliff-munson",
+    "body_id": "ca-etna-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2024-12-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-etna-council",
+      "src-b8-sctc-munson"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-fort-jones-council-mayor-2024-madeleine-deandreis",
+    "person_id": "madeleine-deandreis",
+    "body_id": "ca-fort-jones-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2024-12-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-fortjones-council",
+      "src-b8-ijpr-fortjones"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-mount-shasta-council-mayor-2026-tessa-clure",
+    "person_id": "tessa-clure",
+    "body_id": "ca-mount-shasta-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-14",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-mso-new-mayor",
+      "src-b8-mtshasta-clure"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-yreka-council-mayor-2025-colleen-baker",
+    "person_id": "colleen-baker",
+    "body_id": "ca-yreka-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2025-05-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-yreka-council",
+      "src-b8-yreka-baker"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

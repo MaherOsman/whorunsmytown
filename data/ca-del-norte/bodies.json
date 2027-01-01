@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ca-del-norte-county-board-of-supervisors",
+    "name": "Del Norte County Board of Supervisors",
+    "place_id": "ca-del-norte-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.co.del-norte.ca.us/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-crescent-city-council",
+    "name": "Crescent City City Council",
+    "place_id": "ca-crescent-city",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.crescentcity.org/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

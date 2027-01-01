@@ -1,0 +1,283 @@
+[
+  {
+    "id": "rex-bohn",
+    "name": "Rex Bohn",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://humboldtgov.org/464/1st-District"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents the 1st District, which takes in Ferndale, Loleta, Scotia, Petrolia and other Eel River valley and Lost Coast communities.",
+        "source_ids": [
+          "src-b8-hu-d1",
+          "src-b8-hu-calendar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "michelle-bushnell",
+    "name": "Michelle Bushnell",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://humboldtgov.org/465/2nd-District"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents the 2nd District, which includes Fortuna, Rio Dell, Garberville, Redway, Shelter Cove and other Southern Humboldt communities.",
+        "source_ids": [
+          "src-b8-hu-d2",
+          "src-b8-hu-calendar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mike-wilson-hu",
+    "name": "Mike Wilson",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://humboldtgov.org/466/3rd-District"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents the 3rd District, which includes Arcata, Blue Lake, Manila and Kneeland. The board chose him as chair for 2026.",
+        "source_ids": [
+          "src-b8-hu-d3",
+          "src-b8-hu-chair",
+          "src-b8-hu-calendar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "natalie-arroyo",
+    "name": "Natalie Arroyo",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://humboldtgov.org/467/4th-District"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents the 4th District, covering Eureka, Samoa and Fairhaven. She is vice chair for 2026 and was re-elected without an opponent in June 2026.",
+        "source_ids": [
+          "src-b8-hu-d4",
+          "src-b8-hu-chair",
+          "src-b8-hu-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "steve-madrone",
+    "name": "Steve Madrone",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Represented the 5th District, which stretches from McKinleyville and Trinidad to Hoopa and Orleans. He did not run in 2026, and Mary Burke takes the seat.",
+        "source_ids": [
+          "src-b8-hu-calendar",
+          "src-b8-hu-d5",
+          "src-b8-hu-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mary-burke-hu",
+    "name": "Mary Burke",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://humboldtgov.org/468/5th-District"
+    },
+    "bio": {
+      "background": {
+        "text": "Has served in elected and appointed roles, including on the McKinleyville Community Services District board.",
+        "source_ids": [
+          "src-b8-hu-burke-site"
+        ]
+      },
+      "path_to_office": {
+        "text": "Won the 5th District race in June 2026 with about 77 percent of the vote over Evan Schwartz.",
+        "source_ids": [
+          "src-b8-hu-june-results",
+          "src-b8-hu-burke-forum"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "public-safety",
+          "summary": "Wants to connect resources for emergency readiness, response and recovery.",
+          "source_ids": [
+            "src-b8-hu-burke-site"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Pledges to invest in economic development and local infrastructure.",
+          "source_ids": [
+            "src-b8-hu-burke-site"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "evan-schwartz",
+    "name": "Evan Schwartz",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "stacy-atkins-salazar",
+    "name": "Stacy Atkins-Salazar",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.cityofarcata.org/925/Stacy-Atkins-Salazar-Vice-Mayor"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Elected to the Arcata City Council in 2020 and re-elected in 2024. She served as mayor in 2021 and 2022 and as vice mayor in 2026, and the council chose her as mayor again in December 2026 under its rotation.",
+        "source_ids": [
+          "src-b8-arcata-atkins",
+          "src-b8-arcata-council",
+          "src-b8-arcata-mayor-2026"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Humboldt Waste Management Authority",
+          "source_ids": [
+            "src-b8-arcata-atkins"
+          ],
+          "role": "City representative"
+        }
+      ]
+    }
+  },
+  {
+    "id": "elise-scafani",
+    "name": "Elise Scafani",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://bluelake.ca.gov/city-council",
+      "email": "escafani@bluelake.ca.gov"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Served as mayor pro tem and won re-election to the Blue Lake City Council in November 2026. The council chose her as mayor on December 15, 2026.",
+        "source_ids": [
+          "src-b8-bluelake-council",
+          "src-b8-hu-nov-results",
+          "src-b8-bluelake-mayor-2026"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kim-bergel",
+    "name": "Kim Bergel",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.eurekaca.gov/345/Meet-the-Mayor-Council",
+      "email": "kbergel@eurekaca.gov",
+      "phone": "707-441-4200"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Eureka.",
+        "source_ids": [
+          "src-b8-eureka-bergel-statement"
+        ]
+      },
+      "path_to_office": {
+        "text": "Served eight years on the Eureka City Council before becoming mayor. Voters re-elected her in November 2026 with about 69 percent of the vote over Anil Dwivedi and Casey Dresser.",
+        "source_ids": [
+          "src-b8-eureka-bergel-statement",
+          "src-b8-hu-nov-results"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "housing",
+          "summary": "Has backed programs such as Uplift Eureka, CSET and CARE that respond to homelessness and crisis calls.",
+          "source_ids": [
+            "src-b8-eureka-bergel-statement"
+          ]
+        },
+        {
+          "topic": "economic-development",
+          "summary": "Encourages residents to shop locally and supports the city's arts scene.",
+          "source_ids": [
+            "src-b8-eureka-bergel-statement",
+            "src-b8-ijpr-bergel"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "anil-dwivedi",
+    "name": "Anil Dwivedi",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "casey-dresser",
+    "name": "Casey Dresser",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "randy-cady",
+    "name": "Randall \"Randy\" Cady",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://ci.ferndale.ca.us/departments/city-council/"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Elected mayor of Ferndale in 2022. He ran unopposed for another two-year term in November 2026.",
+        "source_ids": [
+          "src-b8-ferndale-council",
+          "src-b8-loco-ferndale",
+          "src-b8-hu-nov-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "debra-garnes",
+    "name": "Debra Garnes",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.cityofriodell.ca.gov/211/City-Council"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Serves as mayor of Rio Dell and presided over the council's November 2026 meetings. She won re-election to the council in November 2026.",
+        "source_ids": [
+          "src-b8-riodell-council",
+          "src-b8-riodell-minutes-nov17",
+          "src-b8-hu-nov-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bryce-kenny",
+    "name": "Bryce Kenny",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.trinidad.ca.gov/1193/City-Council",
+      "email": "bkenny@trinidad.ca.gov"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Served as mayor pro tem of Trinidad, with a council term through December 2028. The council chose him as mayor on December 8, 2026.",
+        "source_ids": [
+          "src-b8-trinidad-council",
+          "src-b8-trinidad-mayor-2026"
+        ]
+      }
+    }
+  }
+]

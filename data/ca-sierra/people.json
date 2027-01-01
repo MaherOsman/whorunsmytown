@@ -1,0 +1,154 @@
+[
+  {
+    "id": "lee-adams-sierra",
+    "name": "Lee Adams",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://sierracounty.ca.gov/182/Board-of-Supervisors"
+    },
+    "bio": {
+      "background": {
+        "text": "Served Sierra County as a deputy sheriff and administrative sergeant for ten years, then as sheriff-coroner for five terms.",
+        "source_ids": [
+          "src-b8-csm-adams"
+        ]
+      },
+      "path_to_office": {
+        "text": "Has represented District 1 since January 3, 2009. His current term runs to January 2029.",
+        "source_ids": [
+          "src-b8-csm-adams",
+          "src-b8-sr-board"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Commission on State Mandates",
+          "source_ids": [
+            "src-b8-csm-adams"
+          ],
+          "role": "Member"
+        },
+        {
+          "name": "Rural County Representatives of California",
+          "source_ids": [
+            "src-b8-csm-adams"
+          ],
+          "role": "Past chair"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lila-heuer",
+    "name": "Lila Heuer",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Has represented District 2 since January 2023. Bryan Davey takes the seat in January 2027.",
+        "source_ids": [
+          "src-b8-sr-board",
+          "src-b8-mm-davey"
+        ]
+      }
+    }
+  },
+  {
+    "id": "paul-roen",
+    "name": "Paul Roen",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 3 and chairs the board in 2026.",
+        "source_ids": [
+          "src-b8-sr-board",
+          "src-b8-sr-agenda-dec1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "terry-leblanc",
+    "name": "Terry LeBlanc",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 4. His current term runs from January 2025 to January 2029.",
+        "source_ids": [
+          "src-b8-sr-board",
+          "src-b8-sr-agenda-dec1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sharon-dryden",
+    "name": "Sharon Dryden",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 5 and is vice chair for 2026. She won another term in June 2026 with about 60 percent of the vote over Ossi Korkeila.",
+        "source_ids": [
+          "src-b8-sr-board",
+          "src-b8-sr-agenda-dec1",
+          "src-b8-sr-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bryan-davey",
+    "name": "Bryan Davey",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "hometown": {
+        "text": "Lives in Sierra City, where he and his wife raised their son.",
+        "source_ids": [
+          "src-b8-sr-davey-site"
+        ]
+      },
+      "background": {
+        "text": "Worked for Sierra County for more than 20 years, first as a deputy sheriff from 2004 to 2007 and then as a transportation planner and engineering technician in Public Works until he retired in December 2025.",
+        "source_ids": [
+          "src-b8-sr-davey-site"
+        ]
+      },
+      "path_to_office": {
+        "text": "Led the three-way June 2026 primary and beat Sonya Meline in the November runoff, 156 votes to 131. He takes office in January 2027.",
+        "source_ids": [
+          "src-b8-sr-june-results",
+          "src-b8-sr-nov-canvass",
+          "src-b8-mm-davey"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sonya-meline",
+    "name": "Sonya Z. Meline",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "michael-ostrom",
+    "name": "Michael Ostrom",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ossi-korkeila",
+    "name": "Ossi Korkeila",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "joy-markum",
+    "name": "Joy Markum",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Serves as mayor of Loyalton and led the council's meetings through 2026.",
+        "source_ids": [
+          "src-b8-loyalton-packet",
+          "src-b8-ca-roster-2026"
+        ]
+      }
+    }
+  }
+]

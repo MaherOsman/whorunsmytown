@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ca-lake-county-board-of-supervisors",
+    "name": "Lake County Board of Supervisors",
+    "place_id": "ca-lake-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.lakecountyca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-clearlake-council",
+    "name": "Clearlake City Council",
+    "place_id": "ca-clearlake",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.clearlake.ca.us/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-lakeport-council",
+    "name": "Lakeport City Council",
+    "place_id": "ca-lakeport",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityoflakeport.com/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

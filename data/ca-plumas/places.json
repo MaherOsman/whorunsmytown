@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ca-plumas-county",
+    "name": "Plumas County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06063",
+    "description": "Quincy is the county seat, and the county has 1 incorporated city.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-plumas-county-board-of-supervisors",
+    "boundary_file": "ca-plumas/boundaries/ca-plumas-county.geojson",
+    "website": "https://www.plumascounty.us/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-portola",
+    "name": "Portola",
+    "type": "city",
+    "parent_id": "ca-plumas-county",
+    "state_code": "CA",
+    "geoid": "0658352",
+    "boundary_file": "ca-plumas/boundaries/cities/ca-portola.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-portola-council",
+    "website": "https://www.cityofportola.gov/",
+    "last_verified": "2026-12-31"
+  }
+]

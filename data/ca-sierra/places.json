@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ca-sierra-county",
+    "name": "Sierra County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06091",
+    "description": "Downieville is the county seat, and the county has 1 incorporated city.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-sierra-county-board-of-supervisors",
+    "boundary_file": "ca-sierra/boundaries/ca-sierra-county.geojson",
+    "website": "https://www.sierracounty.ca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-loyalton",
+    "name": "Loyalton",
+    "type": "city",
+    "parent_id": "ca-sierra-county",
+    "state_code": "CA",
+    "geoid": "0644364",
+    "boundary_file": "ca-sierra/boundaries/cities/ca-loyalton.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-loyalton-council",
+    "website": "https://www.cityofloyalton.org/",
+    "last_verified": "2026-12-31"
+  }
+]

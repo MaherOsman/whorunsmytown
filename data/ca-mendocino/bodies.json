@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ca-mendocino-county-board-of-supervisors",
+    "name": "Mendocino County Board of Supervisors",
+    "place_id": "ca-mendocino-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.mendocinocounty.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-fort-bragg-council",
+    "name": "Fort Bragg City Council",
+    "place_id": "ca-fort-bragg",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.fortbraggca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-point-arena-council",
+    "name": "Point Arena City Council",
+    "place_id": "ca-point-arena",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://pointarena.ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-ukiah-council",
+    "name": "Ukiah City Council",
+    "place_id": "ca-ukiah",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://cityofukiah.com/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-willits-council",
+    "name": "Willits City Council",
+    "place_id": "ca-willits",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://cityofwillits.org/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

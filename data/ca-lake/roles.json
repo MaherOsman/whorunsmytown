@@ -1,0 +1,56 @@
+[
+  {
+    "id": "role-ca-lake-county-board-of-supervisors-chair-2026-brad-rasmussen",
+    "person_id": "brad-rasmussen",
+    "body_id": "ca-lake-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-la-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-lake-county-board-of-supervisors-vice-chair-2026-jessica-pyska",
+    "person_id": "jessica-pyska",
+    "body_id": "ca-lake-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-la-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-clearlake-council-mayor-2026-tara-downey",
+    "person_id": "tara-downey",
+    "body_id": "ca-clearlake-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-03",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-kwine-clearlake",
+      "src-b8-clearlake-downey"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-lakeport-council-mayor-2026-stacey-mattina",
+    "person_id": "stacey-mattina",
+    "body_id": "ca-lakeport-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-12-15",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-lakeport-mayor"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

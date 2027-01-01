@@ -1,0 +1,172 @@
+[
+  {
+    "id": "term-ca-mendocino-county-supervisor-seat-d1-2025-madeline-cline",
+    "person_id": "madeline-cline",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-me-cline"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-mendocino-county-supervisor-seat-d2-2025-maureen-mulheren",
+    "person_id": "maureen-mulheren",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-me-mulheren"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-mendocino-county-supervisor-seat-d3-2023-john-haschak",
+    "person_id": "john-haschak",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d3",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-me-haschak"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-mendocino-county-supervisor-seat-d3-2027-eric-hart-me",
+    "person_id": "eric-hart-me",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-me-nov-results",
+      "src-b8-me-hart-won"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-mendocino-county-supervisor-seat-d4-2025-bernie-norvell",
+    "person_id": "bernie-norvell",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-me-norvell"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-mendocino-county-supervisor-seat-d5-2023-ted-williams-me",
+    "person_id": "ted-williams-me",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d5",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-me-williams"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-mendocino-county-supervisor-seat-d5-2027-ted-williams-me",
+    "person_id": "ted-williams-me",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-me-beacon-williams"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-fort-bragg-council-seat-marcia-rafanan-2022-marcia-rafanan",
+    "person_id": "marcia-rafanan",
+    "seat_id": "ca-fort-bragg-council-seat-marcia-rafanan",
+    "start_date": "2022-12-12",
+    "start_date_estimated": true,
+    "end_date": "2026-12-14",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-kwine-rafanan"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-fort-bragg-council-seat-marcia-rafanan-2026-marcia-rafanan",
+    "person_id": "marcia-rafanan",
+    "seat_id": "ca-fort-bragg-council-seat-marcia-rafanan",
+    "start_date": "2026-12-14",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-kwine-rafanan"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-ukiah-council-seat-juan-orozco-2022-juan-orozco",
+    "person_id": "juan-orozco",
+    "seat_id": "ca-ukiah-council-seat-juan-orozco",
+    "start_date": "2022-12-07",
+    "start_date_estimated": true,
+    "end_date": "2026-12-02",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ukiah-council"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-ukiah-council-seat-juan-orozco-2026-juan-orozco",
+    "person_id": "juan-orozco",
+    "seat_id": "ca-ukiah-council-seat-juan-orozco",
+    "start_date": "2026-12-02",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ukiah-council",
+      "src-b8-me-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-willits-council-seat-matthew-alaniz-2024-matthew-alaniz",
+    "person_id": "matthew-alaniz",
+    "seat_id": "ca-willits-council-seat-matthew-alaniz",
+    "start_date": "2024-12-11",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-willits-mayor"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

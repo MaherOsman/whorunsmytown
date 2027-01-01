@@ -1,0 +1,98 @@
+[
+  {
+    "id": "src-b8-pl-board",
+    "kind": "official-website",
+    "title": "Board of Supervisors",
+    "publisher": "County of Plumas",
+    "url": "https://www.plumascounty.us/98/Board-of-Supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-pl-d1",
+    "kind": "official-website",
+    "title": "District One",
+    "publisher": "County of Plumas",
+    "url": "https://www.plumascounty.us/229/District-One",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-pl-d2",
+    "kind": "official-website",
+    "title": "District Two",
+    "publisher": "County of Plumas",
+    "url": "https://www.plumascounty.us/230/District-Two",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-pl-d3",
+    "kind": "official-website",
+    "title": "District Three",
+    "publisher": "County of Plumas",
+    "url": "https://www.plumascounty.us/231/District-Three",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-pl-d4",
+    "kind": "official-website",
+    "title": "District Four",
+    "publisher": "County of Plumas",
+    "url": "https://plumascounty.us/232/District-Four",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-pl-d5",
+    "kind": "official-website",
+    "title": "District Five",
+    "publisher": "County of Plumas",
+    "url": "https://www.plumascounty.us/233/District-Five",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-pl-chair",
+    "kind": "news",
+    "title": "Hall elected to chair county board of supervisors",
+    "publisher": "The Plumas Sun",
+    "url": "https://plumassun.org/2026/01/07/hall-elected-to-chair-county-board-of-supervisors",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-pl-june-results",
+    "kind": "election-results",
+    "title": "Plumas County 2026 primary election results",
+    "publisher": "The Ballot Book",
+    "url": "https://theballotbook.com/jurisdictions/53/elections/2026/primary",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-pl-engel-wins",
+    "kind": "news",
+    "title": "Warren, Engel win local elections",
+    "publisher": "The Plumas Sun",
+    "url": "https://plumassun.org/2026/06/26/warren-engel-win-local-elections",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-pl-d3-candidates",
+    "kind": "news",
+    "title": "Meet the candidates: District 3 supervisor",
+    "publisher": "The Plumas Sun",
+    "url": "https://plumassun.org/2026/04/27/meet-the-candidates-board-of-supervisors-district-3",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-portola-members",
+    "kind": "official-website",
+    "title": "Portola City Council: Members",
+    "publisher": "City of Portola",
+    "url": "https://www.cityofportola.gov/portola-city-council-members",
+    "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-b8-portola-appoint",
+    "kind": "news",
+    "title": "Portola council appoints incumbents, new member",
+    "publisher": "The Plumas Sun",
+    "url": "https://plumassun.org/2026/09/03/portola-council-appoints-incumbents-new-member/",
+    "retrieved": "2026-12-31"
+  }
+]

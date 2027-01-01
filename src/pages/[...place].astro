@@ -102,7 +102,9 @@ const firstRound = (seatId: string) => races.find((r) => r.seat.id === seatId)?.
         </p>
         {mainGov.body.partial && (
           <p class="empty small">
-            {mainGov.members.length === 0
+            {mainGov.members.length === 0 && mainGov.executives.length === 0
+              ? `We haven't confirmed who leads the ${mainGov.body.name} yet. Its ${mainGov.body.seat_count} seats are coming soon.`
+              : mainGov.members.length === 0
               ? `We've added the mayor so far. The ${mainGov.body.seat_count} seats on the ${mainGov.body.name} are coming next.`
               : `We've added the ${mainGov.members.length === 1 ? "mayor" : `first ${mainGov.members.length} members`} so far. The other ${mainGov.body.seat_count - mainGov.members.length} seats on the ${mainGov.body.name} are coming next.`}
           </p>

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "role-ca-lassen-county-board-of-supervisors-chair-2026-gary-bridges",
+    "person_id": "gary-bridges",
+    "body_id": "ca-lassen-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-ls-chair",
+      "src-b8-ls-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-lassen-county-board-of-supervisors-vice-chair-2026-aaron-albaugh",
+    "person_id": "aaron-albaugh",
+    "body_id": "ca-lassen-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-ls-chair",
+      "src-b8-ls-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-susanville-council-mayor-2026-mendy-schuster",
+    "person_id": "mendy-schuster",
+    "body_id": "ca-susanville-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-01",
+    "start_date_estimated": true,
+    "end_date": null,
+    "source_ids": [
+      "src-b8-susanville-schuster",
+      "src-b8-susanville-mayor"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

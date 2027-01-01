@@ -1,0 +1,13 @@
+[
+  {
+    "id": "ca-trinity-county-board-of-supervisors",
+    "name": "Trinity County Board of Supervisors",
+    "place_id": "ca-trinity-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.trinitycounty.org/",
+    "last_verified": "2026-12-31"
+  }
+]

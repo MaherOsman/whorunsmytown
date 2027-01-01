@@ -1,0 +1,54 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-lake-county-supervisor-seat-d2-bruno-sabatier",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-lake-county-supervisor-seat-d2",
+    "person_id": "bruno-sabatier",
+    "result": "won",
+    "votes": 1435,
+    "unopposed": true,
+    "source_ids": [
+      "src-b8-la-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-lake-county-supervisor-seat-d3-eddie-crandell",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-lake-county-supervisor-seat-d3",
+    "person_id": "eddie-crandell",
+    "result": "won",
+    "votes": 2004,
+    "vote_percent": 65.3,
+    "source_ids": [
+      "src-b8-la-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-lake-county-supervisor-seat-d3-julia-carrera",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-lake-county-supervisor-seat-d3",
+    "person_id": "julia-carrera",
+    "result": "lost",
+    "votes": 687,
+    "vote_percent": 22.4,
+    "source_ids": [
+      "src-b8-la-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-lake-county-supervisor-seat-d3-danielle-santopietro",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-lake-county-supervisor-seat-d3",
+    "person_id": "danielle-santopietro",
+    "result": "lost",
+    "votes": 376,
+    "vote_percent": 12.3,
+    "source_ids": [
+      "src-b8-la-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

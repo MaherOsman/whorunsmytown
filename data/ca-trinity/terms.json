@@ -1,0 +1,101 @@
+[
+  {
+    "id": "term-ca-trinity-county-supervisor-seat-d1-2023-ric-leutwyler",
+    "person_id": "ric-leutwyler",
+    "seat_id": "ca-trinity-county-supervisor-seat-d1",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-tr-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-trinity-county-supervisor-seat-d1-2027-scott-white-tr",
+    "person_id": "scott-white-tr",
+    "seat_id": "ca-trinity-county-supervisor-seat-d1",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-tr-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-trinity-county-supervisor-seat-d2-2025-jill-cox",
+    "person_id": "jill-cox",
+    "seat_id": "ca-trinity-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-tr-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-trinity-county-supervisor-seat-d3-2025-liam-gogan",
+    "person_id": "liam-gogan",
+    "seat_id": "ca-trinity-county-supervisor-seat-d3",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-tr-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-trinity-county-supervisor-seat-d4-2023-heidi-carpenter-harris",
+    "person_id": "heidi-carpenter-harris",
+    "seat_id": "ca-trinity-county-supervisor-seat-d4",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-tr-board",
+      "src-b8-tr-carpenter"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-trinity-county-supervisor-seat-d4-2027-duncan-mcintosh",
+    "person_id": "duncan-mcintosh",
+    "seat_id": "ca-trinity-county-supervisor-seat-d4",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-tr-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-trinity-county-supervisor-seat-d5-2025-julia-brownfield",
+    "person_id": "julia-brownfield",
+    "seat_id": "ca-trinity-county-supervisor-seat-d5",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-tr-board"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

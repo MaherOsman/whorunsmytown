@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ca-lake-county",
+    "name": "Lake County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06033",
+    "description": "Lakeport is the county seat, and the county has 2 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-lake-county-board-of-supervisors",
+    "boundary_file": "ca-lake/boundaries/ca-lake-county.geojson",
+    "website": "https://www.lakecountyca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-clearlake",
+    "name": "Clearlake",
+    "type": "city",
+    "parent_id": "ca-lake-county",
+    "state_code": "CA",
+    "geoid": "0613945",
+    "boundary_file": "ca-lake/boundaries/cities/ca-clearlake.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-clearlake-council",
+    "website": "https://www.clearlake.ca.us/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-lakeport",
+    "name": "Lakeport",
+    "type": "city",
+    "parent_id": "ca-lake-county",
+    "state_code": "CA",
+    "geoid": "0639710",
+    "boundary_file": "ca-lake/boundaries/cities/ca-lakeport.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-lakeport-council",
+    "website": "https://www.cityoflakeport.com/",
+    "last_verified": "2026-12-31"
+  }
+]

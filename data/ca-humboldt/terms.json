@@ -1,0 +1,259 @@
+[
+  {
+    "id": "term-ca-humboldt-county-supervisor-seat-d1-2025-rex-bohn",
+    "person_id": "rex-bohn",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-d1",
+      "src-b8-hu-calendar"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-humboldt-county-supervisor-seat-d2-2025-michelle-bushnell",
+    "person_id": "michelle-bushnell",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-d2",
+      "src-b8-hu-calendar"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-humboldt-county-supervisor-seat-d3-2025-mike-wilson-hu",
+    "person_id": "mike-wilson-hu",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d3",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-d3",
+      "src-b8-hu-calendar"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-humboldt-county-supervisor-seat-d4-2023-natalie-arroyo",
+    "person_id": "natalie-arroyo",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d4",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-d4",
+      "src-b8-hu-calendar"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-humboldt-county-supervisor-seat-d4-2027-natalie-arroyo",
+    "person_id": "natalie-arroyo",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d4",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-humboldt-county-supervisor-seat-d5-2023-steve-madrone",
+    "person_id": "steve-madrone",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d5",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-calendar"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-humboldt-county-supervisor-seat-d5-2027-mary-burke-hu",
+    "person_id": "mary-burke-hu",
+    "seat_id": "ca-humboldt-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-june-results",
+      "src-b8-hu-d5"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-arcata-council-seat-stacy-atkins-salazar-2020-stacy-atkins-salazar",
+    "person_id": "stacy-atkins-salazar",
+    "seat_id": "ca-arcata-council-seat-stacy-atkins-salazar",
+    "start_date": "2020-12-10",
+    "start_date_estimated": true,
+    "end_date": "2024-12-11",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-arcata-atkins"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-arcata-council-seat-stacy-atkins-salazar-2024-stacy-atkins-salazar",
+    "person_id": "stacy-atkins-salazar",
+    "seat_id": "ca-arcata-council-seat-stacy-atkins-salazar",
+    "start_date": "2024-12-11",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-arcata-atkins"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-blue-lake-council-seat-elise-scafani-2022-elise-scafani",
+    "person_id": "elise-scafani",
+    "seat_id": "ca-blue-lake-council-seat-elise-scafani",
+    "start_date": "2022-12-13",
+    "start_date_estimated": true,
+    "end_date": "2026-12-15",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-bluelake-council"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-blue-lake-council-seat-elise-scafani-2026-elise-scafani",
+    "person_id": "elise-scafani",
+    "seat_id": "ca-blue-lake-council-seat-elise-scafani",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-eureka-mayor-2022-kim-bergel",
+    "person_id": "kim-bergel",
+    "seat_id": "ca-eureka-mayor",
+    "start_date": "2022-12-06",
+    "start_date_estimated": true,
+    "end_date": "2026-12-15",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-eureka-bergel-statement"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-eureka-mayor-2026-kim-bergel",
+    "person_id": "kim-bergel",
+    "seat_id": "ca-eureka-mayor",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-ferndale-mayor-2022-randy-cady",
+    "person_id": "randy-cady",
+    "seat_id": "ca-ferndale-mayor",
+    "start_date": "2022-12-14",
+    "start_date_estimated": true,
+    "end_date": "2026-12-16",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-ferndale-council"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-ferndale-mayor-2026-randy-cady",
+    "person_id": "randy-cady",
+    "seat_id": "ca-ferndale-mayor",
+    "start_date": "2026-12-16",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-rio-dell-council-seat-debra-garnes-2022-debra-garnes",
+    "person_id": "debra-garnes",
+    "seat_id": "ca-rio-dell-council-seat-debra-garnes",
+    "start_date": "2022-12-06",
+    "start_date_estimated": true,
+    "end_date": "2026-12-15",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-riodell-council"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-rio-dell-council-seat-debra-garnes-2026-debra-garnes",
+    "person_id": "debra-garnes",
+    "seat_id": "ca-rio-dell-council-seat-debra-garnes",
+    "start_date": "2026-12-15",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-hu-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-trinidad-council-seat-bryce-kenny-2024-bryce-kenny",
+    "person_id": "bryce-kenny",
+    "seat_id": "ca-trinidad-council-seat-bryce-kenny",
+    "start_date": "2024-12-10",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-trinidad-council"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

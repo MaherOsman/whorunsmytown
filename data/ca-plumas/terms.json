@@ -1,0 +1,123 @@
+[
+  {
+    "id": "term-ca-plumas-county-supervisor-seat-d1-2025-dwight-ceresola",
+    "person_id": "dwight-ceresola",
+    "seat_id": "ca-plumas-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-pl-d1"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-plumas-county-supervisor-seat-d2-2025-kevin-goss",
+    "person_id": "kevin-goss",
+    "seat_id": "ca-plumas-county-supervisor-seat-d2",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-pl-d2"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-plumas-county-supervisor-seat-d3-2023-tom-mcgowan",
+    "person_id": "tom-mcgowan",
+    "seat_id": "ca-plumas-county-supervisor-seat-d3",
+    "start_date": "2023-01-02",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-pl-d3"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-plumas-county-supervisor-seat-d3-2027-shawn-mckenzie",
+    "person_id": "shawn-mckenzie",
+    "seat_id": "ca-plumas-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-pl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-plumas-county-supervisor-seat-d4-2025-mimi-hall",
+    "person_id": "mimi-hall",
+    "seat_id": "ca-plumas-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-pl-d4"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-plumas-county-supervisor-seat-d5-2023-jeff-engel",
+    "person_id": "jeff-engel",
+    "seat_id": "ca-plumas-county-supervisor-seat-d5",
+    "start_date": "2023-01-02",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-pl-d5"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-plumas-county-supervisor-seat-d5-2027-jeff-engel",
+    "person_id": "jeff-engel",
+    "seat_id": "ca-plumas-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-pl-engel-wins"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-portola-council-seat-bill-powers-portola-2022-bill-powers-portola",
+    "person_id": "bill-powers-portola",
+    "seat_id": "ca-portola-council-seat-bill-powers-portola",
+    "start_date": "2022-12-14",
+    "start_date_estimated": true,
+    "end_date": "2026-12-09",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-portola-members"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-portola-council-seat-bill-powers-portola-2026-bill-powers-portola",
+    "person_id": "bill-powers-portola",
+    "seat_id": "ca-portola-council-seat-bill-powers-portola",
+    "start_date": "2026-12-09",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "appointed",
+    "party": null,
+    "source_ids": [
+      "src-b8-portola-appoint"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

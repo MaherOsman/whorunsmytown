@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ca-del-norte-county",
+    "name": "Del Norte County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06015",
+    "description": "Crescent City is the county seat, and the county has 1 incorporated city.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-del-norte-county-board-of-supervisors",
+    "boundary_file": "ca-del-norte/boundaries/ca-del-norte-county.geojson",
+    "website": "https://www.co.del-norte.ca.us/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-crescent-city",
+    "name": "Crescent City",
+    "type": "city",
+    "parent_id": "ca-del-norte-county",
+    "state_code": "CA",
+    "geoid": "0617022",
+    "boundary_file": "ca-del-norte/boundaries/cities/ca-crescent-city.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-crescent-city-council",
+    "website": "https://www.crescentcity.org/",
+    "last_verified": "2026-12-31"
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ca-siskiyou-county-board-of-supervisors",
+    "name": "Siskiyou County Board of Supervisors",
+    "place_id": "ca-siskiyou-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.siskiyoucounty.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-dorris-council",
+    "name": "Dorris City Council",
+    "place_id": "ca-dorris",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.dorrisca.us/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-dunsmuir-council",
+    "name": "Dunsmuir City Council",
+    "place_id": "ca-dunsmuir",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://dunsmuirca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-etna-council",
+    "name": "Etna City Council",
+    "place_id": "ca-etna",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://etnaca.com/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-fort-jones-council",
+    "name": "Fort Jones Town Council",
+    "place_id": "ca-fort-jones",
+    "level": "city",
+    "description": "Sets town policy and the budget, passes local laws, and appoints the town manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://fortjonesca.org/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-montague-council",
+    "name": "Montague City Council",
+    "place_id": "ca-montague",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://cityofmontagueca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-mount-shasta-council",
+    "name": "Mount Shasta City Council",
+    "place_id": "ca-mount-shasta",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.mtshastaca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-tulelake-council",
+    "name": "Tulelake City Council",
+    "place_id": "ca-tulelake",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://cityoftulelake.com/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-weed-council",
+    "name": "Weed City Council",
+    "place_id": "ca-weed",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://ci.weed.ca.us/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-yreka-council",
+    "name": "Yreka City Council",
+    "place_id": "ca-yreka",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "at-large",
+    "website": "https://www.ci.yreka.ca.us/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

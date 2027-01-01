@@ -1,0 +1,270 @@
+[
+  {
+    "id": "madeline-cline",
+    "name": "Madeline Cline",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/Madeline-Cline",
+      "email": "clinem@mendocinocounty.gov",
+      "phone": "707-671-5638"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Grew up in Redwood Valley, where she still lives with her husband.",
+        "source_ids": [
+          "src-b8-me-cline"
+        ]
+      },
+      "background": {
+        "text": "Earned a bachelor's degree from Sonoma State University and worked summers at Savings Bank of Mendocino County. She then advised a state legislator on bills and the state budget in the California State Assembly.",
+        "source_ids": [
+          "src-b8-me-cline"
+        ]
+      },
+      "path_to_office": {
+        "text": "Took office in January 2025 in her first term.",
+        "source_ids": [
+          "src-b8-me-cline"
+        ]
+      }
+    }
+  },
+  {
+    "id": "maureen-mulheren",
+    "name": "Maureen Mulheren",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/Maureen-Mulheren",
+      "email": "mulherenm@mendocinocounty.gov",
+      "phone": "707-391-3664"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born and raised in Ukiah, where she raised two daughters.",
+        "source_ids": [
+          "src-b8-me-mulheren"
+        ]
+      },
+      "background": {
+        "text": "Ran a licensed insurance agency for ten years and served on many local boards and commissions.",
+        "source_ids": [
+          "src-b8-me-mulheren"
+        ]
+      },
+      "path_to_office": {
+        "text": "Elected to the Ukiah City Council in 2014 and 2018 and served as Ukiah's mayor in 2019. She has represented District 2 since January 2021.",
+        "source_ids": [
+          "src-b8-me-mulheren"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "economic-development",
+          "summary": "Names economic development and public health among her main interests.",
+          "source_ids": [
+            "src-b8-me-mulheren"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "john-haschak",
+    "name": "John Haschak",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/John-Haschak",
+      "email": "haschakj@mendocinocounty.gov"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Raised in Willits, where he and his wife Janice raised their two children.",
+        "source_ids": [
+          "src-b8-me-haschak"
+        ]
+      },
+      "background": {
+        "text": "Studied history and political science at UCLA and was a Peace Corps volunteer in Guatemala. He taught in Willits schools for 28 years and led the Willits Teachers Association.",
+        "source_ids": [
+          "src-b8-me-haschak"
+        ]
+      },
+      "path_to_office": {
+        "text": "Has represented District 3 since January 2019. He did not run in 2026, and Eric Hart takes the seat in January 2027.",
+        "source_ids": [
+          "src-b8-me-haschak",
+          "src-b8-me-hart-won"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bernie-norvell",
+    "name": "Bernie Norvell",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/Bernie-Norvell",
+      "email": "norvellb@mendocinocounty.gov",
+      "phone": "707-671-5866"
+    },
+    "bio": {
+      "background": {
+        "text": "Served on the Fort Bragg City Council, including as mayor.",
+        "source_ids": [
+          "src-b8-me-norvell"
+        ]
+      },
+      "path_to_office": {
+        "text": "Took office in January 2025 to represent Fort Bragg and the north coast. The board chose him as chair for 2026.",
+        "source_ids": [
+          "src-b8-me-norvell",
+          "src-b8-me-chair"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Says he is committed to transparency, accountability and careful use of public money.",
+          "source_ids": [
+            "src-b8-me-norvell"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ted-williams-me",
+    "name": "Ted Williams",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.mendocinocounty.gov/Home/BOS-Home-Widget/Ted-Williams",
+      "email": "williamst@mendocinocounty.gov",
+      "phone": "707-937-3500"
+    },
+    "bio": {
+      "hometown": {
+        "text": "Born in Mendocino County and raised in Comptche. He is the father of two adult children.",
+        "source_ids": [
+          "src-b8-me-williams"
+        ]
+      },
+      "background": {
+        "text": "Designed embedded systems, including software, firmware and hardware, and spent more than two decades in fire and emergency medical services in Albion, about eight years of them as fire chief.",
+        "source_ids": [
+          "src-b8-me-williams"
+        ]
+      },
+      "path_to_office": {
+        "text": "First elected in 2018 and in office since January 2019. He won a third term outright in June 2026 with about 56 percent of the vote and is vice chair for 2026.",
+        "source_ids": [
+          "src-b8-me-williams",
+          "src-b8-me-beacon-williams",
+          "src-b8-me-chair"
+        ]
+      }
+    }
+  },
+  {
+    "id": "eric-hart-me",
+    "name": "Eric Hart",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "background": {
+        "text": "A nonprofit and business consultant who lives off the grid near Willits. He has served on the Mendocino County Civil Grand Jury and on several local nonprofit boards.",
+        "source_ids": [
+          "src-b8-me-sup3-statements"
+        ]
+      },
+      "path_to_office": {
+        "text": "Finished second in the June 2026 primary, then beat Buffey Wright Bourassa in November, 3,061 votes to 2,355. He takes office in January 2027.",
+        "source_ids": [
+          "src-b8-me-june-results",
+          "src-b8-me-nov-results",
+          "src-b8-me-hart-won"
+        ]
+      },
+      "supports": [
+        {
+          "topic": "budget",
+          "summary": "Wants accurate financial information, modern systems and clear accountability in county government.",
+          "source_ids": [
+            "src-b8-me-sup3-statements"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "buffey-wright-bourassa",
+    "name": "Buffey Wright Bourassa",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "clay-romero",
+    "name": "Clay Romero",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "russell-green-me",
+    "name": "Russell Green",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "kevin-evans-me",
+    "name": "Kevin Evans",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "todd-lyly",
+    "name": "Todd Lyly",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "marcia-rafanan",
+    "name": "Marcia Rafanan",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Served as Fort Bragg's vice mayor and won a new four-year council term in November 2026. On December 14, 2026, the council made her the city's first Native American mayor and only the third woman to hold the job.",
+        "source_ids": [
+          "src-b8-kwine-rafanan",
+          "src-b8-fortbragg-mayor"
+        ]
+      }
+    }
+  },
+  {
+    "id": "juan-orozco",
+    "name": "Juan Orozco",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://cityofukiah.com/city-council/",
+      "email": "jorozco@cityofukiah.com",
+      "phone": "(707) 367-1216"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "First elected to the Ukiah City Council in 2018. He was the only incumbent re-elected in November 2026 and became mayor in December 2026, with a term to 2030.",
+        "source_ids": [
+          "src-b8-ukiah-council",
+          "src-b8-me-nov-results",
+          "src-b8-ukiah-reception"
+        ]
+      }
+    }
+  },
+  {
+    "id": "matthew-alaniz",
+    "name": "Matthew Alaniz",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Served as vice mayor of Willits in 2026. The council chose him as mayor 5 to 0 on December 9, 2026.",
+        "source_ids": [
+          "src-b8-willits-mayor",
+          "src-b8-willits-mayor-2"
+        ]
+      }
+    }
+  }
+]

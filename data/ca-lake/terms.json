@@ -1,0 +1,146 @@
+[
+  {
+    "id": "term-ca-lake-county-supervisor-seat-d1-2025-helen-owen",
+    "person_id": "helen-owen",
+    "seat_id": "ca-lake-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-la-owen",
+      "src-b8-la-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lake-county-supervisor-seat-d2-2023-bruno-sabatier",
+    "person_id": "bruno-sabatier",
+    "seat_id": "ca-lake-county-supervisor-seat-d2",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-la-sabatier",
+      "src-b8-la-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lake-county-supervisor-seat-d2-2027-bruno-sabatier",
+    "person_id": "bruno-sabatier",
+    "seat_id": "ca-lake-county-supervisor-seat-d2",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-la-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lake-county-supervisor-seat-d3-2023-eddie-crandell",
+    "person_id": "eddie-crandell",
+    "seat_id": "ca-lake-county-supervisor-seat-d3",
+    "start_date": "2023-01-02",
+    "start_date_estimated": true,
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-la-crandell",
+      "src-b8-la-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lake-county-supervisor-seat-d3-2027-eddie-crandell",
+    "person_id": "eddie-crandell",
+    "seat_id": "ca-lake-county-supervisor-seat-d3",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-la-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lake-county-supervisor-seat-d4-2025-brad-rasmussen",
+    "person_id": "brad-rasmussen",
+    "seat_id": "ca-lake-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-la-rasmussen",
+      "src-b8-la-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lake-county-supervisor-seat-d5-2025-jessica-pyska",
+    "person_id": "jessica-pyska",
+    "seat_id": "ca-lake-county-supervisor-seat-d5",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-la-pyska",
+      "src-b8-la-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-clearlake-council-seat-tara-downey-2024-tara-downey",
+    "person_id": "tara-downey",
+    "seat_id": "ca-clearlake-council-seat-tara-downey",
+    "start_date": "2024-12-05",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-clearlake-downey"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lakeport-council-seat-stacey-mattina-2022-stacey-mattina",
+    "person_id": "stacey-mattina",
+    "seat_id": "ca-lakeport-council-seat-stacey-mattina",
+    "start_date": "2022-12-20",
+    "start_date_estimated": true,
+    "end_date": "2026-12-15",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-lakeport-elections"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-lakeport-council-seat-stacey-mattina-2026-stacey-mattina",
+    "person_id": "stacey-mattina",
+    "seat_id": "ca-lakeport-council-seat-stacey-mattina",
+    "start_date": "2026-12-15",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-lakeport-mayor"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

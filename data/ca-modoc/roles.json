@@ -1,0 +1,41 @@
+[
+  {
+    "id": "role-ca-modoc-county-board-of-supervisors-chair-2026-geri-byrne",
+    "person_id": "geri-byrne",
+    "body_id": "ca-modoc-county-board-of-supervisors",
+    "title": "Chair",
+    "kind": "presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-mo-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-modoc-county-board-of-supervisors-vice-chair-2026-kathie-rhoads",
+    "person_id": "kathie-rhoads",
+    "body_id": "ca-modoc-county-board-of-supervisors",
+    "title": "Vice Chair",
+    "kind": "vice-presiding",
+    "start_date": "2026-01-13",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-mo-chair"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "role-ca-alturas-council-mayor-2026-jennifer-engel-alturas",
+    "person_id": "jennifer-engel-alturas",
+    "body_id": "ca-alturas-council",
+    "title": "Mayor",
+    "kind": "presiding",
+    "start_date": "2026-07-21",
+    "end_date": null,
+    "source_ids": [
+      "src-b8-alturas-mayor-2026"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-siskiyou-county-supervisor-seat-d3-mario-burch",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-siskiyou-county-supervisor-seat-d3",
+    "person_id": "mario-burch",
+    "result": "won",
+    "votes": 1540,
+    "vote_percent": 58.4,
+    "source_ids": [
+      "src-b8-si-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-siskiyou-county-supervisor-seat-d3-bianca-garza",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-siskiyou-county-supervisor-seat-d3",
+    "person_id": "bianca-garza",
+    "result": "lost",
+    "votes": 1099,
+    "vote_percent": 41.6,
+    "source_ids": [
+      "src-b8-si-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-siskiyou-county-supervisor-seat-d5-benjamin-bishop",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-siskiyou-county-supervisor-seat-d5",
+    "person_id": "benjamin-bishop",
+    "result": "won",
+    "votes": 1356,
+    "vote_percent": 50.3,
+    "source_ids": [
+      "src-b8-si-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-siskiyou-county-supervisor-seat-d5-carl-hammond",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-siskiyou-county-supervisor-seat-d5",
+    "person_id": "carl-hammond",
+    "result": "lost",
+    "votes": 1338,
+    "vote_percent": 49.7,
+    "source_ids": [
+      "src-b8-si-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-del-norte-county-supervisor-seat-d3-chris-howard-dn",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-del-norte-county-supervisor-seat-d3",
+    "person_id": "chris-howard-dn",
+    "result": "won",
+    "votes": 959,
+    "vote_percent": 60.0,
+    "source_ids": [
+      "src-b8-dn-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-del-norte-county-supervisor-seat-d3-lupe-gutierrez-dn",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-del-norte-county-supervisor-seat-d3",
+    "person_id": "lupe-gutierrez-dn",
+    "result": "lost",
+    "votes": 639,
+    "vote_percent": 40.0,
+    "source_ids": [
+      "src-b8-dn-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-del-norte-county-supervisor-seat-d4-joey-borges",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-del-norte-county-supervisor-seat-d4",
+    "person_id": "joey-borges",
+    "result": "won",
+    "votes": 1092,
+    "vote_percent": 72.1,
+    "source_ids": [
+      "src-b8-dn-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-del-norte-county-supervisor-seat-d4-lisa-cundall",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-del-norte-county-supervisor-seat-d4",
+    "person_id": "lisa-cundall",
+    "result": "lost",
+    "votes": 273,
+    "vote_percent": 18.0,
+    "source_ids": [
+      "src-b8-dn-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-del-norte-county-supervisor-seat-d4-margaret-ann-sargent",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-del-norte-county-supervisor-seat-d4",
+    "person_id": "margaret-ann-sargent",
+    "result": "lost",
+    "votes": 149,
+    "vote_percent": 9.8,
+    "source_ids": [
+      "src-b8-dn-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

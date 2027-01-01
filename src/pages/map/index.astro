@@ -155,7 +155,7 @@ const totalTowns = info.reduce((n, i) => n + i.towns.length, 0);
                   <a href={placeUrl(i.county)} data-pick={i.county.id} style={`--c:${colorOf(i.county)}`}>
                     <span class="tag" aria-hidden="true" />
                     <span class="nm">{shortName(i.county)}</span>
-                    <span class="muted">{i.members.length} supervisors{i.towns.length ? `, ${i.towns.length} cities` : ""}</span>
+                    <span class="muted">{i.members.length} supervisors{i.towns.length ? `, ${i.towns.length} ${i.towns.length === 1 ? "city" : "cities"}` : ""}</span>
                   </a>
                 </li>
               ))}

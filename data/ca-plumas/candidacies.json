@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-plumas-county-supervisor-seat-d3-shawn-mckenzie",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-plumas-county-supervisor-seat-d3",
+    "person_id": "shawn-mckenzie",
+    "result": "won",
+    "votes": 1047,
+    "vote_percent": 74.0,
+    "source_ids": [
+      "src-b8-pl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-plumas-county-supervisor-seat-d3-douglas-brower",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-plumas-county-supervisor-seat-d3",
+    "person_id": "douglas-brower",
+    "result": "lost",
+    "votes": 367,
+    "vote_percent": 26.0,
+    "source_ids": [
+      "src-b8-pl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-plumas-county-supervisor-seat-d5-jeff-engel",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-plumas-county-supervisor-seat-d5",
+    "person_id": "jeff-engel",
+    "result": "won",
+    "votes": 814,
+    "vote_percent": 52.7,
+    "source_ids": [
+      "src-b8-pl-june-results",
+      "src-b8-pl-engel-wins"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-plumas-county-supervisor-seat-d5-nick-collin",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-plumas-county-supervisor-seat-d5",
+    "person_id": "nick-collin",
+    "result": "lost",
+    "votes": 516,
+    "vote_percent": 33.4,
+    "source_ids": [
+      "src-b8-pl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-plumas-county-supervisor-seat-d5-mimi-garner",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-plumas-county-supervisor-seat-d5",
+    "person_id": "mimi-garner",
+    "result": "lost",
+    "votes": 216,
+    "vote_percent": 14.0,
+    "source_ids": [
+      "src-b8-pl-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

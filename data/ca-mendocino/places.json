@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ca-mendocino-county",
+    "name": "Mendocino County",
+    "type": "county",
+    "parent_id": "ca",
+    "state_code": "CA",
+    "geoid": "06045",
+    "description": "Ukiah is the county seat, and the county has 4 incorporated cities.",
+    "form_of_government": "board-administrator",
+    "governing_body_id": "ca-mendocino-county-board-of-supervisors",
+    "boundary_file": "ca-mendocino/boundaries/ca-mendocino-county.geojson",
+    "website": "https://www.mendocinocounty.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-fort-bragg",
+    "name": "Fort Bragg",
+    "type": "city",
+    "parent_id": "ca-mendocino-county",
+    "state_code": "CA",
+    "geoid": "0625058",
+    "boundary_file": "ca-mendocino/boundaries/cities/ca-fort-bragg.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-fort-bragg-council",
+    "website": "https://www.fortbraggca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-point-arena",
+    "name": "Point Arena",
+    "type": "city",
+    "parent_id": "ca-mendocino-county",
+    "state_code": "CA",
+    "geoid": "0657876",
+    "boundary_file": "ca-mendocino/boundaries/cities/ca-point-arena.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-point-arena-council",
+    "website": "https://pointarena.ca.gov/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-ukiah",
+    "name": "Ukiah",
+    "type": "city",
+    "parent_id": "ca-mendocino-county",
+    "state_code": "CA",
+    "geoid": "0681134",
+    "boundary_file": "ca-mendocino/boundaries/cities/ca-ukiah.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-ukiah-council",
+    "website": "https://cityofukiah.com/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-willits",
+    "name": "Willits",
+    "type": "city",
+    "parent_id": "ca-mendocino-county",
+    "state_code": "CA",
+    "geoid": "0685600",
+    "boundary_file": "ca-mendocino/boundaries/cities/ca-willits.geojson",
+    "form_of_government": "council-manager",
+    "governing_body_id": "ca-willits-council",
+    "website": "https://cityofwillits.org/",
+    "last_verified": "2026-12-31"
+  }
+]

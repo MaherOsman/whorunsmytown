@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-lassen-county-supervisor-seat-d3-craig-hemphill",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-lassen-county-supervisor-seat-d3",
+    "person_id": "craig-hemphill",
+    "result": "won",
+    "votes": 1241,
+    "unopposed": true,
+    "source_ids": [
+      "src-b8-ls-june-results",
+      "src-b8-ls-june-bb"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-lassen-county-supervisor-seat-d5-jason-ingram",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-lassen-county-supervisor-seat-d5",
+    "person_id": "jason-ingram",
+    "result": "won",
+    "votes": 980,
+    "unopposed": true,
+    "source_ids": [
+      "src-b8-ls-june-results",
+      "src-b8-ls-june-bb"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

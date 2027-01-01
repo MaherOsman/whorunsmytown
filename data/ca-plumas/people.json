@@ -1,0 +1,134 @@
+[
+  {
+    "id": "dwight-ceresola",
+    "name": "Dwight Ceresola",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.plumascounty.us/229/District-One"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 1. His current term runs from January 2025 to January 2029.",
+        "source_ids": [
+          "src-b8-pl-board",
+          "src-b8-pl-d1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kevin-goss",
+    "name": "Kevin Goss",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.plumascounty.us/230/District-Two"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 2. He chaired the board in 2025 and is vice chair for 2026.",
+        "source_ids": [
+          "src-b8-pl-d2",
+          "src-b8-pl-chair"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tom-mcgowan",
+    "name": "Tom McGowan",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.plumascounty.us/231/District-Three"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 3, the Lake Almanor area. He did not seek a second term in 2026, and Shawn McKenzie takes the seat in January 2027.",
+        "source_ids": [
+          "src-b8-pl-d3",
+          "src-b8-pl-d3-candidates",
+          "src-b8-pl-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mimi-hall",
+    "name": "Mimi Hall",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://plumascounty.us/232/District-Four"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Represents District 4 and chairs the board in 2026.",
+        "source_ids": [
+          "src-b8-pl-d4",
+          "src-b8-pl-chair"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jeff-engel",
+    "name": "Jeff Engel",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.plumascounty.us/233/District-Five"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Won his fourth term representing District 5 in June 2026, clearing the 50 percent mark in a three-way race.",
+        "source_ids": [
+          "src-b8-pl-engel-wins",
+          "src-b8-pl-june-results"
+        ]
+      }
+    }
+  },
+  {
+    "id": "shawn-mckenzie",
+    "name": "Shawn McKenzie",
+    "last_verified": "2026-12-31",
+    "bio": {
+      "path_to_office": {
+        "text": "Won the District 3 race in June 2026 with 74 percent of the vote over Douglas Brower and takes office in January 2027.",
+        "source_ids": [
+          "src-b8-pl-june-results",
+          "src-b8-pl-d3-candidates"
+        ]
+      }
+    }
+  },
+  {
+    "id": "douglas-brower",
+    "name": "Douglas Brower",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "nick-collin",
+    "name": "Nick Collin",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "mimi-garner",
+    "name": "Mimi Garner",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "bill-powers-portola",
+    "name": "Bill Powers",
+    "last_verified": "2026-12-31",
+    "official_contact": {
+      "page": "https://www.cityofportola.gov/portola-city-council-members"
+    },
+    "bio": {
+      "path_to_office": {
+        "text": "Serves as mayor of Portola. In August 2026 the council appointed him to a new four-year term through 2030 in place of an election.",
+        "source_ids": [
+          "src-b8-portola-members",
+          "src-b8-portola-appoint"
+        ]
+      }
+    }
+  }
+]

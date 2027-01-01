@@ -1,0 +1,97 @@
+[
+  {
+    "id": "ca-humboldt-county-board-of-supervisors",
+    "name": "Humboldt County Board of Supervisors",
+    "place_id": "ca-humboldt-county",
+    "level": "county",
+    "description": "Sets the county budget and policies for county services, and acts as the local government for unincorporated areas.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://humboldtgov.org/",
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "ca-arcata-council",
+    "name": "Arcata City Council",
+    "place_id": "ca-arcata",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "at-large",
+    "website": "https://www.cityofarcata.org/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-blue-lake-council",
+    "name": "Blue Lake City Council",
+    "place_id": "ca-blue-lake",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://bluelake.ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-eureka-council",
+    "name": "Eureka City Council",
+    "place_id": "ca-eureka",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "by-district",
+    "website": "https://www.eurekaca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-ferndale-council",
+    "name": "Ferndale City Council",
+    "place_id": "ca-ferndale",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "at-large",
+    "website": "https://ci.ferndale.ca.us/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-fortuna-council",
+    "name": "Fortuna City Council",
+    "place_id": "ca-fortuna",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "at-large",
+    "website": "https://www.friendlyfortuna.com/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-rio-dell-council",
+    "name": "Rio Dell City Council",
+    "place_id": "ca-rio-dell",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "not-recorded",
+    "website": "https://www.cityofriodell.ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  },
+  {
+    "id": "ca-trinidad-council",
+    "name": "Trinidad City Council",
+    "place_id": "ca-trinidad",
+    "level": "city",
+    "description": "Sets city policy and the budget, passes local laws, and appoints the city manager.",
+    "seat_count": 5,
+    "election_method": "at-large",
+    "website": "https://www.trinidad.ca.gov/",
+    "last_verified": "2026-12-31",
+    "partial": true
+  }
+]

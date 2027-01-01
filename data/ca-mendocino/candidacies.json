@@ -1,0 +1,120 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-mendocino-county-supervisor-seat-d3-buffey-wright-bourassa",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d3",
+    "person_id": "buffey-wright-bourassa",
+    "result": "advanced",
+    "votes": 1497,
+    "vote_percent": 32.7,
+    "source_ids": [
+      "src-b8-me-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-mendocino-county-supervisor-seat-d3-eric-hart-me",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d3",
+    "person_id": "eric-hart-me",
+    "result": "advanced",
+    "votes": 1447,
+    "vote_percent": 31.7,
+    "source_ids": [
+      "src-b8-me-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-mendocino-county-supervisor-seat-d3-clay-romero",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d3",
+    "person_id": "clay-romero",
+    "result": "lost",
+    "votes": 1030,
+    "vote_percent": 22.5,
+    "source_ids": [
+      "src-b8-me-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-mendocino-county-supervisor-seat-d3-russell-green-me",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d3",
+    "person_id": "russell-green-me",
+    "result": "lost",
+    "votes": 597,
+    "vote_percent": 13.1,
+    "source_ids": [
+      "src-b8-me-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-mendocino-county-supervisor-seat-d5-ted-williams-me",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d5",
+    "person_id": "ted-williams-me",
+    "result": "won",
+    "votes": 3051,
+    "vote_percent": 55.6,
+    "source_ids": [
+      "src-b8-me-june-results",
+      "src-b8-me-beacon-williams"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-mendocino-county-supervisor-seat-d5-kevin-evans-me",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d5",
+    "person_id": "kevin-evans-me",
+    "result": "lost",
+    "votes": 1371,
+    "vote_percent": 25.0,
+    "source_ids": [
+      "src-b8-me-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-mendocino-county-supervisor-seat-d5-todd-lyly",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d5",
+    "person_id": "todd-lyly",
+    "result": "lost",
+    "votes": 1064,
+    "vote_percent": 19.4,
+    "source_ids": [
+      "src-b8-me-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-mendocino-county-supervisor-seat-d3-eric-hart-me",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d3",
+    "person_id": "eric-hart-me",
+    "result": "won",
+    "votes": 3061,
+    "vote_percent": 56.52,
+    "source_ids": [
+      "src-b8-me-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-11-03-general-ca-mendocino-county-supervisor-seat-d3-buffey-wright-bourassa",
+    "election_id": "ca-2026-11-03-general",
+    "seat_id": "ca-mendocino-county-supervisor-seat-d3",
+    "person_id": "buffey-wright-bourassa",
+    "result": "lost",
+    "votes": 2355,
+    "vote_percent": 43.48,
+    "source_ids": [
+      "src-b8-me-nov-results"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

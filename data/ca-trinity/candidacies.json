@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-trinity-county-supervisor-seat-d1-scott-white-tr",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-trinity-county-supervisor-seat-d1",
+    "person_id": "scott-white-tr",
+    "result": "won",
+    "votes": 634,
+    "vote_percent": 59.0,
+    "source_ids": [
+      "src-b8-tr-june-results",
+      "src-b8-tr-june-bb"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-trinity-county-supervisor-seat-d1-zachery-sullivan",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-trinity-county-supervisor-seat-d1",
+    "person_id": "zachery-sullivan",
+    "result": "lost",
+    "votes": 441,
+    "vote_percent": 41.0,
+    "source_ids": [
+      "src-b8-tr-june-results",
+      "src-b8-tr-june-bb"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "cand-ca-2026-06-02-primary-ca-trinity-county-supervisor-seat-d4-duncan-mcintosh",
+    "election_id": "ca-2026-06-02-primary",
+    "seat_id": "ca-trinity-county-supervisor-seat-d4",
+    "person_id": "duncan-mcintosh",
+    "result": "won",
+    "votes": 479,
+    "unopposed": true,
+    "source_ids": [
+      "src-b8-tr-june-results",
+      "src-b8-tr-june-bb"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]

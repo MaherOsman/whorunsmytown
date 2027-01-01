@@ -1,0 +1,112 @@
+[
+  {
+    "id": "term-ca-sierra-county-supervisor-seat-d1-2025-lee-adams-sierra",
+    "person_id": "lee-adams-sierra",
+    "seat_id": "ca-sierra-county-supervisor-seat-d1",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-sr-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sierra-county-supervisor-seat-d2-2023-lila-heuer",
+    "person_id": "lila-heuer",
+    "seat_id": "ca-sierra-county-supervisor-seat-d2",
+    "start_date": "2023-01-02",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-sr-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sierra-county-supervisor-seat-d2-2027-bryan-davey",
+    "person_id": "bryan-davey",
+    "seat_id": "ca-sierra-county-supervisor-seat-d2",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-sr-nov-canvass",
+      "src-b8-mm-davey"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sierra-county-supervisor-seat-d3-2025-paul-roen",
+    "person_id": "paul-roen",
+    "seat_id": "ca-sierra-county-supervisor-seat-d3",
+    "start_date": "2025-01-06",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-sr-board",
+      "src-b8-sr-agenda-dec1"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sierra-county-supervisor-seat-d4-2025-terry-leblanc",
+    "person_id": "terry-leblanc",
+    "seat_id": "ca-sierra-county-supervisor-seat-d4",
+    "start_date": "2025-01-06",
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-sr-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sierra-county-supervisor-seat-d5-2023-sharon-dryden",
+    "person_id": "sharon-dryden",
+    "seat_id": "ca-sierra-county-supervisor-seat-d5",
+    "start_date": "2023-01-02",
+    "end_date": "2027-01-04",
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-sr-board"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-sierra-county-supervisor-seat-d5-2027-sharon-dryden",
+    "person_id": "sharon-dryden",
+    "seat_id": "ca-sierra-county-supervisor-seat-d5",
+    "start_date": "2027-01-04",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-sr-june-results"
+    ],
+    "last_verified": "2026-12-31"
+  },
+  {
+    "id": "term-ca-loyalton-council-seat-joy-markum-2024-joy-markum",
+    "person_id": "joy-markum",
+    "seat_id": "ca-loyalton-council-seat-joy-markum",
+    "start_date": "2024-12-17",
+    "start_date_estimated": true,
+    "end_date": null,
+    "how": "elected",
+    "party": null,
+    "source_ids": [
+      "src-b8-loyalton-packet"
+    ],
+    "last_verified": "2026-12-31"
+  }
+]
