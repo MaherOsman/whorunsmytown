@@ -334,5 +334,13 @@
     "publisher": "Stocktonia",
     "url": "https://stocktonia.org/news/politics/2026/11/17/san-joaquin-county-reports-no-unprocessed-ballots-as-stockton-election-results-hold/",
     "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-agenda-ca-lodi-council-2027-01-06",
+    "kind": "agenda",
+    "title": "Lodi City Council meeting, January 6, 2027",
+    "publisher": "City of Lodi",
+    "url": "https://lodica.legistar.com/MeetingDetail.aspx?LEGID=1117&GID=960&G=7B9C67FB-D42A-492B-A7D6-8A36F67E4904",
+    "retrieved": "2027-01-01"
   }
 ]

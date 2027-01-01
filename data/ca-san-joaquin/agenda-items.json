@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ca-lodi-council-2027-01-06-item-g-1",
+    "meeting_id": "ca-lodi-council-2027-01-06",
+    "item_number": "G.1",
+    "official_title": "Adopt a Resolution Authorizing the City Manager to Execute a Professional Services Agreement with Townsend Public Affairs (TPA) for State and Federal Government Relations Services for a Total Not-To-Exceed Amount of $252,000 (CM)",
+    "draft_summary": "Vote on letting the city manager sign a contract with Townsend Public Affairs for state and federal government relations work, up to $252,000.",
+    "topics": [
+      "budget",
+      "governance"
+    ],
+    "detail_url": "https://lodica.legistar.com/LegislationDetail.aspx?ID=2926&GUID=48A2737C-E5A4-4307-B3F2-8C889A2BBCA9",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-lodi-council-2027-01-06"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-lodi-council-2027-01-06-item-g-2",
+    "meeting_id": "ca-lodi-council-2027-01-06",
+    "item_number": "G.2",
+    "official_title": "Assign and Confirm Annual Appointments of City Council Members on Various Boards, Committees, and Commissions (CLK)",
+    "draft_summary": "Vote to assign each council member to their yearly seats on city boards, committees, and commissions.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://lodica.legistar.com/LegislationDetail.aspx?ID=2928&GUID=A1B95DF4-7AF8-4B2A-A31D-C5DE0870C8C5",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-lodi-council-2027-01-06"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  }
+]

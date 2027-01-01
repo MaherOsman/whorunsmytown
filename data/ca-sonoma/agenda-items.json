@@ -336,5 +336,90 @@
     ],
     "fetched": true,
     "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-sonoma-bos-2027-01-05-item-13",
+    "meeting_id": "ca-sonoma-bos-2027-01-05",
+    "item_number": "13",
+    "official_title": "Human Capital Management (HCM) and Payroll System",
+    "draft_summary": "Consider the county's Human Capital Management (HCM) and payroll system, the software used for employee records and pay.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15543&GUID=78A4E957-8DCE-415D-B7E5-290BE9EFD3FD",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sonoma-bos-2027-01-05"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-sonoma-bos-2027-01-05-item-14",
+    "meeting_id": "ca-sonoma-bos-2027-01-05",
+    "item_number": "14",
+    "official_title": "The Board of Supervisors, the Board of Directors of the Water Agency, the Board of Commissioners of the Community Development Commission, and the Board of Directors of the Agricultural Preservation And Open Space District will consider the following in closed session: Conference with Labor Negotiators: Agency Negotiators: Janell Crane/Ashley Nolan, County of Sonoma and Lisa Charbonneau, Liebert Cassidy Whitmore. Employee Organizations: All. Unrepresented employees: All, including retired employees. (Government Code Section §54957.6.)",
+    "draft_summary": "Closed session, not open to the public, to discuss labor negotiations with county negotiators for all employee groups, including retired employees.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15671&GUID=1C2D5811-9211-4688-B77A-C7F08EBB9B6A",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-sonoma-bos-2027-01-05"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-santa-rosa-council-2027-01-12-item-8-1",
+    "meeting_id": "ca-santa-rosa-council-2027-01-12",
+    "item_number": "8.1",
+    "official_title": "COMMUNITY EMPOWERMENT PLAN UPDATE This is a standing item on the agenda. Council will take no action except for possible direction to staff. This item has no impact on current fiscal year budget.",
+    "draft_summary": "Update on the Community Empowerment Plan; council takes no action except possibly giving staff direction, and it does not affect the current budget.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17960&GUID=9F2A614D-FE33-44F0-A03F-C70A330D5A72",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2027-01-12"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-santa-rosa-council-2027-01-12-item-11-2-1",
+    "meeting_id": "ca-santa-rosa-council-2027-01-12",
+    "item_number": "11.2.1",
+    "official_title": "SONOMA COUNTY MAYORS’ AND COUNCIL MEMBERS’ ASSOCIATION LETTERS OF INTEREST The City Council will, by motion, provide direction to the Mayor regarding letters of interest received for appointment to the following vacancy, which will be made by the Board of Directors of the Sonoma County Mayors’ and Councilmembers’ Association at its General Membership meeting on January 14, 2027. It is also recommended that if late nominations are received or the Mayors’ and Councilmembers’ Board recommends alternates, that the City Council authorize the Mayor or their designated representative the authority to",
+    "draft_summary": "Council will direct the Mayor on letters of interest for a Sonoma County Mayors' and Councilmembers' Association board vacancy filled January 14, 2027.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17876&GUID=DE61536F-1841-4FDC-A598-8D7A6CC072B1",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2027-01-12"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-santa-rosa-council-2027-01-12-item-12-1",
+    "meeting_id": "ca-santa-rosa-council-2027-01-12",
+    "item_number": "12.1",
+    "official_title": "December 15, 2026, Regular Meeting Minutes.",
+    "draft_summary": "Review the minutes of the council's December 15, 2026 regular meeting.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://santa-rosa.legistar.com/LegislationDetail.aspx?ID=17831&GUID=6019EA03-1CE6-4B08-A98D-D024C65AC38B",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-santa-rosa-council-2027-01-12"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
   }
 ]

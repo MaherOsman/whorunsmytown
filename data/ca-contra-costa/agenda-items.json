@@ -119,9 +119,10 @@
       "governance"
     ],
     "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22077&GUID=B33D2CDF-8B62-42E2-A63A-5C8788294CD8",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-ca-contra-costa-bos-2026-12-08"
+      "src-agenda-ca-contra-costa-bos-2026-12-08",
+      "src-minutes-ca-contra-costa-bos-2026-12-08"
     ],
     "fetched": true,
     "last_verified": "2026-12-04"
@@ -137,9 +138,10 @@
       "budget"
     ],
     "detail_url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=22571&GUID=41174C81-F8EE-4F5E-B004-38E5722F469C",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-ca-contra-costa-bos-2026-12-08"
+      "src-agenda-ca-contra-costa-bos-2026-12-08",
+      "src-minutes-ca-contra-costa-bos-2026-12-08"
     ],
     "fetched": true,
     "last_verified": "2026-12-04"

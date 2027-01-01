@@ -317,5 +317,39 @@
     ],
     "fetched": true,
     "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2027-01-05-item-1",
+    "meeting_id": "ca-san-mateo-bos-2027-01-05",
+    "item_number": "1",
+    "official_title": "A) Swearing-in Ceremony of Supervisor-Elect Juslyn C. Manalo, Fifth District; and B) Remarks.",
+    "draft_summary": "Hold a swearing-in ceremony for Supervisor-elect Juslyn C. Manalo of the Fifth District, followed by remarks.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95535&GUID=3AC063FC-7B2C-4189-A883-0CBAAA14C6E5",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2027-01-05"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-san-mateo-bos-2027-01-05-item-2",
+    "meeting_id": "ca-san-mateo-bos-2027-01-05",
+    "item_number": "2",
+    "official_title": "A) Swearing-in Ceremony of Supervisor-Elect Ray Mueller, Third District; and B) Remarks.",
+    "draft_summary": "Hold a swearing-in ceremony for Supervisor-elect Ray Mueller of the Third District, followed by remarks.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=95567&GUID=37F572D9-09E4-4386-A4BE-CBF8CFED4433",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-san-mateo-bos-2027-01-05"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
   }
 ]

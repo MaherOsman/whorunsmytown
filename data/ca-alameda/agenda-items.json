@@ -149,9 +149,10 @@
       "governance"
     ],
     "detail_url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=11148&GUID=B4B99200-270D-4A2B-83E3-41E111B25B45",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-ca-hayward-council-2026-12-08"
+      "src-agenda-ca-hayward-council-2026-12-08",
+      "src-minutes-ca-hayward-council-2026-12-08"
     ],
     "fetched": true,
     "last_verified": "2026-12-04"
@@ -166,9 +167,10 @@
       "governance"
     ],
     "detail_url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=11147&GUID=AEC31E67-3DD9-4E62-A358-FC40924DAF15",
-    "result": "upcoming",
+    "result": "passed",
     "source_ids": [
-      "src-agenda-ca-hayward-council-2026-12-08"
+      "src-agenda-ca-hayward-council-2026-12-08",
+      "src-minutes-ca-hayward-council-2026-12-08"
     ],
     "fetched": true,
     "last_verified": "2026-12-04"

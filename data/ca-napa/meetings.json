@@ -65,5 +65,16 @@
     "agenda_source_id": "src-agenda-ca-napa-bos-2026-12-08",
     "fetched": true,
     "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-napa-council-2027-01-05",
+    "body_id": "ca-napa-city-council",
+    "date": "2027-01-05",
+    "time": "3:30 PM",
+    "kind": "regular",
+    "location": "City Hall Council Chambers",
+    "agenda_source_id": "src-agenda-ca-napa-council-2027-01-05",
+    "fetched": true,
+    "last_verified": "2027-01-01"
   }
 ]

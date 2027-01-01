@@ -41,7 +41,8 @@
     "location": "City Hall, Council Chamber,, 100 Santa Rosa Avenue, Santa Rosa, CA 95404",
     "agenda_source_id": "src-agenda-ca-santa-rosa-council-2026-12-01",
     "fetched": true,
-    "last_verified": "2026-11-11"
+    "last_verified": "2027-01-01",
+    "minutes_source_id": "src-minutes-ca-santa-rosa-council-2026-12-01"
   },
   {
     "id": "ca-sonoma-bos-2026-12-10",
@@ -74,6 +75,62 @@
     "location": "City Hall, Council Chamber,, 100 Santa Rosa Avenue, Santa Rosa, CA 95404",
     "agenda_source_id": "src-agenda-ca-santa-rosa-council-2026-12-15",
     "fetched": true,
-    "last_verified": "2026-12-02"
+    "last_verified": "2027-01-01",
+    "minutes_source_id": "src-minutes-ca-santa-rosa-council-2026-12-15"
+  },
+  {
+    "id": "ca-sonoma-bos-2027-01-05",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "date": "2027-01-05",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 575 Administration Drive 102A",
+    "agenda_source_id": "src-agenda-ca-sonoma-bos-2027-01-05",
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-sonoma-bos-2027-01-12",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "date": "2027-01-12",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 575 Administration Drive 102A",
+    "agenda_source_id": "src-agenda-ca-sonoma-bos-2027-01-12",
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-sonoma-bos-2027-02-01",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "date": "2027-02-01",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 575 Administration Drive 102A",
+    "agenda_source_id": "src-agenda-ca-sonoma-bos-2027-02-01",
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-sonoma-bos-2027-02-02",
+    "body_id": "ca-sonoma-county-board-of-supervisors",
+    "date": "2027-02-02",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "Board of Supervisors Chambers, 575 Administration Drive 102A",
+    "agenda_source_id": "src-agenda-ca-sonoma-bos-2027-02-02",
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-santa-rosa-council-2027-01-12",
+    "body_id": "ca-santa-rosa-city-council",
+    "date": "2027-01-12",
+    "time": "4:00 PM",
+    "kind": "regular",
+    "location": "City Hall, Council Chamber,, 100 Santa Rosa Avenue, Santa Rosa, CA 95404",
+    "agenda_source_id": "src-agenda-ca-santa-rosa-council-2027-01-12",
+    "fetched": true,
+    "last_verified": "2027-01-01"
   }
 ]

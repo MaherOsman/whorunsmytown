@@ -32,5 +32,15 @@
     "agenda_source_id": "src-agenda-ca-monterey-bos-2026-12-08",
     "fetched": true,
     "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-monterey-bos-2027-01-05",
+    "body_id": "ca-monterey-county-board-of-supervisors",
+    "date": "2027-01-05",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "agenda_source_id": "src-agenda-ca-monterey-bos-2027-01-05",
+    "fetched": true,
+    "last_verified": "2027-01-01"
   }
 ]

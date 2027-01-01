@@ -1150,5 +1150,61 @@
     "publisher": "City of Fremont",
     "url": "https://content.govdelivery.com/accounts/CAFREMONT/bulletins/436de57",
     "retrieved": "2026-12-31"
+  },
+  {
+    "id": "src-agenda-ca-dublin-council-2027-02-02",
+    "kind": "agenda",
+    "title": "Dublin City Council meeting, February 2, 2027",
+    "publisher": "City of Dublin",
+    "url": "https://dublin.legistar.com/MeetingDetail.aspx?LEGID=967&GID=1026&G=14138C28-0910-4747-A45E-585A19D3C991",
+    "retrieved": "2027-01-01"
+  },
+  {
+    "id": "src-agenda-ca-dublin-council-2027-02-16",
+    "kind": "agenda",
+    "title": "Dublin City Council meeting, February 16, 2027",
+    "publisher": "City of Dublin",
+    "url": "https://dublin.legistar.com/MeetingDetail.aspx?LEGID=982&GID=1026&G=14138C28-0910-4747-A45E-585A19D3C991",
+    "retrieved": "2027-01-01"
+  },
+  {
+    "id": "src-agenda-ca-dublin-council-2027-03-02",
+    "kind": "agenda",
+    "title": "Dublin City Council meeting, March 2, 2027",
+    "publisher": "City of Dublin",
+    "url": "https://dublin.legistar.com/MeetingDetail.aspx?LEGID=983&GID=1026&G=14138C28-0910-4747-A45E-585A19D3C991",
+    "retrieved": "2027-01-01"
+  },
+  {
+    "id": "src-minutes-ca-hayward-council-2026-12-08",
+    "kind": "minutes",
+    "title": "Hayward City Council minutes, December 8, 2026",
+    "publisher": "City of Hayward",
+    "url": "https://hayward.legistar1.com/hayward/meetings/2026/12/4655_M_City_Council_26-12-08_Action_Minutes.pdf",
+    "retrieved": "2027-01-01"
+  },
+  {
+    "id": "src-agenda-ca-hayward-council-2027-01-05",
+    "kind": "agenda",
+    "title": "Hayward City Council meeting, January 5, 2027",
+    "publisher": "City of Hayward",
+    "url": "https://hayward.legistar.com/MeetingDetail.aspx?LEGID=4664&GID=606&G=8BD172FB-745A-490A-8888-40A9A73ADBF6",
+    "retrieved": "2027-01-01"
+  },
+  {
+    "id": "src-agenda-ca-oakland-council-2027-01-04",
+    "kind": "agenda",
+    "title": "Oakland City Council meeting, January 4, 2027",
+    "publisher": "City of Oakland",
+    "url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9640&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+    "retrieved": "2027-01-01"
+  },
+  {
+    "id": "src-agenda-ca-oakland-council-2027-01-05",
+    "kind": "agenda",
+    "title": "Oakland City Council meeting, January 5, 2027",
+    "publisher": "City of Oakland",
+    "url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9641&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+    "retrieved": "2027-01-01"
   }
 ]
