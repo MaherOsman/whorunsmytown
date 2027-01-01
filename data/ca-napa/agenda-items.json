@@ -119,5 +119,39 @@
     ],
     "fetched": true,
     "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-napa-council-2027-01-05-item-8-a",
+    "meeting_id": "ca-napa-council-2027-01-05",
+    "item_number": "8.A",
+    "official_title": "2026 Historic Resources Inventory Update",
+    "draft_summary": "Update on the 2026 Historic Resources Inventory, the city's list of historic buildings and sites.",
+    "topics": [
+      "other"
+    ],
+    "detail_url": "https://napacity.legistar.com/LegislationDetail.aspx?ID=10122&GUID=BDA7E2C4-2675-44F0-BF90-0D0777825463",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-napa-council-2027-01-05"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-napa-council-2027-01-05-item-13-a",
+    "meeting_id": "ca-napa-council-2027-01-05",
+    "item_number": "13.A",
+    "official_title": "Planning Commission Membership",
+    "draft_summary": "Council will take up Planning Commission membership, which covers who serves on the city's Planning Commission.",
+    "topics": [
+      "governance"
+    ],
+    "detail_url": "https://napacity.legistar.com/LegislationDetail.aspx?ID=10119&GUID=FFB331AD-85CA-4700-AD3A-5E9D295975AE",
+    "result": "upcoming",
+    "source_ids": [
+      "src-agenda-ca-napa-council-2027-01-05"
+    ],
+    "fetched": true,
+    "last_verified": "2027-01-01"
   }
 ]

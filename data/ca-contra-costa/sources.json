@@ -582,5 +582,29 @@
     "publisher": "Contra Costa County",
     "url": "https://contra-costa.legistar.com/MeetingDetail.aspx?LEGID=3450&GID=859&G=0456954C-35CF-4F55-8B88-B9A39A8038CC",
     "retrieved": "2026-12-04"
+  },
+  {
+    "id": "src-minutes-ca-contra-costa-bos-2026-12-08",
+    "kind": "minutes",
+    "title": "Contra Costa County Board of Supervisors minutes, December 8, 2026",
+    "publisher": "Contra Costa County",
+    "url": "https://contra-costa.legistar1.com/contra-costa/meetings/2026/12/3447_M_BOARD_OF_SUPERVISORS_26-12-08_Meeting_Minutes.pdf",
+    "retrieved": "2027-01-01"
+  },
+  {
+    "id": "src-minutes-ca-contra-costa-bos-2026-12-15",
+    "kind": "minutes",
+    "title": "Contra Costa County Board of Supervisors minutes, December 15, 2026",
+    "publisher": "Contra Costa County",
+    "url": "https://contra-costa.legistar1.com/contra-costa/meetings/2026/12/3450_M_BOARD_OF_SUPERVISORS_26-12-15_Meeting_Minutes.pdf",
+    "retrieved": "2027-01-01"
+  },
+  {
+    "id": "src-agenda-ca-contra-costa-bos-2027-01-12",
+    "kind": "agenda",
+    "title": "Contra Costa County Board of Supervisors meeting, January 12, 2027",
+    "publisher": "Contra Costa County",
+    "url": "https://contra-costa.legistar.com/MeetingDetail.aspx?LEGID=4309&GID=859&G=0456954C-35CF-4F55-8B88-B9A39A8038CC",
+    "retrieved": "2027-01-01"
   }
 ]

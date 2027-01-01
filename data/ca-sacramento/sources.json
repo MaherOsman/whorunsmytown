@@ -382,5 +382,21 @@
     "publisher": "The Sacramento Bee / The Abridged",
     "url": "https://www.abridged.org/news/cofer-wins-sacramento-county-supervisor/",
     "retrieved": "2026-12-06"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2027-01-19",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, January 19, 2027",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3895&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2027-01-01"
+  },
+  {
+    "id": "src-agenda-ca-sacramento-council-2027-02-16",
+    "kind": "agenda",
+    "title": "Sacramento City Council meeting, February 16, 2027",
+    "publisher": "City of Sacramento",
+    "url": "https://sacramento.legistar.com/MeetingDetail.aspx?LEGID=3954&GID=646&G=3EE04685-7C57-4738-A77D-51059B035AC6",
+    "retrieved": "2027-01-01"
   }
 ]

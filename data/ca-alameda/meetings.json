@@ -96,6 +96,73 @@
     "location": "City Hall, Council Chambers, 777 B Street, Hayward",
     "agenda_source_id": "src-agenda-ca-hayward-council-2026-12-08",
     "fetched": true,
-    "last_verified": "2026-12-04"
+    "last_verified": "2027-01-01",
+    "minutes_source_id": "src-minutes-ca-hayward-council-2026-12-08"
+  },
+  {
+    "id": "ca-dublin-council-2027-02-02",
+    "body_id": "ca-dublin-city-council",
+    "date": "2027-02-02",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "Peter W. Snyder Council Chamber,, 100 Civic Plaza, Dublin, CA",
+    "agenda_source_id": "src-agenda-ca-dublin-council-2027-02-02",
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-dublin-council-2027-02-16",
+    "body_id": "ca-dublin-city-council",
+    "date": "2027-02-16",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "Peter W. Snyder Council Chamber,, 100 Civic Plaza, Dublin, CA",
+    "agenda_source_id": "src-agenda-ca-dublin-council-2027-02-16",
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-dublin-council-2027-03-02",
+    "body_id": "ca-dublin-city-council",
+    "date": "2027-03-02",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "Peter W. Snyder Council Chamber,, 100 Civic Plaza, Dublin, CA",
+    "agenda_source_id": "src-agenda-ca-dublin-council-2027-03-02",
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-hayward-council-2027-01-05",
+    "body_id": "ca-hayward-city-council",
+    "date": "2027-01-05",
+    "time": "5:30 PM",
+    "kind": "regular",
+    "location": "City Hall, Conference Room 2A, 777 B Street, Hayward",
+    "agenda_source_id": "src-agenda-ca-hayward-council-2027-01-05",
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-oakland-council-2027-01-04",
+    "body_id": "ca-oakland-city-council",
+    "date": "2027-01-04",
+    "time": "11:00 AM",
+    "kind": "special",
+    "location": "City Council Chamber, 3rd Floor",
+    "agenda_source_id": "src-agenda-ca-oakland-council-2027-01-04",
+    "fetched": true,
+    "last_verified": "2027-01-01"
+  },
+  {
+    "id": "ca-oakland-council-2027-01-05",
+    "body_id": "ca-oakland-city-council",
+    "date": "2027-01-05",
+    "time": "3:30 PM",
+    "kind": "regular",
+    "location": "City Council Chamber, 3rd Floor",
+    "agenda_source_id": "src-agenda-ca-oakland-council-2027-01-05",
+    "fetched": true,
+    "last_verified": "2027-01-01"
   }
 ]

@@ -73,5 +73,16 @@
     "agenda_source_id": "src-agenda-ca-san-mateo-bos-2026-12-08",
     "fetched": true,
     "last_verified": "2026-12-04"
+  },
+  {
+    "id": "ca-san-mateo-bos-2027-01-05",
+    "body_id": "ca-san-mateo-county-board-of-supervisors",
+    "date": "2027-01-05",
+    "time": "9:00 AM",
+    "kind": "regular",
+    "location": "500 County Center, Chambers, 1st Fl.",
+    "agenda_source_id": "src-agenda-ca-san-mateo-bos-2027-01-05",
+    "fetched": true,
+    "last_verified": "2027-01-01"
   }
 ]

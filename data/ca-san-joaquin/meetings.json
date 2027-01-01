@@ -20,5 +20,16 @@
     "agenda_source_id": "src-agenda-ca-lodi-council-2026-12-02",
     "fetched": true,
     "last_verified": "2026-12-02"
+  },
+  {
+    "id": "ca-lodi-council-2027-01-06",
+    "body_id": "ca-lodi-city-council",
+    "date": "2027-01-06",
+    "time": "7:00 PM",
+    "kind": "regular",
+    "location": "Carnegie Forum, 305 West Pine Street, Lodi",
+    "agenda_source_id": "src-agenda-ca-lodi-council-2027-01-06",
+    "fetched": true,
+    "last_verified": "2027-01-01"
   }
 ]
